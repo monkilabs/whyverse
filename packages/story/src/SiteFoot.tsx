@@ -5,6 +5,8 @@ import brand from './brand.json';
 import { Link } from './navigation';
 import { SiteName } from './SiteName';
 
+const { maker } = brand;
+
 /** The end of every page: whose page it is, where to go on, and what a visitor can rely on. */
 export function SiteFoot({ ids }: { ids: readonly string[] }) {
   const t = useTranslations('site');
@@ -54,10 +56,16 @@ export function SiteFoot({ ids }: { ids: readonly string[] }) {
           </ul>
         </div>
       </div>
-      <ul className="foot-links">
-        <li><a href={`${FAMILY}/#${locale}`}>{t('family')}</a></li>
-        <li><a href={brand.code}>{t('code')}</a></li>
-      </ul>
+      <div className="foot-row">
+        <ul className="foot-links">
+          <li><a href={`${FAMILY}/#${locale}`}>{t('family')}</a></li>
+          <li><a href={brand.code}>{t('code')}</a></li>
+        </ul>
+        <a href={maker.address} className="foot-maker">
+          <span>© {maker.since} {maker.name}</span>
+          <svg viewBox={maker.box} aria-hidden="true"><path d={maker.logo} /></svg>
+        </a>
+      </div>
       {/* The name once more, as wide as the page. Where the type is 100 high, it is 401 wide, with a little air on both sides. */}
       <svg className="foot-word" viewBox="8 2 389 101" aria-hidden="true">
         <text x="0" y="78" textLength="401"><tspan fontStyle="italic">Why</tspan>verse</text>

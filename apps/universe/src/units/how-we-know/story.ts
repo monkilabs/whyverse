@@ -24,7 +24,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'lines', toy: { kind: 'press' },
+      id: 'lines', toy: { kind: 'press', lasts: 0, again: true },
       pieces: [
         piece('lines-idea', S.jumps, 'shout', 'right'),
         piece('lines-helium', S.helium, 'question', 'left'),
@@ -48,7 +48,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'past', toy: { kind: 'press' },
+      id: 'past', toy: { kind: 'press', lasts: 9 },
       pieces: [
         piece('past-star', S.time, 'shout', 'left'),
         piece('past-table', S.time, 'steps', 'right'),

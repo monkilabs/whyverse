@@ -1,5 +1,5 @@
 import { checkedOn, source } from '@story/define';
-import type { Stop, Story } from '@story/types';
+import type { Story } from '@story/types';
 import { planetStop } from './src/PlanetData';
 
 const S = {
@@ -21,13 +21,11 @@ const S = {
 } as const;
 const { fact, piece } = checkedOn('2026-12-22');
 
-const press: Stop['toy'] = { kind: 'press' };
-
 export const STORY: Story = {
   id: 'solar-system',
   stops: [
     {
-      id: 'sun', toy: press,
+      id: 'sun', toy: { kind: 'press', lasts: 4 },
       pieces: [
         piece('sun-mass', S.sunFacts, 'shout', 'left'),
         piece('sun-light', S.ucar, 'question', 'left'),
@@ -38,7 +36,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'mercury', toy: press, Extra: planetStop('mercury'),
+      id: 'mercury', toy: { kind: 'press', lasts: 4.3, again: true }, Extra: planetStop('mercury'),
       pieces: [
         piece('mercury-temperature', S.mercuryLithograph, 'shout', 'right'),
         piece('mercury-day', S.factSheet, 'question', 'left'),
@@ -46,7 +44,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'venus', toy: press, Extra: planetStop('venus'),
+      id: 'venus', toy: { kind: 'press', lasts: 4.3, again: true }, Extra: planetStop('venus'),
       pieces: [
         piece('venus-heat', S.temperatures, 'warn', 'left'),
         piece('venus-day', S.factSheet, 'question', 'right'),
@@ -54,7 +52,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'earth', toy: press, Extra: planetStop('earth'),
+      id: 'earth', toy: { kind: 'press', lasts: 8.5 }, Extra: planetStop('earth'),
       pieces: [
         piece('earth-artemis', S.artemis, 'shout', 'left', { found: '2026-04-06' }),
         piece('earth-moon', S.factSheet, 'question', 'right'),
@@ -62,7 +60,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'mars', toy: press, Extra: planetStop('mars'),
+      id: 'mars', toy: { kind: 'press', lasts: 5.8 }, Extra: planetStop('mars'),
       pieces: [
         piece('mars-gravity', S.factSheet, 'aside', 'left'),
         piece('mars-life', S.marsRover, 'shout', 'right', { open: true, found: '2025-09-10' }),
@@ -70,7 +68,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'jupiter', toy: press, Extra: planetStop('jupiter'),
+      id: 'jupiter', toy: { kind: 'press', lasts: 9 }, Extra: planetStop('jupiter'),
       pieces: [
         piece('jupiter-spot', S.jupiterFacts, 'question', 'right'),
         piece('jupiter-size', S.jupiterFacts, 'number', 'left'),
@@ -79,7 +77,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'saturn', toy: press, Extra: planetStop('saturn'),
+      id: 'saturn', toy: { kind: 'press', lasts: 5.1 }, Extra: planetStop('saturn'),
       pieces: [
         piece('saturn-moons', S.moons, 'number', 'left', { found: '2026-06-01' }),
         piece('saturn-density', S.factSheet, 'question', 'right'),
@@ -88,7 +86,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'uranus', toy: press, Extra: planetStop('uranus'),
+      id: 'uranus', toy: { kind: 'press', lasts: 5.4 }, Extra: planetStop('uranus'),
       pieces: [
         piece('uranus-tilt', S.factSheet, 'shout', 'left'),
         piece('uranus-year', S.factSheet, 'aside', 'right'),
@@ -96,7 +94,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'neptune', toy: press, Extra: planetStop('neptune'),
+      id: 'neptune', toy: { kind: 'press', lasts: 4.3, again: true }, Extra: planetStop('neptune'),
       pieces: [
         piece('neptune-wind', S.neptuneFacts, 'shout', 'left'),
         piece('neptune-distance', S.neptuneFacts, 'number', 'right'),
@@ -104,7 +102,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'beyond', toy: press,
+      id: 'beyond', toy: { kind: 'press', lasts: 6 },
       pieces: [
         piece('beyond-voyager', S.voyager, 'shout', 'left', { found: '2026-11-18' }),
         piece('beyond-visitor', S.visitor, 'aside', 'right', { found: '2025-07-01' }),

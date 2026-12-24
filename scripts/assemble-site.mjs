@@ -57,6 +57,9 @@ const inAll = (pick) =>
 const { box, night, day, moon } = brand.sign;
 const sign = `<svg class="sign" viewBox="0 0 ${box} ${box}" aria-hidden="true"><circle class="sign-night" cx="${night.cx}" cy="${night.cy}" r="${night.r}"/><path class="sign-day" d="${day}"/><circle class="sign-moon" cx="${moon.cx}" cy="${moon.cy}" r="${moon.r}"/></svg>`;
 
+const { maker } = brand;
+const logo = `<svg viewBox="${maker.box}" aria-hidden="true"><path d="${maker.logo}"/></svg>`;
+
 const doors = SITES.map(
   (site) => `
         <a class="door" href="${base}/${site}/en/" data-site="${site}">
@@ -97,7 +100,7 @@ const PAGES = {
 };
 const page = readFileSync(join(from, 'page.html'), 'utf8');
 for (const [name, own] of Object.entries(PAGES)) {
-  const parts = { root: `${base}/`, code: brand.code, title: own.title, meta: own.meta, sign, doors, questions };
+  const parts = { root: `${base}/`, code: brand.code, title: own.title, meta: own.meta, sign, doors, questions, maker: maker.address, copyright: `© ${maker.since} ${maker.name}`, logo };
   const filled = page.replace(/\{\{(t:)?(\w+)\}\}/g, (_all, isText, key) => {
     if (isText) return inAll((language) => words[language][key === 'heading' || key === 'intro' ? own[key] : key]);
     if (!(key in parts)) throw new Error(`site/page.html asks for {{${key}}}, which nobody knows`);

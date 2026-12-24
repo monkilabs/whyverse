@@ -22,3 +22,4 @@ Most minigames work the same way: turn the dials, watch the picture, check. A mi
 - LAB-7  When they are not right, the visitor reads the hint that the judge names, and a screen reader announces it. The settings stay.
 - LAB-8  When the visitor changes a setting, the hint goes away.
 - LAB-9  Everything works with the keyboard alone.
+- LAB-10  Nothing gives the answer away. The picture learns how a setting does only when the visitor checks, and forgets it as soon as they change something. A picture that shows a result, a name or a limit waits for that.

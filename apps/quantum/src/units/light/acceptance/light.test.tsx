@@ -68,6 +68,14 @@ function landing(from: number, tenths: number): number | 'free' | null {
   return HEIGHTS.includes(reached) ? HEIGHTS.indexOf(reached) + 1 : null;
 }
 
+test('LIGHT-4 the picture says how deep the steps lie, and no jump that a level asks for', async () => {
+  show();
+  const play = await openLevel(en.game, 'first');
+  const words = play.words().join(' ');
+  for (const depth of ['13.6', '3.4', '1.5', '0.8', '0.5']) expect(words).toContain(depth);
+  for (const jump of ['10.2', '12.1', '1.9']) expect(words).not.toContain(jump);
+});
+
 test('LIGHT-5 only the exact distance to a higher step lifts the electron, or enough to set it free', () => {
   for (let from = 1; from <= 5; from += 1) {
     for (let tenths = 1; tenths <= 200; tenths += 1) {

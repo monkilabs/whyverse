@@ -20,7 +20,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'sun', toy: { kind: 'press' },
+      id: 'sun', toy: { kind: 'press', lasts: 9 },
       pieces: [
         piece('sun-cold', S.nobel25a, 'shout', 'right'),
         piece('sun-trick', S.nobel25a, 'question', 'left'),
@@ -35,7 +35,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'hand', toy: { kind: 'press' },
+      id: 'hand', toy: { kind: 'press', lasts: 6 },
       pieces: [
         piece('hand-circuit', S.nobel25, 'shout', 'right', { found: '2025-10-07' }),
         piece('hand-why', S.nobel25, 'question', 'left'),

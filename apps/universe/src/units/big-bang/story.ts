@@ -18,7 +18,7 @@ export const STORY: Story = {
   id: 'big-bang',
   stops: [
     {
-      id: 'bang', toy: { kind: 'press' },
+      id: 'bang', toy: { kind: 'press', lasts: 6 },
       pieces: [
         piece('bang-hot', S.hubble, 'shout', 'left'),
         piece('bang-age', S.overview, 'number', 'right'),
@@ -41,7 +41,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'dawn', toy: { kind: 'press' },
+      id: 'dawn', toy: { kind: 'press', lasts: 60 },
       pieces: [
         piece('dawn-hebe', S.hebe, 'shout', 'right', { found: '2026-12-10', open: true }),
         piece('dawn-dark', S.overview, 'number', 'left'),

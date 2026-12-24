@@ -35,7 +35,7 @@ function Workshop({ settings, verdict }: PictureProps) {
   const long = life >= 1_000_000 ? t('trillion') : life >= 1000 ? t('billion', { n: life / 1000 }) : t('million', { n: life });
   const known = verdict !== null;
   return (
-    <svg viewBox="0 0 800 500" role="img" aria-label={t('label', { n: mass, heat })}>
+    <svg viewBox="0 0 800 500" role="img" aria-label={known ? t('label', { n: mass, heat }) : t('unknown', { n: mass })}>
       <defs>
         <radialGradient id={shine}>
           <stop offset="0" stopColor="#fff" />
@@ -46,13 +46,13 @@ function Workshop({ settings, verdict }: PictureProps) {
       </defs>
       <circle cx="250" cy="215" r={radius * 2} fill={`url(#${shine})`} className="maker-glow" />
       <circle cx="250" cy="215" r={radius} fill={colour} />
-      <text x="250" y="462" textAnchor="middle" fontSize="30" style={{ fill: colour }}>{t('heat', { n: heat })}</text>
+      <text x="250" y="462" textAnchor="middle" fontSize="30" style={{ fill: colour }}>{known ? t('heat', { n: heat }) : t('secret')}</text>
 
       <g transform="translate(470 70)">
         <text fontSize="22" style={{ fill: 'var(--muted)' }}>{t('life')}</text>
         <rect y="16" width="290" height="20" rx="10" fill="#05222b" />
-        <rect y="16" width={candle(life) * 0.58} height="20" rx="10" fill={colour} />
-        <text y="72" fontSize="28">{long}</text>
+        {known && <rect y="16" width={candle(life) * 0.58} height="20" rx="10" fill={colour} />}
+        <text y="72" fontSize="28">{known ? long : t('secret')}</text>
       </g>
       <g transform="translate(470 230)">
         <text fontSize="22" style={{ fill: 'var(--muted)' }}>{t('end')}</text>

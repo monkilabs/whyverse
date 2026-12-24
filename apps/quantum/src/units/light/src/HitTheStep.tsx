@@ -50,7 +50,8 @@ function Ladder({ level: id, settings, tries, verdict }: PictureProps) {
           <g key={high}>
             <path d={`M250 ${y(high)}H610`} stroke={last ? 'var(--mint)' : 'var(--sand)'} strokeWidth={last ? 3 : 6} strokeDasharray={last ? '4 9' : undefined} strokeLinecap="round" />
             {i < 3 && <text x="222" y={y(high) + 9} textAnchor="end" fontSize="28">{i + 1}</text>}
-            <text x={right} y={y(high) + (last ? 0 : 9)} fontSize="24" style={{ fill: last ? 'var(--mint)' : 'var(--text)' }}>{t('energy', { n: high })}</text>
+            {/* How deep the step lies below freedom. How much a jump takes, the visitor works out. */}
+            <text x={right} y={y(high) + (last ? 0 : 9)} fontSize="24" style={{ fill: last ? 'var(--mint)' : 'var(--text)' }}>{t('energy', { n: Number((high - FREE).toFixed(1)) })}</text>
           </g>
         );
       })}

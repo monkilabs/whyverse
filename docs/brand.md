@@ -48,6 +48,10 @@ They are the ones of all pages: [ADR 5](architecture/adr-0005-one-look.md) and `
 
 Spectral for names and reading, Karla for controls and small texts.
 
+## Who makes it
+
+The footer of every page has the year and the logo of [MonkiLabs](https://monkilabs.dev), in one colour. Its shape is in `packages/story/src/brand.json` too, under `maker`.
+
 ## The voice
 
 A curious adult who tells another one something they have just understood. It asks before it answers, says how we know, and says so when nobody does. [translation-style.md](translation-style.md) has the rules.
@@ -56,4 +60,4 @@ A curious adult who tells another one something they have just understood. It as
 
 The large picture is drawn from the maps of the Earth and the Moon by [Solar System Scope](https://www.solarsystemscope.com/textures/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). A page that shows it names them.
 
-The [licences of the repository](../README.md#licence) let anyone reuse the code, the words and the pictures, but not the name and the sign.
+The [licences of the repository](../README.md#licence) let anyone reuse the code, the words and the pictures, but not the names, the sign and the logo.

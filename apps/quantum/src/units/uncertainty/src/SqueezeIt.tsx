@@ -47,14 +47,18 @@ function Track({ level, settings, moving, tries, verdict }: PictureProps) {
     const half = long(limit) * 0.62;
     return <path d={`M${x} 20V${160 - half}M${x} ${160 + half}V300`} stroke={colour} strokeWidth="22" strokeLinecap="round" />;
   };
-  const bar = (y: number, name: string, value: number, limit: number | null, colour: string) => (
+  // Before the check, the visitor compares the cloud with the gates. After it, the bars show how much was missing.
+  const bar = (y: number, name: string, value: number, gate: number | null, colour: string) => {
+    const limit = verdict === null ? null : gate;
+    return (
     <g transform={`translate(40 ${y})`}>
       <text fontSize="22" style={{ fill: 'var(--muted)' }}>{name}</text>
       <rect y="12" width="720" height="20" rx="10" fill="#05222b" />
       <rect y="12" width={Math.max(6, long(value) * 3)} height="20" rx="10" fill={limit !== null && value > limit + 1e-9 ? '#ca6702' : colour} />
-      {limit !== null && <path d={`M${long(limit) * 3} 4V40`} stroke="#fff" strokeWidth="5" strokeLinecap="round" />}
+      {limit !== null && <path d={`M${long(limit) * 3} 4V40`} className="blur-limit" stroke="#fff" strokeWidth="5" strokeLinecap="round" />}
     </g>
-  );
+    );
+  };
   const flies = verdict === null ? '' : verdict === 'won' ? 'cloud-through' : verdict === 'fast' ? 'cloud-second' : 'cloud-first';
   return (
     <svg viewBox="0 0 800 500" role="img" aria-label={t('label')}>

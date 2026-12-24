@@ -83,7 +83,7 @@
     "levels": {
       "first": {
         "title": "One step up",
-        "goal": "From step 1 to step 2. Read the energies on the right.",
+        "goal": "From step 1 to step 2. On the right you see how deep each step lies. How far apart are these two?",
         "takeaway": "10.2, not 10.1 and not 10.3. Only the exact amount works."
       },
       "two": {

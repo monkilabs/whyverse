@@ -83,7 +83,7 @@
     "levels": {
       "first": {
         "title": "O příčku výš",
-        "goal": "Z příčky 1 na 2. Energie si přečtěte vpravo.",
+        "goal": "Z příčky 1 na 2. Vpravo je vidět, jak hluboko která příčka leží. Jak daleko jsou ty dvě od sebe?",
         "takeaway": "10,2, ne 10,1 a ne 10,3. Funguje jen přesná dávka."
       },
       "two": {

@@ -66,10 +66,11 @@ const TEXTS = { en, cs };
 const LABELS = { en: enShared.game, cs: csShared.game };
 const { controls, hints, levels } = en.game;
 
-function Picture({ level, settings, onSet }: PictureProps) {
+function Picture({ level, settings, verdict, onSet }: PictureProps) {
   return (
     <section aria-label="Picture">
       <p>{`${level}: ${settings.water} litres, ${settings.seeds} seeds, ${settings.soil}`}</p>
+      <p>{verdict === null ? 'not checked' : `checked: ${verdict}`}</p>
       <button onClick={() => onSet('water', 8)}>Pour from the can</button>
     </section>
   );
@@ -270,6 +271,19 @@ describe('story.lab: the check', () => {
     await change();
     expect(announced()).not.toContain(hints.dry);
     expect(screen.queryByText(hints.dry)).not.toBeInTheDocument();
+  });
+
+  test('LAB-10 the picture learns how the settings do from a check, and forgets it with the next change', async () => {
+    const { lab } = await play('cactus');
+    expect(picture()).toHaveTextContent('not checked');
+    await more(controls.water); // 6 litres, which is right
+    expect(picture()).toHaveTextContent('not checked');
+    await lab.check();
+    expect(picture()).toHaveTextContent('checked: soil');
+    await lab.choose(en.game.options.sand); // the answer
+    expect(picture()).toHaveTextContent('not checked');
+    await lab.check();
+    expect(picture()).toHaveTextContent('checked: won');
   });
 
   test('LAB-9 a level can be started, set, missed and won with the keyboard alone', async () => {

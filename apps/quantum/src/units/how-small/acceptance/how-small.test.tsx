@@ -94,13 +94,15 @@ test('SMALL-6 too far away says closer, too close says back', () => {
   }
 });
 
-test('SMALL-7 the picture names what fills it, and nothing between an atom and its core', async () => {
+test('SMALL-7 the picture names what fills it only after a check, and nothing between an atom and its core', async () => {
   show();
   const play = await openLevel(en.game, 'core');
   const { cell, virus, atom, core } = en.game.picture;
   const names: [number, string[]][] = [[5, [cell]], [7, [virus]], [10, [atom]], [11, []], [12, []], [13, []], [14, [core]]];
   for (const [power, words] of names) {
     play.set('power', power);
+    expect([power, play.words()]).toEqual([power, []]);
+    await play.verdict();
     expect([power, play.words()]).toEqual([power, words]);
   }
 });

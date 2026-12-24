@@ -16,7 +16,7 @@ export const STORY: Story = {
   id: 'exoplanets',
   stops: [
     {
-      id: 'crowd', toy: { kind: 'press' },
+      id: 'crowd', toy: { kind: 'press', lasts: 2.6 },
       pieces: [
         piece('crowd-count', S.exoplanets, 'number', 'left'),
         piece('crowd-word', S.exoplanets, 'question', 'right'),
@@ -32,7 +32,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'seven', toy: { kind: 'press' },
+      id: 'seven', toy: { kind: 'press', lasts: 9 },
       pieces: [
         piece('seven-rocky', S.trappistWebb, 'shout', 'left'),
         piece('seven-zone', S.trappist, 'question', 'right'),
@@ -40,7 +40,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'air', toy: { kind: 'press' },
+      id: 'air', toy: { kind: 'press', lasts: 7 },
       pieces: [
         piece('air-doubt', S.harvard, 'warn', 'left', { open: true }),
         piece('air-helium', S.harvard, 'shout', 'right', { found: '2026-07-01' }),
@@ -55,7 +55,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'next', toy: { kind: 'press' },
+      id: 'next', toy: { kind: 'press', lasts: 4 },
       pieces: [
         piece('next-far', S.neighbours, 'number', 'right'),
         piece('next-life', S.exoplanets, 'shout', 'left'),

@@ -92,7 +92,7 @@ function Around({ power }: { power: number }) {
   return <>{spots(count, 250, power).map(({ x, y, i }) => <circle key={i} cx={x} cy={y} r={r * (0.8 + ((i * 7) % 5) / 10)} fill={colour} fillOpacity="0.55" />)}</>;
 }
 
-function Glass({ settings }: PictureProps) {
+function Glass({ settings, verdict }: PictureProps) {
   const t = useTranslations('story.game.picture');
   const lens = useId();
   const power = Number(settings['power']);
@@ -113,11 +113,12 @@ function Glass({ settings }: PictureProps) {
         <circle r="215" fill="none" stroke="var(--sand)" strokeWidth="12" />
         <path d="M-150-110A186 186 0 0 1-70-172" fill="none" stroke="#fff" strokeWidth="9" strokeLinecap="round" opacity="0.4" />
       </g>
-      {shown.filter((thing) => thing.power === power).map(({ id }) => <text key={id} x="590" y="110" fontSize="40" style={{ fill: 'var(--mint)' }}>{t(id)}</text>)}
-      {/* Where we are, from you down to the core. */}
+      {/* What it is, the visitor has to see. The name comes after the check. */}
+      {verdict !== null && shown.filter((thing) => thing.power === power).map(({ id }) => <text key={id} x="590" y="110" fontSize="40" style={{ fill: 'var(--mint)' }}>{t(id)}</text>)}
+      {/* Where we are, from a metre down to a millionth of a nanometre. Every step looks the same, or the scale would tell where the things are. */}
       <g transform="translate(770 40)">
         <path d="M0 0V420" stroke="#1d4a55" strokeWidth="4" strokeLinecap="round" />
-        {THINGS.map(({ id, power: own }) => <circle key={id} cy={own * 28} r="6" fill="#1d4a55" />)}
+        {POWERS.map((step) => <circle key={step} cy={step * 28} r="4.5" fill="#1d4a55" />)}
         <circle cy={power * 28} r="12" fill="var(--copper)" />
       </g>
     </svg>

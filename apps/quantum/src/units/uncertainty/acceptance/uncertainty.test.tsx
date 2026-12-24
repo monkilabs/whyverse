@@ -70,6 +70,17 @@ test('BLUR-6 the hint names the gate that stops the cloud, or both', async () =>
   }), { numRuns: 1000 });
 });
 
+test('BLUR-8 the bars mark what the gates allow only after a check', async () => {
+  show();
+  const play = await openLevel(en.game, 'both');
+  const marks = () => play.picture().querySelectorAll('.blur-limit').length;
+  expect(marks()).toBe(0);
+  await play.verdict();
+  expect(marks()).toBe(2);
+  play.set('width', 1);
+  expect(marks()).toBe(0);
+});
+
 test('BLUR-7 the lightest particle never wins level heavy', async () => {
   show();
   const play = await openLevel(en.game, 'heavy');

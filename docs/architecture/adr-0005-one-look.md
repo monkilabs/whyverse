@@ -12,7 +12,7 @@ The first version had a colour and a typeface for every mood: four font families
 - **One palette,** "Ocean Sunset" from coolors.co, in `packages/story/src/styles/base.css`. It runs from cold to hot, like the light of the things that the sites are about. The pages use its cold half.
 - **Amber can be pressed.** Nothing else on a page is amber. Links in a text are underlined as well, so that nobody depends on the colour.
 - **The header stays,** with the way home, the chapters and, in a chapter, its stops by name.
-- **The page never moves by itself.** No scroll snapping, no bounce. What moves is the picture.
+- **The page moves with the visitor.** It scrolls freely, and when they stop close to the start of a section, it eases the rest of the way (since 24 December 2026; before that it never moved by itself). Not the browser's own scroll snapping: that one also pulls back somebody who is leaving a section.
 - **Detailed pictures.** Light, surfaces and materials are calculated for each pixel in `packages/stage`. In a scene, a colour is there because the thing has it, or to tell two kinds of things apart.
 - **The voice is an adult's.** `docs/translation-style.md` says how.
 

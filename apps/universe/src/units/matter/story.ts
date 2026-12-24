@@ -14,7 +14,7 @@ export const STORY: Story = {
   id: 'matter',
   stops: [
     {
-      id: 'share', toy: { kind: 'press' },
+      id: 'share', toy: { kind: 'press', lasts: 9.5 },
       pieces: [
         piece('share-dark', S.blocks, 'shout', 'left'),
         piece('share-us', S.blocks, 'number', 'right'),
@@ -22,7 +22,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'dark', toy: { kind: 'press' },
+      id: 'dark', toy: { kind: 'press', lasts: 9 },
       pieces: [
         piece('dark-rubin', S.dark, 'shout', 'right'),
         piece('dark-six', S.cern, 'number', 'left'),
@@ -45,7 +45,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'doubt', toy: { kind: 'press' },
+      id: 'doubt', toy: { kind: 'press', lasts: 5 },
       pieces: [
         piece('doubt-map', S.desi, 'shout', 'left', { found: '2026-04-15' }),
         piece('doubt-weak', S.desi, 'warn', 'right', { open: true }),

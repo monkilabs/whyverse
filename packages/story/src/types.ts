@@ -27,8 +27,11 @@ export interface Piece {
 export interface Stop {
   id: string;
   pieces: readonly Piece[];
-  /** What the visitor can do with the picture: press it, or move a dial that starts somewhere. */
-  toy?: { kind: 'press' } | { kind: 'dial'; start: number };
+  /**
+   * What the visitor can do with the picture: press it, or move a dial that starts somewhere.
+   * A press `lasts` so many seconds. What has been done can't be done until it is over, unless each press does something new: `again`.
+   */
+  toy?: { kind: 'press'; lasts: number; again?: true } | { kind: 'dial'; start: number };
   /** Something of its own for this stop, after its left pieces. */
   Extra?: ComponentType;
 }

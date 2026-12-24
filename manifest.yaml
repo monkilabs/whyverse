@@ -12,6 +12,7 @@ exceptions:
   - rule: 8
     owner: etylsarin
     reason: >-
-      The tests of CHAP-14 to CHAP-20, SLING-16, STAGE-5 to STAGE-7 and PROG-8
+      The tests of CHAP-14 to CHAP-20, LAB-10, BLUR-8, STAR-10, SLING-16, STAGE-5 to STAGE-7
+      and PROG-8, and those of CHAP-9 about a button that is off,
       came from the session that wrote the code.
     until: 2027-03-31

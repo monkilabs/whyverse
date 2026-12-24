@@ -30,7 +30,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'ladder', toy: { kind: 'press' },
+      id: 'ladder', toy: { kind: 'press', lasts: 7 },
       pieces: [
         piece('ladder-steps', S.levels, 'shout', 'right'),
         piece('ladder-exact', S.jump, 'question', 'left'),
@@ -38,7 +38,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'laser', toy: { kind: 'press' },
+      id: 'laser', toy: { kind: 'press', lasts: 30 },
       pieces: [
         piece('laser-how', S.tech, 'shout', 'left'),
         piece('laser-many', S.tech, 'question', 'right'),

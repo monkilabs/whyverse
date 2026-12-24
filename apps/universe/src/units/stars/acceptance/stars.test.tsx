@@ -3,7 +3,7 @@
 // from the spec, without reading src/. Each title starts with the ID of the requirement it
 // proves.
 import * as fc from 'fast-check';
-import { checkChapter } from '@story/testing/chapter';
+import { checkChapter, openLevel } from '@story/testing/chapter';
 import { headingsOnPage, levelsOnPage, openChapter, playToWin } from '../../../testing';
 import View from '../src';
 import { MASSES, judge, starOf } from '../src/maker';
@@ -48,6 +48,18 @@ test.each(LEVELS)('STAR-3 level %s is not won as it opens, and can be won with i
   expect(untouched.won).toBe(false);
   expect(Object.values(en.game.hints)).toContain(untouched.says);
   expect(set.won).toBe(true);
+});
+
+test('STAR-10 what became of the star is said only after a check', async () => {
+  openChapter(View, TEXTS);
+  const play = await openLevel(en.game, 'old');
+  const said = () => `${play.picture().getAttribute('aria-label')} ${play.words().join(' ')}`;
+  expect(said()).not.toMatch(/°C|year/);
+  await play.verdict();
+  expect(said()).toMatch(/°C/);
+  expect(said()).toMatch(/year/);
+  play.set('mass', 2);
+  expect(said()).not.toMatch(/°C|year/);
 });
 
 describe('what a mass decides', () => {

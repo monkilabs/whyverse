@@ -82,7 +82,7 @@ The licences don't cover:
 
 - **The planet maps**, which are not ours: [Solar System Scope](https://www.solarsystemscope.com/textures/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). `apps/universe/public/space/LICENSE.txt` lists every file made from them and what we changed. For a picture that shows them, credit both.
 - **The fonts**: Spectral and Karla, under the [SIL Open Font License](https://openfontlicense.org/).
-- **The name Whyverse and its sign.** Give your own version a name and a sign of its own.
+- **The names Whyverse and MonkiLabs, the sign and the logo.** Give your own version a name and a sign of its own.
 - **The agent files in `.claude/`**, which come from [OpenCastle](https://github.com/monkilabs/opencastle) under its own MIT licence. A skill adapted from somebody else names them at its end.
 
 Palette: "Ocean Sunset" from [coolors.co](https://coolors.co/palettes/trending).

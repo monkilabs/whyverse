@@ -12,7 +12,7 @@ export const STORY: Story = {
   id: 'entanglement',
   stops: [
     {
-      id: 'twins', toy: { kind: 'press' },
+      id: 'twins', toy: { kind: 'press', lasts: 6 },
       pieces: [
         piece('twins-grey', S.nobel22, 'shout', 'left'),
         piece('twins-word', S.linked, 'question', 'right'),
@@ -35,7 +35,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'key', toy: { kind: 'press' },
+      id: 'key', toy: { kind: 'press', lasts: 8 },
       pieces: [
         piece('key-how', S.crypt, 'shout', 'right'),
         piece('key-use', S.crypt, 'question', 'left'),

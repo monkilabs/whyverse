@@ -22,7 +22,7 @@
     },
     "dwarf": {
       "name": "Red dwarf",
-      "tagline": "Small, dim, and almost forever",
+      "tagline": "Small, dim, and almost forever. The ring is as wide as our Sun",
       "toy": {
         "label": "Trigger a flare",
         "done": "Small stars can throw large flares."
@@ -120,6 +120,7 @@
     },
     "picture": {
       "label": "A star with {n, number} times the mass of the Sun. Surface: {heat, number} °C.",
+      "unknown": "A star with {n, number} times the mass of the Sun. You will see how hot it is and how long it shines when you try it.",
       "heat": "{n, number} °C",
       "life": "shines for",
       "end": "ends as",
