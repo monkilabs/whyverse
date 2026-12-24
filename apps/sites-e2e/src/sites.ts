@@ -60,7 +60,7 @@ export async function expectNoSideways(page: Page) {
 export async function cutWords(page: Page) {
   // Words on their way in or out don't count, so everything stands still first.
   await page.addStyleTag({ content: '*, *::before, *::after { transition: none !important; animation: none !important; } .stop *, .opening * { translate: none !important; }' });
-  return page.locator('h1, h2, .tagline, .piece, .minigame p').evaluateAll((all) =>
+  return page.locator('h1, h2, .tagline, .piece, dd, .minigame p').evaluateAll((all) =>
     all.flatMap((element) => {
       const words = document.createRange();
       words.selectNodeContents(element);
