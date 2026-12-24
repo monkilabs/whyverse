@@ -6,8 +6,8 @@
     "functions": 0
   },
   "universe": {
-    "lines": 87.6,
-    "statements": 85.12,
+    "lines": 88.59,
+    "statements": 86.09,
     "branches": 83.29,
     "functions": 68.83,
     "uncovered": {
@@ -30,8 +30,8 @@
     }
   },
   "quantum": {
-    "lines": 93.76,
-    "statements": 88.73,
+    "lines": 94.52,
+    "statements": 89.87,
     "branches": 92.3,
     "functions": 61.19,
     "uncovered": {
@@ -54,14 +54,14 @@
     }
   },
   "story": {
-    "lines": 89.32,
-    "statements": 88.2,
-    "branches": 81.5,
-    "functions": 79.31,
+    "lines": 89.76,
+    "statements": 88.66,
+    "branches": 81.94,
+    "functions": 80,
     "uncovered": {
       "lines": 52,
       "statements": 69,
-      "branches": 49,
+      "branches": 50,
       "functions": 36
     }
   }
