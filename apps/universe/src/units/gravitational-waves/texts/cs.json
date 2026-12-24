@@ -71,7 +71,51 @@
       "title": "Nový smysl",
       "text": "Dřív jsme se na vesmír mohli jenom <glow>dívat</glow>. Teď ho můžeme i <glow>poslouchat</glow>, i to, co nesvítí."
     },
-    "chirp-real": "Vědci porovnávají skutečné vlny s tisíci předem spočítaných, úplně jako v téhle hře. Nejlepší shoda prozradí, jak těžké díry byly."
+    "chirp-real": "Vědci porovnávají skutečné vlny s tisíci předem spočítaných, úplně jako v téhle hře. Nejlepší shoda prozradí, jak těžké díry byly.",
+    "ripple-tiny": {
+      "title": "Méně než atom",
+      "text": "Vlna změní vzdálenost Země a Měsíce o méně, než je šířka atomu."
+    },
+    "ripple-race": {
+      "title": "Závod přes 130 milionů let",
+      "text": "V roce 2017 se srazily dvě neutronové hvězdy. Vlna a záblesk světla dorazily jen 1,7 vteřiny po sobě. Jsou tedy stejně rychlé."
+    },
+    "pair-heaviest": {
+      "title": "Zatím nejtěžší dvojice",
+      "text": "V listopadu 2023 se spojily dvě černé díry o hmotnosti asi 100 a 140 Sluncí. Zůstala jedna o hmotnosti 225 Sluncí."
+    },
+    "pair-lost": {
+      "title": "Kam se poděl zbytek?",
+      "text": "Sto čtyřicet a sto je víc než 225. Co chybí, odletělo jako gravitační vlny."
+    },
+    "pair-riddle": {
+      "title": "Neměly by existovat",
+      "text": "Podle toho, co víme o umírání hvězd, se černé díry s takovou hmotností těžko vysvětlují. Možná se už dřív spojily z menších."
+    },
+    "ligo-hair": {
+      "title": "Tenčí než tenké",
+      "text": "To, co měří, je 700 bilionkrát menší než šířka vlasu."
+    },
+    "ligo-einstein": {
+      "title": "To nečekal ani Einstein",
+      "text": "Vlny sám vypočítal. Že je někdy někdo dokáže změřit, ho ani ve snu nenapadlo."
+    },
+    "ligo-alarm": {
+      "title": "Šest minut do poplachu",
+      "text": "Tolik potřebovaly v srpnu 2017 počítače, než si v datech všimly vlny. Pak se na stejné místo otočily dalekohledy po celém světě."
+    },
+    "catch-near": {
+      "title": "Nejbližší srážka",
+      "text": "Byla 130 milionů světelných let daleko. Všechny ostatní byly dál."
+    },
+    "catch-both": {
+      "title": "Slyšet i vidět",
+      "text": "Jednu srážku dvou neutronových hvězd bylo vidět i v obyčejném světle, desítkami dalekohledů. Obojí najednou se povedlo poprvé."
+    },
+    "catch-faster": {
+      "title": "Čím dál rychleji",
+      "text": "První tři hledání dala dohromady 90 vln. Čtvrté samo jich přineslo přes 200."
+    }
   },
   "game": {
     "title": "Shodná vlna",

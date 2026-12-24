@@ -62,7 +62,39 @@
       "front": "Používá to někdo?",
       "back": "Ano, na klíče, kterými se zamykají zprávy. Zpráva samotná pak putuje <big>obyčejnou cestou</big>."
     },
-    "odds-real": "S tajnými lístky se nikdo nedostane přes 2 body. Příroda dosáhne na 2,83. Tenhle malý rozdíl otřásl celou fyzikou."
+    "odds-real": "S tajnými lístky se nikdo nedostane přes 2 body. Příroda dosáhne na 2,83. Tenhle malý rozdíl otřásl celou fyzikou.",
+    "twins-name": {
+      "title": "Slovo z roku 1935",
+      "text": "„Provázání“ tomu začal říkat Erwin Schrödinger. To je ten s tou kočkou."
+    },
+    "twins-whole": {
+      "title": "Jedna věc na dvou místech",
+      "text": "Dvě provázané částice jde popsat jen společně. Každá zvlášť neříká nic."
+    },
+    "secret-einstein": {
+      "title": "Einsteina to nepřesvědčilo",
+      "text": "Byl si jistý, že kvantové fyzice něco chybí. V roce 1964 John Bell přišel na to, jak se to dá ověřit."
+    },
+    "secret-loophole": {
+      "title": "Žádná skulina",
+      "text": "V jednom pokusu se teprve za letu částic rozhodovalo, co se bude měřit. Výsledek byl stejný."
+    },
+    "far-space": {
+      "title": "1 200 kilometrů",
+      "text": "Čínská družice poslala provázané fotony do dvou měst takhle daleko od sebe. Bylo to desetkrát dál než kdy předtím."
+    },
+    "far-teleport": {
+      "title": "Teleportace existuje, jen je jiná",
+      "text": "Nepřenáší se věc sama, jen její přesný stav. V roce 2017 se to povedlo z Tibetu na družici, na 1 400 kilometrů."
+    },
+    "key-distance": {
+      "title": "Proč pomáhají družice",
+      "text": "Ve skleněném vlákně se jednotlivé fotony ztratí asi po 100 kilometrech. Vesmírem doletí mnohem dál."
+    },
+    "key-why": {
+      "title": "Hlídá to příroda, ne matematika",
+      "text": "Obyčejné šifry spoléhají na úlohy, které je těžké vypočítat. Tady drží stráž přírodní zákon."
+    }
   },
   "game": {
     "title": "Přelstít náhodu",

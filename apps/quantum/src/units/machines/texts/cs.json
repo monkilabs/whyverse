@@ -84,7 +84,55 @@
       "back": "O tom se vědci přou už <big>sto let</big>. Výpočty sedí vždycky. Ale co nám říkají o světě, to je pořád otevřené."
     },
     "open-aside": "Takže pořád <glow>zbývá co objevovat</glow>.",
-    "door-real": "Tohle je trik Lova Grovera z roku 1996. U milionu dveří potřebuje obyčejné hledání průměrně půl milionu pokusů. To kvantové asi 800."
+    "door-real": "Tohle je trik Lova Grovera z roku 1996. U milionu dveří potřebuje obyčejné hledání průměrně půl milionu pokusů. To kvantové asi 800.",
+    "pocket-billions": {
+      "title": "Miliardy v jednom telefonu",
+      "text": "Tolik je v něm nepatrných spínačů. Každý z nich funguje podle pravidel kvantového světa."
+    },
+    "pocket-mri": {
+      "title": "Pohled do těla",
+      "text": "Nemocnice využívají spin nepatrných částic v nás a dělají z něj snímky, bez jediného řezu. Metoda je ze 70. let."
+    },
+    "pocket-roof": {
+      "title": "I na střeše",
+      "text": "Solární panely, LED žárovky i čidla pohybu mění světlo na elektřinu nebo elektřinu na světlo, porci po porci."
+    },
+    "clock-first": {
+      "title": "První je z roku 1949",
+      "text": "Od té doby jsou atomové hodiny čím dál lepší."
+    },
+    "clock-oil": {
+      "title": "Umějí víc než ukazovat čas",
+      "text": "Firmy berou atomové hodiny na moře a hledají s nimi ropu pod mořským dnem."
+    },
+    "clock-both": {
+      "title": "Dva stavy naráz",
+      "text": "Atomy v hodinách jsou v superpozici. Právě to je rozkmitá."
+    },
+    "qubit-crystal": {
+      "title": "Z čeho jsou?",
+      "text": "Možností je hodně: atomy, malé obvody, světlo. V Curychu to zkoušejí dokonce s kmitajícím krystalem."
+    },
+    "qubit-limit": {
+      "title": "Kde obyčejné čipy končí",
+      "text": "Jejich součástky mají už jen 5 nanometrů. Obyčejný počítač tam kvantové jevy ruší. Kvantový počítač je naopak využívá."
+    },
+    "computer-nobel": {
+      "title": "Začalo to obvodem v roce 1984",
+      "text": "Tři fyzikové ukázali, že se celý elektrický obvod umí chovat jako atom. Tak je dnes postavená spousta qubitů."
+    },
+    "computer-size": {
+      "title": "Co znamená 70 qubitů",
+      "text": "Pojmou směs víc než tisíce miliard miliard čísel. Obyčejný počítač by musel hlídat každé z nich zvlášť."
+    },
+    "open-hundred": {
+      "title": "Sto let, a není hotovo",
+      "text": "V roce 2025 měla teorie sté narozeniny. Žádný pokus ji zatím nevyvrátil."
+    },
+    "open-day": {
+      "title": "Má vlastní svátek",
+      "text": "Světový den kvanta je 14. dubna, protože zaokrouhlená Planckova konstanta začíná číslicemi 4,14."
+    }
   },
   "game": {
     "title": "Které dveře?",

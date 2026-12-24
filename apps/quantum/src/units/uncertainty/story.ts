@@ -1,5 +1,6 @@
 import { checkedOn, source } from '@story/define';
 import type { Story } from '@story/types';
+import { MORE } from './more';
 
 const S = {
   unsure: source('Caltech: The uncertainty principle', 'https://scienceexchange.caltech.edu/topics/quantum-science-explained/uncertainty-principle'),
@@ -18,6 +19,7 @@ export const STORY: Story = {
         piece('trade-who', S.unsure, 'question', 'left'),
         piece('trade-aside', S.unsure, 'aside', 'left'),
       ],
+      more: MORE.trade,
     },
     {
       id: 'photo', toy: { kind: 'dial', start: 0.1 },
@@ -25,6 +27,7 @@ export const STORY: Story = {
         piece('photo-idea', S.five, 'shout', 'left'),
         piece('photo-but', S.unsure, 'warn', 'right'),
       ],
+      more: MORE.photo,
     },
     {
       id: 'jail', toy: { kind: 'dial', start: 0.2 },
@@ -32,6 +35,7 @@ export const STORY: Story = {
         piece('jail-wild', S.unsure, 'shout', 'right'),
         piece('jail-atoms', S.electrons, 'question', 'left'),
       ],
+      more: MORE.jail,
     },
   ],
   gameFact: fact('squeeze-real', S.unsure),

@@ -62,7 +62,39 @@
       "front": "Does anybody use it?",
       "back": "Yes, for keys that lock up messages. The message itself then travels in the <big>ordinary way</big>."
     },
-    "odds-real": "With secret notes, nobody can get above 2 points. Nature reaches 2.83. That small difference shook the whole of physics."
+    "odds-real": "With secret notes, nobody can get above 2 points. Nature reaches 2.83. That small difference shook the whole of physics.",
+    "twins-name": {
+      "title": "A word from 1935",
+      "text": "Erwin Schrödinger gave the thing its name: entanglement. He is the one with the cat."
+    },
+    "twins-whole": {
+      "title": "One thing in two places",
+      "text": "To describe two entangled particles, one has to describe both together. Each one alone says nothing."
+    },
+    "secret-einstein": {
+      "title": "Einstein was not convinced",
+      "text": "He was sure that quantum physics left something out. In 1964, John Bell saw how that could be tested."
+    },
+    "secret-loophole": {
+      "title": "No way out",
+      "text": "In one experiment, what would be measured was decided only while the particles were already flying. The result was the same."
+    },
+    "far-space": {
+      "title": "1,200 kilometres",
+      "text": "A Chinese satellite sent entangled photons to two cities that far apart. That was ten times as far as anyone had managed before."
+    },
+    "far-teleport": {
+      "title": "Teleportation is real, but different",
+      "text": "What travels is not the thing itself, only its exact state. In 2017, that went from Tibet up to a satellite, over 1,400 kilometres."
+    },
+    "key-distance": {
+      "title": "Why satellites help",
+      "text": "In glass fibre, single photons get lost after about 100 kilometres. Through space they come much farther."
+    },
+    "key-why": {
+      "title": "Safe because of nature, not mathematics",
+      "text": "Ordinary secret codes rely on sums that are hard to solve. Here a law of nature keeps watch."
+    }
   },
   "game": {
     "title": "Beat the odds",

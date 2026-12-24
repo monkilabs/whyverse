@@ -120,6 +120,37 @@
 .fact-note { font-size: 0.9375rem; line-height: 1.4; color: var(--muted); }
 .fact-note-date { white-space: nowrap; }
 
+/* More to know: a button, and a sheet that comes up from below. */
+.stop-know { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.5rem; }
+.more-open { min-height: 2.75rem; padding: 0.4rem 1.1rem; background: color-mix(in srgb, var(--ink) 70%, transparent); }
+/* The stop around it lets the mouse through to the picture. The sheet doesn't. */
+.more { color: var(--text); background: var(--raised); pointer-events: auto; }
+.more:focus { outline: none; }
+.more-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 0.75rem; }
+.more-head h3 { font-size: clamp(1.75rem, 5vw, 2.75rem); line-height: 1.05; letter-spacing: -0.03em; }
+.more-close { display: none; }
+.more-list { display: grid; gap: 1.5rem clamp(1.5rem, 3vw, 3rem); }
+.more-list li { padding-top: 0.85rem; border-top: 1px solid var(--line); }
+.more-list h4 { margin-bottom: 0.4rem; font-family: var(--serif); font-size: 1.3125rem; font-weight: 300; line-height: 1.2; color: var(--sand); text-wrap: balance; }
+.more-list p { font-size: 1rem; line-height: 1.5; }
+.more .sources { max-width: none; margin-top: 1.5rem; }
+.more .sources-list { gap: 0.9rem 1.5rem; padding-top: 0.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
+
+/* A browser that knows no sheets shows the facts under the stop. */
+@supports selector(:popover-open) {
+  .more { inset: auto 0 0; width: 100%; max-width: none; max-height: min(82svh, 50rem); margin: 0; padding: 0 var(--side) 1.5rem; overflow-y: auto; overscroll-behavior: contain; border: 0; border-top: 1px solid var(--line); box-shadow: 0 -1.5rem 4rem rgb(0 0 0 / 0.55); }
+  .more::backdrop { background: rgb(0 18 25 / 0.55); }
+  .more-head { position: sticky; z-index: 1; top: 0; background: var(--raised); }
+  .more-close { display: grid; flex: none; place-items: center; width: 2.75rem; height: 2.75rem; border: 1px solid var(--amber); border-radius: 50%; background: linear-gradient(var(--amber) 0 0) center / 1rem 1.5px no-repeat, linear-gradient(var(--amber) 0 0) center / 1.5px 1rem no-repeat; rotate: 45deg; cursor: pointer; }
+  .more-close:hover { background-color: color-mix(in srgb, var(--amber) 20%, transparent); }
+}
+@supports not selector(:popover-open) {
+  .more-open { display: none; }
+}
+@media (min-width: 700px) {
+  .more-list { grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+}
+
 /* The minigame. It covers the scene, which then stops drawing. */
 .game { position: relative; z-index: 6; padding: 5rem var(--side) 3rem; scroll-margin-top: var(--bar); background: var(--raised); }
 .game > * { max-width: 76rem; margin-inline: auto; }
@@ -159,7 +190,8 @@
   .stop[data-turned] .stop-more { grid-column: 1; }
   .stop-main, .stop-more { grid-row: 1; grid-template-columns: minmax(0, 1fr); align-content: space-evenly; gap: 0.9rem; container-type: inline-size; }
   .stop-foot { grid-column: 1 / -1; grid-row: 2; align-items: end; }
-  .stop-foot .sources[open] .sources-list { position: absolute; bottom: 100%; width: 28rem; padding: 1rem 1.25rem; background: var(--raised); box-shadow: 0 0 0 1px var(--line); }
+  .stop-know { max-width: calc(50vw - var(--side) - 12rem); }
+  .stop-know > .sources[open] .sources-list { position: absolute; bottom: 100%; width: 28rem; padding: 1rem 1.25rem; background: var(--raised); box-shadow: 0 0 0 1px var(--line); }
 
   .stop h2 { --room: calc((100vw - 2 * var(--side) - 4rem - 2 * var(--r)) / 2); --most: min(9vw, 17svh); --tall: 30svh; }
 
@@ -202,6 +234,15 @@
 /* Only for visitors who like motion, and only once the page can move things. */
 @media (prefers-reduced-motion: no-preference) {
   .question[open] .question-back, .pin[open] .pin-text, .toy-says span { animation: appear 0.45s var(--calm); }
+  .more, .more::backdrop { transition: translate 0.4s var(--calm), opacity 0.4s, overlay 0.4s allow-discrete, display 0.4s allow-discrete; }
+  .more { translate: 0 100%; }
+  .more::backdrop { opacity: 0; }
+  .more:popover-open { translate: none; }
+  .more:popover-open::backdrop { opacity: 1; }
+  @starting-style {
+    .more:popover-open { translate: 0 100%; }
+    .more:popover-open::backdrop { opacity: 0; }
+  }
   @keyframes appear { from { opacity: 0; translate: 0 -0.4rem; } }
 }
 

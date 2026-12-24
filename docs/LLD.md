@@ -10,7 +10,7 @@ There is no server-side data. Three kinds of data exist:
 | Data | Where | Who writes it |
 |---|---|---|
 | Facts: ID, source, date checked, whether it is settled | TypeScript beside the chapter | A person or an agent, in a pull request |
-| A chapter: its stops and pieces | `story.ts` in the chapter's unit | The same |
+| A chapter: its stops and pieces, and the details behind each stop's button | `story.ts` and `more.ts` in the chapter's unit | The same |
 | Its texts, the facts' wording included | `texts/<locale>.json` in the chapter's unit | The same, all languages in one pull request |
 | Its scenes | `scenes.tsx` in the chapter's unit, one per stop; larger parts of them in `scene/` | The same |
 | Still pictures of the scenes, and the covers on the home pages | `apps/<site>/public/stills/` | `scripts/make-stills.mjs`, after a scene has changed |

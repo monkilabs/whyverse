@@ -1,5 +1,6 @@
 import { checkedOn, source } from '@story/define';
 import type { Story } from '@story/types';
+import { MORE } from './more';
 
 const S = {
   spacePlace: source('NASA Space Place: What is a gravitational wave?', 'https://spaceplace.nasa.gov/gravitational-waves/en/'),
@@ -20,6 +21,7 @@ export const STORY: Story = {
         piece('ripple-einstein', S.tenYears, 'question', 'right'),
         piece('ripple-you', S.spacePlace, 'aside', 'right'),
       ],
+      more: MORE.ripple,
     },
     {
       id: 'pair', toy: { kind: 'dial', start: 0.35 },
@@ -28,6 +30,7 @@ export const STORY: Story = {
         piece('pair-when', S.spacePlace, 'number', 'left'),
         piece('pair-steps', S.first, 'steps', 'left'),
       ],
+      more: MORE.pair,
     },
     {
       id: 'ligo', toy: { kind: 'press', lasts: 6.5 },
@@ -36,6 +39,7 @@ export const STORY: Story = {
         piece('ligo-arms', S.detector, 'number', 'right'),
         piece('ligo-aside', S.detector, 'aside', 'right'),
       ],
+      more: MORE.ligo,
     },
     {
       id: 'catch', toy: { kind: 'dial', start: 1 },
@@ -44,6 +48,7 @@ export const STORY: Story = {
         piece('catch-new', S.tenYears, 'question', 'left'),
         piece('catch-sense', S.spacePlace, 'warn', 'left'),
       ],
+      more: MORE.catch,
     },
   ],
   gameFact: fact('chirp-real', S.first),

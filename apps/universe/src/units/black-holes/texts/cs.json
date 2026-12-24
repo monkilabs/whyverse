@@ -103,7 +103,71 @@
       "front": "Jak najít něco černého ve tmě?",
       "back": "Podle průvodce. Prozradí ji hvězda, která <big>krouží kolem ničeho</big>."
     },
-    "bend-real": "Černé díry světlo opravdu ohýbají. Proto je kolem M87* prstenec při pohledu z kterékoli strany."
+    "bend-real": "Černé díry světlo opravdu ohýbají. Proto je kolem M87* prstenec při pohledu z kterékoli strany.",
+    "hole-made": {
+      "title": "Kde se berou",
+      "text": "Když umře hvězda víc než 20krát hmotnější než Slunce, její jádro se zhroutí samo do sebe. Nic už to nezastaví."
+    },
+    "hole-quasars": {
+      "title": "Kvasary: nejjasnější tma",
+      "text": "Černá díra sama je černá. Plyn kolem obří, dobře krmené díry ale žhne tak, že přezáří <glow>celou svou galaxii</glow>. To je kvasar."
+    },
+    "hole-record": {
+      "title": "Kvasary: jedno Slunce denně",
+      "text": "Neznáme nic, co by zářilo silněji než kvasar J0529-4351. Jeho černá díra má hmotnost 17 miliard Sluncí a každý den spolkne další."
+    },
+    "hole-first": {
+      "title": "Kvasary: hvězda, která hvězdou nebyla",
+      "text": "V roce 1963 Maarten Schmidt zjistil, že hvězdička 3C 273 je 2,5 miliardy světelných let daleko. Tak daleko žádná hvězda nedosvítí. Byl to první známý kvasar."
+    },
+    "hole-name": {
+      "title": "Kvasary: odkud mají jméno",
+      "text": "Je to zkratka z anglického „quasi-stellar radio source“: něco, co vypadá jako hvězda a vysílá rádiové vlny."
+    },
+    "fall-wind": {
+      "title": "Vítr, který přeorá galaxii",
+      "text": "Všechno díra nespolkne. Záře kvasaru vytlačuje plyn ven a ten se valí celou galaxií jako tsunami."
+    },
+    "fall-beam": {
+      "title": "Pohled přímo do paprsku",
+      "text": "Když výtrysk náhodou míří na nás, vypadá střed galaxie stokrát i tisíckrát jasnější než všechny její hvězdy."
+    },
+    "calm-too-light": {
+      "title": "Ze Slunce černá díra nebude",
+      "text": "Je na to příliš lehké. Hvězda by musela být víc než 20krát hmotnější."
+    },
+    "calm-near": {
+      "title": "Jak blízko je ta nejbližší?",
+      "text": "Nejbližší, o které víme, je možná asi 650 světelných let daleko. To je pohodlná vzdálenost."
+    },
+    "heart-others": {
+      "title": "Má ji skoro každá galaxie",
+      "text": "Obří černá díra sedí uprostřed většiny galaxií. Ta naše není ničím výjimečná."
+    },
+    "heart-small": {
+      "title": "Mezi obry muší váha",
+      "text": "Černá díra nejjasnějšího kvasaru má hmotnost 17 miliard Sluncí. To je asi 4 000krát víc než ta naše."
+    },
+    "heart-shape": {
+      "title": "Utvářejí svou galaxii",
+      "text": "Dokud jsou krmené, jejich větry a výtrysky rozhodují, jak to s galaxií kolem nich půjde dál."
+    },
+    "photo-jet": {
+      "title": "Fontána ze středu",
+      "text": "Ze srdce galaxie M87 tryská proud hmoty, který letí skoro rychlostí světla."
+    },
+    "photo-lens": {
+      "title": "Lupa z gravitace",
+      "text": "Světlo ohýbají i galaxie. Jedna z nich stojí náhodou před velmi vzdáleným kvasarem a jako čočka nám ho zviditelnila."
+    },
+    "asleep-all": {
+      "title": "Zatím dvacet šest",
+      "text": "S 23 novými zná teď Gaia v naší galaxii 26 spících černých děr."
+    },
+    "asleep-wake": {
+      "title": "Opak kvasaru",
+      "text": "Černá díra září, jen dokud do ní něco padá. Když jí dojde potrava, zhasne."
+    }
   },
   "game": {
     "title": "Ohyb světla",

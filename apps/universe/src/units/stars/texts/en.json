@@ -106,7 +106,99 @@
       "back": "It sends out two beams and spins, like a <big>lighthouse</big>. Each time a beam sweeps over us, we see a flash."
     },
     "neutron-gap": "Even heavier stars don’t stop here. They become <glow>black holes</glow>.",
-    "maker-real": "For a star, weight is fate. How much gas it gathers when it is born decides its colour, its life and its end."
+    "maker-real": "For a star, weight is fate. How much gas it gathers when it is born decides its colour, its life and its end.",
+    "cradle-hydrogen": {
+      "title": "Fuel from the first minutes",
+      "text": "The hydrogen that stars are made of is older than any star. It formed in the first minutes of the universe."
+    },
+    "cradle-planets": {
+      "title": "What is left becomes planets",
+      "text": "Gas and dust still swirl around a young star. Gravity pulls them together, and so our planets formed 4.5 billion years ago."
+    },
+    "cradle-fire": {
+      "title": "No fire burns in there",
+      "text": "A star joins cores of hydrogen into helium. By the old laws of physics, it would even be too cold for that. The quantum world helps out."
+    },
+    "colours-blue": {
+      "title": "Why blue is hotter",
+      "text": "A drop of blue light carries more energy than a red one. Only a very hot star has so much to give away."
+    },
+    "colours-lives": {
+      "title": "From millions to trillions of years",
+      "text": "No two lives are as unlike as those of a heavy and a light star."
+    },
+    "colours-thermometer": {
+      "title": "A thermometer for faraway things",
+      "text": "Nobody has to go there to measure how hot a star is. Its light, spread out into colours, gives it away."
+    },
+    "dwarf-first": {
+      "title": "Not one has ever gone out",
+      "text": "They last for trillions of years, and the universe is 13.8 billion years old. So every red dwarf that was ever born still shines."
+    },
+    "dwarf-planets": {
+      "title": "Seven planets in close quarters",
+      "text": "The red dwarf TRAPPIST-1 is 40 light-years away. Seven worlds of rock circle around it."
+    },
+    "dwarf-proxima": {
+      "title": "A planet next door",
+      "text": "Proxima Centauri has at least one planet too. No world outside our solar system is closer to us."
+    },
+    "giant-carbon": {
+      "title": "The kitchen of carbon",
+      "text": "In a red giant, helium is fused into carbon. The carbon in a pencil, in wood and in our bodies was once made in stars."
+    },
+    "giant-cinder": {
+      "title": "What stays behind",
+      "text": "A white dwarf burns nothing any more. It only cools, like an ember, for billions of years."
+    },
+    "nova-crab": {
+      "title": "A star that exploded in the Middle Ages",
+      "text": "People saw it more than 900 years ago. Where it stood there is now the Crab Nebula, and it is still flying apart."
+    },
+    "nova-left": {
+      "title": "What becomes of the core",
+      "text": "If the star had up to about 19 times the mass of the Sun, a neutron star is left. If it had more than 20, a black hole."
+    },
+    "nova-lens": {
+      "title": "An explosion under the magnifying glass",
+      "text": "A whole cluster of galaxies bent and magnified the light of a distant supernova for the Webb telescope. From it, astronomers measured how fast the universe grows."
+    },
+    "neutron-sugar": {
+      "title": "A sugar cube as heavy as a mountain",
+      "text": "That much of a neutron star would weigh about <glow>a billion tonnes</glow>. Nothing else that we can look at directly is so dense."
+    },
+    "neutron-lighthouses": {
+      "title": "Pulsars: lighthouses in space",
+      "text": "A neutron star whose beams sweep over Earth is called a pulsar. We know more than 3,000 of them."
+    },
+    "neutron-fast": {
+      "title": "Pulsars: faster than a blender",
+      "text": "The quickest ones turn up to <glow>43,000 times a minute</glow>. And each of them is as wide as a city."
+    },
+    "neutron-slow": {
+      "title": "Pulsars: slower than a minute hand",
+      "text": "The slowest one we know needs almost 6.7 hours for a single turn."
+    },
+    "neutron-crab": {
+      "title": "Pulsars: 30 flashes a second",
+      "text": "That is how fast the heart of the Crab Nebula blinks. It is all that is left of a star that exploded more than 900 years ago."
+    },
+    "neutron-magnetars": {
+      "title": "Magnetars: the strongest magnets of all",
+      "text": "Some neutron stars have a monstrous magnetic field. From halfway to the Moon, it would still wipe a bank card and pull a pen out of a pocket."
+    },
+    "neutron-glitch": {
+      "title": "A stumble now and then",
+      "text": "Sometimes a neutron star suddenly spins a little faster. This has been seen hundreds of times. In one of them it was the other way round, and nobody had expected that."
+    },
+    "neutron-planets": {
+      "title": "Planets around a dead star",
+      "text": "Among the first planets ever found at another star were three that circle a pulsar. Their names are Draugr, Poltergeist and Phobetor."
+    },
+    "neutron-quasars": {
+      "title": "Quasars: something else altogether",
+      "text": "They sound like pulsars, but a quasar is no star. It is the blazing heart of a galaxy, where a giant black hole swallows gas. There is more about them in the chapter on black holes."
+    }
   },
   "game": {
     "title": "Star maker",

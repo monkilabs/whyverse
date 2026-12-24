@@ -1,5 +1,6 @@
 import { checkedOn, source } from '@story/define';
 import type { Story } from '@story/types';
+import { MORE } from './more';
 
 const S = {
   tests: source('Caltech: Quantum physics experiments', 'https://scienceexchange.caltech.edu/topics/quantum-science-explained/quantum-physics-experiments'),
@@ -21,6 +22,7 @@ export const STORY: Story = {
         piece('waves-word', S.five, 'question', 'left'),
         piece('waves-wait', S.five, 'aside', 'left'),
       ],
+      more: MORE.waves,
     },
     {
       id: 'single', toy: { kind: 'press', lasts: 12 },
@@ -29,6 +31,7 @@ export const STORY: Story = {
         piece('single-who', S.tests, 'question', 'right'),
         piece('single-where', S.levels, 'plain', 'right'),
       ],
+      more: MORE.single,
     },
     {
       id: 'peek', toy: { kind: 'press', lasts: 40 },
@@ -36,6 +39,7 @@ export const STORY: Story = {
         piece('peek-gone', S.tests, 'shout', 'right'),
         piece('peek-why', S.five, 'question', 'left'),
       ],
+      more: MORE.peek,
     },
     {
       id: 'large', toy: { kind: 'press', lasts: 5 },
@@ -43,6 +47,7 @@ export const STORY: Story = {
         piece('large-record', S.clumps, 'shout', 'left', { found: '2026-01-21' }),
         piece('large-limit', S.vienna, 'question', 'right'),
       ],
+      more: MORE.large,
     },
   ],
   gameFact: fact('stripes-real', S.tests),

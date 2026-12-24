@@ -1,5 +1,6 @@
 import { checkedOn, source } from '@story/define';
 import type { Story } from '@story/types';
+import { MORE } from './more';
 
 const S = {
   types: source('NASA: Spectroscopy 101, types of spectra', 'https://science.nasa.gov/mission/webb/science-overview/science-explainers/spectroscopy-101-types-of-spectra-and-spectroscopy/'),
@@ -22,6 +23,7 @@ export const STORY: Story = {
         piece('prism-name', S.types, 'question', 'right'),
         piece('prism-more', S.light, 'aside', 'right'),
       ],
+      more: MORE.prism,
     },
     {
       id: 'lines', toy: { kind: 'press', lasts: 0, again: true },
@@ -30,6 +32,7 @@ export const STORY: Story = {
         piece('lines-helium', S.helium, 'question', 'left'),
         piece('lines-far', S.types, 'note', 'left'),
       ],
+      more: MORE.lines,
     },
     {
       id: 'shift', toy: { kind: 'dial', start: 0.35 },
@@ -38,6 +41,7 @@ export const STORY: Story = {
         piece('shift-use', S.types, 'question', 'right'),
         piece('shift-word', S.mom, 'warn', 'right'),
       ],
+      more: MORE.shift,
     },
     {
       id: 'mirror', toy: { kind: 'dial', start: 1 },
@@ -46,6 +50,7 @@ export const STORY: Story = {
         piece('mirror-size', S.mirrors, 'number', 'left'),
         piece('mirror-why', S.mirrors, 'question', 'left'),
       ],
+      more: MORE.mirror,
     },
     {
       id: 'past', toy: { kind: 'press', lasts: 9 },
@@ -54,6 +59,7 @@ export const STORY: Story = {
         piece('past-table', S.time, 'steps', 'right'),
         piece('past-aside', S.time, 'aside', 'right'),
       ],
+      more: MORE.past,
     },
   ],
   gameFact: fact('reader-real', S.types),

@@ -1,5 +1,6 @@
 import { checkedOn, source } from '@story/define';
 import type { Story } from '@story/types';
+import { MORE } from './more';
 
 const S = {
   nobel25: source('Nobel Prize in Physics 2025', 'https://www.nobelprize.org/prizes/physics/2025/popular-information/'),
@@ -18,6 +19,7 @@ export const STORY: Story = {
         piece('wall-how', S.nobel25, 'question', 'right'),
         piece('wall-you', S.nobel25, 'aside', 'right'),
       ],
+      more: MORE.wall,
     },
     {
       id: 'sun', toy: { kind: 'press', lasts: 9 },
@@ -25,6 +27,7 @@ export const STORY: Story = {
         piece('sun-cold', S.nobel25a, 'shout', 'right'),
         piece('sun-trick', S.nobel25a, 'question', 'left'),
       ],
+      more: MORE.sun,
     },
     {
       id: 'needle', toy: { kind: 'dial', start: 0.35 },
@@ -33,6 +36,7 @@ export const STORY: Story = {
         piece('needle-name', S.stm, 'question', 'right'),
         piece('needle-push', S.stm, 'plain', 'right'),
       ],
+      more: MORE.needle,
     },
     {
       id: 'hand', toy: { kind: 'press', lasts: 6 },
@@ -40,6 +44,7 @@ export const STORY: Story = {
         piece('hand-circuit', S.nobel25, 'shout', 'right', { found: '2025-10-07' }),
         piece('hand-why', S.nobel25, 'question', 'left'),
       ],
+      more: MORE.hand,
     },
   ],
   gameFact: fact('tunnel-real', S.nobel25),

@@ -1,5 +1,6 @@
 import { checkedOn, source } from '@story/define';
 import type { Story } from '@story/types';
+import { MORE } from './more';
 
 const S = {
   photons: source('US Department of Energy: Photons', 'https://www.energy.gov/science/doe-explainsphotons'),
@@ -21,6 +22,7 @@ export const STORY: Story = {
         piece('drops-dim', S.photons, 'question', 'left'),
         piece('drops-both', S.five, 'aside', 'right'),
       ],
+      more: MORE.drops,
     },
     {
       id: 'energy', toy: { kind: 'dial', start: 0.15 },
@@ -28,6 +30,7 @@ export const STORY: Story = {
         piece('energy-blue', S.matter, 'shout', 'left'),
         piece('energy-family', S.matter, 'steps', 'right'),
       ],
+      more: MORE.energy,
     },
     {
       id: 'ladder', toy: { kind: 'press', lasts: 7 },
@@ -36,6 +39,7 @@ export const STORY: Story = {
         piece('ladder-exact', S.jump, 'question', 'left'),
         piece('ladder-colour', S.jump, 'plain', 'left'),
       ],
+      more: MORE.ladder,
     },
     {
       id: 'laser', toy: { kind: 'press', lasts: 30 },
@@ -43,6 +47,7 @@ export const STORY: Story = {
         piece('laser-how', S.tech, 'shout', 'left'),
         piece('laser-many', S.tech, 'question', 'right'),
       ],
+      more: MORE.laser,
     },
   ],
   gameFact: fact('step-real', S.jump),

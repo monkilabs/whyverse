@@ -25,6 +25,8 @@
     "stops": "Zastávky",
     "start": "Začít",
     "sources": "Jak to víme?",
+    "more": "{count, plural, one {Ještě # fakt} few {Ještě # fakta} other {Ještě # faktů}}",
+    "close": "Zavřít",
     "new": "Novinka",
     "checked": "Ověřeno",
     "open": "Vědci se ještě přou",

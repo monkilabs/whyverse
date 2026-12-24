@@ -63,7 +63,43 @@
       "front": "And then?",
       "back": "Two make four, four make eight, and so on. Mirrors send them back and forth until a <big>thin, strong beam</big> comes out."
     },
-    "step-real": "These are the real steps of hydrogen. The jump from 3 to 2 gives the red light of glowing clouds in space."
+    "step-real": "These are the real steps of hydrogen. The jump from 3 to 2 gives the red light of glowing clouds in space.",
+    "drops-word": {
+      "title": "Where the word comes from",
+      "text": "“Quantum” is Latin and means “how much”. A quantum is the smallest portion there is of something."
+    },
+    "drops-solar": {
+      "title": "A solar panel counts drops",
+      "text": "It takes up light in portions. Each photon that is strong enough sets an electron moving, and that makes the current."
+    },
+    "energy-led": {
+      "title": "There and back again",
+      "text": "A solar panel turns light into electricity. An LED lamp does exactly the opposite. Both are made of the same kind of material."
+    },
+    "energy-stars": {
+      "title": "Why hot stars are blue",
+      "text": "A star that is very hot has a lot of energy to give away. So it sends out many of the strong, blue photons."
+    },
+    "ladder-clock": {
+      "title": "A ladder that tells the time",
+      "text": "An atomic clock is tuned to one step of such a ladder. The step is the same in every atom of its kind, anywhere."
+    },
+    "ladder-helium": {
+      "title": "Found on the Sun first",
+      "text": "In 1868, sunlight showed a colour that no known element had. Only 27 years later was helium found on Earth."
+    },
+    "laser-colour": {
+      "title": "Only one colour",
+      "text": "White light is a mixture. In a laser, all the light has the same colour and swings in the same step."
+    },
+    "laser-cold": {
+      "title": "Light that cools",
+      "text": "With lasers, one can brake atoms until they are only billionths of a degree above the coldest cold there is."
+    },
+    "laser-ligo": {
+      "title": "A ruler for space",
+      "text": "The LIGO detectors compare two laser beams, each four kilometres long. So they feel when space itself shakes."
+    }
   },
   "game": {
     "title": "Hit the step",

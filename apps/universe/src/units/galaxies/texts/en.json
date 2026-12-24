@@ -86,7 +86,59 @@
       "3": "Clusters of stars being born?"
     },
     "dots-aside": "A riddle this fresh is rare. It means there is <glow>something left to find</glow>.",
-    "sorter-real": "Sorting galaxies by shape is real work. Astronomers have done it for about a hundred years, and they still need the help of volunteers."
+    "sorter-real": "Sorting galaxies by shape is real work. Astronomers have done it for about a hundred years, and they still need the help of volunteers.",
+    "milky-where": {
+      "title": "We live halfway out",
+      "text": "Our Sun is about halfway between the centre and the edge."
+    },
+    "milky-laps": {
+      "title": "Not even twenty laps",
+      "text": "One lap takes 240 million years, and the Sun is 4.5 billion years old. So it has gone around about 19 times."
+    },
+    "milky-centre": {
+      "title": "What is in the middle?",
+      "text": "A black hole with the mass of 4.3 million Suns. It is called Sagittarius A*."
+    },
+    "milky-map": {
+      "title": "The best map so far",
+      "text": "In December 2026, the Gaia mission published 2.8 billion points of light, measured 1.5 trillion times in all."
+    },
+    "shapes-hearts": {
+      "title": "Some have a blazing heart",
+      "text": "In a quasar, the centre of a galaxy shines up to 100,000 times as brightly as our whole Milky Way."
+    },
+    "shapes-wind": {
+      "title": "The heart blows its own galaxy empty",
+      "text": "The wind of a quasar pushes gas out, and new stars need that gas."
+    },
+    "meet-when": {
+      "title": "Nobody may be here to see it",
+      "text": "In about 5 billion years, our Sun turns into a red giant. The meeting may come only after that."
+    },
+    "meet-holes": {
+      "title": "Black holes find each other too",
+      "text": "That such mergers happen, we know from gravitational waves. The heaviest so far left a black hole of 225 Suns."
+    },
+    "deep-quasar": {
+      "title": "600 trillion Suns",
+      "text": "That is how brightly one quasar from the young universe shines for us. Its light took 12.8 billion years."
+    },
+    "deep-brightest": {
+      "title": "The brightest one in our sky",
+      "text": "The quasar 3C 273 is among the nearest. Even so, its light was on the way for 2.5 billion years."
+    },
+    "deep-lens": {
+      "title": "Galaxies as a telescope",
+      "text": "A heavy cluster bends the light of what is behind it and makes it larger. The Webb telescope uses such natural lenses."
+    },
+    "dots-before": {
+      "title": "It has happened before",
+      "text": "In 1963 the quasars were the riddle: little stars, much too bright and much too far away. Today we know what they are."
+    },
+    "dots-eye": {
+      "title": "Why only Webb sees them",
+      "text": "By the time it arrives, their light has become heat light, which our eyes can’t see. Webb’s golden mirror was made for just that."
+    }
   },
   "game": {
     "title": "Galaxy sorter",

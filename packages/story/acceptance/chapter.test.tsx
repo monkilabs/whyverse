@@ -515,6 +515,89 @@ describe('story.chapter: the facts', () => {
   });
 });
 
+describe('story.chapter: more facts', () => {
+  const more = [
+    december.detail('gate-paint', leaves, { found: '2026-06-01' }),
+    november.detail('gate-ghost', water, { open: true }),
+    december.detail('gate-key', leaves),
+  ];
+  const texts = {
+    en: { paint: ['Three coats', 'It was <glow>green</glow> before.'], ghost: ['A ghost?', 'Some say so.'], key: ['No key', 'Nobody needs one.'] },
+    cs: { paint: ['Tři vrstvy', 'Dřív byla <glow>zelená</glow>.'], ghost: ['Duch?', 'Někdo to tvrdí.'], key: ['Bez klíče', 'Není potřeba.'] },
+  };
+  const rich: Story = { ...story, stops: [{ ...story.stops[0], more }, ...story.stops.slice(1)] };
+  const catalog = (locale: 'en' | 'cs') => ({
+    ...TEXTS[locale],
+    facts: { ...TEXTS[locale].facts, ...Object.fromEntries(Object.entries(texts[locale]).map(([id, [title, text]]) => [`gate-${id}`, { title, text }])) },
+  });
+  /** jsdom has no popovers. The browser tests open and close the sheet for real. */
+  function openRich(locale: 'en' | 'cs' = 'en') {
+    installBrowser();
+    const hide = jest.fn();
+    HTMLElement.prototype.hidePopover = hide;
+    const page = layOut();
+    renderPage(<Chapter site="test-site" story={rich} load={load} Game={Game} />, locale, messagesOf(locale, {}, catalog(locale)));
+    return { ...page, hide };
+  }
+
+  test.each([['en', '3 more facts'], ['cs', 'Ještě 3 fakta']] as const)('CHAP-21 a button says how many there are, and opens the sheet with them (%s)', (locale, label) => {
+    openRich(locale);
+    const { name } = TEXTS[locale].stops.gate;
+    const button = within(region(name)).getByRole('button', { name: label });
+    const sheet = document.getElementById(button.getAttribute('popovertarget') ?? '') as HTMLElement;
+    expect(sheet).toHaveAttribute('popover', 'auto');
+    expect(sheet).toHaveAccessibleName(name);
+    const facts = within(sheet).getAllByRole('listitem').map((item) => [within(item).getByRole('heading').textContent, item.textContent]);
+    const expected = Object.values(texts[locale]).map(([title, text]) => [title, plain(text ?? '')]);
+    expect(facts.map(([title]) => title)).toEqual(expected.map(([title]) => title));
+    facts.forEach(([, whole], index) => expect(whole).toContain(expected[index]?.[1]));
+    const close = within(sheet).getByRole('button', { name: LABELS[locale].close });
+    expect(close).toHaveAttribute('popovertarget', sheet.id);
+    expect(close).toHaveAttribute('popovertargetaction', 'hide');
+  });
+
+  test('CHAP-21 the sheet marks what is new or open, and names each source once', () => {
+    jest.useFakeTimers({ now: new Date('2026-12-22T12:00:00Z'), advanceTimers: true });
+    openRich();
+    const sheet = screen.getByRole('dialog', { name: en.stops.gate.name });
+    const [paint, ghost, key] = within(sheet).getAllByRole('listitem');
+    expect(paint).toHaveTextContent(LABELS.en.new);
+    expect(ghost).toHaveTextContent(LABELS.en.open);
+    for (const mark of [LABELS.en.new, LABELS.en.open]) expect(key).not.toHaveTextContent(mark);
+    expect(within(sheet).getAllByRole('link', { hidden: true }).map(({ textContent }) => textContent)).toEqual([leaves.title, water.title]);
+  });
+
+  test('CHAP-21 all of it is in the page before any script runs, and in the audit', async () => {
+    const page = document.createElement('div');
+    const element = <Chapter site="test-site" story={rich} load={load} Game={Game} />;
+    Object.assign(globalThis, { TextEncoder, TextDecoder });
+    const { renderToString } = await import('react-dom/server');
+    page.innerHTML = renderToString(withTexts(element, 'en', messagesOf('en', {}, catalog('en'))));
+    for (const words of strings(texts.en)) expect(page).toHaveTextContent(words);
+    expect(factsOf(rich).map(({ id }) => id)).toEqual(expect.arrayContaining(more.map(({ fact }) => fact.id)));
+  });
+
+  test('CHAP-21 it closes when the visitor goes on, and only when it is open', async () => {
+    const { visit, hide } = openRich();
+    visit('pond');
+    await expectAt('pond');
+    expect(hide).not.toHaveBeenCalled();
+    visit('gate');
+    await expectAt('gate');
+    const sheet = screen.getByRole('dialog', { name: en.stops.gate.name });
+    fireEvent(sheet, Object.assign(new Event('toggle'), { newState: 'open', oldState: 'closed' }));
+    expect(sheet).toHaveFocus();
+    visit('pond');
+    await expectAt('pond');
+    expect(hide).toHaveBeenCalledTimes(1);
+  });
+
+  test('CHAP-21 a stop without more facts has no button for them', () => {
+    openRich();
+    expect(within(region(en.stops.pond.name)).queryByRole('button')).not.toBeInTheDocument();
+  });
+});
+
 describe('story.chapter: things to do', () => {
   test.each(LOCALES)('CHAP-9 a button says what it does, and the page says and announces what happened (%s)', async (locale) => {
     const { user } = openGarden(locale);

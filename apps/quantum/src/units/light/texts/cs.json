@@ -63,7 +63,43 @@
       "front": "A co potom?",
       "back": "Ze dvou jsou čtyři, ze čtyř osm a tak dál. Zrcadla je posílají sem a tam, až vyletí <big>tenký silný paprsek</big>."
     },
-    "step-real": "Tohle jsou skutečné příčky vodíku. Skok ze třetí na druhou dává rudé světlo zářících mračen ve vesmíru."
+    "step-real": "Tohle jsou skutečné příčky vodíku. Skok ze třetí na druhou dává rudé světlo zářících mračen ve vesmíru.",
+    "drops-word": {
+      "title": "Odkud je to slovo",
+      "text": "„Quantum“ je latinsky „kolik“. Kvantum je nejmenší porce, jakou může něco mít."
+    },
+    "drops-solar": {
+      "title": "Solární panel počítá kapky",
+      "text": "Světlo přijímá po porcích. Každý dost silný foton rozhýbe elektron a z toho je proud."
+    },
+    "energy-led": {
+      "title": "Tam a zase zpátky",
+      "text": "Solární panel mění světlo na elektřinu. LED žárovka dělá přesný opak. Obojí je z podobného materiálu."
+    },
+    "energy-stars": {
+      "title": "Proč jsou žhavé hvězdy modré",
+      "text": "Velmi žhavá hvězda má hodně energie na rozdávání. Vysílá proto spoustu silných modrých fotonů."
+    },
+    "ladder-clock": {
+      "title": "Žebřík, který měří čas",
+      "text": "Atomové hodiny jsou naladěné na jednu příčku takového žebříku. U všech stejných atomů je kdekoli stejná."
+    },
+    "ladder-helium": {
+      "title": "Nejdřív na Slunci",
+      "text": "V roce 1868 se ve slunečním světle objevila barva, kterou neměl žádný známý prvek. Až o 27 let později se helium našlo na Zemi."
+    },
+    "laser-colour": {
+      "title": "Jediná barva",
+      "text": "Bílé světlo je směs. Laser má všechno světlo stejné barvy a kmitá společně."
+    },
+    "laser-cold": {
+      "title": "Světlo, které chladí",
+      "text": "Lasery se dají atomy zbrzdit tak, že mají jen miliardtiny stupně nad nejnižší možnou teplotou."
+    },
+    "laser-ligo": {
+      "title": "Pravítko na vesmír",
+      "text": "Detektory LIGO porovnávají dva laserové paprsky, každý dlouhý čtyři kilometry. Poznají tak, že se chvěje sám prostor."
+    }
   },
   "game": {
     "title": "Správná příčka",

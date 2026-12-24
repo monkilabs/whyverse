@@ -50,7 +50,31 @@
       "front": "K čemu to je?",
       "back": "Drží svět pohromadě. I díky tomu elektrony <big>nespadnou do jádra</big>. Jinak by se atomy zhroutily."
     },
-    "squeeze-real": "Pravidlo platí pro všechno, i pro fotbalový míč. Jenže u něj je to rozmazání mnohem menší než atom, takže si ho nikdy nikdo nevšiml."
+    "squeeze-real": "Pravidlo platí pro všechno, i pro fotbalový míč. Jenže u něj je to rozmazání mnohem menší než atom, takže si ho nikdy nikdo nevšiml.",
+    "trade-wave": {
+      "title": "Je to tou vlnou",
+      "text": "Dlouhá pravidelná vlna má jasný směr, ale ne přesné místo. Krátký záchvěv má místo, ale ne jasný směr. Částice jsou obojí."
+    },
+    "trade-planck": {
+      "title": "Nejmenší krok v přírodě",
+      "text": "Jak velké je rozmazání, určuje nepatrné číslo, Planckova konstanta. Zaokrouhlená začíná číslicemi 4,14. Proto je Světový den kvanta 14. dubna."
+    },
+    "photo-pairs": {
+      "title": "Jen ve dvojici",
+      "text": "To pravidlo nezakazuje měřit přesně. Jedno z dvojice může být ostré, jak chcete. Zaplatí za to to druhé."
+    },
+    "photo-exact": {
+      "title": "Co se dá změřit velmi přesně",
+      "text": "Barvy, které atomy pohlcují, známe na 18 číslic. Žádné jiné měření ve fyzice tak přesné není."
+    },
+    "jail-star": {
+      "title": "Když ani to nestačí",
+      "text": "V umírající těžké hvězdě vtlačí gravitace elektrony do protonů. Zbude neutronová hvězda."
+    },
+    "jail-chips": {
+      "title": "Potíže v malých čipech",
+      "text": "Součástky čipů jsou dnes tak malé, že elektrony přestávají držet tam, kde je inženýři chtějí mít."
+    }
   },
   "game": {
     "title": "Dvě brány",

@@ -88,7 +88,63 @@
       "4": "MoM-z14: more than 13 billion years ago"
     },
     "past-aside": "So the night sky is a <glow>photo album</glow>. Every star shows a different year.",
-    "reader-real": "Astronomers read light just like this, only with thousands of lines at once. That is how they found out what stars are made of."
+    "reader-real": "Astronomers read light just like this, only with thousands of lines at once. That is how they found out what stars are made of.",
+    "prism-energy": {
+      "title": "Each colour has its strength",
+      "text": "A drop of blue light carries more energy than a red one. So a colour also says something about how hot things are."
+    },
+    "prism-planet": {
+      "title": "The colour of a planet 63 light-years away",
+      "text": "Even that can be measured. The planet HD 189733 b is deep blue."
+    },
+    "prism-micro": {
+      "title": "The oldest light is no light for the eyes",
+      "text": "The glow of the young universe arrives today as microwaves, a little like those in a kitchen, only extremely faint."
+    },
+    "lines-why": {
+      "title": "Why certain colours are missing",
+      "text": "An atom takes only light with exactly the right energy. It lets everything else pass."
+    },
+    "lines-air": {
+      "title": "Sniffing at a faraway planet",
+      "text": "In 2026, astronomers found helium at the planet LHS 1140 b in this way, 48 light-years from here."
+    },
+    "lines-rock": {
+      "title": "Vapour of rock",
+      "text": "At the hot planet 55 Cancri e, they found traces of silicates in its air. That is what rock and glass are made of."
+    },
+    "shift-quasar": {
+      "title": "How a star turned out to be none",
+      "text": "3C 273 looked like a star. But its light had been stretched so much that it had to be 2.5 billion light-years away. That was the first quasar."
+    },
+    "shift-most": {
+      "title": "The most stretched light of all",
+      "text": "The oldest light started out as the glow of a hot gas. Today its waves are about a millimetre long."
+    },
+    "mirror-far": {
+      "title": "It found the most distant galaxy",
+      "text": "MoM-z14 shone only 280 million years after the Big Bang."
+    },
+    "mirror-first": {
+      "title": "Perhaps it found the first stars",
+      "text": "Signs of them turned up in December 2026. It isn’t certain yet."
+    },
+    "mirror-comet": {
+      "title": "And gas from another star’s home",
+      "text": "On the comet 3I/ATLAS, which came from far outside, it found methane."
+    },
+    "past-mars": {
+      "title": "Mars: 13 minutes ago",
+      "text": "That is how long the Sun’s light needs to get there. So whoever steers a rover has to be patient."
+    },
+    "past-voyager": {
+      "title": "Voyager 1: yesterday",
+      "text": "Since November 2026, every signal of the probe is a day old when we hear it."
+    },
+    "past-quasar": {
+      "title": "Quasar 3C 273: 2.5 billion years ago",
+      "text": "Its light set out long before there were any animals on Earth."
+    }
   },
   "game": {
     "title": "Read the spectrum",

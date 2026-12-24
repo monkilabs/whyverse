@@ -41,8 +41,19 @@ for (const { site, chapters } of SITES) {
           for (const stop of [...stops, 'game']) {
             await page.locator(`section#${stop}`).evaluate((section) => section.scrollIntoView({ behavior: 'instant' }));
             if (stop !== 'game') await expect(page.locator('.voyage')).toHaveAttribute('data-stop', stop);
-            const { violations } = await new AxeBuilder({ page }).withTags(WCAG).analyze();
-            found.push(...violations.map((violation) => ({ stop, id: violation.id, at: violation.nodes.map(({ target, failureSummary }) => `${target} ${failureSummary}`) })));
+            const scan = async (where: string) => {
+              const { violations } = await new AxeBuilder({ page }).withTags(WCAG).analyze();
+              found.push(...violations.map((violation) => ({ where, id: violation.id, at: violation.nodes.map(({ target, failureSummary }) => `${target} ${failureSummary}`) })));
+            };
+            await scan(stop);
+            if (stop === 'game') continue;
+            const more = page.locator(`section#${stop} .more-open`);
+            await more.evaluate((button: HTMLElement) => button.click());
+            await expect(page.locator(`#${stop}-more`)).toBeVisible();
+            await scan(`${stop}, with the sheet open`);
+            await expectNoSideways(page);
+            await page.keyboard.press('Escape');
+            await expect(page.locator(`#${stop}-more`)).toBeHidden();
           }
           expect(found).toEqual([]);
         });

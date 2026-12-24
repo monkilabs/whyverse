@@ -1,5 +1,6 @@
 import { checkedOn, source } from '@story/define';
 import type { Story } from '@story/types';
+import { MORE } from './more';
 
 const S = {
   safety: source('NASA: Black hole safety brochure', 'https://assets.science.nasa.gov/content/dam/science/astro/universe/2023/09/black_hole_safety_brochure_web_final.pdf'),
@@ -23,6 +24,7 @@ export const STORY: Story = {
         piece('hole-size', S.safety, 'warn', 'right'),
         piece('hole-disk', S.dive, 'pin', 'right', { spot: [-0.55, -0.62] }),
       ],
+      more: MORE.hole,
     },
     {
       id: 'fall', toy: { kind: 'press', lasts: 5 },
@@ -32,6 +34,7 @@ export const STORY: Story = {
         piece('fall-aside', S.hubble, 'aside', 'left'),
         piece('fall-jets', S.hubble, 'plain', 'right'),
       ],
+      more: MORE.fall,
     },
     {
       id: 'calm', toy: { kind: 'press', lasts: 9 },
@@ -39,6 +42,7 @@ export const STORY: Story = {
         piece('calm-suck', S.safety, 'shout', 'left'),
         piece('calm-sun', S.safety, 'question', 'right'),
       ],
+      more: MORE.calm,
     },
     {
       id: 'heart', toy: { kind: 'dial', start: 0.35 },
@@ -47,6 +51,7 @@ export const STORY: Story = {
         piece('heart-mass', S.sizes, 'number', 'left'),
         piece('heart-far', S.sizes, 'aside', 'left'),
       ],
+      more: MORE.heart,
     },
     {
       id: 'photo', toy: { kind: 'dial', start: 0.75 },
@@ -55,6 +60,7 @@ export const STORY: Story = {
         piece('photo-how', S.horizon, 'question', 'right'),
         piece('photo-shadow', S.sizes, 'note', 'right'),
       ],
+      more: MORE.photo,
     },
     {
       id: 'asleep', toy: { kind: 'press', lasts: 5 },
@@ -62,6 +68,7 @@ export const STORY: Story = {
         piece('asleep-gaia', S.gaia, 'shout', 'right', { found: '2026-12-02' }),
         piece('asleep-how', S.gaia, 'question', 'left'),
       ],
+      more: MORE.asleep,
     },
   ],
   gameFact: fact('bend-real', S.sizes),

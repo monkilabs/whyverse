@@ -1,5 +1,6 @@
 import { checkedOn, source } from '@story/define';
 import type { Story } from '@story/types';
+import { MORE } from './more';
 
 const S = {
   tech: source('Caltech: Quantum technology', 'https://scienceexchange.caltech.edu/topics/quantum-science-explained/quantum-technology'),
@@ -23,6 +24,7 @@ export const STORY: Story = {
         piece('pocket-lamp', S.tech, 'question', 'right'),
         piece('pocket-aside', S.tech, 'aside', 'right'),
       ],
+      more: MORE.pocket,
     },
     {
       id: 'clock', toy: { kind: 'press', lasts: 1, again: true },
@@ -31,6 +33,7 @@ export const STORY: Story = {
         piece('clock-exact', S.clocks, 'number', 'left'),
         piece('clock-use', S.clocks, 'question', 'left'),
       ],
+      more: MORE.clock,
     },
     {
       id: 'qubit', toy: { kind: 'dial', start: 0.4 },
@@ -39,6 +42,7 @@ export const STORY: Story = {
         piece('qubit-many', S.computing, 'question', 'right'),
         piece('qubit-shy', S.computing, 'warn', 'right'),
       ],
+      more: MORE.qubit,
     },
     {
       id: 'computer', toy: { kind: 'press', lasts: 8 },
@@ -47,6 +51,7 @@ export const STORY: Story = {
         piece('computer-errors', S.ibm, 'question', 'left'),
         piece('computer-not', S.computing, 'plain', 'left'),
       ],
+      more: MORE.computer,
     },
     {
       id: 'open', toy: { kind: 'dial', start: 0.1 },
@@ -55,6 +60,7 @@ export const STORY: Story = {
         piece('open-look', S.quantum, 'question', 'right', { open: true }),
         piece('open-aside', S.physics, 'aside', 'right'),
       ],
+      more: MORE.open,
     },
   ],
   gameFact: fact('door-real', S.grover),

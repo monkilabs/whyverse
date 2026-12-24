@@ -1,5 +1,6 @@
 import { checkedOn, source } from '@story/define';
 import type { Story } from '@story/types';
+import { MORE } from './more';
 
 const S = {
   alice: source('CERN: ALICE', 'https://home.cern/science/experiments/alice/'),
@@ -22,6 +23,7 @@ export const STORY: Story = {
         piece('atoms-hair', S.nano, 'question', 'right'),
         piece('atoms-aside', S.nano, 'aside', 'right'),
       ],
+      more: MORE.atoms,
     },
     {
       id: 'cloud', toy: { kind: 'dial', start: 0.1 },
@@ -30,6 +32,7 @@ export const STORY: Story = {
         piece('cloud-dots', S.levels, 'question', 'left'),
         piece('cloud-shapes', S.levels, 'plain', 'left'),
       ],
+      more: MORE.cloud,
     },
     {
       id: 'core', toy: { kind: 'press', lasts: 8.6 },
@@ -38,6 +41,7 @@ export const STORY: Story = {
         piece('core-parts', S.alice, 'plain', 'right'),
         piece('core-empty', S.alice, 'warn', 'right'),
       ],
+      more: MORE.core,
     },
     {
       id: 'quarks', toy: { kind: 'press', lasts: 6 },
@@ -46,6 +50,7 @@ export const STORY: Story = {
         piece('quarks-mass', S.glue, 'question', 'left'),
         piece('quarks-alone', S.alice, 'note', 'left'),
       ],
+      more: MORE.quarks,
     },
     {
       id: 'end', toy: { kind: 'dial', start: 0.15 },
@@ -53,6 +58,7 @@ export const STORY: Story = {
         piece('end-point', S.point, 'shout', 'left'),
         piece('end-aside', S.physics, 'aside', 'right', { open: true }),
       ],
+      more: MORE.end,
     },
   ],
   gameFact: fact('zoom-real', S.nano),

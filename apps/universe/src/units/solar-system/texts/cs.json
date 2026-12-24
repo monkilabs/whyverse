@@ -161,7 +161,283 @@
     },
     "beyond-voyager": "Voyager 1 odletěl ze Země v roce 1977. Dne 18. listopadu 2026 se jako první lidský výtvor dostal na vzdálenost <big>jednoho světelného dne</big>. Jeho signál k nám letí celý den.",
     "beyond-visitor": "V roce 2025 tudy proletěla kometa <glow>od jiné hvězdy</glow>. Je to teprve třetí taková návštěva, jakou jsme kdy viděli.",
-    "slingshot-real": "Voyager 2 proletěl kolem Jupiteru, Saturnu, Uranu a Neptunu. Přitažlivost každé planety ho poslala k té další."
+    "slingshot-real": "Voyager 2 proletěl kolem Jupiteru, Saturnu, Uranu a Neptunu. Přitažlivost každé planety ho poslala k té další.",
+    "sun-probe": {
+      "title": "Sonda ve vzduchu Slunce",
+      "text": "V roce 2021 proletěla sonda Parker korónou. Nikdy předtím nebyl žádný stroj uvnitř atmosféry hvězdy."
+    },
+    "sun-fastest": {
+      "title": "Nejrychlejší věc, kterou jsme postavili",
+      "text": "Blízko Slunce letí Parker rychlostí asi <glow>700 000 km/h</glow>. Z New Yorku do Tokia by to stihl za necelou minutu."
+    },
+    "sun-close": {
+      "title": "Jak blízko je blízko?",
+      "text": "Asi 6,2 milionu kilometrů od Slunce. To je víc než sedmkrát blíž než kterákoli sonda předtím."
+    },
+    "sun-brake": {
+      "title": "Spadnout do Slunce je těžké",
+      "text": "Země obíhá Slunce rychlostí asi 108 000 km/h a s ní všechno, co vypustíme. Sonda musí tu rychlost nejdřív ztratit."
+    },
+    "sun-wind": {
+      "title": "Slunce fouká",
+      "text": "Jeho vítr je z částic a vane pořád. Eugene Parker na to přišel výpočtem v 50. letech, dřív než ho kdo změřil. Sonda nese jeho jméno."
+    },
+    "mercury-core": {
+      "title": "Skoro samé jádro",
+      "text": "Kovové jádro sahá do <glow>85 %</glow> cesty k povrchu. Hornina kolem něj je jen slupka."
+    },
+    "mercury-ice": {
+      "title": "Led hned vedle Slunce",
+      "text": "U pólů jsou krátery, do kterých Slunce nikdy nezasvítí. Všechno nasvědčuje tomu, že je v nich zmrzlá voda."
+    },
+    "mercury-shrinks": {
+      "title": "Planeta, která se scvrkává",
+      "text": "Merkur se pomalu zmenšuje. Snímky z oběžné dráhy napovídají, že to trvá dodnes."
+    },
+    "mercury-sun": {
+      "title": "Obr na obloze",
+      "text": "Slunce je odtud víc než třikrát širší než ze Země a jeho světlo až sedmkrát silnější."
+    },
+    "mercury-berry": {
+      "title": "Mince a borůvka",
+      "text": "Kdyby Země byla mince široká dva centimetry, Merkur by vedle ní byl borůvka."
+    },
+    "mercury-year": {
+      "title": "Nejkratší rok",
+      "text": "Žádná planeta není rychlejší. Kolem Slunce je hotový za pouhých 88 dní."
+    },
+    "venus-pressure": {
+      "title": "Vzduch těžký jako hluboké moře",
+      "text": "Na povrchu tlačí vzduch <glow>93krát</glow> víc než na Zemi. Něco takového je u nás až asi 900 metrů pod hladinou."
+    },
+    "venus-lead": {
+      "title": "Olovo by tu byla louže",
+      "text": "Povrch je tak horký, že by se na něm tenhle kov roztavil."
+    },
+    "venus-acid": {
+      "title": "Mraky z kyseliny",
+      "text": "Nejsou z vody, ale z kyseliny sírové, a zakrývají celou planetu."
+    },
+    "venus-twin": {
+      "title": "Skoro stejně velká",
+      "text": "Venuše měří napříč 12 104 kilometrů, Země 12 756. Dvě skoro stejné planety, ale žít se dá jen na jedné."
+    },
+    "venus-volcanoes": {
+      "title": "Hory a sopky",
+      "text": "Pod mraky je krajina s obojím a její povrch se dodnes mění."
+    },
+    "earth-moon-size": {
+      "title": "Velký měsíc malé planety",
+      "text": "Měsíc je široký víc než čtvrtina Země."
+    },
+    "earth-moon-pull": {
+      "title": "Šestina vaší váhy",
+      "text": "Víc z ní přitažlivost Měsíce nenechá. Kdo tady váží 72 kilo, tomu by tam váha ukázala 12."
+    },
+    "earth-moon-day": {
+      "title": "Jeden den, celý měsíc",
+      "text": "Od jednoho východu Slunce na Měsíci do dalšího uplyne 29 a půl našeho dne."
+    },
+    "earth-moon-ice": {
+      "title": "Led na Měsíci",
+      "text": "U jeho pólů jsou krátery, kde je pořád tma. Vydržela v nich zmrzlá voda."
+    },
+    "earth-tycho": {
+      "title": "Mladá jizva",
+      "text": "Světlý kráter Tycho měří 82 kilometrů. Je starý asi 110 milionů let, a to je na Měsíc málo."
+    },
+    "earth-dense": {
+      "title": "Nejhustší ze všech",
+      "text": "Žádná jiná planeta není na svou velikost tak těžká. Jeden litr Země váží v průměru pět a půl kila."
+    },
+    "earth-speed": {
+      "title": "Právě se pohybujete",
+      "text": "Rychlostí asi <glow>108 000 km/h</glow>, i se vším kolem. Tak rychle Země obíhá Slunce."
+    },
+    "mars-olympus": {
+      "title": "Největší sopka, kterou známe",
+      "text": "Olympus Mons je vysoký asi 26 kilometrů, skoro třikrát víc než Mount Everest. Na šířku má 600 kilometrů."
+    },
+    "mars-phobos": {
+      "title": "Měsíc, který padá",
+      "text": "Phobos klesá k Marsu skoro o dva metry za sto let. Asi za 50 milionů let spadne, nebo se rozpadne na prstenec."
+    },
+    "mars-names": {
+      "title": "Strach a Hrůza",
+      "text": "To znamenají jména jeho dvou měsíců, Phobos a Deimos. Phobos měří jen 27 kilometrů."
+    },
+    "mars-air": {
+      "title": "Skoro žádný vzduch",
+      "text": "Nemá ani setinu tlaku toho našeho a z 95 % je to oxid uhličitý."
+    },
+    "mars-cold": {
+      "title": "Od 27 do −128 °C",
+      "text": "V poledne na rovníku může být jako v létě. Zimní noc na pólu je mrazivější než kterékoli místo na Zemi. Průměr je −53 °C."
+    },
+    "mars-dust": {
+      "title": "Bouře kolem světa",
+      "text": "Některé prachové bouře zakryjí celou planetu. Mezi nimi se po pláních toulají malé víry."
+    },
+    "mars-seasons": {
+      "title": "Čtyři roční období",
+      "text": "Mars je nakloněný o 25 stupňů, skoro jako Země. Má tedy i jaro, léto, podzim a zimu, jen asi dvakrát delší."
+    },
+    "mars-light": {
+      "title": "Třináct minut světla",
+      "text": "Tak dlouho letí sluneční světlo sem. K nám mu to trvá osm."
+    },
+    "jupiter-io": {
+      "title": "Io: měsíc plný sopek",
+      "text": "Neznáme svět s větší sopečnou činností. Má stovky sopek a některé chrlí lávu desítky kilometrů vysoko."
+    },
+    "jupiter-io-tides": {
+      "title": "Io: půda dýchá",
+      "text": "Jupiter a ostatní měsíce tahají za Io ze všech stran. Pevná půda se přitom zvedá a klesá až o 100 metrů."
+    },
+    "jupiter-europa": {
+      "title": "Europa: oceán pod ledem",
+      "text": "Pod její kůrou je nejspíš slané moře s <glow>dvakrát víc vodou</glow>, než mají všechny oceány Země."
+    },
+    "jupiter-clipper": {
+      "title": "Europa: návštěva je na cestě",
+      "text": "V říjnu 2024 se tam vydala sonda Europa Clipper. Má zjistit, jestli by dole mohl existovat život."
+    },
+    "jupiter-ganymede": {
+      "title": "Ganymed: větší než planeta",
+      "text": "Je větší než Merkur a jako jediný měsíc má vlastní magnetické pole."
+    },
+    "jupiter-callisto": {
+      "title": "Callisto: zjizvený měsíc",
+      "text": "Starý povrch je samý kráter. I tady možná je oceán, hluboko mezi vrstvami ledu."
+    },
+    "jupiter-galilei": {
+      "title": "Čtyři tečky, které změnily svět",
+      "text": "V lednu 1610 uviděl Galileo Galilei vedle Jupitera čtyři světélka. Byly to první měsíce objevené jinde než u Země."
+    },
+    "jupiter-backwards": {
+      "title": "Mnohé letí opačně",
+      "text": "Spousta malých vnějších měsíců obíhá proti směru, kterým se Jupiter točí."
+    },
+    "jupiter-comet": {
+      "title": "Zásah kometou",
+      "text": "Sonda Galileo byla u toho, když do Jupitera narazila kometa Shoemaker-Levy 9. Takovou srážku do té doby nikdo přímo neviděl."
+    },
+    "saturn-thin": {
+      "title": "Obrovské, a silné jen jako dům na výšku",
+      "text": "Prstence jsou široké asi 280 000 kilometrů. Na většině míst jsou ale silné jen nějakých <glow>10 metrů</glow>."
+    },
+    "saturn-ice": {
+      "title": "Miliardy kusů ledu",
+      "text": "To jsou prstence. Některé kusy jsou menší než zrnko písku, jiné velké jako hora."
+    },
+    "saturn-titan": {
+      "title": "Titan: déšť a řeky",
+      "text": "Tenhle měsíc je větší než Merkur a má hustý vzduch. Prší tam a jsou tam řeky i moře, jen ne z vody. Jsou z tekutého zemního plynu: z metanu a etanu."
+    },
+    "saturn-huygens": {
+      "title": "Titan: už jsme tam byli",
+      "text": "Sonda Huygens klesla mraky a přistála. Bylo to první přistání na měsíci vnější Sluneční soustavy."
+    },
+    "saturn-enceladus": {
+      "title": "Enceladus: gejzíry do vesmíru",
+      "text": "Malý ledový měsíc s oceánem uvnitř. Prasklinami z něj daleko do vesmíru stříká vodní pára a zrnka ledu."
+    },
+    "saturn-e-ring": {
+      "title": "Enceladus: měsíc, který dělá prstenec",
+      "text": "Co z něj vystříkne, nespadne zpátky. Z velké části je z toho široký vnější prstenec Saturnu."
+    },
+    "saturn-mimas": {
+      "title": "Mimas: málem se rozpadl",
+      "text": "Jeden z jeho kráterů je tak velký, že ten náraz měsíc skoro roztříštil."
+    },
+    "saturn-iapetus": {
+      "title": "Iapetus: dvoubarevná tvář",
+      "text": "Jedna strana je tmavá, druhá světlá. Podél rovníku se táhne hřeben hor vysoký až 13 kilometrů."
+    },
+    "saturn-pan": {
+      "title": "Pan: měsíc uvnitř prstenců",
+      "text": "Obíhá v mezeře mezi nimi. Dva další, Prometheus a Pandora, drží tenký prstenec pohromadě jako pastýři."
+    },
+    "saturn-galilei": {
+      "title": "Hádanka pro Galilea",
+      "text": "Prstence uviděl jako první. Dalekohled měl ale moc slabý na to, aby poznal, co to je."
+    },
+    "uranus-winter": {
+      "title": "Zima dlouhá 21 let",
+      "text": "Planeta leží na boku, a tak je jedna její polovina čtvrtinu dlouhého roku odvrácená od Slunce."
+    },
+    "uranus-shakespeare": {
+      "title": "Měsíce z divadla",
+      "text": "Jiné měsíce mají jména z bájí. Tyhle se jmenují po postavách ze Shakespeara a Popea: Ofélie, Puk, Belinda."
+    },
+    "uranus-miranda": {
+      "title": "Miranda: slátanina",
+      "text": "Měsíc široký jen 500 kilometrů, samý hřbet, údolí a útes. Vypadá, jako by ho někdo složil z dílů, které k sobě nepatří."
+    },
+    "uranus-rings": {
+      "title": "Prstence, které nikdo nečekal",
+      "text": "Našly se v roce 1977, když za nimi zablikala hvězda. Jsou tak slabé, že je ze Země neukáže skoro žádný dalekohled."
+    },
+    "uranus-visit": {
+      "title": "Jediná návštěva",
+      "text": "Voyager 2 prolétl kolem 24. ledna 1986. Z těch šesti hodin je velká část toho, co o Uranu víme."
+    },
+    "uranus-herschel": {
+      "title": "První objevená planeta",
+      "text": "Planety po Saturn lidé znali odjakživa. Tuhle našel William Herschel 13. března 1781."
+    },
+    "neptune-unseen": {
+      "title": "Bez pomoci ho nikdo neuvidí",
+      "text": "Je to jediná planeta, která není nikdy vidět pouhým okem."
+    },
+    "neptune-triton": {
+      "title": "Triton: zajatý svět",
+      "text": "Největší měsíc obíhá opačným směrem. Neptun ho možná kdysi zachytil z pásu ledových těles, který je ještě dál."
+    },
+    "neptune-geysers": {
+      "title": "Triton: gejzíry v třeskutém mrazu",
+      "text": "Voyager 2 viděl, jak chrlí ledovou hmotu víc než 8 kilometrů vysoko."
+    },
+    "neptune-melon": {
+      "title": "Triton: kůže jako meloun",
+      "text": "Část jeho povrchu vypadá jako slupka cukrového melounu."
+    },
+    "neptune-rings": {
+      "title": "Prstence, které místy houstnou",
+      "text": "Neptun má nejméně pět prstenců. A k tomu čtyři jasné oblouky, kde se prach shlukl."
+    },
+    "neptune-visit": {
+      "title": "Zatím jediný host",
+      "text": "Byl tu jen Voyager 2 v roce 1989. Našel tmavou bouři, čtyři prstence a pět nových měsíců."
+    },
+    "neptune-seasons": {
+      "title": "Léto dlouhé 40 let",
+      "text": "Neptun je nakloněný o trochu víc než Země, takže má roční období. Jeho rok ale trvá 164 našich."
+    },
+    "beyond-pluto": {
+      "title": "Pluto a Charon: dvojice",
+      "text": "Charon je široký jako půlka Pluta. Oba k sobě mají pořád otočenou stejnou tvář, jako když se tančí."
+    },
+    "beyond-dwarfs": {
+      "title": "Pět trpasličích planet",
+      "text": "Tolik jich zatím bylo oficiálně uznáno. Jednou z nich je Pluto."
+    },
+    "beyond-voyager-two": {
+      "title": "Jediný, kdo viděl všechny čtyři",
+      "text": "Voyager 2 minul Jupiter, Saturn, Uran i Neptun. I on už letí prostorem mezi hvězdami."
+    },
+    "beyond-tour": {
+      "title": "Šance jednou za 175 let",
+      "text": "Tak vzácně stojí čtyři velké planety tak dobře, že se dají navštívit při jedné cestě. Voyagery toho využily."
+    },
+    "beyond-methane": {
+      "title": "Plyn z cizího domova",
+      "text": "V roce 2026 našel Webbův dalekohled na kometě 3I/ATLAS metan. U tělesa od jiné hvězdy to bylo poprvé."
+    },
+    "beyond-light-year": {
+      "title": "Míra pro to, co je dál",
+      "text": "Za planetami jsou kilometry k ničemu. Světelný rok je <glow>9,46 bilionu kilometrů</glow>: tolik uletí světlo za rok."
+    }
   },
   "data": {
     "width": "Šířka",

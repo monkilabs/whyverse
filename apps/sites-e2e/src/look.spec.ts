@@ -112,6 +112,49 @@ test('CHAP-17 a wheel that stops near a section eases to its start, and leaves i
   await expect.poll(() => scrolled(page)).toBe(next);
 });
 
+test('CHAP-21 more facts open in a sheet, and Escape, the cross and a press beside it close it', async ({ page, isMobile }) => {
+  await page.goto('universe/en/solar-system/#jupiter');
+  await page.waitForLoadState('networkidle');
+  const button = page.locator('#jupiter .more-open');
+  const sheet = page.getByRole('dialog', { name: 'Jupiter' });
+  const closings: (() => Promise<void>)[] = [
+    () => page.keyboard.press('Escape'),
+    () => sheet.getByRole('button', { name: sharedTexts('en').chapter['close'] ?? '' }).click(),
+    () => page.mouse.click(5, 90),
+  ];
+  for (const close of closings) {
+    await button.click();
+    await expect(sheet).toBeInViewport({ ratio: 0.99 });
+    await expect(sheet).toBeFocused();
+    // A press on its words is no press beside it.
+    await sheet.getByRole('heading', { name: 'Europa: an ocean under the ice' }).click();
+    await expect(sheet).toBeVisible();
+    // The arrow keys turn the page, but not under an open sheet.
+    await page.keyboard.press('ArrowRight');
+    await close();
+    await expect(sheet).toBeHidden();
+    await expect(page.locator('.voyage')).toHaveAttribute('data-stop', 'jupiter');
+  }
+  // What doesn't fit scrolls in the sheet, and the page behind it stays.
+  await page.setViewportSize({ width: 1024, height: 500 });
+  await button.click();
+  await expect(sheet).toBeInViewport({ ratio: 0.99 });
+  const behind = await scrolled(page);
+  if (!isMobile) {
+    await page.mouse.move(500, 400);
+    await page.mouse.wheel(0, 200);
+    await expect.poll(() => sheet.evaluate((element) => element.scrollTop)).toBeGreaterThan(50);
+    await page.waitForTimeout(500);
+    expect(await scrolled(page)).toBe(behind);
+  }
+  await page.keyboard.press('Escape');
+  await button.focus();
+  await page.keyboard.press('Enter');
+  await expect(sheet).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(button).toBeFocused();
+});
+
 test('CHAP-2 a press on a stop leads exactly there: nothing of the stop before it is left', async ({ page }) => {
   const stops = Object.keys(chapterTexts('universe', 'stars', 'en').stops);
   await page.goto('universe/en/stars/');
@@ -175,6 +218,14 @@ test('CHAP-12 the page of the last chapter leads to the other site', async ({ pa
 
 test.describe('without scripts', () => {
   test.use({ javaScriptEnabled: false });
+  test('CHAP-21 the sheet with more facts opens and closes', async ({ page }) => {
+    await page.goto('universe/en/solar-system/');
+    await page.locator('#jupiter .more-open').click();
+    const sheet = page.locator('#jupiter-more');
+    await expect(sheet).toBeVisible();
+    await sheet.locator('.more-close').click();
+    await expect(sheet).toBeHidden();
+  });
   test('CHAP-18 the menu opens', async ({ page }) => {
     await page.goto('universe/en/stars/');
     await page.locator('.menu summary').click();
