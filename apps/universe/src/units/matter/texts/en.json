@@ -1,0 +1,129 @@
+{
+  "title": "What the universe is made of",
+  "intro": "We, the Earth, the Sun and all the stars together: that is only a crumb. Most of the universe is something else, and nobody knows what.",
+  "stops": {
+    "share": {
+      "name": "The recipe",
+      "tagline": "A hundred spheres for the whole universe",
+      "toy": {
+        "label": "Sort them",
+        "done": "Five for everything we know. The rest is dark."
+      }
+    },
+    "dark": {
+      "name": "Dark matter",
+      "tagline": "Invisible, but heavy",
+      "toy": {
+        "label": "Make it visible",
+        "done": "The whole galaxy sits in a large dark sphere."
+      }
+    },
+    "web": {
+      "name": "The cosmic web",
+      "tagline": "How everything hangs together",
+      "toy": {
+        "label": "Let time run",
+        "low": "young universe",
+        "middle": "growing",
+        "high": "today"
+      }
+    },
+    "push": {
+      "name": "Dark energy",
+      "tagline": "Something pushes everything apart",
+      "toy": {
+        "label": "Stretch space",
+        "low": "long ago",
+        "middle": "now",
+        "high": "far future"
+      }
+    },
+    "doubt": {
+      "name": "Is it getting weaker?",
+      "tagline": "The biggest map ever may surprise us",
+      "toy": {
+        "label": "Scan the sky",
+        "done": "47 million galaxies and quasars, one by one."
+      }
+    }
+  },
+  "facts": {
+    "share-us": {
+      "number": "5%",
+      "text": "is ordinary matter: stars, planets, air, and we ourselves."
+    },
+    "share-dark": "About <big>27%</big> is dark matter. And <big>68%</big> is dark energy. “Dark” only means that we don’t know what it is.",
+    "share-aside": "So <glow>95%</glow> of everything is named after what we don’t understand.",
+    "dark-rubin": "In the 1970s, <big>Vera Rubin</big> saw that stars at the edge of galaxies are far too fast. They should fly off. Something we can’t see holds them.",
+    "dark-what": {
+      "front": "Why can’t we see it?",
+      "back": "It doesn’t shine, it doesn’t throw light back, and it doesn’t even cast a shadow. Light passes <big>straight through</big>. We only notice its pull."
+    },
+    "dark-six": {
+      "number": "6 : 1",
+      "text": "For every kilo of ordinary matter there are about six kilos of dark matter."
+    },
+    "web-shape": "Galaxies hang in a huge <big>web</big>: long threads, bright knots, and empty bubbles in between.",
+    "web-who": {
+      "front": "Who spun it?",
+      "back": "Gravity, over <big>billions of years</big>. Dark matter gathered first, and ordinary gas fell in after it. That is where galaxies lit up."
+    },
+    "push-faster": "Space is stretching, and it stretches <big>faster and faster</big>. As if something pushed from inside.",
+    "push-nobel": {
+      "front": "How do we know?",
+      "back": "From exploding stars. Faraway ones were <big>dimmer than expected</big>, so they had to be farther away. In 2011 that brought a Nobel Prize."
+    },
+    "push-raisin": "Think of raisin bread in the oven. The raisins stay where they are in the dough. <glow>The dough grows</glow>, and each raisin sees all the others drift away.",
+    "doubt-map": "In April 2026, the DESI telescope finished the <big>largest 3D map</big> of the universe, with more than 47 million galaxies and quasars.",
+    "doubt-weak": {
+      "title": "A hint, not a proof",
+      "text": "The map hints that dark energy may be <glow>getting weaker</glow>. If it is, our picture of the future has to change."
+    },
+    "puzzle-real": "Vera Rubin did just what this game does: she compared the measured speeds with the stars she could see. They didn’t fit."
+  },
+  "game": {
+    "title": "The dark matter puzzle",
+    "intro": "The dots show how fast stars go around in a galaxy. Mix stars and dark matter until your line runs through the dots.",
+    "controls": {
+      "stars": "Stars",
+      "dark": "Dark matter"
+    },
+    "values": {
+      "stars": "{n, number}",
+      "dark": "{n, number}"
+    },
+    "picture": {
+      "label": "A galaxy, and below it a diagram of how fast its stars move from the middle to the edge",
+      "speed": "speed",
+      "out": "from the middle to the edge →"
+    },
+    "levels": {
+      "naive": {
+        "title": "Only what shines",
+        "goal": "Start with stars alone. Match the inner part of the galaxy.",
+        "takeaway": "Near the middle, the stars we see are enough. So far, so good."
+      },
+      "flat": {
+        "title": "Too fast",
+        "goal": "Now look all the way to the edge. What is missing?",
+        "takeaway": "The outer stars don’t slow down. That is what Vera Rubin saw, and the best explanation is dark matter."
+      },
+      "dwarf": {
+        "title": "A dim one",
+        "goal": "This little galaxy has hardly any stars. What holds it together?",
+        "takeaway": "Some small galaxies are made almost only of dark matter."
+      },
+      "bright": {
+        "title": "A mixed one",
+        "goal": "Many stars and a lot of dark matter. Find the right mix.",
+        "takeaway": "From two curves, astronomers weigh something that nobody has ever seen."
+      }
+    },
+    "hints": {
+      "inner-more": "Too slow near the middle. Add stars.",
+      "inner-less": "Too fast near the middle. Take some stars away.",
+      "outer-more": "Too slow at the edge. Something heavy is missing there.",
+      "outer-less": "Too fast at the edge. That is too much dark matter."
+    }
+  }
+}

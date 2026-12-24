@@ -1,0 +1,59 @@
+import { checkedOn, source } from '@story/define';
+import type { Story } from '@story/types';
+
+const S = {
+  galaxies: source('NASA: Galaxies', 'https://science.nasa.gov/universe/galaxies/'),
+  howBig: source('NASA: Our Milky Way: how big is space?', 'https://science.nasa.gov/universe/exoplanets/our-milky-way-galaxy-how-big-is-space/'),
+  gaia: source('Phys.org: Gaia unveils a map of billions of stars', 'https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html'),
+  andromeda: source('NASA: Hubble casts doubt on certainty of galactic collision', 'https://science.nasa.gov/missions/hubble/apocalypse-when-hubble-casts-doubt-on-certainty-of-galactic-collision/'),
+  time: source('NASA: Time travel, observing cosmic history', 'https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/time-travel-observing-cosmic-history/'),
+  dots: source('Quanta Magazine: Astronomers spar over little red dots', 'https://www.quantamagazine.org/black-holes-or-black-hole-stars-astronomers-spar-over-webb-telescopes-little-red-dots-20260914/'),
+} as const;
+const { fact, piece } = checkedOn('2026-12-23');
+
+export const STORY: Story = {
+  id: 'galaxies',
+  stops: [
+    {
+      id: 'milky', toy: { kind: 'press' },
+      pieces: [
+        piece('milky-stars', S.howBig, 'shout', 'left'),
+        piece('milky-size', S.galaxies, 'number', 'right'),
+        piece('milky-year', S.galaxies, 'question', 'right'),
+        piece('milky-arc', S.galaxies, 'arc', 'right'),
+      ],
+    },
+    {
+      id: 'shapes', toy: { kind: 'dial', start: 0.5 },
+      pieces: [
+        piece('shapes-sizes', S.galaxies, 'shout', 'right'),
+        piece('shapes-three', S.galaxies, 'steps', 'left'),
+        piece('shapes-aside', S.galaxies, 'aside', 'left'),
+      ],
+    },
+    {
+      id: 'meet', toy: { kind: 'press' },
+      pieces: [
+        piece('meet-chance', S.andromeda, 'shout', 'left', { open: true, found: '2025-06-02' }),
+        piece('meet-after', S.andromeda, 'question', 'right'),
+      ],
+    },
+    {
+      id: 'deep', toy: { kind: 'dial', start: 0.4 },
+      pieces: [
+        piece('deep-crowds', S.galaxies, 'shout', 'right'),
+        piece('deep-count', S.howBig, 'number', 'left'),
+        piece('deep-time', S.time, 'question', 'left'),
+      ],
+    },
+    {
+      id: 'dots', toy: { kind: 'press' },
+      pieces: [
+        piece('dots-what', S.dots, 'shout', 'left', { open: true }),
+        piece('dots-ideas', S.dots, 'steps', 'right'),
+        piece('dots-aside', S.dots, 'aside', 'right'),
+      ],
+    },
+  ],
+  gameFact: fact('sorter-real', S.galaxies),
+};

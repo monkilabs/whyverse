@@ -1,0 +1,251 @@
+{
+  "title": "Sluneční soustava",
+  "intro": "Jedna hvězda, osm planet a spousta prázdna. Posouváním stránky letíte směrem ven. Planetami se dá otáčet, tlačítka něco spustí a otázky se otevřou.",
+  "note": "Planety jsou nakreslené ve správném poměru k sobě navzájem. Slunce je tu ale mnohem menší, než by mělo být, a vzdálenosti také: kdyby Země byla kulička široká dva centimetry, Neptun by byl sedm kilometrů daleko. Mapy planet: Solar System Scope, CC BY 4.0, zmenšené.",
+  "stops": {
+    "sun": {
+      "name": "Slunce",
+      "tagline": "Hvězda, se kterou žijeme",
+      "toy": {
+        "label": "Spustit erupci",
+        "done": "Žhavý plyn letí do vesmíru."
+      }
+    },
+    "mercury": {
+      "name": "Merkur",
+      "tagline": "Žhavé dny, mrazivé noci",
+      "toy": {
+        "label": "Roztočit",
+        "done": "Ve skutečnosti trvá jedna otočka 59 dní."
+      }
+    },
+    "venus": {
+      "name": "Venuše",
+      "tagline": "Nejžhavější ze všech",
+      "toy": {
+        "label": "Roztočit pozpátku",
+        "done": "Takhle se opravdu otáčí, jen velmi pomalu."
+      }
+    },
+    "earth": {
+      "name": "Země",
+      "tagline": "Domov",
+      "toy": {
+        "label": "Obletět Měsíc",
+        "done": "Podobnou smyčkou letěla Artemis II."
+      }
+    },
+    "mars": {
+      "name": "Mars",
+      "tagline": "Červený soused",
+      "toy": {
+        "label": "Rozpoutat bouři",
+        "done": "Prach někdy zakryje skoro celou planetu."
+      }
+    },
+    "jupiter": {
+      "name": "Jupiter",
+      "tagline": "Obr",
+      "toy": {
+        "label": "Ukázat měsíce",
+        "done": "Tyto čtyři viděl Galileo v roce 1610."
+      }
+    },
+    "saturn": {
+      "name": "Saturn",
+      "tagline": "Pán měsíců",
+      "toy": {
+        "label": "Rozebrat prstence",
+        "done": "Led a kamení: něco jemné jako prach, něco velké jako dům."
+      }
+    },
+    "uranus": {
+      "name": "Uran",
+      "tagline": "Planeta na boku",
+      "toy": {
+        "label": "Postavit ho",
+        "done": "A zase leží. Možná do něj kdysi něco velkého narazilo."
+      }
+    },
+    "neptune": {
+      "name": "Neptun",
+      "tagline": "Větrná planeta na okraji",
+      "toy": {
+        "label": "Zesílit vítr",
+        "done": "Rychlejší vítr nemá žádná jiná planeta."
+      }
+    },
+    "beyond": {
+      "name": "A ještě dál",
+      "tagline": "Kudy letí naše sondy i návštěvy odjinud",
+      "toy": {
+        "label": "Poslat signál domů",
+        "done": "Už letí. Cesta mu potrvá celý den."
+      }
+    }
+  },
+  "facts": {
+    "sun-age": "Naše hvězda svítí už asi čtyři a půl miliardy let",
+    "sun-mass": "Slunce tvoří <big>99,8 %</big> hmoty celé sluneční soustavy. Všechno ostatní ho obíhá.",
+    "sun-heat": {
+      "number": "5 500 °C",
+      "text": "má na povrchu. Hluboko v jádru je <glow>15 milionů °C</glow>."
+    },
+    "sun-size": "Je asi <big>109krát</big> širší než Země. Ve správné velikosti by se do tohoto obrázku nevešlo.",
+    "sun-light": {
+      "front": "Kdy vyletělo ze Slunce světlo, které teď vidíte?",
+      "back": "Asi před <glow>osmi minutami</glow>. Slunce tedy nikdy nevidíme takové, jaké je, ale jaké bylo."
+    },
+    "sun-corona": {
+      "front": "Co je tahle záře?",
+      "back": "<glow>Koróna</glow>, vnější vzduch Slunce. Má až 2 miliony °C, mnohem víc než povrch pod ní. Proč? Na to lidé pořád hledají odpověď."
+    },
+    "mercury-temperature": "Ve dne se zem rozpálí až na <big>430 °C</big>. V noci vychladne na <glow>−180 °C</glow>, protože tu není skoro žádný vzduch, který by teplo udržel.",
+    "mercury-day": {
+      "front": "Jak dlouho je tu od poledne do poledne?",
+      "back": "<big>176 pozemských dní.</big> To jsou dva celé merkurovské roky: od poledne do poledne to trvá déle než rok."
+    },
+    "mercury-size": "Je jen o něco větší než náš Měsíc.",
+    "venus-heat": {
+      "title": "Žhavější než Merkur",
+      "text": "Venuše je nejžhavější planeta, má asi <glow>464 °C</glow>. Merkur je Slunci blíž, ale hustý vzduch Venuše teplo nepustí ven."
+    },
+    "venus-spin": "Otáčí se opačně než Země. Slunce tu vychází <glow>na západě</glow>.",
+    "venus-day": {
+      "front": "Co tu trvá déle: jedna otočka, nebo jeden rok?",
+      "back": "Otočka. Trvá <big>243</big> našich dní. Cesta kolem Slunce jen 225."
+    },
+    "earth-artemis": "V dubnu 2026 obletěli Měsíc čtyři astronauti. Dostali se přes <big>406 000 kilometrů</big> daleko, <glow>dál než kdokoli před nimi</glow>.",
+    "earth-tilt": "Země je nakloněná asi o 23 stupňů. Díky tomu máme <hand>léto a zimu</hand>.",
+    "earth-moon": {
+      "front": "Kolik Zemí se vejde mezi nás a Měsíc?",
+      "back": "Asi <big>třicet</big> v řadě. Měsíc je od nás asi 384 000 kilometrů."
+    },
+    "mars-life": "V roce 2024 navrtalo vozítko kámen s podivnými skvrnami. Před miliardami let je mohly zanechat <big>mikroby</big>. Nebo za nimi stojí chemie bez života.",
+    "mars-day": "Den na Marsu je jen asi o <glow>40 minut</glow> delší než náš.",
+    "mars-gravity": "Vážili byste tu o něco víc než <glow>třetinu</glow> toho, co doma.",
+    "jupiter-size": {
+      "number": "11×",
+      "text": "širší než Země. Větší planetu tu nemáme."
+    },
+    "jupiter-spot": {
+      "front": "Co je ta velká rudá skvrna?",
+      "back": "<big>Bouře</big> větší než celá naše planeta. Lidé ji pozorují už víc než 300 let."
+    },
+    "jupiter-moons": "Do dubna 2026 jsme našli <big>115</big> jeho měsíců. Jeden z nich, <glow>Ganymed</glow>, je největší měsíc ve sluneční soustavě.",
+    "jupiter-day": "Otočí se jednou za necelých deset hodin, rychleji než kterákoli jiná planeta.",
+    "saturn-moons": {
+      "number": "293",
+      "text": "známých měsíců, víc než všechny ostatní planety dohromady. V roce 2026 jich <glow>dvakrát přibylo</glow>."
+    },
+    "saturn-density": {
+      "front": "Plaval by Saturn na vodě?",
+      "back": "V tak velké vaně: <big>ano</big>. Je hlavně z plynu. Na svou velikost je lehčí než voda."
+    },
+    "saturn-wave": "V roce 2026 ukázal Hubbleův teleskop vlnu s <glow>deseti stranami</glow>, která obíhá kolem jižního pólu.",
+    "saturn-rings": "Prstence mají i Jupiter, Uran a Neptun, jen mnohem slabší.",
+    "uranus-tilt": "Uran je nakloněný o 98 stupňů. Kolem Slunce obíhá vleže <big>na boku</big>.",
+    "uranus-year": "Jeden oběh kolem Slunce mu trvá <glow>84 let</glow>, zhruba celý lidský život.",
+    "uranus-moons": {
+      "number": "29",
+      "text": "měsíců, o kterých víme."
+    },
+    "neptune-distance": {
+      "number": "30×",
+      "text": "dál od Slunce než Země."
+    },
+    "neptune-wind": "Vítr tu může být <big>devětkrát</big> silnější než na Zemi.",
+    "neptune-year": {
+      "front": "Kolikrát oběhl Slunce od chvíle, kdy ho známe?",
+      "back": "Jednou. Objevili jsme ho v roce 1846 a v roce <big>2011</big> dokončil první oběh od té doby."
+    },
+    "beyond-voyager": "Voyager 1 odletěl ze Země v roce 1977. Dne 18. listopadu 2026 se jako první lidský výtvor dostal na vzdálenost <big>jednoho světelného dne</big>. Jeho signál k nám letí celý den.",
+    "beyond-visitor": "V roce 2025 tudy proletěla kometa <glow>od jiné hvězdy</glow>. Je to teprve třetí taková návštěva, jakou jsme kdy viděli.",
+    "slingshot-real": "Voyager 2 proletěl kolem Jupiteru, Saturnu, Uranu a Neptunu. Přitažlivost každé planety ho poslala k té další."
+  },
+  "data": {
+    "width": "Šířka",
+    "widthValue": "{times} × Země",
+    "widthEarth": "{km} km",
+    "day": "Den",
+    "year": "Rok",
+    "moons": "Měsíce",
+    "jump": "Váš skok",
+    "hours": "{n, plural, one {# hodina} few {# hodiny} many {# hodiny} other {# hodin}}",
+    "days": "{n, plural, one {# náš den} few {# naše dny} many {# našeho dne} other {# našich dní}}",
+    "years": "{n, plural, one {# náš rok} few {# naše roky} many {# našeho roku} other {# našich let}}",
+    "jumpValue": "{cm} cm",
+    "jumpNote": "když na Zemi vyskočíte 50 cm",
+    "noGround": "není se odkud odrazit"
+  },
+  "game": {
+    "title": "Prak",
+    "intro": "Zamiřte s vesmírnou sondou a pusťte ji. Pak už řídí jen gravitace. Mapa je stlačená: skutečný vesmír je mnohem prázdnější."
+  },
+  "slingshot": {
+    "angle": "Směr",
+    "power": "Síla",
+    "angleValue": "{degrees, plural, one {# stupeň} few {# stupně} other {# stupňů}}",
+    "powerValue": "{power} z {max}",
+    "parHint": "Tři hvězdičky za sílu {par} nebo menší",
+    "launch": "Vypustit",
+    "flying": "Sonda letí",
+    "map": "Mapa letu. Sonda startuje u Země. Cíl: {target}.",
+    "start": "Začít",
+    "levels": "Úrovně",
+    "next": "Další úroveň",
+    "retry": "Zkusit znovu",
+    "again": "Zahrát znovu",
+    "won": "Povedlo se",
+    "missed": "Tentokrát ne",
+    "finished": "To byl poslední z pěti letů.",
+    "stars": "{stars, plural, one {# hvězdička} few {# hvězdičky} other {# hvězdiček}} ze 3",
+    "miss": {
+      "crashed": "Náraz: {body}. Gravitace táhla silněji, než se zdálo.",
+      "lost": "Sonda vyletěla z mapy a nic ji nevrátilo zpátky.",
+      "late": "Sonda pořád krouží a došla jí baterie."
+    },
+    "level": {
+      "moon": {
+        "title": "K Měsíci",
+        "goal": "Trefte se do kruhu kolem Měsíce. Nic nestojí v cestě, stačí mířit rovně.",
+        "takeaway": "Když na sondu nic netáhne, letí pořád rovně a stejně rychle. Motor k tomu nepotřebuje."
+      },
+      "venus": {
+        "title": "Kolem Slunce",
+        "goal": "Venuše je za Sluncem. Proleťte kolem Slunce a nechte ho ohnout svou dráhu.",
+        "takeaway": "Gravitace dráhu ohýbá. Čím blíž proletíte, tím ostřejší je zatáčka."
+      },
+      "mars": {
+        "title": "Pohyblivý cíl",
+        "goal": "Mars nečeká. Zamiřte tam, kde teprve bude.",
+        "takeaway": "Skutečné mise to dělají stejně. Míří na prázdné místo a planeta tam dorazí zároveň se sondou."
+      },
+      "saturn": {
+        "title": "Jupiterův hod",
+        "goal": "Sonda je na cestu k Saturnu moc pomalá. Nechte se hodit Jupiterem.",
+        "takeaway": "Jupiter se pohybuje a kousek své rychlosti předá sondě, která letí kolem. Říká se tomu gravitační manévr."
+      },
+      "neptune": {
+        "title": "Velká cesta",
+        "goal": "Doleťte k Neptunu. Pomoct může víc planet než jedna.",
+        "takeaway": "Voyager 2 to dokázal doopravdy. Za 12 let proletěl kolem Jupiteru, Saturnu, Uranu a Neptunu."
+      }
+    },
+    "less": "{control}: o jedno méně",
+    "more": "{control}: o jedno více",
+    "bodies": {
+      "sun": "Slunce",
+      "mercury": "Merkur",
+      "venus": "Venuše",
+      "earth": "Země",
+      "moon": "Měsíc",
+      "mars": "Mars",
+      "jupiter": "Jupiter",
+      "saturn": "Saturn",
+      "uranus": "Uran",
+      "neptune": "Neptun",
+      "beyond": "A ještě dál"
+    }
+  }
+}

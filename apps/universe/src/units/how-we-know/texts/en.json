@@ -1,0 +1,142 @@
+{
+  "title": "How we know",
+  "intro": "Nobody has ever been to a star. Nearly everything in these chapters was told to us by light. Learn to read it.",
+  "stops": {
+    "prism": {
+      "name": "Take light apart",
+      "tagline": "White is made of all the colours",
+      "toy": {
+        "label": "Turn the prism",
+        "low": "narrow",
+        "middle": "wider",
+        "high": "wide rainbow"
+      }
+    },
+    "lines": {
+      "name": "Fingerprints",
+      "tagline": "Every element leaves its own",
+      "toy": {
+        "label": "Next element",
+        "done": "Another one, another pattern."
+      }
+    },
+    "shift": {
+      "name": "Stretched light",
+      "tagline": "How we measure that space grows",
+      "toy": {
+        "label": "Stretch the wave",
+        "low": "blue",
+        "middle": "green",
+        "high": "red"
+      }
+    },
+    "mirror": {
+      "name": "The golden eye",
+      "tagline": "The Webb telescope",
+      "toy": {
+        "label": "Unfold it",
+        "low": "packed for the rocket",
+        "middle": "unfolding",
+        "high": "ready"
+      }
+    },
+    "past": {
+      "name": "A time machine",
+      "tagline": "Looking far means looking back",
+      "toy": {
+        "label": "Send a flash from the star",
+        "done": "It is on its way. Earth will see it later."
+      }
+    }
+  },
+  "facts": {
+    "prism-white": "White light holds <big>all the colours</big>. A prism spreads them out. So does a raindrop: that’s a rainbow.",
+    "prism-name": {
+      "front": "What do scientists call it?",
+      "back": "A <big>spectrum</big>. It is the most useful thing in all of astronomy. It tells how hot a star is, what it is made of and how fast it moves."
+    },
+    "prism-more": "There is more light than we can see: radio, heat, X-rays. <glow>Our eyes catch only a thin slice.</glow>",
+    "lines-idea": "Each element swallows <big>its very own colours</big>. They are missing in the rainbow, as dark lines.",
+    "lines-helium": {
+      "front": "What was found on the Sun first, and on Earth later?",
+      "back": "<big>Helium.</big> In 1868 there was an unknown line in sunlight. Only about 27 years later did somebody find it on Earth. Its name comes from <glow>helios</glow>, the Sun."
+    },
+    "lines-far": "That is how we know what a star is made of <glow>without ever going there</glow>.",
+    "shift-what": "When space grows, it stretches the light that travels through it. Its colour slides towards <red>red</red>.",
+    "shift-use": {
+      "front": "What is that good for?",
+      "back": "The more the lines have moved, the <big>farther away</big> the galaxy is. So every galaxy carries its own distance label."
+    },
+    "shift-word": {
+      "title": "Redshift",
+      "text": "That is the name for it. The light of the most distant galaxies has been stretched to <glow>more than ten times</glow> its length."
+    },
+    "mirror-size": {
+      "number": "6.5 m",
+      "text": "across: the largest mirror ever sent into space. It didn’t fit into any rocket, so it had to be <glow>folded</glow>."
+    },
+    "mirror-why": {
+      "front": "Why is it golden?",
+      "back": "Because gold throws back <big>heat light</big> especially well. That is the light Webb looks for. The layer is thinner than a hair."
+    },
+    "mirror-parts": "It is a puzzle of <big>18 pieces</big>. Each can be moved a tiny bit, until all of them look at the same star.",
+    "past-star": "The light of the star Betelgeuse needs about <big>700 years</big> to reach us. What you see tonight left it in the Middle Ages.",
+    "past-table": {
+      "1": "The Sun: 8 minutes ago",
+      "2": "Proxima Centauri: 4 years ago",
+      "3": "Betelgeuse: 700 years ago",
+      "4": "MoM-z14: more than 13 billion years ago"
+    },
+    "past-aside": "So the night sky is a <glow>photo album</glow>. Every star shows a different year.",
+    "reader-real": "Astronomers read light just like this, only with thousands of lines at once. That is how they found out what stars are made of."
+  },
+  "game": {
+    "title": "Read the spectrum",
+    "intro": "Above is the light of a star, with dark lines in it. Below is your sample. Make the lines meet.",
+    "controls": {
+      "element": "Element",
+      "stretch": "Stretch"
+    },
+    "options": {
+      "hydrogen": "hydrogen",
+      "helium": "helium",
+      "sodium": "sodium",
+      "calcium": "calcium"
+    },
+    "values": {
+      "stretch": "{n, number, percent}"
+    },
+    "picture": {
+      "label": "Two rainbows on top of each other, with dark lines: above the star, below your sample",
+      "star": "the star",
+      "sample": "your sample"
+    },
+    "levels": {
+      "common": {
+        "title": "The most common one",
+        "goal": "Which element is in this star?",
+        "takeaway": "Hydrogen. Stars are mostly made of it."
+      },
+      "sun": {
+        "title": "The Sun’s secret",
+        "goal": "In 1868, nobody knew these lines. Do you?",
+        "takeaway": "Helium, found on the Sun before anybody knew it on Earth."
+      },
+      "galaxy": {
+        "title": "Something has slipped",
+        "goal": "This is hydrogen in a faraway galaxy. How much has its light been stretched?",
+        "takeaway": "The more it is stretched, the farther away the galaxy is. You have just measured the universe."
+      },
+      "both": {
+        "title": "Element and stretch",
+        "goal": "Which element is it, and how far has it slipped?",
+        "takeaway": "What it is made of and how far away it is: two answers from a single rainbow."
+      }
+    },
+    "hints": {
+      "element": "The pattern is different. Compare the gaps between the lines.",
+      "more": "Right element! But the star’s lines lie farther to the red.",
+      "less": "Right element! But that is too much stretch."
+    }
+  }
+}

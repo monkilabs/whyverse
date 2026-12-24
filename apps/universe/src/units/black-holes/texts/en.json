@@ -1,0 +1,149 @@
+{
+  "title": "Black holes",
+  "intro": "Places where gravity wins against everything, even against light. They bend space, they stretch stars, and some of them sleep right next to us.",
+  "stops": {
+    "hole": {
+      "name": "The point of no return",
+      "tagline": "What a black hole looks like up close",
+      "toy": {
+        "label": "Tilt the disk",
+        "low": "from below",
+        "middle": "from the side",
+        "high": "from above"
+      }
+    },
+    "fall": {
+      "name": "Drawn into a thread",
+      "tagline": "What happens to those who come too close",
+      "toy": {
+        "label": "Throw in a star",
+        "done": "The near side is pulled harder than the far side, and the star becomes a thread."
+      }
+    },
+    "calm": {
+      "name": "No vacuum cleaner",
+      "tagline": "From far away, it is just heavy",
+      "toy": {
+        "label": "Swap the Sun for a black hole",
+        "done": "The planets keep to their paths. It only gets dark."
+      }
+    },
+    "heart": {
+      "name": "In our galaxy’s heart",
+      "tagline": "Sagittarius A*, say “A star”",
+      "toy": {
+        "label": "Speed up time",
+        "low": "slowly",
+        "middle": "faster",
+        "high": "decades in seconds"
+      }
+    },
+    "photo": {
+      "name": "The first picture",
+      "tagline": "A ring of light, taken by half the world",
+      "toy": {
+        "label": "Add telescopes",
+        "low": "one telescope",
+        "middle": "a few",
+        "high": "all together"
+      }
+    },
+    "asleep": {
+      "name": "The sleepers",
+      "tagline": "Black holes that nobody noticed",
+      "toy": {
+        "label": "Look for it",
+        "done": "Only the light it bends gives it away."
+      }
+    }
+  },
+  "facts": {
+    "hole-what": "A black hole pulls so hard that <big>not even light</big> gets away.",
+    "hole-horizon": {
+      "front": "Where does it begin?",
+      "back": "At the <big>event horizon</big>. You could cross it without feeling a thing. But there would be no way back."
+    },
+    "hole-disk": {
+      "front": "Hot disk",
+      "back": "Gas on its way in. It rubs and glows. The part <glow>above</glow> the hole is really behind it: the hole bends its light over the top."
+    },
+    "hole-size": {
+      "title": "Small and huge",
+      "text": "Some black holes weigh as much as a few <glow>stars</glow>. Others weigh as much as <glow>billions</glow> of them."
+    },
+    "fall-word": {
+      "front": "Is there a word for that?",
+      "back": "Yes, and astronomers use it in earnest: <big>spaghettification</big>."
+    },
+    "fall-how": "Near the hole, gravity would pull your <big>feet</big> much harder than your <big>head</big>, and draw you out, longer and thinner.",
+    "fall-aside": "Far enough away, none of this happens.",
+    "fall-jets": "Not everything falls in. Some of the gas shoots away in two jets, <glow>almost as fast as light</glow>.",
+    "calm-sun": {
+      "front": "And if our Sun turned into one?",
+      "back": "Then Earth would go on around it <big>just as before</big>. Same mass, same pull. It would only get very dark and very cold."
+    },
+    "calm-suck": "Black holes <big>don’t suck</big> things in. Only what comes very close gets into trouble.",
+    "heart-mass": {
+      "number": "4.3 million",
+      "text": "Suns. That is how much the black hole in the middle of the Milky Way weighs."
+    },
+    "heart-stars": {
+      "front": "How did we find it?",
+      "back": "We watched stars race around <big>something dark</big>. From their speed we worked out how heavy it must be."
+    },
+    "heart-far": "It is <big>26,000 light-years</big> away, much too far to touch us.",
+    "photo-when": "In 2019, we saw one <big>for the first time</big>: M87*, a giant 55 million light-years away.",
+    "photo-how": {
+      "front": "Which telescope can do that?",
+      "back": "None alone. Telescopes <big>all over the world</big> looked at the same time and worked like one as big as Earth."
+    },
+    "photo-shadow": "The dark spot is its <glow>shadow</glow>. It is about twice as big as the hole itself.",
+    "asleep-gaia": "In December 2026, the Gaia mission found <big>23 sleeping black holes</big> at once. Nothing falls into them, so nothing glows.",
+    "asleep-how": {
+      "front": "How does one find something black in the dark?",
+      "back": "By its companion. A star that <big>circles around nothing</big> gives it away."
+    },
+    "bend-real": "Black holes really do bend light. That is why the ring around M87* is a ring from whichever side one looks."
+  },
+  "game": {
+    "title": "Bend the light",
+    "intro": "Send a ray of light past a black hole. The closer it passes, the more it bends.",
+    "check": "Send the light",
+    "controls": {
+      "aim": "How far beside the hole you aim"
+    },
+    "values": {
+      "aim": "{n, number, ::.00} × its radius"
+    },
+    "picture": {
+      "label": "A black hole, a lamp on the left and a telescope. The ray has to reach the telescope."
+    },
+    "levels": {
+      "nudge": {
+        "title": "A gentle bend",
+        "goal": "Bend the light a little, so that it reaches the telescope.",
+        "takeaway": "Whole galaxies bend light like this. They work as giant magnifying glasses."
+      },
+      "corner": {
+        "title": "Around the corner",
+        "goal": "The telescope is below. Turn the light by a right angle.",
+        "takeaway": "Close to a black hole you can see around corners."
+      },
+      "back": {
+        "title": "Back to sender",
+        "goal": "Turn the light all the way round, so that it comes back.",
+        "takeaway": "Here you could see the back of your own head."
+      },
+      "edge": {
+        "title": "On the edge",
+        "goal": "Get as close as you can without losing the light. It has to turn even further than before.",
+        "takeaway": "A hair closer, and it would circle the hole forever or fall in. This is where the bright ring in the picture comes from."
+      }
+    },
+    "hints": {
+      "fell": "That was too close, and the light is gone. Aim farther away.",
+      "little": "It didn’t bend enough. Go closer.",
+      "much": "It bent too much. Keep a little more distance."
+    }
+  }
+}

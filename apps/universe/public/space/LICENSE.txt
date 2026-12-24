@@ -1,0 +1,21 @@
+Planet maps (maps/*.webp), the globes drawn from them for the minigame
+(portraits/*.webp), the star positions (stars.bin), and the still
+pictures that show those planets (../stills/solar-system/*.webp,
+../stills/how-we-know/*.webp and ../stills/home/*.webp), and in
+/site of the repository the large sign and the picture for shared links
+(brand/world.webp, share.jpg)
+
+Copyright (c) 2010-2017, Solar System Scope
+https://www.solarsystemscope.com/textures/
+Licensed under Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Changes: resized, converted to WebP, drawn as lit globes for the
+portraits and the still pictures, and the brightest stars read out as positions.
+The three maps of the Earth (earth, night and relief) come by way of the
+examples of Three.js (MIT License, https://github.com/mrdoob/three.js),
+which put its heights, its roughness and its clouds into one picture.
+Made by scripts/make-space-assets.py, scripts/make-stills.mjs and
+scripts/make-brand.mjs.
+
+../stills/solar-system/beyond.webp shows this site's own model of Voyager 1.

@@ -1,0 +1,99 @@
+{
+  "title": "Here and there at once",
+  "intro": "In the quantum world, something can be heads and tails at the same time. Until somebody looks.",
+  "stops": {
+    "coin": {
+      "name": "The spinning coin",
+      "tagline": "Neither heads nor tails",
+      "toy": {
+        "label": "Stop it",
+        "done": "Now it is one of the two. Next time it may be the other."
+      }
+    },
+    "mix": {
+      "name": "A mixture of waves",
+      "tagline": "Superposition, in plain words",
+      "toy": {
+        "label": "Mix them",
+        "low": "only the first",
+        "middle": "both",
+        "high": "only the second"
+      }
+    },
+    "cat": {
+      "name": "The cat in the box",
+      "tagline": "A thought experiment that became famous",
+      "toy": {
+        "label": "Open the box",
+        "done": "Every time you look, you find one answer. Never both."
+      }
+    }
+  },
+  "facts": {
+    "coin-both": "As long as a coin spins, it is <big>neither heads nor tails</big>. Quantum things are like that, only for real: both at once.",
+    "coin-look": {
+      "front": "What happens when I look?",
+      "back": "It has to <big>decide</big>. You get one answer, and which one, not even nature knows beforehand."
+    },
+    "coin-word": "Scientists call this <glow>superposition</glow>.",
+    "mix-ripples": "Drop two stones into a pond. The ripples run through each other, and the water does <big>both at once</big>. That is superposition.",
+    "mix-share": {
+      "title": "Any mixture will do",
+      "text": "It need not be half and half. It can also be <glow>nine parts this and one part that</glow>. Then a look nearly always finds “this”."
+    },
+    "cat-story": "Erwin Schrödinger thought up a cat in a box that would be in <big>two states at once</big>. He wanted to show how absurd that sounds.",
+    "cat-real": {
+      "front": "Do such cats exist?",
+      "back": "No. Anything warm and large gives itself away <big>immediately</big>. But small “cats” made of electric current exist. For them there was a Nobel Prize in 2025."
+    },
+    "cat-truth": "In his version the cat was alive and dead at once. <glow>Here it is awake or asleep.</glow>",
+    "turn-real": "Quantum computers do exactly this: they turn a coin that is both at once, a little at a time, and look only at the very end."
+  },
+  "game": {
+    "title": "Turn the coin",
+    "intro": "This quantum coin starts at “heads”. Turn it and bring it to the chance of “tails” that we want.",
+    "check": "Look",
+    "controls": {
+      "turn": "One turn",
+      "times": "How many times"
+    },
+    "values": {
+      "turn": "{n, number}°",
+      "times": "{n, number}×"
+    },
+    "picture": {
+      "label": "A ball with an arrow. Up is heads, down is tails. Beside it a hundred test looks.",
+      "heads": "heads",
+      "tails": "tails",
+      "chance": "{n, number, percent} tails"
+    },
+    "levels": {
+      "half": {
+        "title": "Half and half",
+        "goal": "Make both equally likely: 50% tails.",
+        "takeaway": "A quarter turn: the arrow lies flat, exactly between the two."
+      },
+      "twice": {
+        "title": "Once more",
+        "goal": "One turn gives 50%. How many do you need to be completely sure of tails?",
+        "takeaway": "Twice. With an ordinary coin it would stay at 50%, however often you toss. Quantum things add up like waves."
+      },
+      "quarter": {
+        "title": "Rarely",
+        "goal": "Now 25% tails.",
+        "takeaway": "60 degrees. Any chance you like can be set, not only half and half."
+      },
+      "small": {
+        "title": "Small steps",
+        "goal": "Reach tails for sure, with turns of at most 45°.",
+        "takeaway": "Many small turns make a big one. That is how a quantum computer calculates."
+      }
+    },
+    "hints": {
+      "more": "Still too few tails. The arrow has to go further down.",
+      "less": "Too many tails. The arrow has gone too far down.",
+      "far": "You have turned past it. The arrow is on its way up again.",
+      "large": "Each turn may be 45° at most."
+    }
+  }
+}

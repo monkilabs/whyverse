@@ -1,0 +1,127 @@
+{
+  "title": "Quantum machines",
+  "intro": "It sounds like magic, but it is in your pocket. And what comes next may calculate things that no computer can.",
+  "stops": {
+    "pocket": {
+      "name": "In every pocket",
+      "tagline": "We already use it every day",
+      "toy": {
+        "label": "Switch it on",
+        "done": "Every light here is an electron that has jumped."
+      }
+    },
+    "clock": {
+      "name": "The best clock",
+      "tagline": "It ticks with atoms",
+      "toy": {
+        "label": "Count one more second",
+        "done": "In that time, an atom of caesium swings nine billion times."
+      }
+    },
+    "qubit": {
+      "name": "Zero and one",
+      "tagline": "Both in a single qubit",
+      "toy": {
+        "label": "Turn the qubit",
+        "low": "0",
+        "middle": "0 and 1",
+        "high": "1"
+      }
+    },
+    "computer": {
+      "name": "The golden chandelier",
+      "tagline": "A quantum computer from inside",
+      "toy": {
+        "label": "Calculate",
+        "done": "At the very bottom, it is colder than in space."
+      }
+    },
+    "open": {
+      "name": "What nobody knows",
+      "tagline": "The biggest riddle is still open",
+      "toy": {
+        "label": "Look closer",
+        "low": "smooth",
+        "middle": "rough?",
+        "high": "foam?"
+      }
+    }
+  },
+  "facts": {
+    "pocket-where": "Lasers, lamps, chips: all of them work only because electrons jump in <big>exact steps</big>.",
+    "pocket-lamp": {
+      "front": "How does a fluorescent lamp shine?",
+      "back": "Electrons race through the tube and hit atoms of mercury. The atoms take up the energy, jump, and give it back as <big>light</big>."
+    },
+    "pocket-aside": "For most of its way, this page came to you as <glow>light in glass fibre</glow>, made by lasers.",
+    "clock-second": "An atom of caesium swings exactly <big>9,192,631,770 times</big>. That is one second, by law, all over the world.",
+    "clock-exact": {
+      "number": "30 billion",
+      "text": "years: that is how long the best clocks would run without being one second wrong. The universe isn’t even half as old."
+    },
+    "clock-use": {
+      "front": "Who needs that?",
+      "back": "<big>Navigation</big>, for example. Clocks in satellites send the time, and from tiny differences a phone works out where it is."
+    },
+    "qubit-what": "An ordinary bit is <big>0 or 1</big>. A qubit can be <big>0 and 1</big> at once, until somebody looks.",
+    "qubit-many": {
+      "front": "And many of them together?",
+      "back": "Two can hold 4 answers at once, three 8, ten 1,024. With <big>300</big> there are more than there are atoms in the whole visible universe."
+    },
+    "qubit-shy": {
+      "title": "Easily disturbed",
+      "text": "A bit of heat, a little bump, and a qubit <glow>forgets everything</glow>. That is why they are so hard to build."
+    },
+    "computer-2026": "In July 2026, IBM and the University of Chicago calculated with <big>70 protected qubits</big>. It took 15 minutes. They say that no ordinary computer could do it in a sensible time.",
+    "computer-errors": {
+      "front": "Why “protected”?",
+      "back": "Qubits make mistakes. So several of them work as <big>one team</big> and correct each other. That is the great progress of 2026."
+    },
+    "computer-not": "It won’t make everyday programs faster. It is good at a few <glow>very special</glow> tasks: new materials, medicines, codes.",
+    "open-gravity": "Quantum physics explains the smallest things, gravity the largest. <big>They don’t fit together.</big> How they do, nobody knows.",
+    "open-look": {
+      "front": "And what does “looking” really mean?",
+      "back": "Scientists have argued about that for <big>a hundred years</big>. The calculations are always right. But what they tell us about the world is still open."
+    },
+    "open-aside": "So there is still something <glow>left to find out</glow>.",
+    "door-real": "This is Lov Grover’s trick from 1996. For a million doors, an ordinary search needs half a million tries on average. The quantum one: about 800."
+  },
+  "game": {
+    "title": "Find the door",
+    "intro": "A treasure is behind one of the doors. A quantum computer asks all of them at once, but the answer has to grow: with each round, the right door gets likelier. When do you look?",
+    "check": "Look now",
+    "controls": {
+      "rounds": "Rounds"
+    },
+    "values": {
+      "rounds": "{n, number}"
+    },
+    "picture": {
+      "label": "Many doors, and a chart of how sure the computer was after each number of rounds you tried.",
+      "sure": "how sure",
+      "rounds": "rounds",
+      "chance": "{n, number, percent}"
+    },
+    "levels": {
+      "four": {
+        "title": "4 doors",
+        "goal": "How many rounds until the computer is sure?",
+        "takeaway": "One round is enough. By hand, it takes more than two tries on average."
+      },
+      "sixteen": {
+        "title": "16 doors",
+        "goal": "Now find it among 16.",
+        "takeaway": "Three rounds instead of eight tries."
+      },
+      "sixty": {
+        "title": "64 doors",
+        "goal": "Careful: more rounds aren’t always better.",
+        "takeaway": "Six rounds. If you go on, the right door gets less likely again. Quantum waves swing back."
+      }
+    },
+    "hints": {
+      "few": "Too early. It isn’t sure enough yet.",
+      "many": "Too late. The wave has already swung back."
+    }
+  }
+}

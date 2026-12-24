@@ -1,0 +1,56 @@
+{
+  "site": {
+    "skip": "Přeskočit na obsah",
+    "language": "Jazyk",
+    "chapters": "Kapitoly",
+    "journeys": "Cesty",
+    "about": "Věda na dosah. Cesty ve 3D pro každého, kdo se pořád ptá proč.",
+    "family": "Kde všechny cesty začínají",
+    "code": "Zdrojový kód na GitHubu",
+    "promises": "Dobré vědět",
+    "sources": "Každý fakt má zdroj a den, kdy jsme ho naposledy ověřili.",
+    "top": "Zpět nahoru"
+  },
+  "home": {
+    "chapters": "Kapitoly",
+    "stars": "{stars, plural, one {# hvězdička} few {# hvězdičky} other {# hvězdiček}} z {total}",
+    "clear": "Smazat můj postup",
+    "clearQuestion": "Smazat všechny hvězdičky uložené na tomto zařízení?",
+    "clearYes": "Smazat",
+    "clearNo": "Nechat",
+    "privacy": "Hvězdičky zůstávají jen v tomto prohlížeči. Nevíme, kdo jste, a neptáme se.",
+    "otherSite": "Druhá cesta"
+  },
+  "chapter": {
+    "stops": "Zastávky",
+    "start": "Začít",
+    "sources": "Jak to víme?",
+    "new": "Novinka",
+    "checked": "Ověřeno",
+    "open": "Vědci se ještě přou",
+    "pause": "Zastavit pohyb",
+    "play": "Spustit pohyb",
+    "scene": "{thing}, nakreslil počítač",
+    "toGame": "Vyzkoušejte si to",
+    "nextChapter": "Další kapitola",
+    "allChapters": "Všechny kapitoly",
+    "drawn": "Všechno ve 3D je tu kresba, ne fotka."
+  },
+  "game": {
+    "start": "Začít",
+    "levels": "Úrovně",
+    "next": "Další úroveň",
+    "retry": "Zkusit znovu",
+    "again": "Hrát znovu",
+    "won": "Správně",
+    "missed": "Tentokrát ne",
+    "finished": "To byla poslední úroveň.",
+    "stars": "{stars, plural, one {# hvězdička} few {# hvězdičky} other {# hvězdiček}} ze 3",
+    "check": "Zkontrolovat",
+    "less": "{control}: méně",
+    "more": "{control}: více"
+  },
+  "notFound": {
+    "home": "Zpět na všechny kapitoly"
+  }
+}

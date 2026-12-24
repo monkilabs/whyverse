@@ -1,0 +1,136 @@
+name: Coverage Baseline
+
+# Ratchets coverage-baseline.json on main, after the merge.
+#
+# This used to happen inside PR CI: the Test job pushed the updated baseline to
+# the PR branch and then wrote itself a green "Test" commit status onto that new
+# commit. Two things were wrong with that. The status was written mid-job,
+# before the build step had even run, so it asserted a result nothing had
+# produced; and because a GITHUB_TOKEN push doesn't trigger workflows, the
+# pushed commit had no CI of its own — that status was the only thing a
+# branch-protection gate would ever have seen.
+#
+# Moving the ratchet here removes the class of problem rather than patching it:
+# PR CI is read-only and forwards no status, and the baseline is recomputed
+# from main's own merged state. Nothing is lost by deferring it: the PR check
+# only ever fails on a coverage DROP, so a PR that improves coverage passes
+# with or without the baseline being written.
+#
+# The rules, and the commit and push, are monkilabs/.github's coverage-ratchet
+# action, which ci.yml's Test job runs in check mode against the same file.
+# This job calls the action directly rather than the shared reusable workflow
+# so it runs on this repository's own setup (setup-ci) and its checks.
+#
+# The push goes straight to main with GITHUB_TOKEN. If main is protected, let
+# GitHub Actions bypass the rule that blocks it; otherwise this run fails after
+# three attempts and says so. That bypass belongs to GitHub Actions, not to this
+# workflow: any run in the repository can use it, and a run uses the workflow
+# file from its own ref. A branch that edits this file, or adds an `on: push`
+# workflow with `contents: write`, can push to main past the rule. Grant it only
+# if everyone who can push a branch may change main without review.
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'apps/**'
+      - 'packages/**'
+      - 'convex/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'jest.preset.cjs'
+      # Which files count: a change to the scope moves every number.
+      - 'jest.coverage.cjs'
+      - 'coverage-baseline.json'
+  workflow_dispatch:
+
+# Serialised, so two runs never race on the push. A newer merge cancels the
+# running one: the newer run measures a tip that contains the older commit,
+# and the action's push already drops numbers measured on a tip main has
+# moved past, so finishing the older run would spend its minutes for nothing.
+# A run cancelled mid-push either landed its commit or did not; the newer run
+# ratchets from whichever main it fetches.
+concurrency:
+  group: coverage-baseline
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  ratchet:
+    name: Ratchet coverage baseline
+    # A workflow_dispatch can start this on any branch. The action's push
+    # refuses anything but main's own commit; this stops the run before it
+    # spends minutes measuring a branch whose numbers it cannot keep. It binds
+    # only this copy of the file: a dispatch from a branch runs that branch's
+    # copy (see the note at the top).
+    if: github.ref == 'refs/heads/main'
+    # ARM, as ci.yml's Test job.
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 20
+
+    # The only job in the generated CI that writes to the repository, and it
+    # writes one file to main.
+    permissions:
+      contents: write
+
+    steps:
+      # Credentials kept: the action pushes the raised baseline with them, and
+      # setup-ci fetches main.
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 1
+
+      - name: Setup CI environment
+        id: setup
+        uses: ./.github/actions/setup-ci
+        with:
+          base-ref: main
+          nx-cache-key-prefix: nx-cache-coverage-baseline
+
+      # Every project, not `nx affected`. setup-ci fetches main at --depth=1,
+      # which grafts HEAD as a shallow boundary — after it, `git merge-base`
+      # fails and HEAD~1 is unreachable, so an affected computation here can
+      # resolve to nothing and run zero tasks. That failure is silent: the
+      # baseline never ratchets and the job stays green. A full run needs no
+      # git archaeology, and main's baseline should describe the whole repo.
+      #
+      # --skip-nx-cache: `coverage` is cacheable, which is what makes PR CI
+      # cheap. Here it must not be: this run is the source of the committed
+      # baseline, so every suite runs for real on every merge instead of
+      # replaying a PR's result.
+      - name: Run tests with coverage
+        run: npx nx run-many -t coverage --skip-nx-cache --parallel=2
+        env:
+          NODE_OPTIONS: --max-old-space-size=4096
+
+      # Checks every project against the baseline, raises it to what was
+      # measured (never lower, unless the fall removed tested code without
+      # adding untested code), and commits and pushes it to main with this
+      # job's token. A drop fails the step and writes nothing.
+      #
+      # The push is guarded and retried by the action. It pushes only from
+      # main's own commit (github.sha), so a run started on another branch
+      # cannot carry that branch's commits onto main. A rejected push is
+      # retried while main has not moved; once it has, the numbers describe an
+      # older commit, and the run for the newer one ratchets instead.
+      - name: Raise the baseline and push it to main
+        uses: monkilabs/.github/actions/coverage-ratchet@85cb71a369d8b25f1649a427dfceaf243fc9bb64 # monkilabs/.github#12
+        with:
+          mode: ratchet
+          push: true
+
+      # The same two paths, in the same order, as setup-nx's restore:
+      # actions/cache versions an entry by its path list, so any other list is
+      # never restored.
+      - name: Save Nx cache
+        if: ${{ !cancelled() && steps.setup.outputs.nx-cache-primary-key != '' }}
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
+        with:
+          path: |
+            .nx/cache
+            .nx/workspace-data
+          key: ${{ steps.setup.outputs.nx-cache-primary-key }}

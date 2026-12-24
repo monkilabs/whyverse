@@ -1,0 +1,116 @@
+name: Publish
+
+# Every merge to main puts all sites on whyverse.org and gives what is online a
+# version. Undo: revert the pull request and merge the revert.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# A newer push waits for the running one to finish, so that the site is never
+# half of each, and versions come in order.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install packages
+        run: npm ci
+
+      # Tells the path that GitHub hands the sites out under: nothing with our
+      # own domain, /<repository> without one. Fails when Pages is switched off.
+      - name: Read the Pages settings
+        id: pages
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+
+      - name: Build and join the sites
+        run: npm run build:site
+        env:
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+
+      - name: Hand the files over
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: dist/site
+          # .nojekyll is a hidden file.
+          include-hidden-files: true
+
+  deploy:
+    name: Deploy
+    needs: build
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  # Only what is online gets a version, so a failed deploy leaves no trace.
+  version:
+    name: Version
+    needs: deploy
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      # `feat` in a commit's subject raises the middle number, `!` before the
+      # colon the first one, anything else the last one.
+      - name: Tag the commit and write its release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [ -n "$(git tag --points-at HEAD --list 'v*')" ]; then
+            echo "This commit has a version already."
+            exit 0
+          fi
+          last=$(git tag --merged HEAD --list 'v*' --sort=-version:refname | sed -n 1p)
+          if [ -z "$last" ]; then
+            next=v1.0.0
+          else
+            subjects=$(git log "$last..HEAD" --pretty=%s)
+            IFS=. read -r major minor patch <<< "${last#v}"
+            if grep -qE '^[a-z]+(\([^)]*\))?!:' <<< "$subjects"; then
+              next="v$((major + 1)).0.0"
+            elif grep -qE '^feat(\([^)]*\))?:' <<< "$subjects"; then
+              next="v$major.$((minor + 1)).0"
+            else
+              next="v$major.$minor.$((patch + 1))"
+            fi
+          fi
+          gh release create "$next" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "$next" --generate-notes
+          echo "Online: $next" >> "$GITHUB_STEP_SUMMARY"

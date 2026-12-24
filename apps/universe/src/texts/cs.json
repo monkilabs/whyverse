@@ -1,0 +1,60 @@
+{
+  "site": {
+    "name": "Vesmír",
+    "description": "Devět kapitol o vesmíru, od našeho Slunce až na okraj toho, co vidíme. Ve 3D, v každé malá hra."
+  },
+  "home": {
+    "title": "Vesmír, odsud až na konec",
+    "intro": "Začněte u našeho Slunce a cestujte, dokud neskončí světlo. Devět kapitol ve 3D, v každé něco, co se dá uvést do pohybu, malá hra a nejnovější objevy.",
+    "start": "Začít sluneční soustavou",
+    "cover": "Spirální galaxie, nakreslil počítač",
+    "credits": "Hvězdy na obloze jsou tam, kde doopravdy jsou. Mapy hvězd a planet: Solar System Scope, CC BY 4.0.",
+    "other": {
+      "path": "quantum",
+      "title": "Kvantový svět",
+      "text": "Opačným směrem: do těch nejmenších věcí, jaké existují."
+    }
+  },
+  "notFound": {
+    "title": "Nic než prázdno",
+    "text": "Tahle stránka neexistuje."
+  },
+  "chapters": {
+    "solar-system": {
+      "title": "Sluneční soustava",
+      "question": "Co všechno obíhá kolem Slunce?"
+    },
+    "stars": {
+      "title": "Druhy hvězd",
+      "question": "Proč se hvězdy liší a jak končí?"
+    },
+    "exoplanets": {
+      "title": "Exoplanety a život",
+      "question": "Existují další Země?"
+    },
+    "black-holes": {
+      "title": "Černé díry",
+      "question": "Co se děje tam, kde vyhraje gravitace?"
+    },
+    "galaxies": {
+      "title": "Galaxie",
+      "question": "Kde hvězdy žijí?"
+    },
+    "gravitational-waves": {
+      "title": "Gravitační vlny",
+      "question": "Jak se může chvět samotný prostor?"
+    },
+    "matter": {
+      "title": "Z čeho je vesmír",
+      "question": "Co je všechno kolem a co nám chybí?"
+    },
+    "big-bang": {
+      "title": "Velký třesk a budoucnost",
+      "question": "Jak to začalo a jak to může skončit?"
+    },
+    "how-we-know": {
+      "title": "Jak to víme",
+      "question": "Jak nám tohle všechno prozradí světlo?"
+    }
+  }
+}

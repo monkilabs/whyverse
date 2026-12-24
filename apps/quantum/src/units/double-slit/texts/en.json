@@ -1,0 +1,108 @@
+{
+  "title": "The double slit",
+  "intro": "Two narrow openings, one screen. The most beautiful experiment in physics looks simple, and turns the world upside down.",
+  "stops": {
+    "waves": {
+      "name": "When waves meet",
+      "tagline": "Higher together, or gone",
+      "toy": {
+        "label": "Move the openings apart",
+        "low": "close",
+        "middle": "farther",
+        "high": "far apart"
+      }
+    },
+    "single": {
+      "name": "One by one",
+      "tagline": "Electrons that seem to know the pattern",
+      "toy": {
+        "label": "Fire electrons",
+        "done": "First it looks random. Then the stripes appear."
+      }
+    },
+    "peek": {
+      "name": "The price of looking",
+      "tagline": "Watching changes the result",
+      "toy": {
+        "label": "Watch the openings",
+        "done": "Now we know which way each one went. And the stripes are gone."
+      }
+    },
+    "large": {
+      "name": "How big can it get?",
+      "tagline": "A lump of 7,000 atoms, in two ways at once",
+      "toy": {
+        "label": "Send the lump",
+        "done": "It spreads like a wave, and lands as a lump."
+      }
+    }
+  },
+  "facts": {
+    "waves-meet": "Where two waves are both high, it gets <big>twice as high</big>. Where one is high and the other low, there is <glow>nothing</glow>.",
+    "waves-word": {
+      "front": "What is it called?",
+      "back": "<big>Interference.</big> Light does it too: behind two slits it makes bright and dark stripes. So light is a wave."
+    },
+    "waves-wait": "But light also comes in <glow>portions</glow>. How can both be true?",
+    "single-story": "In 1989, a team in Japan fired electrons <big>one at a time</big>. Each made one tiny dot. After thousands of dots there were stripes.",
+    "single-who": {
+      "front": "What did each electron meet?",
+      "back": "Nothing. It was alone. It is as if each one went <big>through both openings</big> and met itself."
+    },
+    "single-where": "Nobody can say where the next dot will land. Only <glow>where many of them will</glow>.",
+    "peek-gone": "As soon as we find out <big>which way</big> each particle takes, the stripes disappear. Two plain heaps are left.",
+    "peek-why": {
+      "front": "Does the particle notice that I’m looking?",
+      "back": "It has nothing to do with people. To find out the way, <big>something has to touch it</big>: light, for example. That is enough to change everything."
+    },
+    "large-record": "In January 2026, a team in Vienna sent lumps of metal through, each with <big>more than 7,000 atoms</big>. They made waves too.",
+    "large-limit": {
+      "front": "Would it work with a cat?",
+      "back": "Nobody has found a <big>size limit</big> so far. But a cat is warm, it breathes, and air bumps into it all the time. That gives its way away at once."
+    },
+    "stripes-real": "From stripes like these, scientists measure how long a wave is, even for things that nobody can see."
+  },
+  "game": {
+    "title": "Match the stripes",
+    "intro": "Above is the pattern we are looking for, below is yours. Change the openings and the wave until they match.",
+    "controls": {
+      "gap": "Distance of the openings",
+      "wave": "Length of the wave"
+    },
+    "values": {
+      "gap": "{n, number}",
+      "wave": "{n, number}"
+    },
+    "picture": {
+      "label": "Two patterns of stripes, one above the other",
+      "wanted": "wanted",
+      "mine": "yours"
+    },
+    "levels": {
+      "gap": {
+        "title": "Wide stripes",
+        "goal": "You can only move the openings.",
+        "takeaway": "The closer the openings, the wider the stripes: just the opposite of what one would think."
+      },
+      "wave": {
+        "title": "Fine stripes",
+        "goal": "Now you can only change the wave.",
+        "takeaway": "Short waves make fine stripes. That’s how you can measure a wave."
+      },
+      "both": {
+        "title": "Both",
+        "goal": "Find a pair that works. There is more than one.",
+        "takeaway": "Only the ratio counts: twice the wave and twice the distance give the same stripes."
+      },
+      "heavy": {
+        "title": "A heavy lump",
+        "goal": "The heavier something is, the shorter its wave. The stripes are very fine.",
+        "takeaway": "That is why nobody sees a football make stripes. They would be far finer than an atom."
+      }
+    },
+    "hints": {
+      "wider": "The stripes have to be wider.",
+      "finer": "The stripes have to be finer."
+    }
+  }
+}

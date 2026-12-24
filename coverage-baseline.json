@@ -1,0 +1,68 @@
+{
+  "ui": {
+    "lines": 0,
+    "statements": 0,
+    "branches": 0,
+    "functions": 0
+  },
+  "universe": {
+    "lines": 87.6,
+    "statements": 85.12,
+    "branches": 82.96,
+    "functions": 68.83,
+    "uncovered": {
+      "lines": 85,
+      "statements": 126,
+      "branches": 69,
+      "functions": 67
+    }
+  },
+  "learning": {
+    "lines": 95.76,
+    "statements": 92.94,
+    "branches": 94.44,
+    "functions": 87.5,
+    "uncovered": {
+      "lines": 5,
+      "statements": 11,
+      "branches": 6,
+      "functions": 6
+    }
+  },
+  "quantum": {
+    "lines": 93.75,
+    "statements": 88.7,
+    "branches": 92.15,
+    "functions": 61.19,
+    "uncovered": {
+      "lines": 22,
+      "statements": 49,
+      "branches": 16,
+      "functions": 52
+    }
+  },
+  "stage": {
+    "lines": 95,
+    "statements": 94.5,
+    "branches": 76.74,
+    "functions": 87.5,
+    "uncovered": {
+      "lines": 7,
+      "statements": 10,
+      "branches": 10,
+      "functions": 6
+    }
+  },
+  "story": {
+    "lines": 86.26,
+    "statements": 85.28,
+    "branches": 78.77,
+    "functions": 75.67,
+    "uncovered": {
+      "lines": 53,
+      "statements": 69,
+      "branches": 45,
+      "functions": 36
+    }
+  }
+}

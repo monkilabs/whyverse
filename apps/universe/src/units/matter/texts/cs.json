@@ -1,0 +1,129 @@
+{
+  "title": "Z čeho je vesmír",
+  "intro": "My, Země, Slunce a všechny hvězdy dohromady: to je jen drobek. Většina vesmíru je něco jiného a nikdo neví co.",
+  "stops": {
+    "share": {
+      "name": "Recept",
+      "tagline": "Sto kuliček za celý vesmír",
+      "toy": {
+        "label": "Roztřídit",
+        "done": "Pět za všechno, co známe. Zbytek je temný."
+      }
+    },
+    "dark": {
+      "name": "Temná hmota",
+      "tagline": "Neviditelná, ale těžká",
+      "toy": {
+        "label": "Zviditelnit ji",
+        "done": "Celá galaxie je uvnitř velké temné koule."
+      }
+    },
+    "web": {
+      "name": "Vesmírná síť",
+      "tagline": "Jak to všechno drží pohromadě",
+      "toy": {
+        "label": "Spustit čas",
+        "low": "mladý vesmír",
+        "middle": "roste",
+        "high": "dnes"
+      }
+    },
+    "push": {
+      "name": "Temná energie",
+      "tagline": "Něco od sebe všechno tlačí",
+      "toy": {
+        "label": "Natáhnout prostor",
+        "low": "dávno",
+        "middle": "teď",
+        "high": "daleká budoucnost"
+      }
+    },
+    "doubt": {
+      "name": "Slábne?",
+      "tagline": "Největší mapa všech dob nás možná překvapí",
+      "toy": {
+        "label": "Prohledat oblohu",
+        "done": "47 milionů galaxií a kvasarů, jeden po druhém."
+      }
+    }
+  },
+  "facts": {
+    "share-us": {
+      "number": "5 %",
+      "text": "je obyčejná hmota: hvězdy, planety, vzduch i my sami."
+    },
+    "share-dark": "Asi <big>27 %</big> je temná hmota. A <big>68 %</big> temná energie. „Temná“ znamená jen to, že nevíme, co je zač.",
+    "share-aside": "<glow>95 %</glow> všeho tedy nese jméno podle toho, že tomu nerozumíme.",
+    "dark-rubin": "V 70. letech si <big>Vera Rubinová</big> všimla, že hvězdy na okraji galaxií letí moc rychle. Měly by uletět. Drží je něco, co nevidíme.",
+    "dark-what": {
+      "front": "Proč ji nevidíme?",
+      "back": "Nesvítí, světlo neodráží a nevrhá ani stín. Světlo jí projde <big>skrz naskrz</big>. Poznáme jen to, jak přitahuje."
+    },
+    "dark-six": {
+      "number": "6 : 1",
+      "text": "Na každé kilo obyčejné hmoty připadá asi šest kilo temné."
+    },
+    "web-shape": "Galaxie visí v obrovské <big>síti</big>: dlouhá vlákna, zářivé uzly a mezi nimi prázdné bubliny.",
+    "web-who": {
+      "front": "Kdo ji upředl?",
+      "back": "Gravitace, během <big>miliard let</big>. Nejdřív se shlukla temná hmota a obyčejný plyn padal za ní. Tam se rozsvítily galaxie."
+    },
+    "push-faster": "Prostor se natahuje, a to <big>čím dál rychleji</big>. Jako by na něj něco zevnitř tlačilo.",
+    "push-nobel": {
+      "front": "Jak to víme?",
+      "back": "Z vybuchujících hvězd. Ty vzdálené byly <big>slabší, než měly být</big>, takže musely být dál. V roce 2011 za to byla Nobelova cena."
+    },
+    "push-raisin": "Představte si vánočku v troubě. Rozinky zůstávají na svém místě v těstě. <glow>Roste těsto</glow> a každá rozinka vidí, jak se jí ostatní vzdalují.",
+    "doubt-map": "V dubnu 2026 dokončil teleskop DESI <big>největší 3D mapu</big> vesmíru, přes 47 milionů galaxií a kvasarů.",
+    "doubt-weak": {
+      "title": "Náznak, ne důkaz",
+      "text": "Mapa naznačuje, že temná energie možná <glow>slábne</glow>. Pak bychom museli přepsat svou představu o budoucnosti vesmíru."
+    },
+    "puzzle-real": "Vera Rubinová dělala přesně totéž co tahle hra: porovnala změřené rychlosti s hvězdami, které viděla. Nesedělo to."
+  },
+  "game": {
+    "title": "Hádanka temné hmoty",
+    "intro": "Tečky ukazují, jak rychle hvězdy v galaxii krouží. Míchejte hvězdy a temnou hmotu, až čára povede přes tečky.",
+    "controls": {
+      "stars": "Hvězdy",
+      "dark": "Temná hmota"
+    },
+    "values": {
+      "stars": "{n, number}",
+      "dark": "{n, number}"
+    },
+    "picture": {
+      "label": "Galaxie a pod ní graf, jak rychle se její hvězdy pohybují od středu k okraji",
+      "speed": "rychlost",
+      "out": "od středu k okraji →"
+    },
+    "levels": {
+      "naive": {
+        "title": "Jen to, co svítí",
+        "goal": "Začněte jen s hvězdami. Trefíte vnitřek galaxie?",
+        "takeaway": "U středu stačí hvězdy, které vidíme. Zatím dobré."
+      },
+      "flat": {
+        "title": "Příliš rychle",
+        "goal": "Teď se podívejte až na okraj. Co tam chybí?",
+        "takeaway": "Vnější hvězdy nezpomalují. Přesně to viděla Vera Rubinová a nejlepší vysvětlení je temná hmota."
+      },
+      "dwarf": {
+        "title": "Matná trpaslice",
+        "goal": "Tahle malá galaxie nemá skoro žádné hvězdy. Co ji drží pohromadě?",
+        "takeaway": "Některé malé galaxie jsou skoro celé z temné hmoty."
+      },
+      "bright": {
+        "title": "Od každého trochu",
+        "goal": "Hodně hvězd i hodně temné hmoty. Najděte správný poměr.",
+        "takeaway": "Ze dvou křivek tak astronomové zváží něco, co nikdy nikdo neviděl."
+      }
+    },
+    "hints": {
+      "inner-more": "U středu moc pomalé. Přidejte hvězdy.",
+      "inner-less": "U středu moc rychlé. Uberte hvězdy.",
+      "outer-more": "Na okraji moc pomalé. Něco těžkého tam chybí.",
+      "outer-less": "Na okraji moc rychlé. Temné hmoty je moc."
+    }
+  }
+}

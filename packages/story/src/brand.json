@@ -1,0 +1,11 @@
+{
+  "name": "Whyverse",
+  "address": "https://whyverse.org",
+  "code": "https://github.com/monkilabs/whyverse",
+  "sign": {
+    "box": 64,
+    "night": { "cx": 32, "cy": 24.5, "r": 18.2 },
+    "day": "M13.61 22.5A18.5 18.5 0 1 1 30.96 42.97A15 15 0 1 0 13.61 22.5Z",
+    "moon": { "cx": 32.4, "cy": 54.5, "r": 4.9 }
+  }
+}

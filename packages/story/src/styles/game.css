@@ -1,0 +1,52 @@
+.minigame-levels ol { display: flex; flex-wrap: wrap; gap: 0 1.75rem; box-shadow: inset 0 -1px var(--line); }
+.minigame-levels button { position: relative; display: flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; color: var(--amber); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em; cursor: pointer; }
+.minigame-levels button:hover { text-decoration-thickness: 2px; }
+.minigame-levels button[aria-current] { color: var(--text); font-weight: 600; text-decoration: none; }
+.minigame-levels button[aria-current]::after { content: ""; position: absolute; inset: auto 0 0; height: 3px; background: var(--amber); }
+.minigame-level-stars, .minigame-stars { color: var(--mint); }
+
+.minigame-stage { display: grid; gap: 0.85rem; margin-top: 2rem; justify-items: start; }
+.minigame-stage h3 { font-size: clamp(2rem, 5vw, 3.25rem); }
+.minigame-goal { max-width: 44rem; font-size: 1.125rem; }
+.minigame-play { width: 100%; }
+.minigame-result:empty { display: none; }
+.minigame-result { display: grid; gap: 0.35rem; max-width: 42rem; }
+.minigame-verdict { font-family: var(--serif); font-weight: 200; font-size: 2.75rem; letter-spacing: -0.03em; line-height: 1.05; color: var(--mint); }
+.minigame-stars { font-size: 1.9rem; line-height: 1; letter-spacing: 0.12em; }
+.minigame-stars-missing { color: var(--line); }
+.minigame-finished { font-weight: 600; }
+.minigame-onward { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.5rem; }
+
+/* Games about finding the right settings. */
+.lab { display: grid; gap: 1.5rem; }
+.lab-picture { overflow: hidden; background: var(--ink); }
+.lab-picture > svg, .lab-picture > canvas { display: block; width: 100%; height: auto; }
+.lab-picture text { fill: var(--text); font-family: var(--sans); font-weight: 600; }
+.lab-controls { display: grid; gap: 1.25rem; align-content: center; justify-items: start; }
+.lab-dial { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 0 1rem; width: 100%; }
+.lab-dial label, .lab-choice legend { font-weight: 600; }
+.lab-dial output { font-family: var(--serif); font-weight: 300; font-size: 1.625rem; line-height: 1; letter-spacing: -0.02em; color: var(--mint); font-variant-numeric: lining-nums tabular-nums; }
+.lab-slider { grid-column: 1 / -1; display: flex; align-items: center; gap: 0.75rem; }
+.lab-slider input { flex: 1; min-width: 0; }
+.lab-slider button { flex: none; width: 2.75rem; height: 2.75rem; border: 1px solid var(--amber); border-radius: 50%; color: var(--amber); font-size: 1.375rem; line-height: 1; cursor: pointer; }
+.lab-slider button:hover { background: color-mix(in srgb, var(--amber) 18%, transparent); }
+.lab-choice { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.lab-choice legend { margin-bottom: 0.5rem; }
+.lab-choice label { position: relative; cursor: pointer; }
+.lab-choice input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.lab-choice span { display: grid; place-items: center; min-height: 2.75rem; padding: 0.2rem 1.1rem; border: 1px solid var(--amber); border-radius: 2px; color: var(--amber); }
+.lab-choice label:hover span { background: color-mix(in srgb, var(--amber) 14%, transparent); }
+.lab-choice input:checked + span { background: var(--amber); color: var(--ink); font-weight: 600; }
+.lab-choice input:focus-visible + span { outline: 2px solid var(--amber); outline-offset: 4px; }
+.lab-hint { min-height: 3.2em; font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 1.1875rem; line-height: 1.35; color: var(--sand); }
+.minigame-play[inert] .lab-controls { display: none; }
+
+@media (min-width: 900px) {
+  .minigame-stage { grid-template-columns: 1fr auto; column-gap: 2rem; }
+  .minigame-stage > * { grid-column: 1 / -1; }
+  .minigame-stage > .minigame-result { grid-column: 1; grid-template-rows: auto auto; grid-auto-flow: column; justify-content: start; column-gap: 2.5rem; align-items: center; }
+  .minigame-stage > .minigame-onward { grid-column: 2; flex-wrap: nowrap; align-self: center; }
+  .lab { grid-template-columns: minmax(0, 1fr) 21rem; gap: 2.5rem; }
+  .minigame-play[inert] .lab { grid-template-columns: 1fr; justify-items: center; }
+  .minigame-play[inert] .lab-picture { width: min(100%, 48rem); }
+}

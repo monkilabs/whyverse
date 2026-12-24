@@ -1,0 +1,112 @@
+{
+  "title": "Atomy a světlo",
+  "intro": "Světlo chodí po porcích. Atomy ho pohlcují a zase vydávají, ale jen v přesných dávkách. Odtud se berou všechny barvy.",
+  "stops": {
+    "drops": {
+      "name": "Kapky světla",
+      "tagline": "Jeden foton za druhým",
+      "toy": {
+        "label": "Ztlumit lampu",
+        "low": "jeden po druhém",
+        "middle": "slabě",
+        "high": "jasně"
+      }
+    },
+    "energy": {
+      "name": "Modrá má větší sílu",
+      "tagline": "Každá barva je porce energie",
+      "toy": {
+        "label": "Změnit barvu",
+        "low": "červená",
+        "middle": "zelená",
+        "high": "fialová"
+      }
+    },
+    "ladder": {
+      "name": "Žebřík",
+      "tagline": "Elektron nemůže stát mezi příčkami",
+      "toy": {
+        "label": "Vyslat foton",
+        "done": "Elektron vyskočí. Když spadne zpátky, světlo zase vydá."
+      }
+    },
+    "laser": {
+      "name": "Všichni v kroku",
+      "tagline": "Jak funguje laser",
+      "toy": {
+        "label": "Spustit laser",
+        "done": "Jeden foton budí další. Všechny stejné barvy a všechny v kroku."
+      }
+    }
+  },
+  "facts": {
+    "drops-what": "Světlo není hladký proud. Chodí v maličkých porcích: <big>fotonech</big>. Menší kousek světla než jeden foton neexistuje.",
+    "drops-dim": {
+      "front": "Co se stane, když ztlumíte lampu?",
+      "back": "Fotony nezeslábnou. Je jich jen <big>míň</big>. Jako když z lijáku začne mrholit."
+    },
+    "drops-both": "Foton letí jako vlna a dopadne jako částice. Je <glow>obojí, nebo ani jedno</glow>.",
+    "energy-blue": "<blue>Modrý</blue> foton nese víc energie než <red>červený</red>. Čím kratší vlna, tím silnější náraz.",
+    "energy-family": {
+      "1": "Rádio: dlouhé líné vlny",
+      "2": "Světlo: ta trocha, kterou vidíme",
+      "3": "Gama záření: krátké a divoké"
+    },
+    "ladder-steps": "V atomu smí mít elektron jen <big>určité energie</big>, jako příčky na žebříku. Mezi nimi nic.",
+    "ladder-exact": {
+      "front": "Který foton ho zvedne?",
+      "back": "Jen ten, který má <big>přesně tu správnou</big> energii. S menší proletí. S o trochu větší proletí také."
+    },
+    "ladder-colour": "Každý prvek má vlastní žebřík, a tak i <glow>vlastní barvy</glow>. Podle nich víme, z čeho jsou hvězdy.",
+    "laser-how": "V laseru potká foton atom plný energie. Atom pustí svoje světlo taky a najednou jsou <big>dva úplně stejné fotony</big>.",
+    "laser-many": {
+      "front": "A co potom?",
+      "back": "Ze dvou jsou čtyři, ze čtyř osm a tak dál. Zrcadla je posílají sem a tam, až vyletí <big>tenký silný paprsek</big>."
+    },
+    "step-real": "Tohle jsou skutečné příčky vodíku. Skok ze třetí na druhou dává rudé světlo zářících mračen ve vesmíru."
+  },
+  "game": {
+    "title": "Správná příčka",
+    "intro": "Elektron sedí na žebříku. Dejte fotonu přesně tolik energie, kolik stojí skok.",
+    "check": "Vystřelit",
+    "controls": {
+      "energy": "Energie fotonu"
+    },
+    "values": {
+      "energy": "{n, number, ::.0} eV"
+    },
+    "picture": {
+      "label": "Žebřík energií, na něm elektron a k němu letí foton",
+      "free": "volný",
+      "energy": "{n, number, ::.0}"
+    },
+    "levels": {
+      "first": {
+        "title": "O příčku výš",
+        "goal": "Z příčky 1 na 2. Energie si přečtěte vpravo.",
+        "takeaway": "10,2, ne 10,1 a ne 10,3. Funguje jen přesná dávka."
+      },
+      "two": {
+        "title": "Dvě najednou",
+        "goal": "Teď rovnou z 1 na 3.",
+        "takeaway": "Elektron smí příčku přeskočit. Jen potřebuje správnou porci."
+      },
+      "red": {
+        "title": "Ta červená",
+        "goal": "Tenhle elektron už sedí na příčce 2. Zvedněte ho na 3.",
+        "takeaway": "Nahoře jsou příčky blíž u sebe. Na tenhle skok stačí červený foton, který je i vidět."
+      },
+      "out": {
+        "title": "Na svobodu",
+        "goal": "Dejte mu tolik energie, že z atomu uletí.",
+        "takeaway": "Od 13,6 už stačí jakákoli energie. Elektron je volný."
+      }
+    },
+    "hints": {
+      "gone": "Příliš mnoho. Elektron atom úplně opustil.",
+      "weak": "Málo. Foton proletí, jako by tam nic nebylo.",
+      "strong": "Moc. Atomy nevracejí drobné, a tak foton proletí.",
+      "other": "To sedí na jinou příčku. Podívejte se znovu na čísla."
+    }
+  }
+}

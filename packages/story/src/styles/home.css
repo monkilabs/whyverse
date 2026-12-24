@@ -1,0 +1,60 @@
+.home-hero { position: relative; display: grid; align-items: end; min-height: 100svh; overflow: clip; }
+.home-hero-text { position: relative; display: grid; gap: 1.25rem; justify-items: start; padding: calc(var(--head) + 1rem) var(--side) 4svh; pointer-events: none; }
+.home-hero-text > a { pointer-events: auto; }
+.home-hero .stage { inset: var(--head) 0 44% 0; mask-image: linear-gradient(to bottom, #000 82%, transparent); }
+.home-hero h1 { font-size: clamp(3rem, 12.5vw, 6rem); line-height: 0.95; letter-spacing: -0.035em; max-width: 9.2em; }
+.home-hero p { max-width: 31rem; font-size: 1.1875rem; }
+.home-hero h1, .home-hero p { text-shadow: 0 0 1.5rem var(--ink), 0 0 0.5rem var(--ink); }
+.home-motion { position: absolute; z-index: 2; inset: auto var(--side) 1.25rem auto; }
+
+/* The chapters: a wall of windows, each as wide as its picture deserves. */
+.home-chapters h2 { padding: 3.5rem var(--side) 1.75rem; font-size: clamp(2.5rem, 6vw, 4.5rem); }
+.doors { display: grid; gap: 3px; }
+.door { position: relative; display: grid; align-items: end; min-height: 17rem; overflow: clip; background: var(--raised); }
+.door img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: scale 1.2s var(--calm); }
+.door::before { content: ""; position: absolute; z-index: 1; inset: 0; background: linear-gradient(to top, color-mix(in srgb, var(--ink) 94%, transparent), transparent 62%); }
+.door-words { position: relative; z-index: 2; display: grid; grid-template-columns: 1fr 2.75rem; gap: 0.35rem 1rem; padding: 1.5rem var(--end) var(--foot) var(--side); --end: var(--side); --foot: 1.4rem; }
+.door-words > * { grid-column: 1; }
+.door-number { font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 1.25rem; line-height: 1; color: var(--mint); }
+.door h3 { font-size: clamp(1.9rem, 3vw, 2.75rem); line-height: 1.02; }
+.door-words a { color: inherit; text-decoration-color: var(--amber); text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
+/* The whole window can be pressed, and an arrow says so. */
+.door-words a::after { content: ""; position: absolute; inset: calc(-1 * 40rem) 0 0; }
+/* The arrow is for the eye: after the slash is what a screen reader says, which is nothing. */
+.door-words a::before { content: "→"; content: "→" / ""; position: absolute; right: var(--end); bottom: var(--foot); display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 1px solid var(--amber); border-radius: 50%; color: var(--amber); font-family: var(--sans); font-size: 1.25rem; font-weight: 400; line-height: 1; letter-spacing: 0; transition: background 0.25s, color 0.25s; }
+.door:hover img, .door:focus-within img { scale: 1.06; }
+.door:hover .door-words a::before, .door:focus-within .door-words a::before { background: var(--amber); color: var(--ink); }
+.door:hover .door-words a { text-decoration-thickness: 2px; }
+.door-stars { color: var(--mint); font-size: 0.9375rem; }
+
+/* The one door at the end of a page: the next chapter, or the other site. */
+.door-wide { min-height: clamp(19rem, 62svh, 34rem); }
+.door-wide .door-words { padding-top: 3rem; --foot: 2.5rem; }
+.door-wide::before { background: linear-gradient(to top, color-mix(in srgb, var(--ink) 92%, transparent), transparent 70%); }
+.door-over { color: var(--mint); font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 1.3125rem; line-height: 1.2; }
+.door-title { font-family: var(--serif); font-weight: 200; font-size: clamp(2.5rem, 7vw, 5.5rem); line-height: 0.98; letter-spacing: -0.035em; padding-bottom: 0.1em; color: var(--sand); text-wrap: balance; }
+.home-progress { padding: 2.5rem var(--side); }
+.home > .door-wide { margin-top: 3px; }
+
+.clear { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; }
+
+@media (min-width: 900px) {
+  .home-hero .stage { inset: 0 0 0 22%; mask-image: linear-gradient(to right, transparent, #000 30%); }
+  .home-hero-text { padding-bottom: 11svh; max-width: 66rem; }
+  /* As large as the window allows, with the introduction and the button still in it. */
+  .home-hero h1 { font-size: clamp(3.25rem, min(7.4vw, (100svh - 22rem) / var(--lines) / 0.95), 9.5rem); max-width: 6.4em; }
+  .doors { grid-template-columns: repeat(6, 1fr); }
+  .doors > li { display: grid; grid-column: span 3; }
+  .door { min-height: clamp(20rem, 56svh, 32rem); }
+  .doors .door-words { padding: 2rem var(--end) var(--foot) 2rem; --end: 2rem; --foot: 2rem; }
+  /* Rows of 2, 3, 2 and 2 for nine chapters, and of 2, 2, 2 and 2 for eight. */
+  .doors > :nth-child(1) { grid-column: span 4; }
+  .doors > :nth-child(2) { grid-column: span 2; }
+  .doors[data-count="9"] > :is(:nth-child(3), :nth-child(4), :nth-child(5), :nth-child(6)) { grid-column: span 2; }
+  .doors[data-count="9"] > :nth-child(7) { grid-column: span 4; }
+  .doors[data-count="8"] > :nth-child(5) { grid-column: span 2; }
+  .doors[data-count="8"] > :nth-child(6) { grid-column: span 4; }
+  /* What stands at the edge of the page is in line with everything else at that edge. */
+  .doors > :first-child .door-words, .doors[data-count="9"] > :is(:nth-child(3), :nth-child(6), :nth-child(8)) .door-words, .doors[data-count="8"] > :nth-child(odd) .door-words { padding-left: var(--side); }
+  .doors > :nth-child(2) .door-words, .doors[data-count="9"] > :is(:nth-child(5), :nth-child(7), :nth-child(9)) .door-words, .doors[data-count="8"] > :nth-child(even) .door-words { --end: var(--side); }
+}

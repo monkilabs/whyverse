@@ -1,0 +1,149 @@
+'use client';
+
+import { type CSSProperties, useMemo, useRef, useState } from 'react';
+import { useTranslations } from 'next-intl';
+import { files, Stage } from '@stage';
+import { FactNote } from '@learning';
+import { useLocale } from 'next-intl';
+import { Link } from './navigation';
+import { PieceView, Sources } from './Pieces';
+import { Toy } from './Toy';
+import type { ChapterProps, Stop } from './types';
+import { useCurrentStop } from './useCurrentStop';
+import { useMotion } from './useMotion';
+import { useVisitorProgress } from './useVisitorProgress';
+import { WideDoor } from './WideDoor';
+
+files.root = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
+
+export function Chapter({ site, story, load, Game, next }: ChapterProps) {
+  const t = useTranslations('chapter');
+  const text = useTranslations('story');
+  const locale = useLocale();
+  const progress = useVisitorProgress(site);
+  const { moving, toggle } = useMotion();
+  const voyage = useRef<HTMLDivElement>(null);
+  const ids = useMemo(() => story.stops.map(({ id }) => id) as [string, ...string[]], [story]);
+  const current = useCurrentStop(voyage, ids);
+  const stop = story.stops.find(({ id }) => id === current) ?? story.stops[0];
+
+  const [pokes, setPokes] = useState<Record<string, number>>({});
+  const [dials, setDials] = useState<Record<string, number>>({});
+  const poked = pokes[stop.id] ?? 0;
+  const dial = dials[stop.id] ?? (stop.toy?.kind === 'dial' ? stop.toy.start : 0.5);
+  const poke = () => setPokes((all) => ({ ...all, [stop.id]: (all[stop.id] ?? 0) + 1 }));
+  const presses = Object.values(pokes).reduce((sum, count) => sum + count, 0);
+
+  return (
+    <article className="chapter">
+      <div className="voyage" ref={voyage} data-stop={current} data-moving={moving}>
+        <div className="voyage-scene">
+          <Stage
+            load={load}
+            stop={current}
+            moving={moving}
+            label={t('scene', { thing: text(`stops.${current}.name`) })}
+            still={`${files.root}/stills/${story.id}/${current}.webp`}
+            dial={dial}
+            pokes={presses}
+            {...(stop.toy?.kind === 'press' && { onPoke: poke })}
+          />
+          <Toy key={stop.id} stop={stop} pokes={poked} onPoke={poke} dial={dial} onDial={(value) => setDials((all) => ({ ...all, [stop.id]: value }))} />
+        </div>
+        <nav aria-label={t('stops')} className="rail">
+          <ol>
+            {story.stops.map(({ id }) => (
+              <li key={id}>
+                <a href={`#${id}`} aria-current={id === current ? 'true' : undefined}><span>{text(`stops.${id}.name`)}</span></a>
+              </li>
+            ))}
+          </ol>
+        </nav>
+        <button type="button" className="motion" onClick={toggle}>
+          <span aria-hidden="true" className={moving ? 'motion-icon' : 'motion-icon motion-icon-still'} />
+          <span className="visually-hidden">{t(moving ? 'pause' : 'play')}</span>
+        </button>
+
+        <header className="opening">
+          <h1>{text('title')}</h1>
+          <div>
+            <p>{text('intro')}</p>
+            <a href={`#${ids[0]}`} className="onward">{t('start')}</a>
+          </div>
+        </header>
+
+        {story.stops.map((each, index) => (
+          <StopView key={each.id} stop={each} current={each.id === current} number={index + 1} after={story.stops[index + 1]?.id ?? 'game'} />
+        ))}
+      </div>
+
+      <section id="game" aria-labelledby="game-name" className="game">
+        <div className="game-head">
+          <h2 id="game-name">{text('game.title')}</h2>
+          <p>{text('game.intro')}</p>
+        </div>
+        <Game progress={progress} moving={moving} />
+        <div className="game-real">
+          <p>{text(`facts.${story.gameFact.id}`)}</p>
+          <FactNote fact={story.gameFact} locale={locale} labels={{ checked: t('checked'), open: t('open') }} />
+        </div>
+      </section>
+
+      <div className="chapter-end">
+        <div className="chapter-notes">
+          <p className="chapter-honest">{text.has('note') ? `${text('note')} ` : ''}{t('drawn')}</p>
+          <p><Link href="/">{t('allChapters')}</Link></p>
+        </div>
+        {next && (
+          <WideDoor over={t('nextChapter')} text={next.question} picture={next.picture}>
+            <Link href={next.href}>{next.title}</Link>
+          </WideDoor>
+        )}
+      </div>
+    </article>
+  );
+}
+
+/** The style sheet makes a name as large as its longest word allows, and as the number of its lines does. */
+function shapeOf(name: string) {
+  // A no-break space keeps its neighbours on one line, so they count as one word.
+  const words = name.split(/[ \n]+/);
+  const letters = Math.max(3, ...words.map((word) => word.length));
+  // Short words share a line.
+  const lines = Math.max(1, Math.ceil(name.length / (letters + 2)));
+  return { '--letters': letters, '--lines': lines } as CSSProperties;
+}
+
+function StopView({ stop, current, number, after }: { stop: Stop; current: boolean; number: number; after: string }) {
+  const t = useTranslations('chapter');
+  const text = useTranslations('story');
+  const { id, Extra } = stop;
+  const name = text(`stops.${id}.name`);
+  const on = (side: 'left' | 'right') =>
+    stop.pieces.filter((each) => each.side === side && each.style !== 'pin' && each.style !== 'arc').map((each) => <PieceView key={each.fact.id} piece={each} />);
+  const pins = stop.pieces.filter(({ style }) => style === 'pin');
+  const arc = stop.pieces.find(({ style }) => style === 'arc');
+  // The name changes sides, as in a book.
+  const heading = (
+    <div className="stop-heading">
+      <h2 id={`${id}-name`} style={shapeOf(name)}>{name}</h2>
+      <p className="tagline">{text(`stops.${id}.tagline`)}</p>
+    </div>
+  );
+  return (
+    <section id={id} aria-labelledby={`${id}-name`} className="stop" data-current={current || undefined} data-turned={number % 2 === 0 || undefined}>
+      <div className="stop-main">
+        {heading}
+        {on(number % 2 === 0 ? 'right' : 'left')}
+        {Extra && <Extra />}
+      </div>
+      <div className="stop-more">{on(number % 2 === 0 ? 'left' : 'right')}</div>
+      {arc && <PieceView piece={arc} />}
+      {pins.length > 0 && <div className="pins">{pins.map((each) => <PieceView key={each.fact.id} piece={each} />)}</div>}
+      <div className="stop-foot">
+        <Sources stop={stop} />
+        <a className="onward" href={`#${after}`}>{after === 'game' ? t('toGame') : text(`stops.${after}.name`)}</a>
+      </div>
+    </section>
+  );
+}

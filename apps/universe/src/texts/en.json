@@ -1,0 +1,60 @@
+{
+  "site": {
+    "name": "Universe",
+    "description": "Nine chapters about space, from our Sun to the edge of what we can see. In 3D, each with a small game."
+  },
+  "home": {
+    "title": "The universe, from here outwards",
+    "intro": "Start at our Sun and travel until the light runs out. Nine chapters in 3D, each with something to set in motion, a small game, and the newest findings.",
+    "start": "Start with the solar system",
+    "cover": "A spiral galaxy, drawn by a computer",
+    "credits": "The stars in the sky are where the real ones are. Star and planet maps: Solar System Scope, CC BY 4.0.",
+    "other": {
+      "path": "quantum",
+      "title": "Quantum world",
+      "text": "The other way: into the smallest things there are."
+    }
+  },
+  "notFound": {
+    "title": "Nothing here but space",
+    "text": "This page doesn’t exist."
+  },
+  "chapters": {
+    "solar-system": {
+      "title": "Solar system",
+      "question": "What goes around our Sun?"
+    },
+    "stars": {
+      "title": "Types of stars",
+      "question": "Why do stars differ, and how do they end?"
+    },
+    "exoplanets": {
+      "title": "Exoplanets and life",
+      "question": "Are there other Earths?"
+    },
+    "black-holes": {
+      "title": "Black holes",
+      "question": "What happens where gravity wins?"
+    },
+    "galaxies": {
+      "title": "Galaxies",
+      "question": "Where do stars live?"
+    },
+    "gravitational-waves": {
+      "title": "Gravitational waves",
+      "question": "How can space itself shake?"
+    },
+    "matter": {
+      "title": "What the universe is made of",
+      "question": "What is everything, and what is missing?"
+    },
+    "big-bang": {
+      "title": "Big Bang and the future",
+      "question": "How did it begin, and how may it end?"
+    },
+    "how-we-know": {
+      "title": "How we know",
+      "question": "How does light tell us all this?"
+    }
+  }
+}

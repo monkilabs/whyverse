@@ -1,0 +1,159 @@
+# Dependency updates. No Renovate config ships with the scaffold: this file is
+# the whole of dependency updates.
+#
+# ⚠️ WHY MAJORS ARE IGNORED
+#   .github/workflows/tag.yml derives the release bump from the conventional
+#   commit prefix: `!` or BREAKING CHANGE → major, `feat` → minor, else patch.
+#   Dependabot has exactly ONE prefix per ecosystem and cannot vary it per
+#   update type, so left unhandled a breaking dependency upgrade would merge as
+#   `fix(deps):` and tag.yml would cut a PATCH release for it — a breaking
+#   change published as a patch, which is worse than not automating it at all.
+#
+#   So majors are ignored outright, and doing one becomes a deliberate human
+#   act: bump it by hand and write the `feat(deps)!:` commit yourself, which is
+#   what makes tag.yml cut the major. Minors and patches — where the security
+#   fixes are — keep flowing automatically as patch releases.
+#
+# NOTE ON SCOPE: this file only governs VERSION updates. Dependabot's CVE half —
+# alerts and security PRs — is a repository setting, not config, and is OFF by
+# default. Turn it on in Settings → Code security.
+#
+# SCHEDULE. Version updates come once a month, at 06:00 on day 13.
+# The scaffold picks the day from the project name, so several repositories
+# made from it open their monthly PRs on different days instead of all queuing
+# for CI at once. Move it freely; keep every entry below on the same cron. The
+# 5-day cooldown skips releases younger than that: most broken releases are
+# pulled or patched within the window. Security updates ignore both the
+# schedule and the cooldown, so they still open as soon as an advisory is out.
+version: 2
+
+updates:
+  # ── npm ──────────────────────────────────────────────────────────────────
+  # One root package.json and one package-lock.json: Nx monorepo, no npm
+  # workspaces, so `/` is the whole of it.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: cron
+      cronjob: '0 6 13 * *'
+      timezone: Europe/Prague
+    cooldown:
+      default-days: 5
+    open-pull-requests-limit: 5
+    versioning-strategy: increase
+    commit-message:
+      # `fix(...)` and `chore(...)` both fall through tag.yml's regexes to a
+      # PATCH release. Never use `feat(` here: it would make every routine
+      # dependency bump cut a MINOR release.
+      prefix: fix(deps)
+      prefix-development: chore(deps-dev)
+    # No `labels:` here or below. Without the key, Dependabot labels each PR
+    # `dependencies` plus one label for its ecosystem (`javascript`,
+    # `github_actions`, …) and creates them on first use. A label named here
+    # that the repository lacks is dropped without a word, and a new repository
+    # has neither `dependencies` nor `ci`.
+    ignore:
+      # See the header. This is the load-bearing rule.
+      - dependency-name: '*'
+        update-types:
+          - version-update:semver-major
+    groups:
+      # Security fixes arrive as their own PRs (Dependabot security updates, a
+      # repository setting) and are grouped here so they land as a handful of
+      # batched PRs rather than one per advisory.
+      #
+      # MINOR AND PATCH ONLY in this group. The major ignore above does NOT hold
+      # security updates back: `update-types` in `ignore` applies to version
+      # updates only (GitHub changelog, 2021-05-21), and a security update goes
+      # to the minimum patched version, major or not. With `update-types` here,
+      # a fix that needs a major falls outside the group and arrives as its own
+      # pull request, to be reviewed on its own or closed with
+      # `@dependabot ignore this major version` (a versions ignore, which does
+      # hold security updates back). Dependabot judges the group by a package's
+      # LATEST version, not the fix: a package whose latest release is a new
+      # major is left out of the group even when its fix is a patch.
+      security:
+        applies-to: security-updates
+        update-types:
+          - minor
+          - patch
+        patterns:
+          - '*'
+      # Grouped because a partial upgrade across these sets is what breaks.
+      nx:
+        patterns:
+          - nx
+          - '@nx/*'
+      react-next:
+        patterns:
+          - next
+          - react
+          - react-dom
+          - '@types/react'
+          - '@types/react-dom'
+      convex:
+        patterns:
+          - convex
+          - '@convex-dev/*'
+      # playwright and @playwright/test are version-locked to each other. Two
+      # different versions in one tree makes Playwright refuse to collect any
+      # test at all — "Playwright Test did not expect test.describe() to be
+      # called here" — so a partial bump turns the entire E2E job red while
+      # looking like a test regression. `@nx/playwright` is deliberately NOT
+      # here: it is versioned with Nx and belongs in that group.
+      playwright:
+        patterns:
+          - playwright
+          - '@playwright/test'
+      # Everything else, as one PR per dependency type a month instead of one
+      # per package. Each Dependabot PR runs the whole CI (a lockfile change
+      # marks every Nx project affected) and, once merged, everything that
+      # follows a merge, so one PR per package soon becomes the largest line on
+      # the Actions bill. A package goes to the FIRST group it matches, so the named
+      # groups above keep their sets together and these two take the rest.
+      # Production and development are split so that a red bump of one kind
+      # never holds up the other. Majors stay out, as above.
+      production:
+        dependency-type: production
+        update-types:
+          - minor
+          - patch
+      development:
+        dependency-type: development
+        update-types:
+          - minor
+          - patch
+
+  # ── GitHub Actions ───────────────────────────────────────────────────────
+  # The workflows are SHA-pinned with the version in a trailing comment.
+  # Dependabot understands that form and updates both together.
+  #
+  # `directories`, because `directory: /` reads .github/workflows only: the
+  # composite actions under .github/actions pin actions too, and without the
+  # second entry they fall a release behind the workflows and stay there.
+  - package-ecosystem: github-actions
+    directories:
+      - /
+      - /.github/actions/*
+    schedule:
+      interval: cron
+      cronjob: '0 6 13 * *'
+      timezone: Europe/Prague
+    cooldown:
+      default-days: 5
+    open-pull-requests-limit: 3
+    commit-message:
+      prefix: fix(ci)
+    groups:
+      # Minor and patch only, as npm's: a security fix that needs a new major
+      # arrives as its own pull request.
+      security:
+        applies-to: security-updates
+        update-types:
+          - minor
+          - patch
+        patterns:
+          - '*'
+      actions:
+        patterns:
+          - '*'

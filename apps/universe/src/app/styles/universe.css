@@ -1,0 +1,28 @@
+/* A planet's own numbers. */
+.planet-data { display: grid; grid-template-columns: repeat(auto-fit, minmax(6.5rem, max-content)); gap: 0.6rem 1.75rem; max-width: 26rem; }
+.planet-data dt { font-size: 0.875rem; line-height: 1.3; color: var(--muted); }
+.planet-data dd { font-family: var(--serif); font-weight: 300; font-size: 1.375rem; line-height: 1.15; letter-spacing: -0.02em; font-variant-numeric: lining-nums; color: var(--text); }
+.planet-data small { display: block; font-family: var(--sans); font-size: 0.8125rem; letter-spacing: 0; color: var(--muted); }
+.planet-data .planet-data-jump { position: relative; grid-column: span 2; }
+.planet-data .planet-data-jump:has(.jumper) { padding-left: 1.5rem; }
+
+.jumper { position: absolute; left: 0.2rem; bottom: 0.3rem; width: 0.6rem; height: 0.6rem; border-radius: 50%; background: var(--mint); }
+@media (prefers-reduced-motion: no-preference) {
+  .voyage[data-moving="true"] .stop[data-current] .jumper { animation: jump var(--jump-up) cubic-bezier(0.33, 0.67, 0.67, 1) infinite alternate; }
+}
+@keyframes jump { to { translate: 0 calc(-1 * var(--jump-height)); } }
+
+/* Star maker: the star breathes. */
+@media (prefers-reduced-motion: no-preference) {
+  .maker-glow { animation: breathe 3.5s ease-in-out infinite alternate; transform-origin: 250px 215px; }
+}
+@keyframes breathe { from { transform: scale(0.94); } to { transform: scale(1.06); } }
+
+/* Bend the light: the ray flies along its way. */
+.ray { stroke-dasharray: 1; animation: ray 1.4s linear; }
+@keyframes ray { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+
+/* Match the chirp. */
+.detector { position: relative; }
+.detector svg { display: block; width: 100%; height: auto; }
+.detector .button { position: absolute; left: 0.9rem; bottom: 0.9rem; }

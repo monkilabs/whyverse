@@ -1,0 +1,100 @@
+{
+  "title": "Never quite sure",
+  "intro": "Where is it? How fast is it? In the quantum world, both answers together are not to be had. And that is not the fault of our instruments.",
+  "stops": {
+    "trade": {
+      "name": "A trade-off",
+      "tagline": "More of one, less of the other",
+      "toy": {
+        "label": "Pin it down",
+        "low": "somewhere",
+        "middle": "about here",
+        "high": "right here"
+      }
+    },
+    "photo": {
+      "name": "Like a photo",
+      "tagline": "Sharp or streaky",
+      "toy": {
+        "label": "Open the shutter longer",
+        "low": "a flash",
+        "middle": "a moment",
+        "high": "a second"
+      }
+    },
+    "jail": {
+      "name": "Locked in",
+      "tagline": "The smaller the box, the wilder it gets",
+      "toy": {
+        "label": "Make the box smaller",
+        "low": "roomy",
+        "middle": "tight",
+        "high": "tiny"
+      }
+    }
+  },
+  "facts": {
+    "trade-rule": "The better one knows <big>where</big> something is, the less one can know <big>how fast</big> it moves. And the other way round.",
+    "trade-who": {
+      "front": "Who found that out?",
+      "back": "<big>Werner Heisenberg</big>, in 1927. It is called the uncertainty principle."
+    },
+    "trade-aside": "It is not a gap in our knowledge. An electron <glow>simply doesn’t have</glow> an exact place and an exact speed at the same time.",
+    "photo-idea": "A quick photo shows sharply <big>where</big> a ball is, but not where it’s going. A slow one shows <big>the way</big>, but not the place. It’s a little like that.",
+    "photo-but": {
+      "title": "Where the comparison ends",
+      "text": "With a ball, a better camera is enough. With an electron, <glow>no camera helps</glow>. Nature itself is blurred there."
+    },
+    "jail-wild": "Lock an electron into a tiny box and it goes <big>wild</big>. We know so well where it is that its speed can be almost anything.",
+    "jail-atoms": {
+      "front": "What is that good for?",
+      "back": "It keeps the world standing. It is one reason why electrons <big>don’t fall into the core</big>. Without it, atoms would collapse."
+    },
+    "squeeze-real": "The rule holds for everything, for footballs too. Only for them the blur is far smaller than an atom, so nobody has ever noticed it."
+  },
+  "game": {
+    "title": "Squeeze it",
+    "intro": "Your particle is a small cloud. It has to pass through two gates: one lets only narrow clouds through, the other only clouds that agree on their speed.",
+    "check": "Let it go",
+    "controls": {
+      "width": "Width of the cloud",
+      "mass": "How heavy"
+    },
+    "values": {
+      "width": "{n, number, ::.0}",
+      "mass": "{n, number}×"
+    },
+    "picture": {
+      "label": "A cloud in front of two gates. Bars show how blurred its place and its speed are.",
+      "place": "blur of place",
+      "speed": "blur of speed"
+    },
+    "levels": {
+      "narrow": {
+        "title": "The narrow gate",
+        "goal": "Get through the first gate. Watch what happens to the speed.",
+        "takeaway": "Narrow clouds are sure of their place, but not of their speed at all."
+      },
+      "steady": {
+        "title": "The speed gate",
+        "goal": "Now only the speed counts.",
+        "takeaway": "To agree on one speed, the cloud has to spread out."
+      },
+      "both": {
+        "title": "Both gates",
+        "goal": "Not too wide, not too narrow. It only just fits.",
+        "takeaway": "That was close to the limit. A hair tighter, and nothing this light could ever pass both."
+      },
+      "heavy": {
+        "title": "Impossible?",
+        "goal": "These gates are too tight for an electron. But you may make the particle heavier.",
+        "takeaway": "Heavy things blur less. That is why a football is always just where you see it."
+      }
+    },
+    "hints": {
+      "wide": "Too wide for the first gate.",
+      "fast": "Its speed is too blurred for the second gate.",
+      "neither": "Fits through neither. What else can you change?"
+    }
+  }
+}

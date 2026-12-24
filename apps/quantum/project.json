@@ -1,0 +1,64 @@
+{
+  "name": "quantum",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/quantum/src",
+  "projectType": "application",
+  "tags": [
+    "scope:web",
+    "type:app"
+  ],
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "apps/quantum",
+        "command": "next build"
+      },
+      "outputs": [
+        "{projectRoot}/.next",
+        "!{projectRoot}/.next/cache",
+        "{projectRoot}/out"
+      ]
+    },
+    "serve": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "apps/quantum",
+        "command": "next dev --port=4201"
+      }
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "npx jest --config=apps/quantum/jest.config.ts",
+        "env": {
+          "NODE_OPTIONS": "--experimental-vm-modules"
+        }
+      }
+    },
+    "coverage": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "npx jest --config=apps/quantum/jest.config.ts --coverage",
+        "env": {
+          "NODE_OPTIONS": "--max-old-space-size=4096 --experimental-vm-modules"
+        }
+      },
+      "outputs": [
+        "{workspaceRoot}/coverage/apps/quantum"
+      ]
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "eslint 'apps/quantum/**/*.{ts,tsx}'"
+      }
+    },
+    "typecheck": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "tsc -p apps/quantum/tsconfig.json --noEmit"
+      }
+    }
+  }
+}

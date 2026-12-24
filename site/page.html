@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>{{title}}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#001219">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+    {{meta}}
+    <link rel="icon" href="{{root}}icon.svg" type="image/svg+xml">
+    <link rel="icon" href="{{root}}icon-48.png" type="image/png" sizes="48x48">
+    <link rel="apple-touch-icon" href="{{root}}apple-touch-icon.png">
+    <link rel="stylesheet" href="{{root}}hub/hub.css">
+    <script src="{{root}}hub/hub.js"></script>
+  </head>
+  <body data-root="{{root}}">
+    <a class="skip" href="#content">{{t:skip}}</a>
+    <header>
+      <a class="brand" href="{{root}}" data-home aria-label="Whyverse">{{sign}}<span><i>Why</i>verse</span></a>
+      <nav aria-label="Language / Jazyk"><a href="#en" lang="en" data-to="en">EN</a> <a href="#cs" lang="cs" data-to="cs">CS</a></nav>
+    </header>
+    <main id="content" tabindex="-1">
+      <div class="hero">
+        <div class="hero-words">
+          <h1>{{t:heading}}</h1>
+          <p>{{t:intro}}</p>
+        </div>
+        <img class="world" src="{{root}}brand/world.webp" alt="" width="1100" height="1400">
+      </div>
+      <div class="doors">{{doors}}</div>
+      <section class="questions" aria-labelledby="questions">
+        <h2 id="questions">{{t:questions}}</h2>
+        {{questions}}
+      </section>
+    </main>
+    <footer>
+      <div class="foot-columns">
+        <p class="foot-line">{{t:about}}</p>
+        <ul>
+          <li>{{t:sources}}</li>
+          <li>{{t:drawn}}</li>
+        </ul>
+        <ul>
+          <li>{{t:privacy}}</li>
+          <li>{{t:credits}}</li>
+          <li><a href="{{code}}">{{t:code}}</a></li>
+        </ul>
+      </div>
+      <svg class="foot-word" viewBox="8 2 389 101" aria-hidden="true"><text x="0" y="78" textLength="401"><tspan font-style="italic">Why</tspan>verse</text></svg>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,105 @@
+{
+  "title": "Through the wall",
+  "intro": "Throw a ball at a wall a thousand times, and it comes back a thousand times. An electron sometimes simply doesn’t.",
+  "stops": {
+    "wall": {
+      "name": "Simply through",
+      "tagline": "Without a hole, without a door",
+      "toy": {
+        "label": "Make the wall thinner",
+        "low": "thick",
+        "middle": "thinner",
+        "high": "very thin"
+      }
+    },
+    "sun": {
+      "name": "Why the Sun shines",
+      "tagline": "Thanks to tunnelling",
+      "toy": {
+        "label": "Push them together",
+        "done": "Too slow to touch, and still they joined."
+      }
+    },
+    "needle": {
+      "name": "Feeling atoms",
+      "tagline": "A needle with a single atom at its tip",
+      "toy": {
+        "label": "Lower the needle",
+        "low": "far",
+        "middle": "near",
+        "high": "almost touching"
+      }
+    },
+    "hand": {
+      "name": "Big enough to hold",
+      "tagline": "Nobel Prize 2025",
+      "toy": {
+        "label": "Wait for it",
+        "done": "The whole current slipped through at once."
+      }
+    }
+  },
+  "facts": {
+    "wall-through": "A single particle sometimes goes <big>straight through</big> a wall that it could never climb over.",
+    "wall-how": {
+      "front": "Does it make a hole?",
+      "back": "No. Its wave reaches a little <big>into the wall</big>. If the wall is thin, a bit of the wave comes out on the other side. And with it the chance to find it there."
+    },
+    "wall-you": "A person would have to try for <glow>far longer than the universe is old</glow>.",
+    "sun-cold": "Inside the Sun it is actually <big>too cold</big>. Its atomic cores push each other away and are too slow to touch.",
+    "sun-trick": {
+      "front": "Then why does it shine?",
+      "back": "Because now and then two of them <big>tunnel</big> through the last bit. Without that there would be no sunshine, and no us."
+    },
+    "needle-how": "Electrons jump across the gap between the needle and the surface. The closer they are, the <big>more</big> jump. So the needle feels every single atom.",
+    "needle-name": {
+      "front": "What is this thing called?",
+      "back": "A <big>scanning tunnelling microscope</big>. It was built in Zürich, and in 1986 its makers got a Nobel Prize for it."
+    },
+    "needle-push": "It can even <glow>push single atoms</glow> around. The smallest building kit in the world.",
+    "hand-circuit": "John Clarke, Michel Devoret and John Martinis built an electric circuit <big>as big as a chip in your hand</big>. All of it together went through a wall.",
+    "hand-why": {
+      "front": "Why does that matter?",
+      "back": "Because before, people thought only tiny particles could do it. Circuits like this are now the heart of many <big>quantum computers</big>."
+    },
+    "tunnel-real": "Tunnelling also explains why some atoms fall apart by themselves. That was its first success, in 1928."
+  },
+  "game": {
+    "title": "Through the wall",
+    "intro": "Out of a hundred electrons, how many get through? You set the wall and the energy.",
+    "check": "Fire a hundred",
+    "controls": {
+      "thick": "Thickness of the wall",
+      "energy": "Energy"
+    },
+    "values": {
+      "thick": "{n, number, ::.00} nm",
+      "energy": "{n, number, percent} of the wall’s height"
+    },
+    "picture": {
+      "label": "A wall. On the left the electrons that bounced back, on the right those that got through.",
+      "through": "{n, number} of 100"
+    },
+    "levels": {
+      "half": {
+        "title": "Every second one",
+        "goal": "Make the wall so thin that about half of them get through.",
+        "takeaway": "Not one of them has enough energy to get over. And yet half are on the other side."
+      },
+      "energy": {
+        "title": "A fixed wall",
+        "goal": "The wall stays as it is. Get 20 through by changing the energy.",
+        "takeaway": "More energy helps, even when it isn’t enough to get over."
+      },
+      "rare": {
+        "title": "Only one",
+        "goal": "Now it should be about one in a hundred.",
+        "takeaway": "A bit thicker, and hardly any get through. That is why the needle feels atoms so finely."
+      }
+    },
+    "hints": {
+      "few": "Too few got through.",
+      "many": "Too many got through."
+    }
+  }
+}

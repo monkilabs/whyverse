@@ -1,0 +1,251 @@
+{
+  "title": "Solar system",
+  "intro": "One star, eight planets, and a great deal of empty space. Scroll to travel outwards. The planets can be turned, the buttons set something off, and the questions open.",
+  "note": "The planets are drawn to scale with each other. The Sun is far too small here, and so are the distances: if Earth were a marble two centimetres wide, Neptune would be seven kilometres away. Planet maps: Solar System Scope, CC BY 4.0, resized.",
+  "stops": {
+    "sun": {
+      "name": "Sun",
+      "tagline": "The star we live with",
+      "toy": {
+        "label": "Trigger a flare",
+        "done": "Hot gas races off into space."
+      }
+    },
+    "mercury": {
+      "name": "Mercury",
+      "tagline": "Burning days, freezing nights",
+      "toy": {
+        "label": "Spin it",
+        "done": "In reality, one turn takes 59 days."
+      }
+    },
+    "venus": {
+      "name": "Venus",
+      "tagline": "The hottest of them all",
+      "toy": {
+        "label": "Spin it backwards",
+        "done": "This is the way it really turns, only very slowly."
+      }
+    },
+    "earth": {
+      "name": "Earth",
+      "tagline": "Home",
+      "toy": {
+        "label": "Fly around the Moon",
+        "done": "Artemis II flew a loop like this one."
+      }
+    },
+    "mars": {
+      "name": "Mars",
+      "tagline": "The red neighbour",
+      "toy": {
+        "label": "Raise a storm",
+        "done": "Sometimes dust covers most of the planet."
+      }
+    },
+    "jupiter": {
+      "name": "Jupiter",
+      "tagline": "The giant",
+      "toy": {
+        "label": "Show its moons",
+        "done": "Galileo saw these four in 1610."
+      }
+    },
+    "saturn": {
+      "name": "Saturn",
+      "tagline": "Lord of the moons",
+      "toy": {
+        "label": "Take the rings apart",
+        "done": "Ice and rock: some pieces are as fine as dust, some as large as a house."
+      }
+    },
+    "uranus": {
+      "name": "Uranus",
+      "tagline": "The planet on its side",
+      "toy": {
+        "label": "Stand it up",
+        "done": "And down again. Perhaps something large once knocked it over."
+      }
+    },
+    "neptune": {
+      "name": "Neptune",
+      "tagline": "The windy one at the edge",
+      "toy": {
+        "label": "Raise the wind",
+        "done": "No other planet has faster winds."
+      }
+    },
+    "beyond": {
+      "name": "And beyond",
+      "tagline": "Where our probes and visitors from elsewhere pass",
+      "toy": {
+        "label": "Send a signal home",
+        "done": "It is on its way, and will travel for a whole day."
+      }
+    }
+  },
+  "facts": {
+    "sun-age": "Our star has been shining for about 4.5 billion years",
+    "sun-mass": "The Sun holds <big>99.8%</big> of all the mass in the solar system. Everything else goes around it.",
+    "sun-heat": {
+      "number": "5,500 °C",
+      "text": "is how hot its surface is. Deep in its core, it is <glow>15 million °C</glow>."
+    },
+    "sun-size": "It is about <big>109 times</big> as wide as Earth. At its true size, it would not fit into this picture.",
+    "sun-light": {
+      "front": "When did the light you see now leave the Sun?",
+      "back": "About <glow>eight minutes</glow> ago. So we never see the Sun as it is, only as it was."
+    },
+    "sun-corona": {
+      "front": "What is this glow?",
+      "back": "The <glow>corona</glow>, the Sun’s outer air. It reaches 2 million °C, far hotter than the surface below it. Why? People still work on that."
+    },
+    "mercury-temperature": "By day, the ground heats up to <big>430 °C</big>. At night it cools to <glow>−180 °C</glow>, because there is hardly any air to hold the heat.",
+    "mercury-day": {
+      "front": "How long is it from one noon to the next?",
+      "back": "<big>176 Earth days.</big> That is two whole years on Mercury: from noon to noon takes longer than a year."
+    },
+    "mercury-size": "Only slightly larger than our Moon.",
+    "venus-heat": {
+      "title": "Hotter than Mercury",
+      "text": "Venus is the hottest planet, at about <glow>464 °C</glow>. Mercury is closer to the Sun, but the thick air of Venus traps the heat."
+    },
+    "venus-spin": "It spins the other way round than Earth. Here, the Sun rises <glow>in the west</glow>.",
+    "venus-day": {
+      "front": "What takes longer here: one turn, or one year?",
+      "back": "One turn. It takes <big>243</big> Earth days. A trip around the Sun takes only 225."
+    },
+    "earth-artemis": "In April 2026, four astronauts flew around the Moon. They got more than <big>406,000 kilometres</big> away, <glow>farther than anyone before them</glow>.",
+    "earth-tilt": "Earth leans by about 23 degrees. That lean gives us <hand>summer and winter</hand>.",
+    "earth-moon": {
+      "front": "How many Earths fit between us and the Moon?",
+      "back": "About <big>thirty</big>, in a row. The Moon is about 384,000 kilometres away."
+    },
+    "mars-life": "In 2024, a rover drilled into a rock with strange spots. <big>Microbes</big> may have left them billions of years ago. Or it was chemistry, without any life.",
+    "mars-day": "A day on Mars is only about <glow>40 minutes</glow> longer than ours.",
+    "mars-gravity": "Here you would weigh a little more than <glow>a third</glow> of what you weigh at home.",
+    "jupiter-size": {
+      "number": "11×",
+      "text": "as wide as Earth. No other planet is as large."
+    },
+    "jupiter-spot": {
+      "front": "What is its big red spot?",
+      "back": "A <big>storm</big>, bigger than our whole planet. People have watched it for more than 300 years."
+    },
+    "jupiter-moons": "We know <big>115</big> of its moons, as of April 2026. One of them, <glow>Ganymede</glow>, is the biggest moon in the solar system.",
+    "jupiter-day": "It spins once in less than ten hours, faster than any other planet.",
+    "saturn-moons": {
+      "number": "293",
+      "text": "known moons, more than all the other planets together. The count went up <glow>twice in 2026</glow>."
+    },
+    "saturn-density": {
+      "front": "Would Saturn float in water?",
+      "back": "In a bathtub that big: <big>yes</big>. It is mostly gas. For its size, it is lighter than water."
+    },
+    "saturn-wave": "In 2026, the Hubble telescope showed a wave with <glow>ten sides</glow> going around its south pole.",
+    "saturn-rings": "Jupiter, Uranus and Neptune have rings too, only much fainter.",
+    "uranus-tilt": "Uranus leans by 98 degrees. It goes around the Sun lying <big>on its side</big>.",
+    "uranus-year": "One trip around the Sun takes it <glow>84 years</glow>, about as long as a human life.",
+    "uranus-moons": {
+      "number": "29",
+      "text": "moons that we know of."
+    },
+    "neptune-distance": {
+      "number": "30×",
+      "text": "as far from the Sun as Earth is."
+    },
+    "neptune-wind": "Its winds can be <big>nine times</big> as strong as the winds on Earth.",
+    "neptune-year": {
+      "front": "How often has it gone around the Sun since we found it?",
+      "back": "Once. We discovered it in 1846, and in <big>2011</big> it finished its first trip since then."
+    },
+    "beyond-voyager": "Voyager 1 left Earth in 1977. On 18 November 2026 it became the first thing we made that is <big>one light-day</big> away. Its signal travels a whole day to reach us.",
+    "beyond-visitor": "In 2025, a comet <glow>from another star</glow> came through. It is only the third such visitor we have ever seen.",
+    "slingshot-real": "Voyager 2 flew past Jupiter, Saturn, Uranus and Neptune. Each planet’s pull sent it on to the next one."
+  },
+  "data": {
+    "width": "Width",
+    "widthValue": "{times} × Earth",
+    "widthEarth": "{km} km",
+    "day": "Day",
+    "year": "Year",
+    "moons": "Moons",
+    "jump": "Your jump",
+    "hours": "{n, plural, one {# hour} other {# hours}}",
+    "days": "{n, plural, one {# Earth day} other {# Earth days}}",
+    "years": "{n, plural, one {# Earth year} other {# Earth years}}",
+    "jumpValue": "{cm} cm",
+    "jumpNote": "if you can jump 50 cm on Earth",
+    "noGround": "no ground to jump from"
+  },
+  "game": {
+    "title": "Slingshot",
+    "intro": "Aim a space probe and let it go. After that, only gravity steers. This map is squeezed: real space is far emptier."
+  },
+  "slingshot": {
+    "angle": "Direction",
+    "power": "Power",
+    "angleValue": "{degrees} degrees",
+    "powerValue": "{power} of {max}",
+    "parHint": "Three stars for power {par} or less",
+    "launch": "Launch",
+    "flying": "The probe is flying",
+    "map": "Map of the flight. The probe starts at Earth. Target: {target}.",
+    "start": "Start",
+    "levels": "Levels",
+    "next": "Next level",
+    "retry": "Try again",
+    "again": "Play it again",
+    "won": "You made it",
+    "missed": "Not this time",
+    "finished": "That was the last of the five flights.",
+    "stars": "{stars, plural, one {# star} other {# stars}} out of 3",
+    "miss": {
+      "crashed": "Crash: {body}. Its gravity pulled harder than it looked.",
+      "lost": "The probe flew off the map, and nothing was there to turn it back.",
+      "late": "The probe is still circling, and its battery is empty."
+    },
+    "level": {
+      "moon": {
+        "title": "To the Moon",
+        "goal": "Hit the ring around the Moon. Nothing is in the way, so aim straight at it.",
+        "takeaway": "With nothing pulling on it, a probe flies straight on, at the same speed. It needs no engine to keep going."
+      },
+      "venus": {
+        "title": "Around the Sun",
+        "goal": "Venus is behind the Sun. Fly past the Sun and let it bend your path.",
+        "takeaway": "Gravity bends a path. The closer you pass, the sharper the turn."
+      },
+      "mars": {
+        "title": "A moving target",
+        "goal": "Mars doesn’t wait. Aim at the place where it will be.",
+        "takeaway": "Real missions do the same. They aim at an empty spot, and the planet arrives there together with the probe."
+      },
+      "saturn": {
+        "title": "Jupiter’s throw",
+        "goal": "Your probe is too slow to reach Saturn. Let Jupiter throw it.",
+        "takeaway": "Jupiter moves, and gives a passing probe some of its speed. Engineers call it a gravity assist."
+      },
+      "neptune": {
+        "title": "The grand tour",
+        "goal": "Get to Neptune. More than one planet can help you.",
+        "takeaway": "Voyager 2 did this for real. It passed Jupiter, Saturn, Uranus and Neptune in 12 years."
+      }
+    },
+    "less": "{control}: one less",
+    "more": "{control}: one more",
+    "bodies": {
+      "sun": "Sun",
+      "mercury": "Mercury",
+      "venus": "Venus",
+      "earth": "Earth",
+      "moon": "Moon",
+      "mars": "Mars",
+      "jupiter": "Jupiter",
+      "saturn": "Saturn",
+      "uranus": "Uranus",
+      "neptune": "Neptune",
+      "beyond": "And beyond"
+    }
+  }
+}

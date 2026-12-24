@@ -1,0 +1,228 @@
+name: CI
+
+on:
+  pull_request:
+    branches:
+      - main
+    # Skip drafts — full CI fires again when the PR is marked ready_for_review.
+    types: [opened, synchronize, reopened, ready_for_review]
+    # Doc-only / tooling-only changes don't need to burn CI minutes.
+    #
+    # `paths`, not `paths-ignore`, because only `paths` can carve an exception
+    # back out (later patterns win). A plain `'**.md'` ignore also matches
+    # Markdown the apps render (legal pages, content collections), so a PR that
+    # edits only shipped copy would get no CI at all. Markdown under apps/,
+    # packages/ and convex/ is product content and runs CI; READMEs and
+    # CHANGELOGs there are not and stay ignored.
+    paths:
+      - '**'
+      - '!**.md'
+      - 'apps/**/*.md'
+      - 'packages/**/*.md'
+      - 'convex/**/*.md'
+      - '!**/README.md'
+      - '!**/CHANGELOG.md'
+      - '!docs/**'
+      - '!.opencastle/**'
+      - '!.claude/**'
+      - '!LICENSE'
+      - '!.gitignore'
+      - '!.prettierrc'
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+# Read-only by design, and no job raises it. The Test job used to hold
+# `contents: write` + `statuses: write` so it could push a coverage-baseline
+# commit to the PR branch and then write its own green "Test" status onto that
+# commit. The ratchet runs after the merge in coverage-baseline.yml, so PR CI
+# never writes to the repo and never asserts a result it has not verified.
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Test
+    if: github.event.pull_request.draft == false
+    # ARM: $0.005 a minute against $0.006 for x64 in a private repository, and
+    # free in a public one. Every native package the scaffold installs ships an
+    # arm64 build, and the node_modules and Nx caches are keyed by runner.arch.
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 15
+    permissions:
+      contents: read
+
+    steps:
+      # Credentials kept: setup-ci fetches the base branch with them.
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          # Test the branch tip, not the PR merge commit — `nx affected
+          # --base=origin/main` is computed against it below.
+          ref: ${{ github.head_ref }}
+          fetch-depth: 1
+
+      - name: Setup CI environment
+        id: setup
+        uses: ./.github/actions/setup-ci
+        with:
+          base-ref: ${{ github.event.pull_request.base.ref }}
+          nx-cache-key-prefix: nx-cache-${{ github.workflow }}
+
+      # nx.json's `projectsAffectedByDependencyUpdates: "auto"` lets a lockfile
+      # change mark only the projects that use a changed package. Root tooling
+      # (jest, typescript, eslint, nx) reaches no project or too few, so every
+      # `nx affected` below goes through scripts/nx-affected.ts, which runs
+      # every project when such a package changed, or when it cannot tell.
+      # Decided once here, for every step.
+      - name: Decide which projects a dependency change affects
+        shell: bash
+        run: |
+          line=$(npx tsx scripts/nx-affected.ts --scope-only --base=origin/main --head=HEAD)
+          read -r scope reason <<< "$line"
+          echo "AFFECTED_SCOPE=$scope" >> "$GITHUB_ENV"
+          echo "Nx scope: ${scope} (${reason})" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      # Lint runs first (fast, fail-fast) and enforces the Nx module
+      # boundaries — a shared lib pulling in platform code or an app reaching
+      # across boundaries fails the PR for every affected project.
+      - name: Lint affected projects
+        run: npx tsx scripts/nx-affected.ts --target=lint --base=origin/main --head=HEAD
+
+      # A `run:` block with no `shell:` key is `bash -e {0}`, NOT `bash -eo
+      # pipefail`, so a piped step cannot fail when the command does — nothing
+      # in lint, tests or the build can see that.
+      - name: Verify workflow shells
+        run: npm run verify:workflow-shells
+
+      # GitHub validates a composite action only when a job LOADS it, and the
+      # deploy workflows never run for a `.github/**` change, so a broken
+      # composite merges green and dies on the next real deploy. This parses
+      # every workflow and action strictly (a duplicate key is an error) and
+      # checks each call site against the composite's declared inputs.
+      - name: Verify workflow YAML
+        run: npm run verify:workflow-yaml
+
+      # A unit's code can be rebuilt only while its SPEC.md and its acceptance
+      # tests agree: this fails on a requirement no test names, a test that names
+      # none, and a question (`OPEN:`) nobody has answered. It reads every unit in
+      # a second, so it does not go through `nx affected`, and passes a repository
+      # that has none.
+      - name: Check specs against their tests
+        uses: monkilabs/.github/actions/spec-check@236a66979d595e39a6fed6fa54e6b41fa4cdb026 # monkilabs/.github#14
+
+      # Libraries with no build target are otherwise never type-checked: a
+      # type error in one surfaces only if an app build happens to compile the
+      # offending file, and never for code no app imports. Each project's
+      # `typecheck` target is `tsc --noEmit` against its own tsconfig; a
+      # project without one is simply not selected.
+      - name: Typecheck affected projects
+        run: npx tsx scripts/nx-affected.ts --target=typecheck --base=origin/main --head=HEAD
+
+      # The Jest suites, through the cacheable `coverage` target: a project
+      # whose inputs match an earlier run (a rebase, a re-push) restores its
+      # coverage/ output instead of rerunning its suite, and the check below
+      # reads that output either way. Two projects at a time: each Jest
+      # already forks workers (jest.preset.cjs caps them at half the cores).
+      - name: Run tests with coverage
+        run: npx tsx scripts/nx-affected.ts --target=coverage --base=origin/main --head=HEAD --parallel=2
+        env:
+          NODE_OPTIONS: --max-old-space-size=4096
+
+      # The projects the step above measured. The check fails each listed
+      # project the baseline records coverage for that left no summary, or one
+      # without numbers, which is what deleting every test of a project writes
+      # under passWithNoTests. A project this pull request does not affect left
+      # none and is not listed. `all` when the step above ran every project.
+      #
+      # --json=false: Nx prints a JSON array instead of one name a line when it
+      # detects an AI agent's shell, and the check would then read `["universe"` as
+      # a project name and guard none of the real ones.
+      - name: Name the projects measured
+        id: measured
+        shell: bash
+        run: |
+          if [ "$AFFECTED_SCOPE" = all ]; then
+            echo "projects=all" >> "$GITHUB_OUTPUT"
+            echo "Projects measured: all"
+            exit 0
+          fi
+          projects=$(npx nx show projects --affected --withTarget=coverage --base=origin/main --head=HEAD --json=false)
+          {
+            echo 'projects<<END_OF_PROJECTS'
+            echo "$projects"
+            echo 'END_OF_PROJECTS'
+          } >> "$GITHUB_OUTPUT"
+          list=${projects//$'\n'/ }
+          echo "Projects measured: ${list:-none}"
+
+      # monkilabs/.github's coverage-ratchet, in check mode: fails naming every
+      # project and metric more than 0.3 points below coverage-baseline.json,
+      # and writes nothing. The baseline rises only on main, after the merge
+      # (coverage-baseline.yml), and an improvement never fails, so deferring
+      # the raise costs a pull request nothing.
+      #
+      # The floor. The baseline file here is the pull request's own copy, which
+      # could lower a number, or drop a project's entry, and pass.
+      # floor-from-default-branch holds every metric to main's copy as of the
+      # commit this branch was cut from, read through GitHub's API with the
+      # job's token (contents: read is all it needs): the checkout above is the
+      # branch tip at depth 1 and cannot find that commit itself. The fork
+      # point, not main's tip: this job measures the tip of the branch, which
+      # lacks whatever main merged since, and main's ratchet rises after most
+      # merges, so the tip's numbers would fail branches that changed nothing
+      # until they were rebased. The whole file is compared with the floor even
+      # when no project was measured: a pull request that changes only the
+      # baseline affects no project.
+      #
+      # Everything here runs from the pull request's own checkout, this
+      # workflow and the action's pin included, so a pull request that edits
+      # them can switch the check off; only the floor's numbers are out of its
+      # reach.
+      - name: Check coverage against main's baseline
+        uses: monkilabs/.github/actions/coverage-ratchet@85cb71a369d8b25f1649a427dfceaf243fc9bb64 # monkilabs/.github#12
+        with:
+          mode: check
+          projects: ${{ steps.measured.outputs.projects }}
+          floor-from-default-branch: true
+
+      - name: Build affected projects
+        run: npx tsx scripts/nx-affected.ts --target=build --base=origin/main --head=HEAD
+
+      # The same two paths, in the same order, as setup-nx's restore:
+      # actions/cache versions an entry by its path list, so any other list is
+      # never restored.
+      - name: Save Nx cache
+        if: ${{ !cancelled() && steps.setup.outputs.nx-cache-primary-key != '' }}
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
+        with:
+          path: |
+            .nx/cache
+            .nx/workspace-data
+          key: ${{ steps.setup.outputs.nx-cache-primary-key }}
+
+      # Nothing else in CI looks at advisories: a vulnerable production
+      # dependency would merge and deploy green, and the only signal would be a
+      # Dependabot alert someone has to read. GitHub's dependency review and
+      # CodeQL need GitHub Advanced Security on a private repository, so this
+      # is the check every plan can run. It fails on a high or critical
+      # advisory that npm-audit-allowlist.json does not accept, and on an
+      # expired entry there. npm audit reads package-lock.json and asks the
+      # registry. Last, and after any earlier failure, so it always reports.
+      - name: Audit production dependencies
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+        run: node scripts/npm-audit-gate.mjs
+
+  # The E2E job lives in e2e.yml, a reusable workflow, so a later caller (a
+  # nightly run of every project, say) runs the very same steps. Here it runs
+  # the e2e projects this pull request affects, or none when its gate says
+  # nothing is affected; the check is named "E2E Tests / Playwright".
+  e2e:
+    name: E2E Tests
+    if: github.event.pull_request.draft == false
+    permissions:
+      contents: read
+    uses: ./.github/workflows/e2e.yml
+    with:
+      scope: affected

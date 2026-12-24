@@ -1,0 +1,104 @@
+{
+  "title": "Propojené",
+  "intro": "Dvě částice, které patří k sobě, ať jsou jakkoli daleko. Einsteinovi se to nikdy nelíbilo. Ale je to tak.",
+  "stops": {
+    "twins": {
+      "name": "Dvě jako jedna",
+      "tagline": "Pohled na jednu prozradí i druhou",
+      "toy": {
+        "label": "Podívat se na jednu",
+        "done": "Jedna bílá, druhá černá. Vždycky a hned."
+      }
+    },
+    "secret": {
+      "name": "Žádný tajný lístek",
+      "tagline": "Nobelova cena 2022",
+      "toy": {
+        "label": "Otočit jedním filtrem",
+        "low": "stejně",
+        "middle": "trochu jinak",
+        "high": "napříč"
+      }
+    },
+    "far": {
+      "name": "Na jakoukoli dálku",
+      "tagline": "Ale bez zprávy",
+      "toy": {
+        "label": "Oddálit je od sebe",
+        "low": "vedle sebe",
+        "middle": "daleko",
+        "high": "světy od sebe"
+      }
+    },
+    "key": {
+      "name": "Dokonalé tajemství",
+      "tagline": "Kdo poslouchá, prozradí se",
+      "toy": {
+        "label": "Zkusit odposlech",
+        "done": "Světlo se změnilo. Někdo poslouchal."
+      }
+    }
+  },
+  "facts": {
+    "twins-grey": "Představte si dvě kuličky. Obě jsou <big>šedé</big>, dokud se na jednu nepodíváte. Zbělá. A ve stejnou chvíli je druhá <big>černá</big>.",
+    "twins-word": {
+      "front": "Jak se tomu říká?",
+      "back": "<big>Provázání.</big> Odpověď není schovaná ani v jedné kuličce, ani v druhé. Je v tom, co je spojuje."
+    },
+    "secret-idea": "Že by se předem domluvily, jako dvojčata s <big>tajným lístkem</big>? Zní to rozumně. Ale není to tak.",
+    "secret-bell": {
+      "front": "Jak to může někdo vědět?",
+      "back": "John Bell vymyslel zkoušku: s tajným lístkem se částice shodnou jen <big>do určité míry</big>. Ty skutečné se shodnou častěji."
+    },
+    "secret-nobel": "Alain Aspect, John Clauser a Anton Zeilinger tu zkoušku udělali, znovu a znovu. Dostali za to <glow>Nobelovu cenu 2022</glow>.",
+    "far-any": "Na vzdálenosti nezáleží. Jedna může být tady a druhá na <big>opačném konci galaxie</big>.",
+    "far-call": {
+      "title": "Telefon to není",
+      "text": "Zprávu tím poslat nejde. Nikdo předem neví, co vyjde, a tak tím ani nemůže nic <glow>říct</glow>."
+    },
+    "far-aside": "Nic mezi nimi neletí. A přesto <glow>odpovědi sedí</glow>.",
+    "key-how": "Kdo odposlouchává kvantové světlo, ten ho <big>změní</big>. Jinak to nejde. Odposlech se tak vždycky prozradí.",
+    "key-use": {
+      "front": "Používá to někdo?",
+      "back": "Ano, na klíče, kterými se zamykají zprávy. Zpráva samotná pak putuje <big>obyčejnou cestou</big>."
+    },
+    "odds-real": "S tajnými lístky se nikdo nedostane přes 2 body. Příroda dosáhne na 2,83. Tenhle malý rozdíl otřásl celou fyzikou."
+  },
+  "game": {
+    "title": "Přelstít náhodu",
+    "intro": "Čtyři filtry měří propojené dvojice. Nastavte mezi nimi úhel. S tajnými lístky se dají získat nejvýš 2 body.",
+    "check": "Změřit",
+    "controls": {
+      "angle": "Úhel mezi filtry"
+    },
+    "values": {
+      "angle": "{n, number}°"
+    },
+    "picture": {
+      "label": "Čtyři filtry jako ručičky hodin a graf s body za každý vyzkoušený úhel",
+      "points": "{n, number, ::.00} bodu",
+      "limit": "mez pro tajné lístky"
+    },
+    "levels": {
+      "beat": {
+        "title": "Přes mez",
+        "goal": "Získejte víc než 2,4 bodu. To žádný tajný lístek nedokáže.",
+        "takeaway": "Tohle je důkaz, že se ty dvě předem nedomluvily."
+      },
+      "top": {
+        "title": "Rekord",
+        "goal": "Najděte úplně nejlepší úhel.",
+        "takeaway": "2,83 je nejvíc, co příroda dovolí. Víc nikdo nikdy nenaměřil."
+      },
+      "light": {
+        "title": "Se světlem",
+        "goal": "Dvojice fotonů mají jiný úhel. Najděte znovu ten nejlepší.",
+        "takeaway": "U světla je to polovina: 22,5 stupně. Přesně tak měl filtry nastavené Alain Aspect."
+      }
+    },
+    "hints": {
+      "small": "Bodů je málo. Zkuste větší úhel.",
+      "large": "Bodů je málo. Zkuste menší úhel."
+    }
+  }
+}

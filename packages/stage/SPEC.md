@@ -1,0 +1,24 @@
+---
+id: stage.view
+risk: standard
+owner: etylsarin
+depends_on: []
+---
+
+# Stage
+
+## Purpose
+
+The picture that a chapter moves through: a 3D scene for each stop. It is there for the words and never in their way: the page can be read before the 3D has loaded, and without it. The public types are in `src/types.ts`; `src/index.ts` exports `Stage`; `src/pace.ts` exports `createPace`, which gets the length of each frame in milliseconds and answers with the resolution for the next one.
+
+## Requirements
+
+- STAGE-1  Until the 3D is ready, a still picture of the current stop is shown. It has a text that says what it shows.
+- STAGE-2  When the browser can't draw 3D, the still picture stays, and the 3D isn't loaded.
+- STAGE-3  When the 3D breaks, the still picture takes its place and the page goes on working.
+- STAGE-4  A press on the picture counts as a press. A drag turns the thing and doesn't count as a press.
+- STAGE-5  On a device that can't keep up, the picture gets less sharp, so that the page stays usable: after a second of slow frames in a row, more the slower they are, and never below a third of the screen's pixels in each direction. A hiccup changes nothing.
+
+## Not covered
+
+What the scenes look like. A person looks at them; `scripts/make-stills.mjs` photographs each one.

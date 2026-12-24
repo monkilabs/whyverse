@@ -1,0 +1,56 @@
+{
+  "site": {
+    "name": "Quantum world",
+    "description": "Eight chapters about the smallest things there are, from atoms to quantum computers. In 3D, each with a small game."
+  },
+  "home": {
+    "title": "The quantum world, down to the smallest thing",
+    "intro": "A journey down to the size of atoms, where things are in two places at once and slip through walls. All of it is true, and all of it has been tested.",
+    "start": "Start with the atom",
+    "cover": "An atom with its cloud of electrons, drawn by a computer",
+    "credits": "All pictures are drawn by a computer. Nobody can see these things as they are, so they show an idea, not a photo.",
+    "other": {
+      "path": "universe",
+      "title": "Universe",
+      "text": "The other way: from our Sun to the edge of what we can see."
+    }
+  },
+  "notFound": {
+    "title": "Not here, not there",
+    "text": "This page doesn’t exist."
+  },
+  "chapters": {
+    "how-small": {
+      "title": "How small is small?",
+      "question": "What is left when we keep zooming in?"
+    },
+    "light": {
+      "title": "Atoms and light",
+      "question": "Where do colours come from?"
+    },
+    "double-slit": {
+      "title": "The double slit",
+      "question": "Wave or particle?"
+    },
+    "superposition": {
+      "title": "Here and there at once",
+      "question": "Can something be two things at a time?"
+    },
+    "uncertainty": {
+      "title": "Never quite sure",
+      "question": "Why can’t we know everything?"
+    },
+    "tunnelling": {
+      "title": "Through the wall",
+      "question": "How do you pass without a door?"
+    },
+    "entanglement": {
+      "title": "Linked",
+      "question": "How can two things act like one?"
+    },
+    "machines": {
+      "title": "Quantum machines",
+      "question": "What can we build with all this?"
+    }
+  }
+}

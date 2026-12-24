@@ -1,0 +1,120 @@
+{
+  "title": "Gravitační vlny",
+  "intro": "Prostor se umí chvět. Když se srazí dvě černé díry, proběhne to chvění celým vesmírem i námi. Od roku 2015 ho umíme změřit.",
+  "stops": {
+    "ripple": {
+      "name": "Prostor se chvěje",
+      "tagline": "Jako rybník, jenom všude",
+      "toy": {
+        "label": "Vhodit něco těžkého",
+        "done": "Šíří se ven rychlostí světla."
+      }
+    },
+    "pair": {
+      "name": "Poslední oběhy",
+      "tagline": "Dvě černé díry, blíž a blíž",
+      "toy": {
+        "label": "Přiblížit je k sobě",
+        "low": "daleko",
+        "middle": "blíž",
+        "high": "těsně před srážkou"
+      }
+    },
+    "ligo": {
+      "name": "Ucho do vesmíru",
+      "tagline": "LIGO poslouchá světlem",
+      "toy": {
+        "label": "Vyslat vlnu",
+        "done": "Jedno rameno se natáhne, druhé zkrátí. Ve skutečnosti nepředstavitelně méně."
+      }
+    },
+    "catch": {
+      "name": "390 a přibývá",
+      "tagline": "Každá tečka je srážka",
+      "toy": {
+        "label": "Projít roky",
+        "low": "2015",
+        "middle": "2020",
+        "high": "2026"
+      }
+    }
+  },
+  "facts": {
+    "ripple-what": "Když se hýbou těžké věci, vlní se <big>sám prostor</big>. Vlny uhánějí pryč rychlostí světla.",
+    "ripple-einstein": {
+      "front": "Koho to napadlo?",
+      "back": "<big>Alberta Einsteina</big>, asi sto let předtím, než je někdo změřil."
+    },
+    "ripple-you": "Vlna vás nepatrně natáhne a nepatrně stlačí. <glow>Vůbec to nepoznáte.</glow>",
+    "pair-first": "První vlna, kterou jsme chytili, přišla od dvou černých děr. Každá byla asi <big>30krát</big> těžší než Slunce.",
+    "pair-when": {
+      "number": "1,3 miliardy",
+      "text": "let je to, co se srazily. Vlna celou tu dobu letěla a dorazila k nám v <glow>září 2015</glow>."
+    },
+    "pair-steps": {
+      "1": "Krouží kolem sebe.",
+      "2": "Vlny odnášejí energii, a tak jsou si blíž a zrychlují.",
+      "3": "Srazí se. Zbude jedna černá díra."
+    },
+    "ligo-arms": {
+      "number": "4 km",
+      "text": "měří každé rameno LIGO. V obou běhá tam a zpátky laser a porovnává je."
+    },
+    "ligo-tiny": "Pozná, když se rameno změní o méně než <big>desetitisícinu</big> šířky protonu. Proton je jádro nejmenšího atomu.",
+    "ligo-aside": "Zachvěje jím i projíždějící náklaďák. Proto jsou <glow>taková místa dvě</glow>, daleko od sebe: opravdová vlna zachvěje oběma.",
+    "catch-count": "Do května 2026 zachytily detektory <big>390</big> vln. V roce 2015 byla jedna.",
+    "catch-new": {
+      "front": "Proč je jich teď tolik?",
+      "back": "Detektory jsou <big>mnohem citlivější</big>. Zachytí i srážky, které jsou dál a tišší."
+    },
+    "catch-sense": {
+      "title": "Nový smysl",
+      "text": "Dřív jsme se na vesmír mohli jenom <glow>dívat</glow>. Teď ho můžeme i <glow>poslouchat</glow>, i to, co nesvítí."
+    },
+    "chirp-real": "Vědci porovnávají skutečné vlny s tisíci předem spočítaných, úplně jako v téhle hře. Nejlepší shoda prozradí, jak těžké díry byly."
+  },
+  "game": {
+    "title": "Shodná vlna",
+    "intro": "Šedá čára je to, co zaslechl detektor. Měňte svou vlnu, až si sednou. Tlačítkem „Poslechněte si“ uslyšíte obě.",
+    "controls": {
+      "mass": "Hmotnost obou dohromady",
+      "near": "Hlasitost"
+    },
+    "values": {
+      "mass": "{n, number} × Slunce",
+      "near": "{n, number}"
+    },
+    "picture": {
+      "label": "Dvě vlny přes sebe: naměřená a vaše",
+      "listen": "Poslechněte si"
+    },
+    "levels": {
+      "first": {
+        "title": "První",
+        "goal": "Takhle vypadala první vlna z roku 2015. Jak těžké byly?",
+        "takeaway": "Dohromady asi 60 Sluncí. Za tenhle objev je Nobelova cena."
+      },
+      "light": {
+        "title": "Dvě lehké",
+        "goal": "Tahle vlna kmitá mnohem rychleji. Co to znamená?",
+        "takeaway": "Lehké dvojice před srážkou krouží rychleji, takže jejich vlny jsou vyšší a trvají déle."
+      },
+      "quiet": {
+        "title": "Daleko",
+        "goal": "Teď záleží i na hlasitosti.",
+        "takeaway": "Tichá vlna přichází z dálky. Podle toho vědci poznají vzdálenost."
+      },
+      "noise": {
+        "title": "V šumu",
+        "goal": "Skutečné detektory pořád šumí. Najděte vlnu, která se v tom schovává.",
+        "takeaway": "Většina vln je tišší než šum. Najde je teprve porovnávání."
+      }
+    },
+    "hints": {
+      "heavier": "Vaše vlna kmitá moc rychle. Přidejte na hmotnosti.",
+      "lighter": "Vaše vlna kmitá moc pomalu. Uberte na hmotnosti.",
+      "louder": "Rytmus sedí! Ale musí být hlasitější.",
+      "quieter": "Rytmus sedí! Ale musí být tišší."
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "name": "whyverse",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nx run-many --target=build --all",
+    "build:site": "NEXT_PUBLIC_BASE_PATH=\"$BASE_PATH/universe\" nx build universe && NEXT_PUBLIC_BASE_PATH=\"$BASE_PATH/quantum\" nx build quantum && node scripts/assemble-site.mjs",
+    "start:site": "node scripts/serve-static.mjs dist/site",
+    "test": "nx run-many --target=test --all",
+    "test:coverage": "nx run-many --target=coverage --all --parallel=2",
+    "lint": "nx run-many --target=lint --all",
+    "verify:workflow-shells": "node scripts/verify-workflow-shells.mjs",
+    "prepare": "git rev-parse --git-dir >/dev/null 2>&1 && git config core.hooksPath .githooks || true",
+    "verify:workflow-yaml": "node scripts/verify-workflow-yaml.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/karla": "^5.3.1",
+    "@fontsource/spectral": "^5.3.1",
+    "@react-three/fiber": "^9.8.2",
+    "@tailwindcss/postcss": "^4.0.0",
+    "next": "^16.0.0",
+    "next-intl": "^4.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwindcss": "^4.0.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@nx/eslint": "^24.1.1",
+    "@nx/eslint-plugin": "^24.1.1",
+    "@nx/jest": "^24.1.1",
+    "@nx/js": "^24.1.1",
+    "@nx/next": "^24.1.1",
+    "@nx/playwright": "^24.1.1",
+    "@nx/react": "^24.1.1",
+    "@nx/vite": "^24.1.1",
+    "@playwright/test": "^1.0.0",
+    "@storybook/react": "^10.0.0",
+    "@storybook/react-vite": "^10.0.0",
+    "@testing-library/dom": "^10.0.0",
+    "@testing-library/jest-dom": "^6.0.0",
+    "@testing-library/react": "^16.0.0",
+    "@testing-library/user-event": "^14.0.0",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.188.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "@vitejs/plugin-react": "^6.0.0",
+    "eslint": "^10.0.0",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "eslint-plugin-react-hooks": "^7.0.0",
+    "eslint-plugin-storybook": "^10.0.0",
+    "fast-check": "^5.0.1",
+    "jest": "^30.0.0",
+    "jest-axe": "^11.0.0",
+    "jest-environment-jsdom": "^30.0.0",
+    "nx": "^24.1.1",
+    "opencastle": "1.17.0",
+    "playwright": "^1.0.0",
+    "prettier": "^3.0.0",
+    "sharp": "^0.35.6",
+    "storybook": "^10.0.0",
+    "ts-jest": "^29.0.0",
+    "ts-node": "^10.9.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0",
+    "vite": "^8.0.0",
+    "yaml": "^2.9.1"
+  },
+  "overrides": {
+    "minimatch@11": "^11.0.10",
+    "@jest/reporters": {
+      "glob": "^14.0.6"
+    },
+    "jest-config": {
+      "glob": "^14.0.6"
+    },
+    "jest-runtime": {
+      "glob": "^14.0.6"
+    },
+    "test-exclude": {
+      "glob": "^14.0.6",
+      "minimatch": "^11.0.10"
+    },
+    "@joshwooding/vite-plugin-react-docgen-typescript": {
+      "glob": "^14.0.6"
+    }
+  },
+  "engines": {
+    "node": ">=24.9"
+  }
+}

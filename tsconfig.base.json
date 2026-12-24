@@ -1,0 +1,48 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "target": "ES2023",
+    "module": "ESNext",
+    "lib": [
+      "ES2023",
+      "dom"
+    ],
+    "baseUrl": ".",
+    "paths": {
+      "@ui": [
+        "packages/ui/src/index.ts"
+      ],
+      "@ui/*": [
+        "packages/ui/src/*"
+      ],
+      "@learning": [
+        "packages/learning/src/index.ts"
+      ],
+      "@stage": [
+        "packages/stage/src/index.ts"
+      ],
+      "@stage/things": [
+        "packages/stage/src/things/index.ts"
+      ],
+      "@story": [
+        "packages/story/src/index.ts"
+      ],
+      "@story/*": [
+        "packages/story/src/*"
+      ]
+    }
+  },
+  "exclude": [
+    "node_modules",
+    "tmp"
+  ]
+}

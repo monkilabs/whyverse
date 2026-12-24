@@ -1,0 +1,144 @@
+{
+  "title": "Exoplanets and life",
+  "intro": "Our Sun is not the only one with planets. Far from it. Meet worlds with seven neighbours, worlds without a sun, and perhaps one with air.",
+  "stops": {
+    "crowd": {
+      "name": "So many worlds",
+      "tagline": "And we have only just started looking",
+      "toy": {
+        "label": "Shuffle them",
+        "done": "All of these are drawings. Nobody has seen them this close."
+      }
+    },
+    "shadow": {
+      "name": "Betrayed by a shadow",
+      "tagline": "How to find what can’t be seen",
+      "toy": {
+        "label": "Make the planet bigger",
+        "low": "like Earth",
+        "middle": "like Neptune",
+        "high": "like Jupiter"
+      }
+    },
+    "seven": {
+      "name": "Seven sisters",
+      "tagline": "The planets of TRAPPIST-1",
+      "toy": {
+        "label": "Show the habitable zone",
+        "done": "Here, water could stay liquid."
+      }
+    },
+    "air": {
+      "name": "A world with air?",
+      "tagline": "LHS 1140 b, 48 light-years away",
+      "toy": {
+        "label": "Strengthen the star’s wind",
+        "done": "This is how helium would trail behind it."
+      }
+    },
+    "rogue": {
+      "name": "Without a sun",
+      "tagline": "A planet that lost its star",
+      "toy": {
+        "label": "Lend it some light",
+        "low": "dark",
+        "middle": "dawn",
+        "high": "day"
+      }
+    },
+    "next": {
+      "name": "Next door",
+      "tagline": "Proxima, the nearest star",
+      "toy": {
+        "label": "Send a message",
+        "done": "It will arrive in a little over four years."
+      }
+    }
+  },
+  "facts": {
+    "crowd-count": {
+      "number": "6,000+",
+      "text": "planets around other stars are confirmed. There are probably <glow>billions</glow> more in our galaxy."
+    },
+    "crowd-word": {
+      "front": "What is an exoplanet?",
+      "back": "A planet that goes around <big>another star</big>, not around our Sun. The first ones were found only about 30 years ago."
+    },
+    "crowd-gaia": "In December 2026, the Gaia mission added more than <big>8,300 candidates</big>. Each one now has to be checked.",
+    "shadow-how": "When a planet passes in front of its star, the star gets <big>a tiny bit dimmer</big>. Again and again, like a clock.",
+    "shadow-size": {
+      "front": "How do we know how big it is?",
+      "back": "A big planet hides <big>more light</big> than a small one. The deeper the dip, the bigger the planet."
+    },
+    "shadow-aside": "The star is so bright that its planet vanishes in the glare, like a <glow>firefly next to a floodlight</glow>.",
+    "seven-rocky": "Seven planets of rock, all about <big>as big as Earth</big>, around one small red star.",
+    "seven-zone": {
+      "front": "Could there be water?",
+      "back": "Perhaps. Three of them are in the <big>habitable zone</big>: not too hot and not too cold for liquid water. But that alone doesn’t mean there is any."
+    },
+    "seven-close": "They stay close together. All seven are closer to their star than <glow>Mercury</glow> is to the Sun.",
+    "air-helium": "In 2026, astronomers saw <big>helium</big> streaming away from this planet. That would mean it has air.",
+    "air-doubt": {
+      "title": "Not so fast",
+      "text": "The Webb telescope looked too, and has not seen the helium. So we have to look again."
+    },
+    "air-first": "It would be the first rocky planet in a <glow>habitable zone</glow> where anyone has found signs of air.",
+    "rogue-what": "Some planets have <big>no star at all</big>. They drift through the dark between the stars.",
+    "rogue-aside": "No sunrise, no seasons, no year. Astronomers call them <glow>rogue planets</glow>.",
+    "next-far": {
+      "number": "4.25",
+      "text": "light-years to Proxima Centauri. It has at least one planet."
+    },
+    "next-jet": {
+      "front": "How long would a jet take?",
+      "back": "About <big>5 million years</big>."
+    },
+    "next-life": "Is anybody there? <big>We don’t know.</big> So far we have found life in only one place: here.",
+    "hunter-real": "TRAPPIST-1 e, the planet in the last level, is real. It goes around its star in about six days."
+  },
+  "game": {
+    "title": "Planet hunter",
+    "intro": "The dots are the light of a star, measured again and again. Set your planet so that its line goes through the dots.",
+    "controls": {
+      "size": "Size",
+      "orbit": "One trip around"
+    },
+    "values": {
+      "size": "{n, number} × Earth",
+      "orbit": "{n, number} {n, plural, one {day} other {days}}"
+    },
+    "picture": {
+      "label": "A star with a planet passing in front of it, and below it the star’s brightness over 20 days",
+      "bright": "brightness",
+      "days": "20 days"
+    },
+    "levels": {
+      "big": {
+        "title": "A giant",
+        "goal": "How big is this planet? Match the depth of the dips.",
+        "takeaway": "The first planets were found among such giants. They are the easiest to spot."
+      },
+      "rhythm": {
+        "title": "The beat",
+        "goal": "How long is a year there? Match the rhythm.",
+        "takeaway": "The time between two dips is one year on that planet. Some years are over in a few days."
+      },
+      "both": {
+        "title": "Both at once",
+        "goal": "Now you need the size and the rhythm.",
+        "takeaway": "Two numbers from a flickering star, and you know a world that nobody has seen."
+      },
+      "earth": {
+        "title": "One like ours",
+        "goal": "The star is small, the dips are tiny, and the dots wobble. Find the little planet.",
+        "takeaway": "That was TRAPPIST-1 e. It is almost as big as Earth, and it lies in the habitable zone."
+      }
+    },
+    "hints": {
+      "small": "Your dips are too shallow. A bigger planet hides more light.",
+      "large": "Your dips are too deep. Make the planet smaller.",
+      "quick": "Your dips come too often. Give it a longer trip.",
+      "slow": "Your dips are too far apart. Give it a shorter trip."
+    }
+  }
+}
