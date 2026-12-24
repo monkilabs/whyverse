@@ -15,7 +15,7 @@ export const STORY: Story = {
   id: 'stars',
   stops: [
     {
-      id: 'cradle', toy: { kind: 'press' },
+      id: 'cradle', toy: { kind: 'press', lasts: 14 },
       pieces: [
         piece('cradle-birth', S.stars, 'shout', 'left'),
         piece('cradle-count', S.stars, 'question', 'right'),
@@ -31,7 +31,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'dwarf', toy: { kind: 'press' },
+      id: 'dwarf', toy: { kind: 'press', lasts: 4 },
       pieces: [
         piece('dwarf-life', S.types, 'shout', 'left'),
         piece('dwarf-share', S.exostars, 'number', 'right'),
@@ -39,7 +39,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'giant', toy: { kind: 'dial', start: 0.15 },
+      id: 'giant', toy: { kind: 'dial', start: 0.8 },
       pieces: [
         piece('giant-sun', S.ask, 'shout', 'right'),
         piece('giant-steps', S.types, 'steps', 'left'),
@@ -47,7 +47,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'nova', toy: { kind: 'press' },
+      id: 'nova', toy: { kind: 'press', lasts: 6 },
       pieces: [
         piece('nova-who', S.types, 'warn', 'left'),
         piece('nova-iron', S.types, 'question', 'right'),

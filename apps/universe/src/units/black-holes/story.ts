@@ -25,7 +25,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'fall', toy: { kind: 'press' },
+      id: 'fall', toy: { kind: 'press', lasts: 5 },
       pieces: [
         piece('fall-how', S.hubble, 'shout', 'right'),
         piece('fall-word', S.hubble, 'question', 'left'),
@@ -34,7 +34,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'calm', toy: { kind: 'press' },
+      id: 'calm', toy: { kind: 'press', lasts: 9 },
       pieces: [
         piece('calm-suck', S.safety, 'shout', 'left'),
         piece('calm-sun', S.safety, 'question', 'right'),
@@ -57,7 +57,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'asleep', toy: { kind: 'press' },
+      id: 'asleep', toy: { kind: 'press', lasts: 5 },
       pieces: [
         piece('asleep-gaia', S.gaia, 'shout', 'right', { found: '2026-12-02' }),
         piece('asleep-how', S.gaia, 'question', 'left'),

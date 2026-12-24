@@ -1,5 +1,5 @@
 import type { Scenes } from '@stage';
-import { inBall, pick, specks, star, together, volume } from '@stage/things';
+import { card, inBall, pick, specks, star, together, volume } from '@stage/things';
 import { Pulsar } from './scene/Pulsar';
 
 /** Glowing gas, and in it pillars of dark dust, which the young stars above them light up and wear away. */
@@ -73,6 +73,12 @@ const FLASH = specks({
   move: 'vec3 move(vec3 p) { float f = poked < 60.0 ? exp(-poked * 0.9) * smoothstep(0.0, 0.12, poked) : 0.0; grow = 0.12 + f * 2.4; vTint.a *= 0.35 + f; return p; }',
 });
 
+/** A thin ring, facing us: how large the Sun would be here. */
+const SUN_SIZE = card({
+  size: 1,
+  paint: 'vec4 paint(vec2 p) { float r = length(p), a = atan(p.y, p.x); return vec4(vec3(0.91, 0.85, 0.65), exp(-pow((r - 0.9) * 210.0, 2.0)) * 0.6 * step(0.35, fract(a * 11.4592))); }',
+});
+
 const scenes: Scenes = {
   cradle: { Thing: together(CLOUD, BABIES), radius: 1, room: 0.94 },
   colours: {
@@ -97,8 +103,12 @@ const scenes: Scenes = {
     radius: 1, room: 0.95,
   },
   dwarf: {
-    Thing: star({ radius: 0.62, colours: ['#3d0400', '#e33a12', '#ffb070'], glow: ['#ff5a30', '#ff9a78'], bubbles: 1.8, activity: 1, reach: 3.4, spin: 0.5 }),
-    radius: 1, room: 0.85,
+    // Three tenths of the Sun. The ring is as wide as the Sun would be.
+    Thing: together(
+      star({ radius: 0.27, colours: ['#3d0400', '#e33a12', '#ffb070'], glow: ['#ff5a30', '#ff9a78'], bubbles: 1.8, activity: 1, reach: 3.4, spin: 0.5 }),
+      SUN_SIZE,
+    ),
+    radius: 1, room: 0.95,
   },
   giant: {
     Thing: star({

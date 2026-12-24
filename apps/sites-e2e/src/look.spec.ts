@@ -1,5 +1,5 @@
 // The look that all pages share (story.chapter, "The look"): a header that stays, things to press that can be told
-// from things to read, a page that never moves by itself, one pair of fonts.
+// from things to read, a page that moves only with the visitor, one pair of fonts.
 import AxeBuilder from '@axe-core/playwright';
 import { expect, type Page, test } from '@playwright/test';
 import { chapterTexts, expectNoSideways, sharedTexts, SITES, siteTexts, WCAG } from './sites';
@@ -65,22 +65,14 @@ for (const { name, site, path } of PAGES) {
       expect(bare).toEqual([]);
     });
 
-    test('CHAP-17 the page stays where the visitor left it', async ({ page, isMobile }) => {
+    test('CHAP-17 the page stays where a script, a link or a search left it', async ({ page }) => {
       await page.goto(path);
       await page.waitForLoadState('networkidle');
-      // Places between two stops, where a page that snaps would move on.
       for (const share of [0.13, 0.37, 0.52, 0.81, 0.44, 0.2]) {
         await scrollTo(page, share);
         const place = await scrolled(page);
-        await page.waitForTimeout(900);
+        await page.waitForTimeout(700);
         expect(await scrolled(page)).toBe(place);
-      }
-      test.skip(isMobile, 'A phone has no wheel.');
-      await page.mouse.move(400, 300);
-      const start = await scrolled(page);
-      for (let turn = 1; turn <= 5; turn++) {
-        await page.mouse.wheel(0, 120);
-        await expect.poll(() => scrolled(page)).toBe(start + turn * 120);
       }
     });
 
@@ -91,6 +83,34 @@ for (const { name, site, path } of PAGES) {
     });
   });
 }
+
+test('CHAP-17 a wheel that stops near a section eases to its start, and leaves it freely', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'A phone has no wheel.');
+  await page.goto('universe/en/stars/');
+  await page.waitForLoadState('networkidle');
+  const [first, second] = Object.keys(chapterTexts('universe', 'stars', 'en').stops);
+  /** Where the page stands when a link leads to a stop. */
+  const placeOf = async (stop = '') => {
+    await page.evaluate((id) => document.getElementById(id)?.scrollIntoView({ behavior: 'instant' }), stop);
+    return scrolled(page);
+  };
+  const next = await placeOf(second);
+  const start = await placeOf(first);
+  await page.mouse.move(400, 300);
+  // Three quarters of the way and then a little more: the page does the rest.
+  await page.mouse.wheel(0, Math.round((next - start) * 0.6));
+  await page.waitForTimeout(500);
+  expect(await scrolled(page)).toBeLessThan(next - 150);
+  await page.mouse.wheel(0, Math.round(next - 90 - (await scrolled(page))));
+  await expect.poll(() => scrolled(page)).toBe(next);
+  // A small step on: nothing pulls the visitor back.
+  await page.mouse.wheel(0, 100);
+  await page.waitForTimeout(700);
+  expect(await scrolled(page)).toBe(next + 100);
+  // And back again.
+  await page.mouse.wheel(0, -60);
+  await expect.poll(() => scrolled(page)).toBe(next);
+});
 
 test('CHAP-2 a press on a stop leads exactly there: nothing of the stop before it is left', async ({ page }) => {
   const stops = Object.keys(chapterTexts('universe', 'stars', 'en').stops);

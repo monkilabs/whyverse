@@ -17,6 +17,7 @@ import enShared from '../src/texts/en.json';
 import csShared from '../src/texts/cs.json';
 import type { GameProps, Piece, Stop, Story, Style } from '../src/types';
 import { stopAt } from '../src/useCurrentStop';
+import { settleAt } from '../src/useSettle';
 
 // A garden instead of a real chapter, so that no editor's change breaks these tests.
 
@@ -32,7 +33,7 @@ const story: Story = {
   gameFact: november.fact('real-garden', bees),
   stops: [
     {
-      ...look, id: 'gate', toy: { kind: 'press' },
+      ...look, id: 'gate', toy: { kind: 'press', lasts: 3 },
       pieces: [
         december.piece('gate-old', leaves, 'plain', 'left'),
         december.piece('gate-loud', leaves, 'shout', 'right'),
@@ -52,7 +53,7 @@ const story: Story = {
       ],
     },
     { ...look, id: 'hill', toy: { kind: 'dial', start: 0 }, pieces: [december.piece('hill-top', leaves, 'question', 'left')] },
-    { ...look, id: 'shed', toy: { kind: 'press' }, pieces: [december.piece('shed-full', leaves, 'plain', 'left')] },
+    { ...look, id: 'shed', toy: { kind: 'press', lasts: 0, again: true }, pieces: [december.piece('shed-full', leaves, 'plain', 'left')] },
   ],
 };
 
@@ -138,6 +139,7 @@ function layOut(tops: Record<string, number> = { gate: 1000, pond: 3000, hill: 5
     const top = topOf(this) - scrolled;
     return { x: 0, y: top, top, left: 0, width: 800, height: 1900, right: 800, bottom: top + 1900, toJSON: () => ({}) };
   });
+  Object.defineProperty(document.documentElement, 'scrollHeight', { configurable: true, value: 12_000 });
   Element.prototype.scrollIntoView = function (this: Element) {
     scrollTo(topOf(this));
   };
@@ -525,6 +527,51 @@ describe('story.chapter: things to do', () => {
     expect(before.map((status) => status.textContent).join(' ')).toContain(done);
   });
 
+  test('CHAP-9 the button is off as long as what it did lasts, and on again after that', async () => {
+    jest.useFakeTimers({ advanceTimers: true });
+    openGarden();
+    const button = screen.getByRole('button', { name: en.stops.gate.toy.label });
+    const press = () => fireEvent.click(button);
+    const said = () => screen.getByText(en.stops.gate.toy.done);
+    expect(button).not.toHaveAttribute('aria-disabled');
+    button.focus();
+    press();
+    expect(button).toHaveAttribute('aria-disabled', 'true');
+    expect(button).toHaveFocus();
+    const first = said();
+    act(() => { jest.advanceTimersByTime(2500); });
+    press(); // does nothing: a new announcement would be a new element
+    expect(said()).toBe(first);
+    act(() => { jest.advanceTimersByTime(600); });
+    expect(button).not.toHaveAttribute('aria-disabled');
+    press();
+    expect(button).toHaveAttribute('aria-disabled', 'true');
+    expect(said()).not.toBe(first);
+  });
+
+  test('CHAP-9 without motion the button stays off until the visitor comes back to the stop', async () => {
+    const { visit, user } = openGarden('en', { reducedMotion: true });
+    const button = () => screen.getByRole('button', { name: en.stops.gate.toy.label });
+    await user.click(button());
+    expect(button()).toHaveAttribute('aria-disabled', 'true');
+    visit('pond');
+    await expectAt('pond');
+    visit('gate');
+    await expectAt('gate');
+    expect(button()).not.toHaveAttribute('aria-disabled');
+    expect(screen.queryByText(en.stops.gate.toy.done)).not.toBeInTheDocument();
+  });
+
+  test('CHAP-9 a button that does something new with each press is never off', async () => {
+    const { visit, user } = openGarden();
+    visit('shed');
+    const button = await screen.findByRole('button', { name: en.stops.shed.toy.label });
+    for (let press = 0; press < 3; press += 1) {
+      await user.click(button);
+      expect(button).not.toHaveAttribute('aria-disabled');
+    }
+  });
+
   test.each(LOCALES)('CHAP-10 a slider with a name says its value in words, one for each third (%s)', async (locale) => {
     const { visit } = openGarden(locale);
     visit('pond');
@@ -716,6 +763,7 @@ describe('the look', () => {
     expect(goesTo('Whyverse')).toBe('/#en');
     expect(goesTo(enShared.site.family)).toBe('/#en');
     expect(goesTo(enShared.site.code)).toBe('https://github.com/monkilabs/whyverse');
+    expect(goesTo('© 2026 MonkiLabs')).toBe('https://monkilabs.dev');
     // Browsers go to the very top for this name, as long as nothing on the page has it.
     expect(goesTo(enShared.site.top)).toBe('#top');
     expect(document.getElementById('top')).toBeNull();
@@ -751,15 +799,88 @@ describe('the look', () => {
     }
   });
 
-  test('CHAP-17 nothing snaps, and a scroll of the visitor is answered with none by the page', async () => {
-    expect(styles).not.toMatch(/scroll-snap/);
-    const { scrollTo } = openGarden();
-    scrollTo(3333);
-    const byThePage = jest.spyOn(window, 'scrollTo');
-    const intoView = jest.spyOn(Element.prototype, 'scrollIntoView');
-    await act(() => new Promise<void>((done) => setTimeout(done, 700)));
-    expect(byThePage).not.toHaveBeenCalled();
-    expect(intoView).not.toHaveBeenCalled();
-    expect(window.scrollY).toBe(3333);
+  describe('CHAP-17 the page eases to the start of a section', () => {
+    test.each([
+      ['a start ahead on the way down', 200, 930, 1000],
+      ['a start ahead on the way up', 1900, 1080, 1000],
+      ['a start passed just now', 700, 1090, 1000],
+      ['the nearer one of two', 0, 1160, 1200],
+      ['none: too far before it', 200, 700, undefined],
+      ['none: too far behind it', 200, 1850, undefined],
+      ['none: the visitor is leaving this start', 3000, 3090, undefined],
+      ['none: the visitor left this start before', 3040, 3120, undefined],
+      ['none: the page did not move', 990, 990, undefined],
+    ])('%s', (_case, from, to, expected) => {
+      expect(settleAt([0, 1000, 1200, 3000], from, to, 150)).toBe(expected);
+    });
+
+    test('it goes on in the direction of the visitor, or back to what they passed, and never further than its reach', async () => {
+      const place = fc.integer({ min: 0, max: 20_000 });
+      await fc.assert(
+        fc.property(fc.array(place, { minLength: 1, maxLength: 12 }), place, place, fc.integer({ min: 1, max: 400 }), (starts, from, to, reach) => {
+          const start = settleAt(starts, from, to, reach);
+          if (start === undefined) return;
+          expect(starts).toContain(start);
+          expect(Math.abs(start - to)).toBeLessThanOrEqual(reach);
+          // Not where they came from, nor behind that.
+          expect(Math.sign(start - from)).toBe(Math.sign(to - from));
+        }),
+        { numRuns: 1000 },
+      );
+    });
+
+    const rest = () => act(() => new Promise<void>((done) => setTimeout(done, 400)));
+    const wheel = (page: ReturnType<typeof layOut>, to: number) => {
+      fireEvent.wheel(window, { deltaY: to - window.scrollY });
+      page.scrollTo(to);
+    };
+
+    test('a wheel that stops near a stop, near the minigame or near the top', async () => {
+      const page = openGarden();
+      for (const [to, expected] of [[2900, 3000], [8950, 9000], [90, 0]] as const) {
+        page.scrollTo(to === 90 ? 1500 : to - 800);
+        wheel(page, to);
+        await rest();
+        expect([to, window.scrollY]).toEqual([to, expected]);
+      }
+    });
+
+    test('a finger, but only once it is off the page', async () => {
+      const page = openGarden();
+      page.scrollTo(2000);
+      const finger = { touches: [{ identifier: 1 }] };
+      fireEvent.touchStart(window, finger);
+      fireEvent.touchMove(window, finger);
+      page.scrollTo(2920);
+      await rest();
+      expect(window.scrollY).toBe(2920);
+      fireEvent.touchEnd(window, { touches: [] });
+      await rest();
+      expect(window.scrollY).toBe(3000);
+    });
+
+    test('not between two sections, and not back to one that the visitor leaves', async () => {
+      const page = openGarden();
+      for (const [from, to] of [[2000, 2500], [3000, 3080], [3080, 3140], [5000, 4910]] as const) {
+        page.scrollTo(from);
+        wheel(page, to);
+        await rest();
+        expect([from, window.scrollY]).toEqual([from, to]);
+      }
+    });
+
+    test('not when something else moved the page, and not without motion', async () => {
+      const page = openGarden();
+      page.scrollTo(2920);
+      await rest();
+      expect(window.scrollY).toBe(2920);
+      await page.user.click(screen.getByRole('button', { name: LABELS.en.pause }));
+      page.scrollTo(2000);
+      wheel(page, 2920);
+      await rest();
+      expect(window.scrollY).toBe(2920);
+    });
+
+    test('the browser itself snaps nowhere', () => expect(styles).not.toMatch(/scroll-snap/));
   });
 });

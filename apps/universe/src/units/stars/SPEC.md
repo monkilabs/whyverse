@@ -21,6 +21,7 @@ A visitor learns that a star's mass decides everything: its colour, how long it 
 - STAR-6  Level `old` is won by a star that lives longer than 100 billion years. Otherwise the hint is `short`.
 - STAR-7  Level `blue` is won by a star hotter than 10,000 °C that lives at least 100 million years. Too cool: `cool`. Hot, but gone too soon: `short`.
 - STAR-8  Level `pulsar` is won by a star that ends as a neutron star. Otherwise the hint says `light` or `heavy`.
+- STAR-10  How hot the star is, how long it lives and how it ends are said only when the visitor checks. Before that they see its colour and its size.
 - STAR-9  Level `hole` is won by a star that ends as a black hole. Otherwise the hint says what it became: `light` for a white dwarf, `neutron` for a neutron star.
 
 ## Always true

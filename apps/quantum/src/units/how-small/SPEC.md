@@ -19,4 +19,4 @@ A visitor zooms from a grain down to quarks and learns how empty matter is, and 
 - SMALL-4  The glass goes in steps of ten, from 1 metre (step 0) to a millionth of a nanometre (step 15). The value is shown in words or numbers that the visitor's language uses.
 - SMALL-5  A cell is at step 5, a virus at step 7, an atom at step 10 and its core at step 14.
 - SMALL-6  Too far away gives `closer`, too close gives `back`.
-- SMALL-7  The picture names what fills it. Between an atom and its core it names nothing, because there is nothing.
+- SMALL-7  The visitor has to see what fills the picture: it is named only when they check, and the scale marks every step alike. Between an atom and its core it names nothing, because there is nothing.

@@ -19,6 +19,7 @@ A visitor learns that nature doesn't let anybody know a place and a speed exactl
 - BLUR-4  The blur of the speed is one half divided by the width of the cloud and by its mass: the best that Heisenberg's rule allows.
 - BLUR-5  The first gate stops a cloud that is too wide, the second one whose speed is too blurred. Level `narrow` has only the first gate, `steady` only the second, `both` and `heavy` have both.
 - BLUR-6  A cloud stopped by the first gate gives `wide`, by the second `fast`, and by both `neither`.
+- BLUR-8  How much blur a gate allows is marked on the bars only when the visitor checks.
 - BLUR-7  Level `heavy` can't be won with the lightest particle, however wide the cloud is.
 
 ## Always true

@@ -13,7 +13,7 @@ export const STORY: Story = {
   id: 'superposition',
   stops: [
     {
-      id: 'coin', toy: { kind: 'press' },
+      id: 'coin', toy: { kind: 'press', lasts: 5, again: true },
       pieces: [
         piece('coin-both', S.quantum, 'shout', 'left'),
         piece('coin-look', S.quantum, 'question', 'right'),
@@ -28,7 +28,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'cat', toy: { kind: 'press' },
+      id: 'cat', toy: { kind: 'press', lasts: 7 },
       pieces: [
         piece('cat-story', S.nobel25, 'shout', 'left'),
         piece('cat-real', S.nobel25, 'question', 'right'),

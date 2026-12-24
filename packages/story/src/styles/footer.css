@@ -18,8 +18,13 @@
 .foot-journeys p { font-size: 0.9375rem; line-height: 1.5; }
 .foot-promises { font-size: 0.9375rem; line-height: 1.5; }
 
-.site-foot .foot-links { display: flex; flex-wrap: wrap; gap: 0.25rem 2rem; margin: 2.75rem var(--side) 0; padding-top: 0.75rem; border-top: 1px solid var(--line); }
+.foot-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 2rem; margin: 2.75rem var(--side) 0; padding-top: 0.75rem; border-top: 1px solid var(--line); }
+.site-foot .foot-links { display: flex; flex-wrap: wrap; gap: 0.25rem 2rem; }
 .foot-links a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--sand); text-decoration-color: var(--amber); }
+.foot-maker { display: inline-flex; align-items: center; gap: 1rem; color: var(--sand); text-decoration: none; }
+.foot-maker span { text-decoration: underline 1px var(--amber); text-underline-offset: 0.22em; }
+.foot-maker:hover span { text-decoration-thickness: 2px; }
+.foot-maker svg { width: 4.75rem; height: auto; fill: currentColor; }
 
 /* As wide as the page. */
 .foot-word { display: block; width: calc(100% - 2 * var(--side)); height: auto; margin: clamp(1.5rem, 3vw, 2.5rem) var(--side) 0; overflow: visible; pointer-events: none; }

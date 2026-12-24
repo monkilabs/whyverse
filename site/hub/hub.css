@@ -61,8 +61,8 @@ nav a[aria-current] { background: var(--line); color: var(--text); }
 .questions h2 { font-size: clamp(2.25rem, 5vw, 4.25rem); }
 .questions h3 { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 1.25rem; font-size: 1rem; font-weight: 600; color: var(--muted); }
 .questions h3 img { width: 1.75rem; height: 1.75rem; }
-.questions li { padding-block: 0.6rem; }
-.questions a { color: var(--sand); font: 300 clamp(1.375rem, 2.2vw, 1.875rem)/1.25 Spectral, Georgia, serif; letter-spacing: -0.015em; text-decoration-color: var(--amber); text-wrap: balance; }
+.questions li { padding-block: 0.4rem; }
+.questions a { color: var(--sand); font: 300 1.125rem/1.35 Spectral, Georgia, serif; text-decoration-color: var(--amber); text-wrap: balance; }
 .questions a:hover { color: var(--text); }
 
 footer { overflow: clip; padding-block: clamp(3rem, 6vw, 5rem) clamp(0.75rem, 2vw, 1.5rem); background: var(--raised); color: var(--muted); }
@@ -70,6 +70,11 @@ footer { overflow: clip; padding-block: clamp(3rem, 6vw, 5rem) clamp(0.75rem, 2v
 .foot-columns ul { display: grid; align-content: start; gap: 0.9rem; font-size: 0.9375rem; line-height: 1.5; }
 .foot-line { max-width: 22rem; font: 300 1.5rem/1.35 Spectral, Georgia, serif; color: var(--text); }
 .foot-columns a { color: var(--sand); text-decoration-color: var(--amber); }
+.foot-row { display: flex; justify-content: flex-end; margin: 2.5rem var(--side) 0; padding-top: 0.75rem; border-top: 1px solid var(--line); }
+.foot-maker { display: inline-flex; align-items: center; gap: 1rem; color: var(--sand); text-decoration: none; }
+.foot-maker span { text-decoration: underline 1px var(--amber); text-underline-offset: 0.22em; }
+.foot-maker:hover span { text-decoration-thickness: 2px; }
+.foot-maker svg { width: 4.75rem; height: auto; fill: currentColor; }
 .foot-word { display: block; width: calc(100% - 2 * var(--side)); height: auto; margin: clamp(2rem, 4vw, 3rem) var(--side) 0; overflow: visible; pointer-events: none; }
 .foot-word text { font: 200 100px Spectral, Georgia, serif; fill: var(--line); }
 

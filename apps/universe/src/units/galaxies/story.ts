@@ -15,7 +15,7 @@ export const STORY: Story = {
   id: 'galaxies',
   stops: [
     {
-      id: 'milky', toy: { kind: 'press' },
+      id: 'milky', toy: { kind: 'press', lasts: 9 },
       pieces: [
         piece('milky-stars', S.howBig, 'shout', 'left'),
         piece('milky-size', S.galaxies, 'number', 'right'),
@@ -32,7 +32,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'meet', toy: { kind: 'press' },
+      id: 'meet', toy: { kind: 'press', lasts: 18 },
       pieces: [
         piece('meet-chance', S.andromeda, 'shout', 'left', { open: true, found: '2025-06-02' }),
         piece('meet-after', S.andromeda, 'question', 'right'),
@@ -47,7 +47,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'dots', toy: { kind: 'press' },
+      id: 'dots', toy: { kind: 'press', lasts: 11 },
       pieces: [
         piece('dots-what', S.dots, 'shout', 'left', { open: true }),
         piece('dots-ideas', S.dots, 'steps', 'right'),

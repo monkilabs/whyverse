@@ -23,7 +23,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'single', toy: { kind: 'press' },
+      id: 'single', toy: { kind: 'press', lasts: 12 },
       pieces: [
         piece('single-story', S.single, 'shout', 'left'),
         piece('single-who', S.tests, 'question', 'right'),
@@ -31,14 +31,14 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'peek', toy: { kind: 'press' },
+      id: 'peek', toy: { kind: 'press', lasts: 40 },
       pieces: [
         piece('peek-gone', S.tests, 'shout', 'right'),
         piece('peek-why', S.five, 'question', 'left'),
       ],
     },
     {
-      id: 'large', toy: { kind: 'press' },
+      id: 'large', toy: { kind: 'press', lasts: 5 },
       pieces: [
         piece('large-record', S.clumps, 'shout', 'left', { found: '2026-01-21' }),
         piece('large-limit', S.vienna, 'question', 'right'),

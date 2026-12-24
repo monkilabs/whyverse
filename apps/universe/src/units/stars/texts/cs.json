@@ -22,7 +22,7 @@
     },
     "dwarf": {
       "name": "Rudý trpaslík",
-      "tagline": "Malý, slabý a skoro věčný",
+      "tagline": "Malý, slabý a skoro věčný. Kruh je velký jako naše Slunce",
       "toy": {
         "label": "Spustit erupci",
         "done": "I malá hvězda dokáže velkou erupci."
@@ -120,6 +120,7 @@
     },
     "picture": {
       "label": "Hvězda {n, number}krát těžší než Slunce. Povrch: {heat, number} °C.",
+      "unknown": "Hvězda {n, number}krát těžší než Slunce. Jak je žhavá a jak dlouho září, uvidíte, až ji zkusíte.",
       "heat": "{n, number} °C",
       "life": "svítí",
       "end": "skončí jako",

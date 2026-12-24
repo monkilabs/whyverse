@@ -14,7 +14,7 @@ export const STORY: Story = {
   id: 'gravitational-waves',
   stops: [
     {
-      id: 'ripple', toy: { kind: 'press' },
+      id: 'ripple', toy: { kind: 'press', lasts: 5 },
       pieces: [
         piece('ripple-what', S.spacePlace, 'shout', 'left'),
         piece('ripple-einstein', S.tenYears, 'question', 'right'),
@@ -30,7 +30,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'ligo', toy: { kind: 'press' },
+      id: 'ligo', toy: { kind: 'press', lasts: 6.5 },
       pieces: [
         piece('ligo-tiny', S.tenYears, 'shout', 'left'),
         piece('ligo-arms', S.detector, 'number', 'right'),

@@ -11,6 +11,8 @@ import { Toy } from './Toy';
 import type { ChapterProps, Stop } from './types';
 import { useCurrentStop } from './useCurrentStop';
 import { useMotion } from './useMotion';
+import { usePress } from './usePress';
+import { useSettle } from './useSettle';
 import { useVisitorProgress } from './useVisitorProgress';
 import { WideDoor } from './WideDoor';
 
@@ -24,15 +26,14 @@ export function Chapter({ site, story, load, Game, next }: ChapterProps) {
   const { moving, toggle } = useMotion();
   const voyage = useRef<HTMLDivElement>(null);
   const ids = useMemo(() => story.stops.map(({ id }) => id) as [string, ...string[]], [story]);
+  const sections = useMemo(() => [...ids, 'game'], [ids]);
   const current = useCurrentStop(voyage, ids);
+  useSettle(sections, moving);
   const stop = story.stops.find(({ id }) => id === current) ?? story.stops[0];
 
-  const [pokes, setPokes] = useState<Record<string, number>>({});
   const [dials, setDials] = useState<Record<string, number>>({});
-  const poked = pokes[stop.id] ?? 0;
   const dial = dials[stop.id] ?? (stop.toy?.kind === 'dial' ? stop.toy.start : 0.5);
-  const poke = () => setPokes((all) => ({ ...all, [stop.id]: (all[stop.id] ?? 0) + 1 }));
-  const presses = Object.values(pokes).reduce((sum, count) => sum + count, 0);
+  const { presses, pressed, done, press } = usePress(stop, moving);
 
   return (
     <article className="chapter">
@@ -46,9 +47,9 @@ export function Chapter({ site, story, load, Game, next }: ChapterProps) {
             still={`${files.root}/stills/${story.id}/${current}.webp`}
             dial={dial}
             pokes={presses}
-            {...(stop.toy?.kind === 'press' && { onPoke: poke })}
+            {...(stop.toy?.kind === 'press' && !done && { onPoke: press })}
           />
-          <Toy key={stop.id} stop={stop} pokes={poked} onPoke={poke} dial={dial} onDial={(value) => setDials((all) => ({ ...all, [stop.id]: value }))} />
+          <Toy key={stop.id} stop={stop} says={pressed ? presses : 0} done={done} onPress={press} dial={dial} onDial={(value) => setDials((all) => ({ ...all, [stop.id]: value }))} />
         </div>
         <nav aria-label={t('stops')} className="rail">
           <ol>

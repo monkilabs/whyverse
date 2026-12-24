@@ -17,7 +17,7 @@ export const STORY: Story = {
   id: 'machines',
   stops: [
     {
-      id: 'pocket', toy: { kind: 'press' },
+      id: 'pocket', toy: { kind: 'press', lasts: 9 },
       pieces: [
         piece('pocket-where', S.tech, 'shout', 'left'),
         piece('pocket-lamp', S.tech, 'question', 'right'),
@@ -25,7 +25,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'clock', toy: { kind: 'press' },
+      id: 'clock', toy: { kind: 'press', lasts: 1, again: true },
       pieces: [
         piece('clock-second', S.second, 'shout', 'right'),
         piece('clock-exact', S.clocks, 'number', 'left'),
@@ -41,7 +41,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'computer', toy: { kind: 'press' },
+      id: 'computer', toy: { kind: 'press', lasts: 8 },
       pieces: [
         piece('computer-2026', S.ibm, 'shout', 'right', { found: '2026-07-30', open: true }),
         piece('computer-errors', S.ibm, 'question', 'left'),

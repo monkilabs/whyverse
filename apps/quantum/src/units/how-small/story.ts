@@ -32,7 +32,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'core', toy: { kind: 'press' },
+      id: 'core', toy: { kind: 'press', lasts: 8.6 },
       pieces: [
         piece('core-size', S.strong, 'number', 'left'),
         piece('core-parts', S.alice, 'plain', 'right'),
@@ -40,7 +40,7 @@ export const STORY: Story = {
       ],
     },
     {
-      id: 'quarks', toy: { kind: 'press' },
+      id: 'quarks', toy: { kind: 'press', lasts: 6 },
       pieces: [
         piece('quarks-three', S.strong, 'shout', 'right'),
         piece('quarks-mass', S.glue, 'question', 'left'),

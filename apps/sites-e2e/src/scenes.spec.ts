@@ -63,7 +63,9 @@ test.describe('without motion', () => {
     await page.locator('.toy-press').click();
     const pressed = await settled(page);
     expect(pressed.equals(untouched)).toBe(false);
-    await page.locator('.toy-press').click();
+    // What it did stays, so the button is off, and a press on it changes nothing.
+    await expect(page.locator('.toy-press')).toBeDisabled();
+    await page.locator('.toy-press').click({ force: true });
     expect((await settled(page)).equals(pressed)).toBe(true);
     await go(page, 'photo');
     await go(page, 'calm');

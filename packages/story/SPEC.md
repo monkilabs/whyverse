@@ -9,10 +9,11 @@ depends_on: [learning.facts, learning.minigame, learning.progress, stage.view]
 
 ## Purpose
 
-A chapter is a journey past a few pictures, with words around each one, things to press, and a minigame at the end. Every site builds its chapters from this unit, so a visitor learns once how they work, and an author only writes what is in them. The public types are in `src/types.ts`; `src/index.ts` exports `Chapter`, `chapter` and `Home`; `src/SiteFrame.tsx` exports `SiteFrame`, the header and the footer around every page; `src/brand.json` holds the name, the public address and the sign; `src/styles` has the look; `src/useCurrentStop.ts` exports `stopAt`; `src/define.ts` exports `isNew`, `factsOf` and `checkedOn`.
+A chapter is a journey past a few pictures, with words around each one, things to press, and a minigame at the end. Every site builds its chapters from this unit, so a visitor learns once how they work, and an author only writes what is in them. The public types are in `src/types.ts`; `src/index.ts` exports `Chapter`, `chapter` and `Home`; `src/SiteFrame.tsx` exports `SiteFrame`, the header and the footer around every page; `src/brand.json` holds the name, the public address and the sign; `src/styles` has the look; `src/useCurrentStop.ts` exports `stopAt`; `src/useSettle.ts` exports `settleAt`; `src/define.ts` exports `isNew`, `factsOf` and `checkedOn`.
 
 ```ts
 stopAt(sections: { id; top: number }[], line: number): id
+settleAt(starts: number[], from: number, to: number, reach: number): number | undefined
 isNew(found: string | undefined, today: string): boolean   // days such as 2026-12-23
 factsOf(story: Story): Fact[]
 ```
@@ -27,7 +28,7 @@ factsOf(story: Story): Fact[]
 - CHAP-6  Each stop names the source of every fact in it and the date it was checked, each source once. The fact beside the minigame has its source next to it.
 - CHAP-7  A fact that scientists still argue about says so.
 - CHAP-8  A fact about something found in the last two years is marked as new. On the day two years later the mark is gone, by itself, and a day that lies ahead has no mark.
-- CHAP-9  A stop with something to press has a button that says what it does. After a press, the page says in words what happened, and a screen reader announces it.
+- CHAP-9  A stop with something to press has a button that says what it does. After a press, the page says in words what happened, and a screen reader announces it. As long as what it did lasts, the button is off and looks it, unless each press does something new. Then it is on again, and at the latest when the visitor comes back to the stop.
 - CHAP-10  A stop with a dial has a slider with a name. It says its value in words, one for the lower third, one for the middle and one for the upper third.
 - CHAP-11  One button stops and starts all motion. When the visitor's system asks for less motion, the chapter begins still.
 - CHAP-12  The chapter ends with a link to all chapters and, when there is one, a link to the next chapter with its question. It says that the pictures are drawn. The page of the last chapter leads to the other site instead.
@@ -35,9 +36,9 @@ factsOf(story: Story): Fact[]
 - CHAP-14  When the page has come to rest, its address names the place: the current stop, the minigame, or nothing in the introduction. So a reload or a shared link opens the same place, whichever way the visitor came.
 - CHAP-15  On every page of a site, a header stays in sight wherever the visitor is. In it, Whyverse leads to the page where all journeys start, in the same language, and the site's name leads to the site's home page. A menu holds a link to every chapter, and the other languages lead to the same page in that language. Where there is no room for a name, its sign still leads there and still has the name for a screen reader.
 - CHAP-16  What can be pressed can be told from what can only be read, without a mouse: a link in the text is underlined, everything else that can be pressed has a border, a filled shape or a sign of its own, and amber is the colour of these things alone.
-- CHAP-17  The page scrolls as far as the visitor scrolls it, and stays there. It never moves by itself, and a wheel or a finger never snaps to a stop.
+- CHAP-17  When a visitor scrolls with a wheel, a finger or the keys and comes to rest near the start of a section, the page eases to exactly that start. The sections are the introduction, the stops and the minigame. Near means less than about a fifth of the window before it, or after it if they passed it in that move. The page never pulls them back to a section they are leaving, waits until no finger is on it, and gives way when they scroll on. Anywhere else it stays where they left it. Without motion it doesn't move by itself at all.
 - CHAP-18  The menu's button is called "Chapters" and, in a chapter, also says its number and title. The menu opens by a press or from the keyboard, also without scripts. It marks the chapter the visitor is in. It closes when the visitor picks a chapter, presses Escape, or goes on somewhere else on the page. After Escape the focus is back on the button.
-- CHAP-19  Every page of a site ends with a footer. It says what Whyverse and the site are about, that every fact has a source, that nothing about the visitor is sent anywhere, and who made the pictures. It leads to every chapter, to the other site and the page of all sites in the same language, to the source code, and back to the top.
+- CHAP-19  Every page of a site ends with a footer. It says what Whyverse and the site are about, that every fact has a source, that nothing about the visitor is sent anywhere, and who made the pictures. It has the copyright and the logo of MonkiLabs, which leads to its site. It leads to every chapter, to the other site and the page of all sites in the same language, to the source code, and back to the top.
 - CHAP-20  Every page carries what search engines and shared links show: its title with the site's name and Whyverse, what it is about, a picture, its public address, and its addresses in the other languages. The addresses start with `https://whyverse.org`, wherever the page was built for.
 
 ## The look
