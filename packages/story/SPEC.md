@@ -1,0 +1,45 @@
+---
+id: story.chapter
+risk: standard
+owner: etylsarin
+depends_on: [learning.facts, learning.minigame, learning.progress, stage.view]
+---
+
+# Chapter
+
+## Purpose
+
+A chapter is a journey past a few pictures, with words around each one, things to press, and a minigame at the end. Every site builds its chapters from this unit, so a visitor learns once how they work, and an author only writes what is in them. The public types are in `src/types.ts`; `src/index.ts` exports `Chapter`, `chapter` and `Home`; `src/SiteFrame.tsx` exports `SiteFrame`, the header and the footer around every page; `src/brand.json` holds the name, the public address and the sign; `src/styles` has the look; `src/useCurrentStop.ts` exports `stopAt`; `src/define.ts` exports `isNew`, `factsOf` and `checkedOn`.
+
+```ts
+stopAt(sections: { id; top: number }[], line: number): id
+isNew(found: string | undefined, today: string): boolean   // days such as 2026-12-23
+factsOf(story: Story): Fact[]
+```
+
+## Requirements
+
+- CHAP-1  A chapter shows its title and its introduction, then its stops in the order of the story, then its minigame. Each has a heading, and all of its words are in the page before any script runs, except the labels of what works only with scripts.
+- CHAP-2  A list of the stops is always at hand. Each entry leads to its stop, and the entry of the current stop is marked as current.
+- CHAP-3  The current stop is the last one that starts on or above the line where the visitor reads. Above the first stop, it is the first. It depends only on where the stops are now, and not on how the visitor got there, so the picture and the words always belong together.
+- CHAP-4  The arrow keys right and left turn the pages: from the introduction through all stops to the minigame, and back. They do nothing while the visitor uses a slider or plays the minigame.
+- CHAP-5  A question and a pin show a question or a name. What is behind them appears when the visitor opens them, with a mouse, a finger or the keyboard.
+- CHAP-6  Each stop names the source of every fact in it and the date it was checked, each source once. The fact beside the minigame has its source next to it.
+- CHAP-7  A fact that scientists still argue about says so.
+- CHAP-8  A fact about something found in the last two years is marked as new. On the day two years later the mark is gone, by itself, and a day that lies ahead has no mark.
+- CHAP-9  A stop with something to press has a button that says what it does. After a press, the page says in words what happened, and a screen reader announces it.
+- CHAP-10  A stop with a dial has a slider with a name. It says its value in words, one for the lower third, one for the middle and one for the upper third.
+- CHAP-11  One button stops and starts all motion. When the visitor's system asks for less motion, the chapter begins still.
+- CHAP-12  The chapter ends with a link to all chapters and, when there is one, a link to the next chapter with its question. It says that the pictures are drawn. The page of the last chapter leads to the other site instead.
+- CHAP-13  What the visitor set or opened at one stop doesn't change another stop.
+- CHAP-14  When the page has come to rest, its address names the place: the current stop, the minigame, or nothing in the introduction. So a reload or a shared link opens the same place, whichever way the visitor came.
+- CHAP-15  On every page of a site, a header stays in sight wherever the visitor is. In it, Whyverse leads to the page where all journeys start, in the same language, and the site's name leads to the site's home page. A menu holds a link to every chapter, and the other languages lead to the same page in that language. Where there is no room for a name, its sign still leads there and still has the name for a screen reader.
+- CHAP-16  What can be pressed can be told from what can only be read, without a mouse: a link in the text is underlined, everything else that can be pressed has a border, a filled shape or a sign of its own, and amber is the colour of these things alone.
+- CHAP-17  The page scrolls as far as the visitor scrolls it, and stays there. It never moves by itself, and a wheel or a finger never snaps to a stop.
+- CHAP-18  The menu's button is called "Chapters" and, in a chapter, also says its number and title. The menu opens by a press or from the keyboard, also without scripts. It marks the chapter the visitor is in. It closes when the visitor picks a chapter, presses Escape, or goes on somewhere else on the page. After Escape the focus is back on the button.
+- CHAP-19  Every page of a site ends with a footer. It says what Whyverse and the site are about, that every fact has a source, that nothing about the visitor is sent anywhere, and who made the pictures. It leads to every chapter, to the other site and the page of all sites in the same language, to the source code, and back to the top.
+- CHAP-20  Every page carries what search engines and shared links show: its title with the site's name and Whyverse, what it is about, a picture, its public address, and its addresses in the other languages. The addresses start with `https://whyverse.org`, wherever the page was built for.
+
+## The look
+
+One family for reading and headings, Spectral, and one for controls, Karla, each in several weights and in italics; no third one. One palette for all pages, in `src/styles/base.css`, that runs from cold to hot like a scale of temperature. Decided in `docs/architecture/adr-0005-one-look.md`. The sign and the name: `docs/brand.md`.

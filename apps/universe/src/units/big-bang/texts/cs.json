@@ -1,0 +1,157 @@
+{
+  "title": "Velký třesk a budoucnost",
+  "intro": "Všechno, co existuje, bylo kdysi horké, husté a maličké. 13,8 miliardy let od první vteřiny až k poslední hvězdě.",
+  "stops": {
+    "bang": {
+      "name": "Začátek",
+      "tagline": "Nebouchlo to v prostoru, vznikl sám prostor",
+      "toy": {
+        "label": "Spustit vesmír",
+        "done": "Prostor roste a všechno v něm chladne."
+      }
+    },
+    "soup": {
+      "name": "Horká polévka",
+      "tagline": "Prvních pár minut",
+      "toy": {
+        "label": "Nechat ji vychladnout",
+        "low": "jedna vteřina",
+        "middle": "minuta",
+        "high": "pár minut"
+      }
+    },
+    "glow": {
+      "name": "Nejstarší světlo",
+      "tagline": "Nejstarší snímek vesmíru",
+      "toy": {
+        "label": "Zvýšit kontrast",
+        "low": "jak ho vidíme",
+        "middle": "ostřeji",
+        "high": "teplé a chladné skvrny"
+      }
+    },
+    "dawn": {
+      "name": "První hvězdy",
+      "tagline": "Po velmi dlouhé noci",
+      "toy": {
+        "label": "Rozsvítit je",
+        "done": "Kolem každé z nich se plyn projasní."
+      }
+    },
+    "far": {
+      "name": "Kam až dohlédneme",
+      "tagline": "Nejvzdálenější galaxie, jakou známe",
+      "toy": {
+        "label": "Podívat se do minulosti",
+        "low": "dnes",
+        "middle": "miliardy let",
+        "high": "skoro začátek"
+      }
+    },
+    "end": {
+      "name": "A co pak?",
+      "tagline": "Jak to všechno může skončit",
+      "toy": {
+        "label": "Přetočit až na konec",
+        "low": "dnes",
+        "middle": "biliony let",
+        "high": "tma"
+      }
+    }
+  },
+  "facts": {
+    "bang-age": {
+      "number": "13,8",
+      "text": "miliardy let už vesmír roste. A nikdy nepřestal."
+    },
+    "bang-where": {
+      "front": "Kde se to stalo?",
+      "back": "<big>Všude.</big> Nevybuchlo to na jednom místě. Všechna místa byla blízko u sebe a prostor mezi nimi začal růst. Stalo se to i tam, kde právě jste."
+    },
+    "bang-hot": "Na začátku bylo všechno neuvěřitelně <big>horké a husté</big>. Žádné hvězdy, žádné atomy, jenom energie.",
+    "soup-second": "Po jedné vteřině byl vesmír <big>žhavá polévka</big> z maličkých částic. Světlo skrz ni neprošlo.",
+    "soup-minutes": {
+      "front": "Co vzniklo jako první?",
+      "back": "Jádra nejlehčích atomů: <big>vodík a helium</big>. Trvalo to jen pár minut. V každé sklenici vody je dodnes vodík z té doby."
+    },
+    "glow-when": "Asi po <big>380 000 letech</big> to vychladlo tak, že vznikly atomy. Mlha se rozplynula a světlo poprvé letělo volně.",
+    "glow-now": {
+      "front": "Kde je to světlo teď?",
+      "back": "Tady. Všude kolem nás. Zchladlo na <big>−270 °C</big>, takže ho očima nevidíme. Zvláštní dalekohledy ano."
+    },
+    "glow-spots": "Ty skvrny jsou maličké rozdíly v teplotě. Později z nich vyrostly galaxie. Je to <glow>zárodek všeho</glow>, co dnes vidíme.",
+    "dawn-dark": {
+      "number": "200 milionů",
+      "text": "let byl ve vesmíru úplná tma. Plyn tu byl, ale nic nesvítilo."
+    },
+    "dawn-hebe": "V prosinci 2026 našel Webbův teleskop stopy něčeho, co možná byly <big>jedny z úplně prvních hvězd</big>. Svítily asi 440 milionů let po začátku.",
+    "dawn-when": {
+      "front": "Kdy se rozsvítila první?",
+      "back": "Možná po 100 milionech let, možná později. Vědci to říkají na rovinu: <big>nevíme</big>."
+    },
+    "far-mom": "Nejvzdálenější galaxie, jakou známe, se jmenuje <big>MoM-z14</big>. Vidíme ji takovou, jaká byla jen 280 milionů let po velkém třesku.",
+    "far-red": {
+      "front": "Proč je tak rudá?",
+      "back": "Světlo z ní letělo tak dlouho, že ho <big>prostor natáhl</big>. Z modré je rudá a z rudé teplo, které vidí jen dalekohledy jako Webb."
+    },
+    "end-stars": "Každé hvězdě jednou dojde palivo. Poslední rudí trpaslíci zhasnou za <big>biliony let</big>. Pak bude tma.",
+    "end-how": {
+      "1": "Poroste navždy a bude v něm zima a prázdno.",
+      "2": "Jednou růst přestane.",
+      "3": "Zase se smrští."
+    },
+    "end-aside": "Většina vědců čeká <glow>první možnost</glow>. Temná energie to ale ještě může změnit.",
+    "timeline-real": "Kdyby celý příběh vesmíru trval jeden rok, první lidé by se objevili 31. prosince pozdě večer."
+  },
+  "game": {
+    "title": "Časová osa vesmíru",
+    "intro": "Cestujte časem a najděte správný okamžik. Dívejte se do okénka: ukazuje, jak vesmír vypadal.",
+    "check": "Zastavit tady",
+    "controls": {
+      "time": "Čas od velkého třesku"
+    },
+    "values": {
+      "time": "{n, select, 0 {1 vteřina} 1 {3 minuty} 2 {1 den} 3 {1 000 let} 4 {380 000 let} 5 {50 milionů let} 6 {200 milionů let} 7 {1 miliarda let} 8 {5 miliard let} 9 {9,3 miliardy let} 10 {10 miliard let} 11 {13,8 miliardy let} other {}}"
+    },
+    "picture": {
+      "label": "Okno do vesmíru v té době",
+      "scenes": {
+        "soup": "žhavá polévka protonů a neutronů, které víří sem a tam",
+        "nuclei": "protony a neutrony, některé už slepené po čtyřech",
+        "fog": "žhavá oranžová mlha, skrz kterou není nic vidět",
+        "clear": "mlha zprůhledněla a svítí tmavě rudě",
+        "dark": "tma a nikde ani světýlko",
+        "stars": "první jasné modré hvězdy ve tmě",
+        "galaxies": "malé galaxie, hodně blízko u sebe",
+        "sun": "mladá žlutá hvězda v prachovém disku",
+        "today": "velké galaxie daleko od sebe"
+      }
+    },
+    "levels": {
+      "clear": {
+        "title": "Mlha se zvedá",
+        "goal": "Zastavte, až bude vesmír průhledný.",
+        "takeaway": "380 000 let. Světlo z toho okamžiku pořád letí a pořád k nám dopadá."
+      },
+      "stars": {
+        "title": "První světlo",
+        "goal": "Zastavte, až se rozsvítí první hvězdy.",
+        "takeaway": "Asi 200 milionů let, ale přesně to nikdo neví. Webbův teleskop je právě teď hledá."
+      },
+      "home": {
+        "title": "Sluneční soustava",
+        "goal": "Zastavte, až se narodí Slunce a Země.",
+        "takeaway": "9,3 miliardy let. Vesmír už byl pěkně starý, když byl náš domov nový."
+      },
+      "nuclei": {
+        "title": "První jádra",
+        "goal": "Zastavte, až se v horké polévce tvoří první jádra atomů.",
+        "takeaway": "Po třech minutách bylo skoro hotovo: tři čtvrtiny vodíku, čtvrtina helia."
+      }
+    },
+    "hints": {
+      "early": "Moc brzy. Nechte chvíli běžet čas.",
+      "late": "Moc pozdě, už to bylo. Vraťte se."
+    }
+  }
+}

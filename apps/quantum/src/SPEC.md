@@ -1,0 +1,22 @@
+---
+id: quantum.home
+risk: low
+owner: etylsarin
+depends_on: [story.chapter, learning.progress]
+---
+
+# Home page of Quantum world
+
+## Purpose
+
+A visitor sees what the site is about, picks a chapter, and finds back to where they were. `src/home.tsx` exports `HomePage`; `src/chapters.ts` lists the chapters; the texts are in `src/texts`.
+
+## Requirements
+
+- QHOME-1  The page shows all chapters in the order of the journey: how small is small, atoms and light, the double slit, superposition, uncertainty, tunnelling, entanglement, quantum machines. Each has its title, a question and a link, over a picture from the chapter.
+- QHOME-2  The large button leads to the first chapter.
+- QHOME-3  A chapter whose minigame the visitor has played shows how many stars they have, out of how many. The levels that the page counts are the levels that the minigame has.
+- QHOME-4  When there is progress, the visitor can clear it. The page asks once more before it does.
+- QHOME-5  The page says that nothing about the visitor is sent anywhere, and who made the pictures.
+- QHOME-6  The page leads to Universe.
+- QHOME-7  Every text exists in every language of the site.

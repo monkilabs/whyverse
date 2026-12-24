@@ -1,0 +1,144 @@
+{
+  "title": "Exoplanety a život",
+  "intro": "Planety nemá jenom Slunce. Ani zdaleka. Poznejte světy se sedmi sousedy, světy bez slunce a možná i jeden se vzduchem.",
+  "stops": {
+    "crowd": {
+      "name": "Tolik světů",
+      "tagline": "A to teprve začínáme hledat",
+      "toy": {
+        "label": "Zamíchat",
+        "done": "Všechny jsou nakreslené. Takhle zblízka je nikdo neviděl."
+      }
+    },
+    "shadow": {
+      "name": "Prozradil je stín",
+      "tagline": "Jak najít to, co není vidět",
+      "toy": {
+        "label": "Zvětšit planetu",
+        "low": "jako Země",
+        "middle": "jako Neptun",
+        "high": "jako Jupiter"
+      }
+    },
+    "seven": {
+      "name": "Sedm sester",
+      "tagline": "Planety hvězdy TRAPPIST-1",
+      "toy": {
+        "label": "Ukázat obyvatelnou zónu",
+        "done": "Tady by voda mohla zůstat tekutá."
+      }
+    },
+    "air": {
+      "name": "Svět se vzduchem?",
+      "tagline": "LHS 1140 b, 48 světelných let od nás",
+      "toy": {
+        "label": "Zesílit vítr od hvězdy",
+        "done": "Takhle by za ní vlálo helium."
+      }
+    },
+    "rogue": {
+      "name": "Bez slunce",
+      "tagline": "Planeta, která přišla o hvězdu",
+      "toy": {
+        "label": "Posvítit na ni",
+        "low": "tma",
+        "middle": "svítání",
+        "high": "den"
+      }
+    },
+    "next": {
+      "name": "Hned vedle",
+      "tagline": "Proxima, nejbližší hvězda",
+      "toy": {
+        "label": "Poslat zprávu",
+        "done": "Dorazí za něco přes čtyři roky."
+      }
+    }
+  },
+  "facts": {
+    "crowd-count": {
+      "number": "6 000+",
+      "text": "planet u jiných hvězd už je potvrzených. V naší galaxii jsou jich nejspíš <glow>miliardy</glow>."
+    },
+    "crowd-word": {
+      "front": "Co je exoplaneta?",
+      "back": "Planeta, která neobíhá Slunce, ale <big>jinou hvězdu</big>. První jsme našli teprve asi před 30 lety."
+    },
+    "crowd-gaia": "V prosinci 2026 přidala mise Gaia přes <big>8 300 kandidátů</big>. Teď je potřeba každého z nich ověřit.",
+    "shadow-how": "Když planeta přejde před svou hvězdou, hvězda <big>o malinko potemní</big>. Znovu a znovu, jako hodiny.",
+    "shadow-size": {
+      "front": "Podle čeho poznáme, jak je velká?",
+      "back": "Velká planeta zakryje <big>víc světla</big> než malá. Čím hlubší pokles, tím větší planeta."
+    },
+    "shadow-aside": "Hvězda svítí tak silně, že planeta v její záři zanikne, jako <glow>světluška vedle reflektoru</glow>.",
+    "seven-rocky": "Sedm kamenných planet, všechny zhruba <big>velké jako Země</big>, kolem jedné malé rudé hvězdy.",
+    "seven-zone": {
+      "front": "Může tam být voda?",
+      "back": "Možná. Tři z nich jsou v <big>obyvatelné zóně</big>: není tam na tekutou vodu ani moc horko, ani moc zima. To ale ještě neznamená, že tam opravdu je."
+    },
+    "seven-close": "Drží se blízko u sebe. Všech sedm je ke své hvězdě blíž než <glow>Merkur</glow> ke Slunci.",
+    "air-helium": "V roce 2026 viděli astronomové, jak z téhle planety uniká <big>helium</big>. To by znamenalo, že má vzduch.",
+    "air-doubt": {
+      "title": "Ne tak rychle",
+      "text": "Webbův teleskop se díval taky a helium neviděl. Musíme se podívat znovu."
+    },
+    "air-first": "Byla by to první kamenná planeta v <glow>obyvatelné zóně</glow>, u které někdo našel známky vzduchu.",
+    "rogue-what": "Některé planety nemají <big>vůbec žádnou hvězdu</big>. Plují tmou mezi nimi.",
+    "rogue-aside": "Žádné svítání, žádná roční období, žádný rok. Astronomové jim říkají <glow>toulavé planety</glow>.",
+    "next-far": {
+      "number": "4,25",
+      "text": "světelného roku je to k Proximě Centauri. Má nejméně jednu planetu."
+    },
+    "next-jet": {
+      "front": "Jak dlouho by tam letělo letadlo?",
+      "back": "Asi <big>5 milionů let</big>."
+    },
+    "next-life": "Je tam někdo? <big>Nevíme.</big> Zatím jsme život našli jen na jednom místě: tady.",
+    "hunter-real": "TRAPPIST-1 e, kterou hledáte v poslední úrovni, opravdu existuje. Svou hvězdu oběhne asi za šest dní."
+  },
+  "game": {
+    "title": "Lovec planet",
+    "intro": "Tečky ukazují světlo hvězdy, měřené pořád dokola. Nastavte planetu tak, aby její čára šla přes tečky.",
+    "controls": {
+      "size": "Velikost",
+      "orbit": "Jeden oběh"
+    },
+    "values": {
+      "size": "{n, number} × Země",
+      "orbit": "{n, number} {n, plural, one {den} few {dny} many {dne} other {dní}}"
+    },
+    "picture": {
+      "label": "Hvězda, před kterou prochází planeta, a pod ní jas hvězdy za 20 dní",
+      "bright": "jas",
+      "days": "20 dní"
+    },
+    "levels": {
+      "big": {
+        "title": "Obr",
+        "goal": "Jak je tahle planeta velká? Trefíte hloubku poklesů?",
+        "takeaway": "Mezi takovými obry jsme našli první planety. Je nejsnazší si jich všimnout."
+      },
+      "rhythm": {
+        "title": "Rytmus",
+        "goal": "Jak dlouhý je tam rok? Trefíte rytmus?",
+        "takeaway": "Čas mezi dvěma poklesy je na té planetě jeden rok. Některé roky trvají jen pár dní."
+      },
+      "both": {
+        "title": "Obojí najednou",
+        "goal": "Teď potřebujete velikost i rytmus.",
+        "takeaway": "Dvě čísla z blikající hvězdy a znáte svět, který nikdo neviděl."
+      },
+      "earth": {
+        "title": "Jako ta naše",
+        "goal": "Hvězda je malá, poklesy maličké a tečky se třesou. Najděte malou planetu.",
+        "takeaway": "To byla TRAPPIST-1 e. Je skoro stejně velká jako Země a leží v obyvatelné zóně."
+      }
+    },
+    "hints": {
+      "small": "Vaše poklesy jsou moc mělké. Větší planeta zakryje víc světla.",
+      "large": "Vaše poklesy jsou moc hluboké. Zmenšete planetu.",
+      "quick": "Vaše poklesy přicházejí moc často. Chce to delší oběh.",
+      "slow": "Vaše poklesy jsou moc daleko od sebe. Chce to kratší oběh."
+    }
+  }
+}

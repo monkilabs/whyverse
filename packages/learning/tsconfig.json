@@ -1,0 +1,6 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "jsx": "react-jsx", "declaration": true, "outDir": "../../dist/packages/learning" },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "jest.config.ts"]
+}

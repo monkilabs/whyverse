@@ -1,0 +1,157 @@
+{
+  "title": "Big Bang and the future",
+  "intro": "Everything there is was once hot, dense and tiny. 13.8 billion years, from the first second to the very last star.",
+  "stops": {
+    "bang": {
+      "name": "The beginning",
+      "tagline": "Not a bang in space, but space itself",
+      "toy": {
+        "label": "Start the universe",
+        "done": "Space grows, and everything in it cools."
+      }
+    },
+    "soup": {
+      "name": "Hot soup",
+      "tagline": "The first few minutes",
+      "toy": {
+        "label": "Let it cool",
+        "low": "one second",
+        "middle": "a minute",
+        "high": "a few minutes"
+      }
+    },
+    "glow": {
+      "name": "The oldest light",
+      "tagline": "The earliest picture there is",
+      "toy": {
+        "label": "More contrast",
+        "low": "as we see it",
+        "middle": "sharper",
+        "high": "hot and cold spots"
+      }
+    },
+    "dawn": {
+      "name": "The first stars",
+      "tagline": "After a very long night",
+      "toy": {
+        "label": "Light them",
+        "done": "Around each of them, the gas clears."
+      }
+    },
+    "far": {
+      "name": "As far as we can see",
+      "tagline": "The most distant galaxy so far",
+      "toy": {
+        "label": "Look back in time",
+        "low": "today",
+        "middle": "billions of years",
+        "high": "almost the beginning"
+      }
+    },
+    "end": {
+      "name": "And then?",
+      "tagline": "How it may all end",
+      "toy": {
+        "label": "Go on to the end",
+        "low": "today",
+        "middle": "trillions of years",
+        "high": "dark"
+      }
+    }
+  },
+  "facts": {
+    "bang-age": {
+      "number": "13.8",
+      "text": "billion years ago, the universe began to grow. It has never stopped."
+    },
+    "bang-where": {
+      "front": "Where did it happen?",
+      "back": "<big>Everywhere.</big> It was no explosion at one place. All places were close together, then space grew between them. It happened right where you are, too."
+    },
+    "bang-hot": "At the start, everything was unbelievably <big>hot and dense</big>. There were no stars and no atoms, only energy.",
+    "soup-second": "After one second, the universe was a <big>glowing soup</big> of tiny particles. Light could not get through it.",
+    "soup-minutes": {
+      "front": "What formed first?",
+      "back": "The cores of the lightest atoms: <big>hydrogen and helium</big>. It took only a few minutes. Every glass of water still holds hydrogen from back then."
+    },
+    "glow-when": "After about <big>380,000 years</big> it was cool enough for atoms. The fog cleared, and light flew free for the first time.",
+    "glow-now": {
+      "front": "Where is that light now?",
+      "back": "Here. All around us. It has cooled to <big>−270 °C</big>, so our eyes can’t see it. Special telescopes can."
+    },
+    "glow-spots": "The spots are tiny differences in heat. Later, galaxies grew out of them. So this is the <glow>seed of everything</glow> we see today.",
+    "dawn-dark": {
+      "number": "200 million",
+      "text": "years long, the universe was dark. There was gas, but nothing that shone."
+    },
+    "dawn-hebe": "In December 2026, the Webb telescope found signs of what may be <big>some of the very first stars</big>. They shone about 440 million years after the start.",
+    "dawn-when": {
+      "front": "When did the first one light up?",
+      "back": "Maybe after 100 million years, maybe later. Scientists say it openly: <big>we don’t really know</big>."
+    },
+    "far-mom": "The most distant galaxy we know is called <big>MoM-z14</big>. We see it as it was only 280 million years after the Big Bang.",
+    "far-red": {
+      "front": "Why does it look so red?",
+      "back": "Its light has been on its way for so long that <big>space has stretched</big> it. Blue turns red, and red turns into heat that only telescopes like Webb can see."
+    },
+    "end-stars": "Every star runs out of fuel. The last red dwarfs will go out <big>trillions of years</big> from now. Then it gets dark.",
+    "end-how": {
+      "1": "It grows forever and gets cold and empty.",
+      "2": "It stops growing one day.",
+      "3": "It falls back together."
+    },
+    "end-aside": "Most scientists expect number <glow>one</glow>. But dark energy could still change that.",
+    "timeline-real": "If the whole story of the universe were one year long, the first people would appear late in the evening on 31 December."
+  },
+  "game": {
+    "title": "Cosmic timeline",
+    "intro": "Travel through time and find the right moment. Watch the window: it shows what the universe looked like.",
+    "check": "Stop here",
+    "controls": {
+      "time": "Time since the Big Bang"
+    },
+    "values": {
+      "time": "{n, select, 0 {1 second} 1 {3 minutes} 2 {1 day} 3 {1,000 years} 4 {380,000 years} 5 {50 million years} 6 {200 million years} 7 {1 billion years} 8 {5 billion years} 9 {9.3 billion years} 10 {10 billion years} 11 {13.8 billion years} other {}}"
+    },
+    "picture": {
+      "label": "A window into the universe at that time",
+      "scenes": {
+        "soup": "a glowing soup of protons and neutrons that whirl about",
+        "nuclei": "protons and neutrons, some of them stuck together in fours",
+        "fog": "a glowing orange fog, nothing to see through it",
+        "clear": "the fog has become see-through and glows dark red",
+        "dark": "darkness, without a single light",
+        "stars": "the first few bright blue stars in the dark",
+        "galaxies": "small galaxies, many of them close together",
+        "sun": "a young yellow star in a disc of dust",
+        "today": "large galaxies far apart"
+      }
+    },
+    "levels": {
+      "clear": {
+        "title": "The fog lifts",
+        "goal": "Stop when the universe becomes see-through.",
+        "takeaway": "380,000 years. The light from that moment is still on its way, and it still reaches us."
+      },
+      "stars": {
+        "title": "First light",
+        "goal": "Stop when the first stars shine.",
+        "takeaway": "About 200 million years, but nobody knows it exactly. The Webb telescope is looking for them right now."
+      },
+      "home": {
+        "title": "The solar system",
+        "goal": "Stop when the Sun and the Earth are born.",
+        "takeaway": "9.3 billion years. The universe was already pretty old when our home was new."
+      },
+      "nuclei": {
+        "title": "The first cores",
+        "goal": "Stop when the first atomic cores form in the hot soup.",
+        "takeaway": "After three minutes it was nearly over: three quarters hydrogen, one quarter helium."
+      }
+    },
+    "hints": {
+      "early": "Too early. Let some more time pass.",
+      "late": "Too late, you missed it. Go back."
+    }
+  }
+}

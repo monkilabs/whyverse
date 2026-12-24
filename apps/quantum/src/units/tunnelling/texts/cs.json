@@ -1,0 +1,105 @@
+{
+  "title": "Skrz zeď",
+  "intro": "Hoďte tisíckrát míčem o zeď a tisíckrát se vrátí. Elektron se někdy prostě nevrátí.",
+  "stops": {
+    "wall": {
+      "name": "Prostě skrz",
+      "tagline": "Bez díry, bez dveří",
+      "toy": {
+        "label": "Ztenčit zeď",
+        "low": "tlustá",
+        "middle": "tenčí",
+        "high": "úplně tenká"
+      }
+    },
+    "sun": {
+      "name": "Proč svítí Slunce",
+      "tagline": "Díky tunelování",
+      "toy": {
+        "label": "Přitlačit je k sobě",
+        "done": "Příliš pomalá na to, aby se dotkla, a přesto se spojila."
+      }
+    },
+    "needle": {
+      "name": "Hmatání atomů",
+      "tagline": "Jehla s jediným atomem na špičce",
+      "toy": {
+        "label": "Spustit jehlu níž",
+        "low": "daleko",
+        "middle": "blízko",
+        "high": "skoro se dotýká"
+      }
+    },
+    "hand": {
+      "name": "Vejde se do ruky",
+      "tagline": "Nobelova cena 2025",
+      "toy": {
+        "label": "Počkat",
+        "done": "Celý proud proklouzl najednou."
+      }
+    }
+  },
+  "facts": {
+    "wall-through": "Jediná částice někdy projde <big>rovnou skrz</big> zeď, kterou by nikdy nepřelezla.",
+    "wall-how": {
+      "front": "Udělá si díru?",
+      "back": "Ne. Její vlna sahá kousek <big>do zdi</big>. Když je zeď tenká, trocha vlny vyjde na druhé straně. A s ní i šance, že ji tam najdete."
+    },
+    "wall-you": "Člověk by to musel zkoušet <glow>mnohem déle, než je vesmír starý</glow>.",
+    "sun-cold": "Uvnitř Slunce je vlastně <big>moc zima</big>. Jádra atomů se odpuzují a jsou moc pomalá, aby se dotkla.",
+    "sun-trick": {
+      "front": "Tak proč svítí?",
+      "back": "Protože se občas dvě z nich poslední kousek <big>protunelují</big>. Bez toho by nesvítilo a nebyli bychom ani my."
+    },
+    "needle-how": "Elektrony přeskakují mezeru mezi jehlou a povrchem. Čím je menší, tím <big>víc</big> jich projde. Jehla tak rozezná každý atom.",
+    "needle-name": {
+      "front": "Jak se ta věc jmenuje?",
+      "back": "<big>Rastrovací tunelový mikroskop</big>. Postavili ho v Curychu a jeho tvůrci za něj v roce 1986 dostali Nobelovu cenu."
+    },
+    "needle-push": "Umí dokonce <glow>posouvat jednotlivé atomy</glow>. Nejmenší stavebnice na světě.",
+    "hand-circuit": "John Clarke, Michel Devoret a John Martinis postavili elektrický obvod <big>velký jako čip do dlaně</big>. Skrz zeď prošel celý najednou.",
+    "hand-why": {
+      "front": "Proč je to důležité?",
+      "back": "Protože dřív si lidé mysleli, že to umí jen maličké částice. Takové obvody jsou dnes srdcem mnoha <big>kvantových počítačů</big>."
+    },
+    "tunnel-real": "Tunelování vysvětluje i to, proč se některé atomy samy rozpadají. To byl v roce 1928 jeho první úspěch."
+  },
+  "game": {
+    "title": "Skrz zeď",
+    "intro": "Kolik ze stovky elektronů projde? Zeď i energii nastavujete vy.",
+    "check": "Vystřelit sto",
+    "controls": {
+      "thick": "Tloušťka zdi",
+      "energy": "Energie"
+    },
+    "values": {
+      "thick": "{n, number, ::.00} nm",
+      "energy": "{n, number, percent} výšky zdi"
+    },
+    "picture": {
+      "label": "Zeď. Vlevo elektrony, které se odrazily, vpravo ty, které prošly.",
+      "through": "{n, number} ze 100"
+    },
+    "levels": {
+      "half": {
+        "title": "Každý druhý",
+        "goal": "Udělejte zeď tak tenkou, aby prošla asi polovina.",
+        "takeaway": "Ani jeden nemá dost energie, aby zeď přeskočil. A přesto je polovina na druhé straně."
+      },
+      "energy": {
+        "title": "Pevná zeď",
+        "goal": "Zeď zůstane, jak je. Dostaňte jich skrz 20 změnou energie.",
+        "takeaway": "Víc energie pomáhá, i když na přeskočení nestačí."
+      },
+      "rare": {
+        "title": "Jen jeden",
+        "goal": "Teď ať projde asi jeden ze sta.",
+        "takeaway": "O kousek tlustší a skoro nic neprojde. Proto jehla cítí atomy tak přesně."
+      }
+    },
+    "hints": {
+      "few": "Prošlo jich moc málo.",
+      "many": "Prošlo jich moc."
+    }
+  }
+}

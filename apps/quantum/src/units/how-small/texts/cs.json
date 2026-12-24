@@ -1,0 +1,130 @@
+{
+  "title": "Jak malé je malé?",
+  "intro": "Vezměte cokoli: kamínek, kapku vody, vlastní ruku. Podívejte se blíž a ještě blíž. Za atomy to začne být opravdu zvláštní.",
+  "stops": {
+    "atoms": {
+      "name": "Všechno jsou atomy",
+      "tagline": "Řada za řadou, tady v krystalu soli",
+      "toy": {
+        "label": "Přiblížit",
+        "low": "zrnko",
+        "middle": "blíž",
+        "high": "jednotlivé atomy"
+      }
+    },
+    "cloud": {
+      "name": "Mrak, ne planeta",
+      "tagline": "Jak atom vypadá doopravdy",
+      "toy": {
+        "label": "Přidat elektronu energii",
+        "low": "klid",
+        "middle": "víc",
+        "high": "hodně"
+      }
+    },
+    "core": {
+      "name": "Jádro",
+      "tagline": "Skoro celá váha, skoro žádné místo",
+      "toy": {
+        "label": "Ukázat skutečnou velikost",
+        "done": "Sotva je vidět, a i tohle je pořád příliš velké."
+      }
+    },
+    "quarks": {
+      "name": "Tři kvarky",
+      "tagline": "A spousta lepidla",
+      "toy": {
+        "label": "Vytáhnout jeden",
+        "done": "Pouto prasklo a z jeho energie vznikly dva nové kvarky. Samotný se nikdy neobjeví."
+      }
+    },
+    "end": {
+      "name": "Je to konec?",
+      "tagline": "Menší než malé",
+      "toy": {
+        "label": "Přibližovat dál",
+        "low": "atom",
+        "middle": "proton",
+        "high": "?"
+      }
+    }
+  },
+  "facts": {
+    "atoms-all": "Všechno, čeho se můžeme dotknout, je z <big>atomů</big>. Kámen, voda, vzduch i my sami.",
+    "atoms-hair": {
+      "front": "Kolik atomů se vejde na šířku vlasu?",
+      "back": "Přes <big>200 000</big> atomů zlata vedle sebe. A to je vlas sám dost tenký."
+    },
+    "atoms-aside": "V soli se střídají dva druhy: <glow>sodík a chlor</glow>.",
+    "cloud-not": "Elektrony se často kreslí jako malé planety. To je <big>špatně</big>. Elektron je spíš mrak: může být tady, nebo tam.",
+    "cloud-dots": {
+      "front": "Co ta záře znamená?",
+      "back": "Kde je jasno, tam byste elektron <big>pravděpodobně</big> našli. Kde je tma, tam nikdy. Víc než „pravděpodobně“ příroda neprozradí."
+    },
+    "cloud-shapes": "S větší energií dostává mrak nové tvary. Povolené jsou jen <glow>některé</glow>.",
+    "core-size": {
+      "number": "10 000×",
+      "text": "menší než atom, nebo ještě míň, takové je jádro. Kdyby byl atom fotbalový stadion, jádro by byl hrášek uprostřed hřiště."
+    },
+    "core-parts": "Je z <red>protonů</red> a <blue>neutronů</blue>. Počet protonů rozhoduje, co to je: 1 je vodík, 79 zlato.",
+    "core-empty": {
+      "title": "Skoro prázdno",
+      "text": "Mezi jádrem a okrajem atomu není <glow>vůbec nic pevného</glow>, jen mrak elektronů."
+    },
+    "quarks-three": "V každém protonu jsou <big>tři kvarky</big>. Drží je silná síla, jako gumička, která se nikdy nepřetrhne.",
+    "quarks-mass": {
+      "front": "Vážíme tolik kvůli kvarkům?",
+      "back": "Skoro vůbec. Je v nich méně než <big>1 %</big> hmotnosti protonu. Zbytek je čistá energie toho lepidla. Jsme tedy hlavně z energie."
+    },
+    "quarks-alone": "Samotný kvark ještě <glow>nikdy nikdo neviděl</glow>.",
+    "end-point": "V CERNu hledali, jestli je něco uvnitř kvarků, až do <big>0,00000​00000​00000​00001 metru</big>. Nic nenašli.",
+    "end-aside": "Možná jsou kvarky konec. Možná jen potřebujeme <glow>lepší lupu</glow>. Neví to nikdo.",
+    "zoom-real": "Každý krok v této hře zmenšuje desetkrát. Od člověka k atomu je to jen deset kroků a od atomu k jádru další čtyři."
+  },
+  "game": {
+    "title": "Přibližování",
+    "intro": "Nastavte lupu tak, aby hledaná věc vyplnila obrázek.",
+    "check": "To je ono",
+    "controls": {
+      "power": "Na obrázku je"
+    },
+    "values": {
+      "power": "{n, select, 0 {1 m} 1 {10 cm} 2 {1 cm} 3 {1 mm} 4 {desetina mm} 5 {setina mm} 6 {tisícina mm} 7 {desetitisícina mm} 8 {10 nanometrů} 9 {1 nanometr} 10 {desetina nanometru} 11 {0,01 nm} 12 {0,001 nm} 13 {0,000 1 nm} 14 {0,000 01 nm} 15 {0,000 001 nm} other {}}"
+    },
+    "picture": {
+      "label": "Kulatý pohled skrz lupu",
+      "child": "vy",
+      "ant": "mravenec",
+      "cell": "buňka",
+      "virus": "virus",
+      "atom": "atom",
+      "core": "jádro"
+    },
+    "levels": {
+      "cell": {
+        "title": "Buňka",
+        "goal": "Najděte buňku své kůže.",
+        "takeaway": "Asi setina milimetru. Skládáme se z bilionů takových."
+      },
+      "virus": {
+        "title": "Virus",
+        "goal": "A teď menší: najděte virus.",
+        "takeaway": "Stokrát menší než buňka. Obyčejný mikroskop ho neukáže."
+      },
+      "atom": {
+        "title": "Atom",
+        "goal": "Ještě menší: najděte atom.",
+        "takeaway": "Desetina nanometru. Tady začíná kvantový svět."
+      },
+      "core": {
+        "title": "Jeho jádro",
+        "goal": "A teď jádro uvnitř atomu. Cestou je dlouhý prázdný úsek.",
+        "takeaway": "Mezitím tři prázdné kroky, každý desetkrát menší. Tolik „ničeho“ je v atomu."
+      }
+    },
+    "hints": {
+      "closer": "Je to ještě menší. Přibližte víc.",
+      "back": "Moc blízko, to už je uvnitř. Oddalte to."
+    }
+  }
+}

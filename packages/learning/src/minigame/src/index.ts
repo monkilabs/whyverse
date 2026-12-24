@@ -1,0 +1,1 @@
+export { MinigameFrame } from './MinigameFrame';

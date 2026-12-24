@@ -1,0 +1,71 @@
+{
+  "version": "1.17.0",
+  "ide": "claude-code",
+  "ides": [
+    "claude-code"
+  ],
+  "installedAt": "2026-12-22T22:37:06.389Z",
+  "updatedAt": "2026-12-23T02:19:37.042Z",
+  "commandNamespace": "oc",
+  "managedPaths": {
+    "framework": [
+      ".claude/agents/",
+      ".claude/skills/",
+      ".claude/commands/oc/"
+    ],
+    "customizable": [
+      ".opencastle/",
+      ".mcp.json"
+    ],
+    "merged": [
+      "CLAUDE.md"
+    ]
+  },
+  "createdConfigs": [
+    ".mcp.json"
+  ],
+  "stack": {
+    "ides": [
+      "claude-code"
+    ],
+    "techTools": [
+      "nextjs",
+      "chrome-devtools",
+      "playwright",
+      "nx"
+    ],
+    "teamTools": [
+      "github"
+    ]
+  },
+  "repoInfo": {
+    "packageManager": "npm",
+    "monorepo": "nx",
+    "frameworks": [
+      "next"
+    ],
+    "testing": [
+      "chrome-devtools",
+      "playwright"
+    ],
+    "cicd": [
+      "github-actions"
+    ],
+    "styling": [
+      "tailwind"
+    ],
+    "codeHosts": [
+      "github"
+    ],
+    "configFiles": [
+      ".github/dependabot.yml",
+      "jest.config.ts",
+      "next.config.ts",
+      "nx.json",
+      "package-lock.json",
+      "package.json",
+      "playwright.config.ts",
+      "tailwind.config.js"
+    ]
+  }
+}

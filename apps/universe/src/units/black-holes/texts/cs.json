@@ -1,0 +1,149 @@
+{
+  "title": "Černé díry",
+  "intro": "Místa, kde gravitace porazí všechno, i světlo. Ohýbají prostor, natahují hvězdy a některé spí kousek od nás.",
+  "stops": {
+    "hole": {
+      "name": "Odsud není návratu",
+      "tagline": "Jak vypadá černá díra zblízka",
+      "toy": {
+        "label": "Naklonit disk",
+        "low": "zespodu",
+        "middle": "z boku",
+        "high": "shora"
+      }
+    },
+    "fall": {
+      "name": "Natažená do vlákna",
+      "tagline": "Co čeká toho, kdo se přiblíží moc",
+      "toy": {
+        "label": "Vhodit hvězdu",
+        "done": "Bližší strana je přitahována silněji než vzdálenější a z hvězdy je vlákno."
+      }
+    },
+    "calm": {
+      "name": "Žádný vysavač",
+      "tagline": "Z dálky je prostě jenom těžká",
+      "toy": {
+        "label": "Vyměnit Slunce za černou díru",
+        "done": "Planety obíhají dál. Jen je tma."
+      }
+    },
+    "heart": {
+      "name": "V srdci naší galaxie",
+      "tagline": "Sagittarius A*, čtěte „á hvězda“",
+      "toy": {
+        "label": "Zrychlit čas",
+        "low": "pomalu",
+        "middle": "rychleji",
+        "high": "desítky let za chvilku"
+      }
+    },
+    "photo": {
+      "name": "První snímek",
+      "tagline": "Prstenec světla, který vyfotilo půl světa",
+      "toy": {
+        "label": "Přidat dalekohledy",
+        "low": "jeden dalekohled",
+        "middle": "pár",
+        "high": "všechny najednou"
+      }
+    },
+    "asleep": {
+      "name": "Spící",
+      "tagline": "Černé díry, kterých si nikdo nevšiml",
+      "toy": {
+        "label": "Vyhledat ji",
+        "done": "Prozradí ji jen světlo, které ohýbá."
+      }
+    }
+  },
+  "facts": {
+    "hole-what": "Černá díra přitahuje tak silně, že neuteče <big>ani světlo</big>.",
+    "hole-horizon": {
+      "front": "Kde začíná?",
+      "back": "Na <big>horizontu událostí</big>. Jeho překročení byste vůbec nepocítili. Cesta zpátky by ale už nevedla."
+    },
+    "hole-disk": {
+      "front": "Žhavý disk",
+      "back": "Plyn na cestě dovnitř. Tře se a září. Ta část <glow>nad</glow> dírou je ve skutečnosti za ní: díra ohne její světlo přes vršek."
+    },
+    "hole-size": {
+      "title": "Malé i obrovské",
+      "text": "Některé černé díry váží jako pár <glow>hvězd</glow>. Jiné jako <glow>miliardy</glow> hvězd."
+    },
+    "fall-word": {
+      "front": "Má to nějaké jméno?",
+      "back": "Má a astronomové ho používají zcela vážně: <big>špagetifikace</big>."
+    },
+    "fall-how": "Blízko díry by vás gravitace táhla za <big>nohy</big> mnohem víc než za <big>hlavu</big>. Natáhla by vás do délky.",
+    "fall-aside": "V dostatečné vzdálenosti se nic z toho neděje.",
+    "fall-jets": "Nespadne tam všechno. Část plynu vystřelí pryč ve dvou výtryscích, <glow>skoro tak rychle jako světlo</glow>.",
+    "calm-sun": {
+      "front": "A kdyby se jí stalo naše Slunce?",
+      "back": "Země by ji obíhala <big>úplně stejně</big>. Stejná hmota, stejný tah. Jen by byla velká tma a zima."
+    },
+    "calm-suck": "Černé díry nic <big>nevysávají</big>. Potíže má jen to, co se dostane příliš blízko.",
+    "heart-mass": {
+      "number": "4,3 milionu",
+      "text": "Sluncí. Tolik váží černá díra uprostřed Mléčné dráhy."
+    },
+    "heart-stars": {
+      "front": "Jak jsme ji našli?",
+      "back": "Sledovali jsme, jak hvězdy krouží kolem <big>něčeho tmavého</big>. Z jejich rychlosti jsme spočítali, jak je to těžké."
+    },
+    "heart-far": "Je <big>26 000 světelných let</big> daleko. Nás nijak neohrožuje.",
+    "photo-when": "V roce 2019 jsme jednu viděli <big>poprvé</big>: M87*, obra 55 milionů světelných let odsud.",
+    "photo-how": {
+      "front": "Který dalekohled to dokáže?",
+      "back": "Sám žádný. Dalekohledy <big>po celém světě</big> se dívaly zároveň a fungovaly jako jeden velký jako Země."
+    },
+    "photo-shadow": "Tmavá skvrna je její <glow>stín</glow>. Je asi dvakrát větší než díra sama.",
+    "asleep-gaia": "V prosinci 2026 našla mise Gaia najednou <big>23 spících černých děr</big>. Nic do nich nepadá, a tak nic nezáří.",
+    "asleep-how": {
+      "front": "Jak najít něco černého ve tmě?",
+      "back": "Podle průvodce. Prozradí ji hvězda, která <big>krouží kolem ničeho</big>."
+    },
+    "bend-real": "Černé díry světlo opravdu ohýbají. Proto je kolem M87* prstenec při pohledu z kterékoli strany."
+  },
+  "game": {
+    "title": "Ohyb světla",
+    "intro": "Pošlete paprsek kolem černé díry. Čím blíž proletí, tím víc se ohne.",
+    "check": "Vyslat světlo",
+    "controls": {
+      "aim": "Jak daleko vedle díry míříte"
+    },
+    "values": {
+      "aim": "{n, number, ::.00} × její poloměr"
+    },
+    "picture": {
+      "label": "Černá díra, vlevo lampa a dalekohled. Paprsek musí dorazit do dalekohledu."
+    },
+    "levels": {
+      "nudge": {
+        "title": "Jemný ohyb",
+        "goal": "Ohněte světlo jen trochu, ať dorazí do dalekohledu.",
+        "takeaway": "Takhle ohýbají světlo i celé galaxie. Fungují jako obrovské lupy."
+      },
+      "corner": {
+        "title": "Za roh",
+        "goal": "Dalekohled je dole. Zatočte světlo do pravého úhlu.",
+        "takeaway": "Blízko černé díry je vidět i za roh."
+      },
+      "back": {
+        "title": "Zpátky k odesílateli",
+        "goal": "Otočte světlo úplně, ať se vrátí zpátky.",
+        "takeaway": "Tady jsou vidět i vlastní záda."
+      },
+      "edge": {
+        "title": "Na hraně",
+        "goal": "Dostaňte se co nejblíž, ale o světlo nepřijďte. Musí se stočit ještě víc než předtím.",
+        "takeaway": "O chlup blíž a obíhalo by díru pořád dokola, nebo by spadlo dovnitř. Odtud se bere jasný prstenec na fotce."
+      }
+    },
+    "hints": {
+      "fell": "Bylo to moc blízko a světlo je pryč. Zamiřte dál.",
+      "little": "Málo se ohnulo. Zkuste to blíž.",
+      "much": "Ohnulo se moc. Držte si větší odstup."
+    }
+  }
+}

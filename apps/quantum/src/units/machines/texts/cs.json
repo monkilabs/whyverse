@@ -1,0 +1,127 @@
+{
+  "title": "Kvantové stroje",
+  "intro": "Zní to jako kouzla, ale máte to v kapse. A co přijde teď, možná spočítá věci, které žádný počítač neumí.",
+  "stops": {
+    "pocket": {
+      "name": "V každé kapse",
+      "tagline": "Používáme to každý den",
+      "toy": {
+        "label": "Zapnout",
+        "done": "Každé světýlko je elektron, který skočil."
+      }
+    },
+    "clock": {
+      "name": "Nejlepší hodiny",
+      "tagline": "Tikají atomy",
+      "toy": {
+        "label": "Odpočítat další vteřinu",
+        "done": "Atom cesia za tu dobu kmitne devětmiliardkrát."
+      }
+    },
+    "qubit": {
+      "name": "Nula a jedna",
+      "tagline": "Obojí v jednom qubitu",
+      "toy": {
+        "label": "Otočit qubitem",
+        "low": "0",
+        "middle": "0 i 1",
+        "high": "1"
+      }
+    },
+    "computer": {
+      "name": "Zlatý lustr",
+      "tagline": "Kvantový počítač zevnitř",
+      "toy": {
+        "label": "Spustit výpočet",
+        "done": "Úplně dole je větší zima než ve vesmíru."
+      }
+    },
+    "open": {
+      "name": "Co nikdo neví",
+      "tagline": "Největší hádanka pořád čeká",
+      "toy": {
+        "label": "Podívat se blíž",
+        "low": "hladké",
+        "middle": "hrbolaté?",
+        "high": "pěna?"
+      }
+    }
+  },
+  "facts": {
+    "pocket-where": "Lasery, lampy, čipy: všechny fungují jen díky tomu, že elektrony skáčou v <big>přesných krocích</big>.",
+    "pocket-lamp": {
+      "front": "Jak svítí zářivka?",
+      "back": "Trubicí uhánějí elektrony a narážejí do atomů rtuti. Ty si energii vezmou, skočí a vrátí ji jako <big>světlo</big>."
+    },
+    "pocket-aside": "Většinu cesty k vám tahle stránka letěla jako <glow>světlo ve skleněném vlákně</glow>, které vytvořil laser.",
+    "clock-second": "Atom cesia kmitne přesně <big>9 192 631 770krát</big>. To je jedna vteřina, úředně a na celém světě.",
+    "clock-exact": {
+      "number": "30 miliard",
+      "text": "let by nejlepší hodiny běžely, než by se spletly o vteřinu. Vesmír není ani z poloviny tak starý."
+    },
+    "clock-use": {
+      "front": "Kdo to potřebuje?",
+      "back": "Třeba <big>navigace</big>. Hodiny v družicích posílají čas a z maličkých rozdílů telefon spočítá, kde je."
+    },
+    "qubit-what": "Obyčejný bit je <big>0 nebo 1</big>. Qubit může být <big>0 i 1</big> naráz, dokud se někdo nepodívá.",
+    "qubit-many": {
+      "front": "A když jich je víc?",
+      "back": "Dva drží 4 odpovědi naráz, tři 8, deset 1 024. U <big>300</big> je jich víc než atomů v celém viditelném vesmíru."
+    },
+    "qubit-shy": {
+      "title": "Snadno je něco vyruší",
+      "text": "Trocha tepla, malé drcnutí a qubit <glow>všechno zapomene</glow>. Proto se tak těžko staví."
+    },
+    "computer-2026": "V červenci 2026 počítala IBM s Chicagskou univerzitou se <big>70 chráněnými qubity</big>. Trvalo to 15 minut. Prý by to žádný obyčejný počítač v rozumném čase nezvládl.",
+    "computer-errors": {
+      "front": "Proč „chráněnými“?",
+      "back": "Qubity dělají chyby. Proto jich pracuje víc jako <big>jeden tým</big> a navzájem se opravují. To je velký pokrok roku 2026."
+    },
+    "computer-not": "Běžné programy nezrychlí. Hodí se na několik <glow>velmi zvláštních</glow> úloh: nové materiály, léky, šifry.",
+    "open-gravity": "Kvantová fyzika vysvětluje to nejmenší, gravitace to největší. <big>Nejdou dohromady.</big> Jak by mohly, nikdo neví.",
+    "open-look": {
+      "front": "A co vlastně znamená „podívat se“?",
+      "back": "O tom se vědci přou už <big>sto let</big>. Výpočty sedí vždycky. Ale co nám říkají o světě, to je pořád otevřené."
+    },
+    "open-aside": "Takže pořád <glow>zbývá co objevovat</glow>.",
+    "door-real": "Tohle je trik Lova Grovera z roku 1996. U milionu dveří potřebuje obyčejné hledání průměrně půl milionu pokusů. To kvantové asi 800."
+  },
+  "game": {
+    "title": "Které dveře?",
+    "intro": "Za jedněmi dveřmi je poklad. Kvantový počítač se zeptá všech naráz, ale odpověď musí vyrůst: každým kolem jsou správné dveře pravděpodobnější. Kdy se podíváte?",
+    "check": "Podívat se teď",
+    "controls": {
+      "rounds": "Kola"
+    },
+    "values": {
+      "rounds": "{n, number}"
+    },
+    "picture": {
+      "label": "Spousta dveří a graf, jak jistý si byl počítač po každém vyzkoušeném počtu kol.",
+      "sure": "jak jistý",
+      "rounds": "kola",
+      "chance": "{n, number, percent}"
+    },
+    "levels": {
+      "four": {
+        "title": "4 dveře",
+        "goal": "Kolik kol, než si bude počítač jistý?",
+        "takeaway": "Stačí jedno kolo. Bez počítače je to průměrně víc než dva pokusy."
+      },
+      "sixteen": {
+        "title": "16 dveří",
+        "goal": "Teď ho najděte mezi 16.",
+        "takeaway": "Tři kola místo osmi pokusů."
+      },
+      "sixty": {
+        "title": "64 dveří",
+        "goal": "Pozor: víc kol není vždycky líp.",
+        "takeaway": "Šest kol. Když pokračujete, správné dveře zase slábnou. Kvantové vlny se houpou zpátky."
+      }
+    },
+    "hints": {
+      "few": "Moc brzy. Ještě si není dost jistý.",
+      "many": "Příliš pozdě. Vlna se už zhoupla zpátky."
+    }
+  }
+}

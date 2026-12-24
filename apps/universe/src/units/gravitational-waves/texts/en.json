@@ -1,0 +1,120 @@
+{
+  "title": "Gravitational waves",
+  "intro": "Space can shake. When two black holes crash, the shaking runs through the whole universe, and through us. Since 2015 we can measure it.",
+  "stops": {
+    "ripple": {
+      "name": "Space can shake",
+      "tagline": "Like a pond, only everywhere",
+      "toy": {
+        "label": "Drop something heavy",
+        "done": "It runs outwards, at the speed of light."
+      }
+    },
+    "pair": {
+      "name": "The last orbits",
+      "tagline": "Two black holes, closer and closer",
+      "toy": {
+        "label": "Move them closer",
+        "low": "far apart",
+        "middle": "closer",
+        "high": "about to crash"
+      }
+    },
+    "ligo": {
+      "name": "An ear for space",
+      "tagline": "LIGO listens with light",
+      "toy": {
+        "label": "Send a wave through",
+        "done": "One arm gets longer, the other shorter. In reality, unimaginably less."
+      }
+    },
+    "catch": {
+      "name": "390 and counting",
+      "tagline": "Every dot is a crash",
+      "toy": {
+        "label": "Go through the years",
+        "low": "2015",
+        "middle": "2020",
+        "high": "2026"
+      }
+    }
+  },
+  "facts": {
+    "ripple-what": "When heavy things move, they send <big>ripples through space itself</big>. They race away at the speed of light.",
+    "ripple-einstein": {
+      "front": "Who thought of that?",
+      "back": "<big>Albert Einstein</big>, about a hundred years before anybody could measure one."
+    },
+    "ripple-you": "A wave stretches you a little and squeezes you a little. You <glow>don’t notice a thing</glow>.",
+    "pair-first": "The first wave we ever caught came from two black holes. Each was about <big>30 times</big> as heavy as the Sun.",
+    "pair-when": {
+      "number": "1.3 billion",
+      "text": "years ago they crashed. The wave travelled all that time and reached us in <glow>September 2015</glow>."
+    },
+    "pair-steps": {
+      "1": "They circle around each other.",
+      "2": "The waves carry energy away, so they get closer and faster.",
+      "3": "They crash. One black hole is left."
+    },
+    "ligo-arms": {
+      "number": "4 km",
+      "text": "long is each arm of LIGO. Laser light runs up and down in both and compares them."
+    },
+    "ligo-tiny": "It notices when an arm changes by less than <big>1/10,000</big> of the width of a proton. A proton is the core of the smallest atom.",
+    "ligo-aside": "A lorry driving past shakes it too. That is why there are <glow>two LIGOs</glow>, far apart: a real wave shakes both.",
+    "catch-count": "Up to May 2026, the detectors had caught <big>390</big> waves. In 2015 there was one.",
+    "catch-new": {
+      "front": "Why are there so many now?",
+      "back": "The detectors have become <big>much more sensitive</big>. They hear crashes that are farther away and quieter."
+    },
+    "catch-sense": {
+      "title": "A new sense",
+      "text": "Before, we could only <glow>look</glow> at the universe. Now we can <glow>listen</glow> too, even to things that don’t shine."
+    },
+    "chirp-real": "Scientists compare real waves with thousands of ready-made ones, just like in this game. The best match tells them how heavy the black holes were."
+  },
+  "game": {
+    "title": "Match the chirp",
+    "intro": "The grey line is what the detector heard. Change your own wave until it lies on top. Press “Listen” to hear both.",
+    "controls": {
+      "mass": "Mass of both together",
+      "near": "Loudness"
+    },
+    "values": {
+      "mass": "{n, number} × the Sun",
+      "near": "{n, number}"
+    },
+    "picture": {
+      "label": "Two waves on top of each other: the measured one and yours",
+      "listen": "Listen"
+    },
+    "levels": {
+      "first": {
+        "title": "The first one",
+        "goal": "This is what the first wave of 2015 looked like. How heavy were they?",
+        "takeaway": "Together about 60 Suns. You have just repeated a discovery that won a Nobel Prize."
+      },
+      "light": {
+        "title": "Two light ones",
+        "goal": "This wave wiggles much faster. What does that tell you?",
+        "takeaway": "Light pairs circle faster before they crash, so their waves are higher and last longer."
+      },
+      "quiet": {
+        "title": "Far away",
+        "goal": "Now the loudness counts too.",
+        "takeaway": "A quiet wave comes from far away. That is how scientists tell the distance."
+      },
+      "noise": {
+        "title": "In the noise",
+        "goal": "Real detectors rumble all the time. Find the wave hidden in there.",
+        "takeaway": "Most waves are quieter than the noise. Only comparing brings them out."
+      }
+    },
+    "hints": {
+      "heavier": "Your wave wiggles too fast. Make them heavier.",
+      "lighter": "Your wave wiggles too slowly. Make them lighter.",
+      "louder": "The rhythm fits! But it has to be louder.",
+      "quieter": "The rhythm fits! But it has to be quieter."
+    }
+  }
+}

@@ -1,0 +1,217 @@
+/* A chapter: a picture that stays in place, and words that gather around it. */
+
+.voyage {
+  position: relative;
+  /* Words come in from the sides. Not `hidden`: that would make the picture's place scroll away. */
+  overflow-x: clip;
+  --top: calc(var(--head) + var(--bar));
+  --high: 44svh;
+  /* The radius of the thing on the screen. The camera (viewOf in StageView.tsx) uses the same shares. */
+  --r: min(0.33 * var(--high), 35vw);
+}
+.chapter { background: var(--ink); }
+
+/* On a phone the picture has the upper part. The words come up from below and pass under it. */
+.voyage-scene {
+  position: sticky;
+  z-index: 5;
+  top: var(--top);
+  height: var(--high);
+  margin-top: var(--top);
+  overflow: clip;
+  background: var(--ink);
+}
+.voyage-scene .stage { mask-image: linear-gradient(to bottom, #000 calc(100% - 1rem), transparent); }
+
+/* What can be done with the picture. */
+.toy { position: absolute; z-index: 4; inset: auto 0 0.75rem; display: grid; justify-items: center; gap: 0.5rem; padding-inline: 1rem; pointer-events: none; }
+.toy > * { pointer-events: auto; }
+.toy-press { min-height: 2.75rem; padding: 0.45rem 1.25rem; font-size: 1rem; }
+.toy-says { max-width: 26rem; font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 1.125rem; line-height: 1.3; text-align: center; text-shadow: 0 0 0.6rem var(--ink), 0 0 0.25rem var(--ink); }
+.toy-dial { justify-items: stretch; width: min(100%, 22rem); margin-inline: auto; gap: 0; }
+.toy-dial label { display: grid; text-align: center; }
+.toy-label { font-weight: 600; text-shadow: 0 0 0.6rem var(--ink), 0 0 0.3rem var(--ink); }
+.toy-ends { display: flex; justify-content: space-between; gap: 1rem; font-size: 0.875rem; line-height: 1.2; color: var(--muted); text-shadow: 0 0 0.5rem var(--ink), 0 0 0.25rem var(--ink); }
+.toy-ends span:last-child { text-align: right; }
+
+/* A slider: a thin line, and an amber handle on it. */
+.voyage input[type="range"], .game input[type="range"] { appearance: none; width: 100%; height: 2.5rem; background: none; cursor: grab; }
+.voyage input[type="range"]:active, .game input[type="range"]:active { cursor: grabbing; }
+.voyage input[type="range"]::-webkit-slider-runnable-track, .game input[type="range"]::-webkit-slider-runnable-track { height: 2px; background: var(--mint); }
+.voyage input[type="range"]::-moz-range-track, .game input[type="range"]::-moz-range-track { height: 2px; background: var(--mint); }
+.voyage input[type="range"]::-webkit-slider-thumb, .game input[type="range"]::-webkit-slider-thumb { appearance: none; width: 1.5rem; height: 1.5rem; margin-top: calc(-0.75rem + 1px); border: 0; border-radius: 50%; background: var(--amber); box-shadow: 0 0 0 0.3rem var(--ink); }
+.voyage input[type="range"]::-moz-range-thumb, .game input[type="range"]::-moz-range-thumb { width: 1.5rem; height: 1.5rem; border: 0; border-radius: 50%; background: var(--amber); box-shadow: 0 0 0 0.3rem var(--ink); }
+
+/* The words. */
+.opening, .stop { position: relative; z-index: 1; padding-inline: var(--side); scroll-margin-top: calc(var(--bar) + var(--high) - 1rem); }
+.opening { display: grid; align-content: start; gap: 1.25rem; padding-top: 1.75rem; padding-bottom: 4rem; min-height: 50svh; }
+.opening h1 { font-size: clamp(3.25rem, 15vw, 9.5rem); line-height: 0.92; letter-spacing: -0.04em; }
+.opening p { font-family: var(--serif); font-weight: 300; font-size: 1.4375rem; line-height: 1.35; max-width: 30rem; margin-bottom: 1.5rem; }
+
+.onward { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; font-weight: 600; }
+.onward::after { content: "↓"; }
+
+.stop { display: grid; gap: 1.75rem; padding-block: 2rem 5rem; }
+.stop-main, .stop-more { display: grid; gap: 1.75rem; justify-items: start; align-content: start; }
+/* A name is as large as its longest word allows. `--letter` is how wide a letter is. */
+.stop h2 { --letter: 0.5; --room: calc(100vw - 2 * var(--side)); --most: 17vw; --tall: 46vw; font-size: min(var(--most), var(--tall) / var(--lines), var(--room) / (var(--letters) * var(--letter))); line-height: 0.92; letter-spacing: -0.035em; }
+.tagline { margin-top: 0.8rem; font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 1.4375rem; line-height: 1.2; color: var(--mint); }
+
+/* Weights and sizes do the work, with one colour to help: mint is what matters. */
+.big { font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 1.55em; line-height: 0.95; letter-spacing: -0.02em; color: var(--mint); }
+.in-red { color: var(--copper); }
+.in-blue { color: var(--mint); }
+.glow { font-weight: 600; color: var(--mint); }
+.hand { font-family: var(--serif); font-style: italic; font-weight: 300; color: var(--mint); }
+
+.badge { display: inline-block; padding: 0.1em 0.5em; border: 1px solid currentColor; border-radius: 2px; font-family: var(--sans); font-style: normal; font-weight: 600; font-size: 0.8125rem; line-height: 1.35; letter-spacing: 0; vertical-align: 0.15em; text-shadow: none; }
+.badge-new { background: var(--mint); border-color: var(--mint); color: var(--ink); }
+.badge-open { color: var(--sand); }
+
+.piece { max-width: 27rem; overflow-wrap: break-word; }
+.plain { font-size: 1.0625rem; }
+.shout { font-family: var(--serif); font-weight: 300; font-size: clamp(1.625rem, 6.4vw, 2rem); line-height: 1.16; letter-spacing: -0.015em; }
+.shout .glow { font-weight: 600; }
+.note { font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 1.3125rem; line-height: 1.3; color: var(--sand); }
+.note .hand, .note .big { font-style: normal; }
+.aside { font-size: 1.0625rem; color: var(--muted); }
+.aside .glow { color: var(--text); }
+
+.number { display: grid; gap: 0.5rem; font-size: 1.0625rem; }
+.number-value { font-family: var(--serif); font-weight: 200; font-size: clamp(3rem, 15vw, 4.5rem); line-height: 0.85; letter-spacing: -0.045em; font-variant-numeric: lining-nums; color: var(--mint); }
+
+/* A widespread mistake, put right. */
+.warn { padding: 1.1rem 1.25rem 1.2rem; background: color-mix(in srgb, var(--deep) 38%, var(--ink)); }
+.warn-title { margin-bottom: 0.4rem; font-family: var(--serif); font-weight: 600; font-size: 1.25rem; line-height: 1.2; color: var(--sand); }
+
+/* A question. The answer opens under it. */
+.question { width: min(100%, 25rem); }
+.question summary { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 1rem; min-height: 2.75rem; padding-block: 0.4rem; cursor: pointer; list-style: none; }
+.question summary::-webkit-details-marker { display: none; }
+.question-front { font-family: var(--serif); font-weight: 300; font-size: 1.375rem; line-height: 1.25; color: var(--amber); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+.question-front .glow, .question-front .big, .question-front .hand { color: inherit; }
+.question summary:hover .question-front { text-decoration-thickness: 2px; }
+.question summary::after, .pin summary::before { content: ""; flex: none; width: 1.75rem; height: 1.75rem; border: 1px solid var(--amber); border-radius: 50%; background: linear-gradient(var(--amber) 0 0) center / 0.8rem 1.5px no-repeat, linear-gradient(var(--amber) 0 0) center / 1.5px 0.8rem no-repeat; transition: background-size 0.25s, background-color 0.2s; }
+.question summary:hover::after { background-color: color-mix(in srgb, var(--amber) 20%, transparent); }
+.question[open] summary::after, .pin[open] summary::before { background-size: 0.8rem 1.5px, 1.5px 0; }
+.question-back { padding-block: 0.35rem 0.5rem; }
+
+/* A few steps, one after the other. */
+.arc-badges:empty { display: none; }
+.steps { display: grid; gap: 0.65rem; counter-reset: step; }
+.steps li { counter-increment: step; display: grid; grid-template-columns: 1.6rem 1fr; gap: 0.6rem; align-items: baseline; }
+.steps li::before { content: counter(step); font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 1.625rem; line-height: 1; color: var(--mint); font-variant-numeric: lining-nums; }
+
+.arc-picture { display: none; }
+
+.pins { display: grid; gap: 0.5rem; justify-items: start; }
+.pin { max-width: 27rem; }
+.pin summary { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; color: var(--amber); font-weight: 600; cursor: pointer; list-style: none; }
+.pin summary::-webkit-details-marker { display: none; }
+.pin summary::before { background-color: color-mix(in srgb, var(--ink) 75%, transparent); }
+.pin-name { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+.pin summary:hover .pin-name { text-decoration-thickness: 2px; }
+.pin-text { margin-top: 0.3rem; }
+
+.stop-foot { display: flex; flex-wrap: wrap; align-items: start; justify-content: space-between; gap: 0.5rem 1.5rem; }
+.sources { position: relative; max-width: 30rem; font-size: 0.9375rem; color: var(--muted); }
+.sources summary { display: inline-flex; align-items: center; min-height: 2.75rem; cursor: pointer; color: var(--amber); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.25em; }
+.sources-list { display: grid; gap: 0.5rem; padding-bottom: 0.5rem; }
+.fact-note { font-size: 0.9375rem; line-height: 1.4; color: var(--muted); }
+.fact-note-date { white-space: nowrap; }
+
+/* The minigame. It covers the scene, which then stops drawing. */
+.game { position: relative; z-index: 6; padding: 5rem var(--side) 3rem; scroll-margin-top: var(--bar); background: var(--raised); }
+.game > * { max-width: 76rem; margin-inline: auto; }
+.game-head { display: grid; gap: 1rem; margin-bottom: 2.5rem; }
+.game-head h2 { font-size: clamp(2.75rem, 8vw, 6rem); letter-spacing: -0.04em; }
+.game-head p { font-family: var(--serif); font-weight: 300; font-size: 1.375rem; line-height: 1.35; max-width: 42rem; }
+.game-real { margin-top: 3rem; display: grid; gap: 0.5rem; }
+.game-real > * { max-width: 42rem; }
+.game-real > p:first-child { font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 1.3125rem; line-height: 1.35; color: var(--sand); }
+
+.chapter-end { position: relative; z-index: 6; background: var(--ink); }
+.chapter-notes { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.75rem 3rem; padding: 2.5rem var(--side); }
+.chapter-honest { max-width: 44rem; color: var(--muted); font-size: 0.9375rem; }
+
+@media (min-width: 900px) {
+  .voyage { --high: calc(100svh - var(--top)); --r: min(0.31 * var(--high), 19vw); --third: calc(2 * var(--r) + 1rem); }
+  .voyage-scene .stage { mask-image: none; }
+
+  .toy { inset: auto calc(50% - 13rem) 1.6rem; }
+
+  /* The scene stays, and the words slide over it: each stop is a spread of its own. */
+  .voyage-scene { z-index: 0; margin-bottom: calc(-1 * var(--high)); }
+  .opening, .stop { scroll-margin-top: var(--bar); pointer-events: none; min-height: var(--high); }
+  .opening > *, .stop a, .stop button, .stop summary, .stop input, .stop details[open], .stop .piece { pointer-events: auto; }
+  /* The buttons of the picture lie over the words' empty middle. */
+  .toy { z-index: 2; }
+
+  .opening, .stop { grid-template-columns: minmax(0, 1fr) var(--third) minmax(0, 1fr); }
+  .opening { align-content: center; align-items: center; padding-block: 3rem; }
+  .opening h1 { font-size: clamp(3.5rem, 8vw, 9.5rem); }
+  .opening > div { grid-column: 3; }
+
+  .stop { grid-template-rows: minmax(0, 1fr) auto; gap: 0; padding-block: 2.25rem 1rem; }
+  .stop-main { grid-column: 1; }
+  .stop-more { grid-column: 3; }
+  .stop[data-turned] .stop-main { grid-column: 3; }
+  .stop[data-turned] .stop-more { grid-column: 1; }
+  .stop-main, .stop-more { grid-row: 1; grid-template-columns: minmax(0, 1fr); align-content: space-evenly; gap: 0.9rem; container-type: inline-size; }
+  .stop-foot { grid-column: 1 / -1; grid-row: 2; align-items: end; }
+  .stop-foot .sources[open] .sources-list { position: absolute; bottom: 100%; width: 28rem; padding: 1rem 1.25rem; background: var(--raised); box-shadow: 0 0 0 1px var(--line); }
+
+  .stop h2 { --room: calc((100vw - 2 * var(--side) - 4rem - 2 * var(--r)) / 2); --most: min(9vw, 17svh); --tall: 30svh; }
+
+  /* Above and below the middle of the picture there is more room, so the words lean in. */
+  .stop-main > *, .stop-more > * { max-width: min(100%, 26rem); }
+  .stop-heading { max-width: none; }
+  .stop-more, .stop[data-turned] .stop-main { justify-items: start; padding-left: 1.75rem; }
+  .stop-main, .stop[data-turned] .stop-more { padding-left: 0; padding-right: 1.75rem; }
+  .stop[data-turned] .stop-main { padding-right: 0; }
+  .stop:not([data-turned]) .stop-main > :last-child:nth-child(n + 3), .stop[data-turned] .stop-more > :last-child:nth-child(n + 3) { margin-left: 1.5rem; margin-right: -1.5rem; }
+  .stop[data-turned] .stop-more > :first-child:nth-last-child(n + 2) { margin-left: 1.5rem; }
+  .stop-more > :first-child:nth-last-child(n + 3), .stop-more > :last-child:nth-child(n + 3), .stop[data-turned] .stop-main > :first-child:nth-last-child(n + 3), .stop[data-turned] .stop-main > :last-child:nth-child(n + 3) { margin-left: -0.75rem; }
+  .stop[data-turned] .stop-more > :first-child:nth-last-child(n + 3) { margin-left: 1.5rem; margin-right: -1.5rem; }
+
+  .stop :is(.plain, .number, .shout, .note, .aside, .tagline, .question, h2) { text-shadow: 0 0 1rem var(--ink), 0 0 0.3rem var(--ink); }
+  .shout { font-size: clamp(1.4375rem, 2vw, 2.125rem); }
+  /* As large as the column allows for about ten letters. */
+  .number-value { font-size: clamp(2.25rem, min(5.4vw, 19cqi), 6rem); }
+
+  /* The line along the picture's edge. */
+  .arc { display: contents; }
+  .arc-badges { position: absolute; z-index: 3; left: 50%; top: calc(var(--high) / 2 - var(--r) * 1.3); translate: -50% 0; }
+  .arc-line { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .arc-picture { position: absolute; display: block; pointer-events: none; top: calc(var(--high) / 2 - var(--box) / 2); left: 50%; width: var(--box); height: var(--box); translate: -50% 0; --box: calc(var(--r) * 10 / 3); overflow: visible; }
+  .arc-picture text { fill: var(--sand); font-family: var(--serif); font-style: italic; font-weight: 300; letter-spacing: 0.01em; paint-order: stroke; stroke: rgb(0 18 25 / 0.7); stroke-width: 5px; stroke-linejoin: round; }
+
+  /* Pins sit on the picture, with their names beside them. */
+  .pins { display: block; }
+  .pin { position: absolute; z-index: 3; left: calc(50% + var(--x) * var(--r)); top: calc(var(--high) / 2 + var(--y) * var(--r)); translate: -0.875rem -1.375rem; max-width: none; }
+  .pin[open] { z-index: 6; }
+  .pin-name { white-space: nowrap; text-shadow: 0 0 0.6rem var(--ink), 0 0 0.25rem var(--ink), 0 0 0.15rem var(--ink); }
+  .pin-text { position: absolute; width: 18rem; margin-top: 0; padding: 0.9rem 1.1rem 1rem; background: var(--raised); box-shadow: 0 0 0 1px var(--line); }
+  .pin[data-to="left"] { left: auto; right: calc(50% - var(--x) * var(--r)); translate: 0.875rem -1.375rem; }
+  .pin[data-to="left"] summary { flex-direction: row-reverse; }
+  .pin[data-to="left"] .pin-text { right: 0; }
+
+  .stop:not([data-current]) .pin { visibility: hidden; }
+}
+
+/* Only for visitors who like motion, and only once the page can move things. */
+@media (prefers-reduced-motion: no-preference) {
+  .question[open] .question-back, .pin[open] .pin-text, .toy-says span { animation: appear 0.45s var(--calm); }
+  @keyframes appear { from { opacity: 0; translate: 0 -0.4rem; } }
+}
+
+@media (min-width: 900px) and (prefers-reduced-motion: no-preference) {
+  /* The words of a stop appear with its picture, and leave with it. */
+  .voyage[data-moving="true"] :is(.stop-main > *, .stop-more > *, .stop-foot) { transition: opacity 0.6s var(--calm) var(--late, 0s); }
+  .stop-main > :nth-child(2), .stop-more > :nth-child(1) { --late: 0.08s; }
+  .stop-main > :nth-child(3), .stop-more > :nth-child(2) { --late: 0.16s; }
+  .stop-main > :nth-child(n + 4), .stop-more > :nth-child(n + 3) { --late: 0.24s; }
+  .voyage[data-moving="true"] .stop:not([data-current]) :is(.stop-main > *, .stop-more > *, .stop-foot) { opacity: 0; transition-delay: 0s; }
+  .arc-picture { transition: opacity 0.6s; }
+  .voyage[data-moving="true"] .stop:not([data-current]) .arc-picture { opacity: 0; }
+}

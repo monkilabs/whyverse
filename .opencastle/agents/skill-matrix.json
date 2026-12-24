@@ -1,0 +1,241 @@
+{
+  "skillDependencies": {
+    "validation-gates": [
+      "fast-review",
+      "browser-testing",
+      "codebase-tool",
+      "panel-majority-vote"
+    ],
+    "fast-review": [
+      "panel-majority-vote"
+    ],
+    "deployment-infrastructure": [
+      "security-hardening",
+      "codebase-tool"
+    ],
+    "git-workflow": [
+      "task-management"
+    ],
+    "testing-workflow": [
+      "e2e-testing"
+    ],
+    "technical-writing": [
+      "unslop"
+    ]
+  },
+  "bindings": {
+    "framework": {
+      "entries": [
+        {
+          "name": "Next.js",
+          "skill": "nextjs-framework"
+        }
+      ],
+      "description": "SSR/SSG, routing, layouts, Server/Client Components"
+    },
+    "database": {
+      "entries": [],
+      "description": "Schema, migrations, auth flow, roles"
+    },
+    "cms": {
+      "entries": [],
+      "description": "Document types, queries, schema management"
+    },
+    "deployment": {
+      "entries": [],
+      "description": "Hosting, cron jobs, env vars, caching, headers"
+    },
+    "codebase-tool": {
+      "entries": [
+        {
+          "name": "NX",
+          "skill": "nx-workspace"
+        }
+      ],
+      "description": "Task running, building, linting, testing, code generation"
+    },
+    "testing": {
+      "entries": [],
+      "description": "Unit testing frameworks, coverage, test planning"
+    },
+    "e2e-testing": {
+      "entries": [
+        {
+          "name": "Chrome DevTools",
+          "skill": "browser-testing"
+        },
+        {
+          "name": "Playwright",
+          "skill": "playwright-testing"
+        }
+      ],
+      "description": "Browser automation, E2E testing, viewport testing, visual validation"
+    },
+    "task-management": {
+      "entries": [],
+      "description": "Issue tracking, naming, priorities, workflow states"
+    },
+    "knowledge-management": {
+      "entries": [],
+      "description": "Workspace knowledge base, research capture, ADRs, specs, page hierarchy"
+    },
+    "design": {
+      "entries": [],
+      "description": "Design tokens, component inspection, asset export, design-to-code"
+    },
+    "email": {
+      "entries": [],
+      "description": "Transactional email, templates, domain config, delivery"
+    },
+    "payments": {
+      "entries": [],
+      "description": "Payment processing, subscriptions, invoicing, webhooks"
+    },
+    "observability": {
+      "entries": [],
+      "description": "Error tracking, performance monitoring, alerts, tracing"
+    },
+    "notifications": {
+      "entries": [],
+      "description": "Team messaging, alerts, bot integrations, channel management"
+    },
+    "source-control": {
+      "entries": [
+        {
+          "name": "GitHub",
+          "skill": "github-platform"
+        }
+      ],
+      "description": "Pull and merge requests, code review, repository issues, CI status"
+    }
+  },
+  "agents": {
+    "Developer": {
+      "slots": [
+        "framework",
+        "email",
+        "payments",
+        "notifications"
+      ],
+      "directSkills": [
+        "validation-gates",
+        "api-patterns",
+        "security-hardening",
+        "typescript-best-practices",
+        "testing-workflow"
+      ]
+    },
+    "Data Engineer": {
+      "slots": [
+        "database"
+      ],
+      "directSkills": [
+        "validation-gates",
+        "security-hardening",
+        "data-engineering"
+      ]
+    },
+    "UI/UX Expert": {
+      "slots": [
+        "e2e-testing",
+        "design"
+      ],
+      "directSkills": [
+        "validation-gates",
+        "frontend-design",
+        "accessibility-standards"
+      ]
+    },
+    "Content Engineer": {
+      "slots": [
+        "cms"
+      ],
+      "directSkills": [
+        "validation-gates"
+      ]
+    },
+    "Testing Expert": {
+      "slots": [
+        "e2e-testing",
+        "testing"
+      ],
+      "directSkills": [
+        "validation-gates",
+        "testing-workflow"
+      ]
+    },
+    "Security Expert": {
+      "slots": [
+        "database"
+      ],
+      "directSkills": [
+        "validation-gates",
+        "security-hardening"
+      ]
+    },
+    "Performance Expert": {
+      "slots": [
+        "observability"
+      ],
+      "directSkills": [
+        "validation-gates"
+      ]
+    },
+    "Architect": {
+      "slots": [
+        "codebase-tool",
+        "knowledge-management"
+      ],
+      "directSkills": [
+        "technical-writing",
+        "writing-for-agents"
+      ]
+    },
+    "Writer": {
+      "slots": [
+        "cms",
+        "framework",
+        "knowledge-management"
+      ],
+      "directSkills": [
+        "validation-gates",
+        "seo-patterns",
+        "technical-writing",
+        "unslop"
+      ]
+    },
+    "DevOps & Release": {
+      "slots": [
+        "deployment",
+        "observability",
+        "source-control",
+        "codebase-tool"
+      ],
+      "directSkills": [
+        "validation-gates",
+        "deployment-infrastructure"
+      ]
+    },
+    "Researcher": {
+      "slots": [
+        "knowledge-management"
+      ],
+      "directSkills": [
+        "self-improvement"
+      ]
+    },
+    "Team Lead (OpenCastle)": {
+      "slots": [
+        "task-management",
+        "knowledge-management",
+        "source-control"
+      ],
+      "directSkills": [
+        "validation-gates",
+        "fast-review",
+        "panel-majority-vote",
+        "git-workflow"
+      ]
+    }
+  }
+}

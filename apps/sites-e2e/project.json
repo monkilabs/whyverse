@@ -1,0 +1,29 @@
+{
+  "name": "sites-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/sites-e2e/src",
+  "projectType": "application",
+  "implicitDependencies": ["universe", "quantum"],
+  "targets": {
+    "e2e": {
+      "executor": "nx:run-commands",
+      "outputs": ["{workspaceRoot}/dist/.playwright/apps/sites-e2e"],
+      "options": {
+        "command": "playwright test --config=apps/sites-e2e/playwright.config.ts"
+      },
+      "configurations": {
+        "ci": {
+          "command": "playwright test --config=apps/sites-e2e/playwright.config.ts --forbid-only"
+        }
+      }
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": { "command": "eslint 'apps/sites-e2e/**/*.{ts,tsx}'" }
+    },
+    "typecheck": {
+      "executor": "nx:run-commands",
+      "options": { "command": "tsc -p apps/sites-e2e/tsconfig.json --noEmit" }
+    }
+  }
+}

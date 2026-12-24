@@ -1,0 +1,765 @@
+// Acceptance tests for story.chapter. They prove what SPEC.md promises, through the
+// unit's public interface (the names SPEC.md lists, and ../src/types), and they outlive
+// the code: write them from the spec, without reading src/. Each title starts with the ID
+// of the requirement it proves.
+import '@testing-library/jest-dom';
+import { readdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { TextDecoder, TextEncoder } from 'node:util';
+import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
+import * as fc from 'fast-check';
+import { installBrowser, messagesOf, renderInFrame, renderPage, withTexts } from '../src/testing';
+import { Chapter, chapter } from '../src';
+import { cardOf } from '../src/card';
+import { checkedOn, factsOf, isNew } from '../src/define';
+import enShared from '../src/texts/en.json';
+import csShared from '../src/texts/cs.json';
+import type { GameProps, Piece, Stop, Story, Style } from '../src/types';
+import { stopAt } from '../src/useCurrentStop';
+
+// A garden instead of a real chapter, so that no editor's change breaks these tests.
+
+const leaves = { title: 'The book of leaves', url: 'https://books.example/leaves' };
+const water = { title: 'The book of water', url: 'https://books.example/water' };
+const bees = { title: 'The book of bees', url: 'https://books.example/bees' };
+const december = checkedOn('2026-12-01');
+const november = checkedOn('2026-11-20');
+
+const look = {} satisfies Partial<Stop>;
+const story: Story = {
+  id: 'garden',
+  gameFact: november.fact('real-garden', bees),
+  stops: [
+    {
+      ...look, id: 'gate', toy: { kind: 'press' },
+      pieces: [
+        december.piece('gate-old', leaves, 'plain', 'left'),
+        december.piece('gate-loud', leaves, 'shout', 'right'),
+        december.piece('gate-who', leaves, 'question', 'left'),
+        november.piece('gate-hinge', water, 'pin', 'right', { spot: [0.2, -0.3] }),
+        december.piece('gate-how', leaves, 'steps', 'right'),
+      ],
+    },
+    {
+      ...look, id: 'pond', toy: { kind: 'dial', start: 0.5 },
+      pieces: [
+        november.piece('pond-deep', water, 'number', 'left'),
+        november.piece('pond-note', water, 'note', 'right'),
+        november.piece('pond-frog', water, 'aside', 'left'),
+        november.piece('pond-round', water, 'arc', 'right'),
+        november.piece('pond-ice', water, 'warn', 'right'),
+      ],
+    },
+    { ...look, id: 'hill', toy: { kind: 'dial', start: 0 }, pieces: [december.piece('hill-top', leaves, 'question', 'left')] },
+    { ...look, id: 'shed', toy: { kind: 'press' }, pieces: [december.piece('shed-full', leaves, 'plain', 'left')] },
+  ],
+};
+
+const en = {
+  title: 'The garden',
+  intro: 'Come in and walk around.',
+  stops: {
+    gate: { name: 'Old gate', tagline: 'It squeaks', toy: { label: 'Push the gate', done: 'It swings open.' } },
+    pond: { name: 'Frog pond', tagline: 'Mind your feet', toy: { label: 'Fill the pond', low: 'dry', middle: 'half full', high: 'full to the brim' } },
+    hill: { name: 'Windy hill', tagline: 'Hold on to your hat', toy: { label: 'Turn up the wind', low: 'calm', middle: 'breezy', high: 'stormy' } },
+    shed: { name: 'Tool shed', tagline: 'Everything is in here', toy: { label: 'Knock on the door', done: 'Something falls over.' } },
+  },
+  facts: {
+    'gate-old': 'The gate is a <big>hundred</big> years old.',
+    'gate-loud': 'Listen to that!',
+    'gate-who': { front: 'Who built it?', back: 'A <glow>blacksmith</glow> from the village.' },
+    'gate-hinge': { front: 'Hinge', back: 'It has never seen oil.' },
+    'gate-how': { 1: 'Lift the latch.', 2: 'Push.', 3: 'Close it behind you.' },
+    'pond-deep': { number: '40 cm', text: 'deep at its deepest.' },
+    'pond-note': 'Ducks come by in spring.',
+    'pond-frog': 'Croak, says the frog.',
+    'pond-round': 'Round and round it goes.',
+    'pond-ice': { title: 'Careful!', text: 'The ice is thin.' },
+    'hill-top': { front: 'What is up there?', back: 'A bench with a view.' },
+    'shed-full': 'It holds nine rakes.',
+    'real-garden': 'Bees visit every flower twice.',
+  },
+  game: { title: 'Water the flowers', intro: 'Three flowers, one can.' },
+};
+
+const cs: typeof en = {
+  title: 'Zahrada',
+  intro: 'Pojď dál a projdi se.',
+  stops: {
+    gate: { name: 'Stará branka', tagline: 'Vrže', toy: { label: 'Strč do branky', done: 'Otevřela se.' } },
+    pond: { name: 'Žabí jezírko', tagline: 'Koukej pod nohy', toy: { label: 'Napusť jezírko', low: 'sucho', middle: 'napůl', high: 'po okraj' } },
+    hill: { name: 'Větrný kopec', tagline: 'Drž si klobouk', toy: { label: 'Zesil vítr', low: 'bezvětří', middle: 'vánek', high: 'bouřka' } },
+    shed: { name: 'Kůlna', tagline: 'Je v ní všechno', toy: { label: 'Zaklepej', done: 'Něco spadlo.' } },
+  },
+  facts: {
+    'gate-old': 'Brance je <big>sto</big> let.',
+    'gate-loud': 'Slyšíš to?',
+    'gate-who': { front: 'Kdo ji postavil?', back: '<glow>Kovář</glow> z vesnice.' },
+    'gate-hinge': { front: 'Pant', back: 'Olej nikdy neviděl.' },
+    'gate-how': { 1: 'Zvedni kličku.', 2: 'Zatlač.', 3: 'Zavři za sebou.' },
+    'pond-deep': { number: '40 cm', text: 'v nejhlubším místě.' },
+    'pond-note': 'Na jaře sem létají kachny.',
+    'pond-frog': 'Kvák, říká žába.',
+    'pond-round': 'Pořád dokola.',
+    'pond-ice': { title: 'Pozor!', text: 'Led je tenký.' },
+    'hill-top': { front: 'Co je nahoře?', back: 'Lavička s výhledem.' },
+    'shed-full': 'Je v ní devět hrábí.',
+    'real-garden': 'Včely navštíví každou květinu dvakrát.',
+  },
+  game: { title: 'Zalij květiny', intro: 'Tři květiny, jedna konev.' },
+};
+
+const TEXTS = { en, cs };
+const LABELS = { en: enShared.chapter, cs: csShared.chapter };
+const LOCALES = ['en', 'cs'] as const;
+const IDS = ['gate', 'pond', 'hill', 'shed'] as const;
+
+const load = () => new Promise<never>(() => undefined);
+const Game = ({ moving }: GameProps) => (
+  <div>
+    <p>{moving ? 'The can is moving' : 'The can is still'}</p>
+    <button>Pour</button>
+  </div>
+);
+const Garden = chapter('test-site', story, load, Game);
+const NEXT = { href: '/orchard', title: 'The orchard', question: 'Which tree is the oldest?' };
+
+/** Puts the stops on a page of their real height, which jsdom has not, and lets a test scroll it. */
+function layOut(tops: Record<string, number> = { gate: 1000, pond: 3000, hill: 5000, shed: 7000, game: 9000 }) {
+  let scrolled = 0;
+  const topOf = (element: Element) => tops[element.closest('section[id]')?.id ?? ''] ?? 0;
+  const scrollTo = (y: number) => {
+    scrolled = y;
+    Object.defineProperty(window, 'scrollY', { configurable: true, value: y });
+    fireEvent.scroll(window);
+  };
+  jest.spyOn(Element.prototype, 'getBoundingClientRect').mockImplementation(function (this: Element) {
+    const top = topOf(this) - scrolled;
+    return { x: 0, y: top, top, left: 0, width: 800, height: 1900, right: 800, bottom: top + 1900, toJSON: () => ({}) };
+  });
+  Element.prototype.scrollIntoView = function (this: Element) {
+    scrollTo(topOf(this));
+  };
+  window.scrollTo = ((to: ScrollToOptions | number, y?: number) => scrollTo(y ?? (to as ScrollToOptions).top ?? 0)) as typeof window.scrollTo;
+  return {
+    tops,
+    scrollTo,
+    visit: (id: string) => scrollTo((tops[id] ?? 0) + 500),
+    /** The page that fills the window: a stop, the minigame, or the introduction above them all. */
+    openPage: () => Object.keys(tops).filter((id) => (tops[id] ?? 0) <= scrolled).at(-1) ?? 'introduction',
+  };
+}
+
+function openGarden(locale: 'en' | 'cs' = 'en', { reducedMotion = false } = {}) {
+  installBrowser({ reducedMotion });
+  const page = layOut();
+  renderPage(<Garden next={NEXT} />, locale, messagesOf(locale, {}, TEXTS[locale]));
+  return { ...page, user: userEvent.setup() };
+}
+
+/** A chapter with one stop and one piece in it, for what a piece says about itself. */
+function openPiece(piece: Piece, locale: 'en' | 'cs' = 'en') {
+  installBrowser();
+  layOut();
+  const small: Story = { ...story, stops: [{ ...look, id: 'gate', pieces: [piece] }] };
+  return renderPage(<Chapter site="test-site" story={small} load={load} Game={Game} />, locale, messagesOf(locale, {}, TEXTS[locale]));
+}
+
+const region = (name: string) => screen.getByRole('region', { name });
+const list = (locale: 'en' | 'cs' = 'en') => screen.getByRole('navigation', { name: LABELS[locale].stops });
+/** The names of the entries that are marked as current. */
+const marked = (locale: 'en' | 'cs' = 'en') =>
+  within(list(locale)).getAllByRole('link').filter((link) => (link.getAttribute('aria-current') ?? 'false') !== 'false').map((link) => link.textContent);
+const expectAt = (id: (typeof IDS)[number]) => waitFor(() => expect(marked()).toEqual([en.stops[id].name]));
+/** Time for a key or a scroll to do something that it should not. */
+const settle = () => act(() => new Promise<void>((done) => setTimeout(done, 60)));
+
+const plain = (text: string) => text.replace(/<[^>]+>/g, '');
+const strings = (texts: unknown): string[] => (typeof texts === 'string' ? [plain(texts)] : Object.values(texts as object).flatMap(strings));
+/** Every word of a chapter, but for the labels of its toys, which work only with scripts. */
+const wordsOf = ({ stops, ...rest }: typeof en) =>
+  [...strings(rest), ...Object.values(stops).flatMap(({ name, tagline }) => [name, tagline])];
+
+/** The page as it comes from the server, before any script runs. */
+async function serverPage(element = <Garden next={NEXT} />, locale: 'en' | 'cs' = 'en') {
+  Object.assign(globalThis, { TextEncoder, TextDecoder }); // react-dom/server wants them, and jsdom has none
+  const { renderToString } = await import('react-dom/server');
+  return renderToString(withTexts(element, locale, messagesOf(locale, {}, TEXTS[locale])));
+}
+
+/** Moves a slider to a place between its ends, from 0 to 1. */
+const slide = (slider: HTMLElement, to: number) => {
+  const { min, max } = slider as HTMLInputElement;
+  fireEvent.change(slider, { target: { value: String(Number(min) + to * (Number(max) - Number(min))) } });
+};
+
+afterEach(() => {
+  jest.useRealTimers();
+  jest.restoreAllMocks();
+});
+
+describe('story.chapter: the journey', () => {
+  test.each(LOCALES)('CHAP-1 shows title, introduction, stops in order and the minigame, each with a heading (%s)', (locale) => {
+    openGarden(locale);
+    const { title, intro, stops, game } = TEXTS[locale];
+    expect(screen.getAllByRole('heading').map((heading) => heading.textContent)).toEqual([
+      title, ...IDS.map((id) => stops[id].name), game.title,
+    ]);
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(title);
+    expect(screen.getByText(intro)).toBeVisible();
+    expect(within(region(game.title)).getByRole('button', { name: 'Pour' })).toBeVisible();
+  });
+
+  test('CHAP-1 tells each fact at its own stop, whatever its style', () => {
+    openGarden();
+    for (const { id, pieces } of story.stops) {
+      const stop = region(en.stops[id as (typeof IDS)[number]].name);
+      for (const { fact } of pieces) {
+        for (const text of strings(en.facts[fact.id as keyof typeof en.facts])) expect(stop).toHaveTextContent(text);
+      }
+    }
+    expect(factsOf(story).map(({ id }) => id).sort()).toEqual(Object.keys(en.facts).sort());
+  });
+
+  test.each(LOCALES)('CHAP-1 has all its words in the page before any script runs (%s)', async (locale) => {
+    const page = document.createElement('div');
+    page.innerHTML = await serverPage(undefined, locale);
+    for (const words of wordsOf(TEXTS[locale])) expect(page).toHaveTextContent(words);
+    expect(page).not.toHaveTextContent(/<\/?(big|glow)>/);
+  });
+
+  test('CHAP-2 lists the stops in order, and each entry leads to its stop', () => {
+    openGarden();
+    const entries = within(list()).getAllByRole('link');
+    expect(entries.map((entry) => entry.textContent)).toEqual(IDS.map((id) => en.stops[id].name));
+    for (const entry of entries) {
+      const target = document.getElementById(entry.getAttribute('href')?.replace('#', '') ?? '');
+      expect(target).toBe(region(entry.textContent ?? ''));
+    }
+  });
+
+  test('CHAP-2 marks the entry of the current stop, and only that one', async () => {
+    const { visit } = openGarden();
+    for (const id of IDS) {
+      visit(id);
+      await expectAt(id);
+    }
+  });
+
+  test.each([
+    ['above the first stop', 400, 900, 'first'],
+    ['the first stop starts on the line', 300, 900, 'first'],
+    ['just before the last stop', -600, 301, 'first'],
+    ['the last stop starts on the line', -600, 300, 'last'],
+    ['just into the last stop', -600, 299, 'last'],
+    ['far below the last stop', -9000, -5000, 'last'],
+  ])('CHAP-3 the current stop is the last one that starts on or above the line: %s', (_where, first, last, expected) => {
+    expect(stopAt([{ id: 'first', top: first }, { id: 'last', top: last }], 300)).toBe(expected);
+  });
+
+  test('CHAP-3 the current stop depends only on where the stops are, and not on how the visitor got there', async () => {
+    const journeys = fc.record({
+      // The first stop's place on the page, then how long each stop is.
+      heights: fc.array(fc.integer({ min: 1, max: 3000 }), { minLength: 1, maxLength: 12 }),
+      // Down and up again, in steps of any size.
+      scrolls: fc.array(fc.integer({ min: 0, max: 30_000 }), { minLength: 2, maxLength: 12 }),
+      line: fc.integer({ min: 0, max: 900 }),
+    });
+    await fc.assert(
+      fc.property(journeys, ({ heights, scrolls, line }) => {
+        const starts = heights.map((_, index) => heights.slice(0, index + 1).reduce((sum, height) => sum + height, 0));
+        const at = (scrolled: number) => stopAt(starts.map((start, index) => ({ id: String(index), top: start - scrolled })), line);
+        const seen = scrolls.map(at);
+        scrolls.forEach((scrolled, step) => {
+          const begun = starts.filter((start) => start - scrolled <= line).length;
+          expect(seen[step]).toBe(String(Math.max(0, begun - 1)));
+        });
+        // The way back, over the same places.
+        expect([...scrolls].reverse().map(at)).toEqual([...seen].reverse());
+      }),
+    );
+  });
+
+  test('CHAP-3 the picture and the words stay together, down the page and up again', async () => {
+    const { scrollTo, visit } = openGarden();
+    scrollTo(0); // the introduction, above the first stop
+    await expectAt('gate');
+    for (const id of ['gate', 'pond', 'hill', 'pond', 'gate', 'shed', 'pond'] as const) {
+      visit(id);
+      await expectAt(id);
+      const picture = LABELS.en.scene.replace('{thing}', en.stops[id].name);
+      expect(screen.getByRole('img', { name: picture })).toBeInTheDocument();
+      const { toy } = en.stops[id];
+      expect(screen.queryByRole('button', { name: toy.label }) ?? screen.queryByRole('slider', { name: toy.label })).toBeInTheDocument();
+    }
+    visit('game');
+    await expectAt('shed');
+  });
+
+  test('CHAP-3 the current stop changes when the stops move under the visitor', async () => {
+    const { visit, tops } = openGarden();
+    visit('pond');
+    await expectAt('pond');
+    Object.assign(tops, { gate: 1000, pond: 8000, hill: 12_000, shed: 16_000, game: 20_000 }); // a narrow window: long texts
+    fireEvent(window, new Event('resize'));
+    await expectAt('gate');
+  });
+
+  const PAGES = ['introduction', ...IDS, 'game'];
+
+  test('CHAP-4 the arrow keys turn the pages from the introduction to the minigame and back, and stop at both ends', async () => {
+    const { user, openPage } = openGarden();
+    const turn = async (key: 'Left' | 'Right', times: number) => {
+      const seen = [openPage()];
+      for (let time = 0; time < times; time += 1) {
+        await user.keyboard(`{Arrow${key}}`);
+        await settle();
+        seen.push(openPage());
+      }
+      return seen;
+    };
+    expect(await turn('Left', 1)).toEqual(['introduction', 'introduction']);
+    expect(await turn('Right', PAGES.length)).toEqual([...PAGES, 'game']);
+    expect(await turn('Left', PAGES.length)).toEqual([...PAGES].reverse().concat('introduction'));
+  });
+
+  test('CHAP-4 the pages turn from where the visitor has scrolled to, and the list follows', async () => {
+    const { visit, user, openPage } = openGarden();
+    for (const [from, key, to] of [
+      ['pond', 'Right', 'hill'], ['pond', 'Left', 'gate'], ['shed', 'Right', 'game'], ['game', 'Left', 'shed'], ['gate', 'Left', 'introduction'],
+    ] as const) {
+      visit(from);
+      await settle();
+      await user.keyboard(`{Arrow${key}}`);
+      await settle();
+      expect([from, key, openPage()]).toEqual([from, key, to]);
+      await expectAt(to === 'game' ? 'shed' : to === 'introduction' ? 'gate' : to);
+    }
+  });
+
+  test('CHAP-4 the arrow keys do nothing while the visitor uses a slider', async () => {
+    const { visit, user, openPage } = openGarden();
+    visit('pond');
+    await expectAt('pond');
+    const slider = screen.getByRole('slider', { name: en.stops.pond.toy.label });
+    act(() => slider.focus());
+    await user.keyboard('{ArrowRight}{ArrowLeft}{ArrowLeft}');
+    await settle();
+    expect(openPage()).toBe('pond');
+    act(() => slider.blur());
+    await user.keyboard('{ArrowRight}');
+    await waitFor(() => expect(openPage()).toBe('hill'));
+  });
+
+  test('CHAP-4 the arrow keys do nothing while the visitor plays the minigame', async () => {
+    const { visit, user, openPage } = openGarden();
+    visit('game');
+    await user.click(screen.getByRole('button', { name: 'Pour' }));
+    await user.keyboard('{ArrowLeft}');
+    await settle();
+    expect(openPage()).toBe('game');
+    act(() => screen.getByRole('button', { name: 'Pour' }).blur());
+    await user.keyboard('{ArrowLeft}');
+    await waitFor(() => expect(openPage()).toBe('shed'));
+  });
+});
+
+describe('story.chapter: the facts', () => {
+  const covered = [['question', 'gate-who'], ['pin', 'gate-hinge']] as const;
+
+  test.each(covered)('CHAP-5 a %s shows its front, and its back once it is opened with a mouse', async (_style, id) => {
+    const { user } = openGarden();
+    const { front, back } = en.facts[id];
+    const behind = () => screen.getByText((_, element) => element?.tagName === 'P' && element.textContent === plain(back));
+    expect(screen.getByText(front)).toBeVisible();
+    expect(behind()).not.toBeVisible();
+    await user.click(screen.getByText(front));
+    expect(behind()).toBeVisible();
+  });
+
+  test.each(covered)('CHAP-5 a %s opens with a finger and with the keyboard', async (_style, id) => {
+    const { user } = openGarden();
+    const { front, back } = en.facts[id];
+    const behind = () => screen.getByText((_, element) => element?.tagName === 'P' && element.textContent === plain(back));
+    await user.pointer({ keys: '[TouchA]', target: screen.getByText(front) });
+    expect(behind()).toBeVisible();
+
+    // Tab reaches it, and it is one of the two elements that a browser itself opens with
+    // Enter and Space. user-event knows that of a button only, so it can't press the key here.
+    const opener = screen.getByText(front).closest('summary, button');
+    for (let tabs = 0; document.activeElement !== opener && tabs < 40; tabs += 1) await user.tab();
+    expect(opener).toHaveFocus();
+  });
+
+  test('CHAP-6 each stop names the source of every fact in it with its date, each source once', async () => {
+    const { user } = openGarden();
+    const expected = {
+      gate: [[leaves, 'December 1, 2026'], [water, 'November 20, 2026']],
+      pond: [[water, 'November 20, 2026']],
+      hill: [[leaves, 'December 1, 2026']],
+      shed: [[leaves, 'December 1, 2026']],
+    } as const;
+    for (const id of IDS) {
+      const stop = region(en.stops[id].name);
+      await user.click(within(stop).getByText(LABELS.en.sources));
+      const outside = within(stop).getAllByRole<HTMLAnchorElement>('link').filter((link) => link.href.startsWith('https://'));
+      expect(outside.map((link) => [link.textContent, link.href])).toEqual(expected[id].map(([{ title, url }]) => [title, url]));
+      outside.forEach((link) => expect(link).toBeVisible());
+      const inOrder = expected[id].map(([{ title }, date]) => `${title}.*${LABELS.en.checked}.*${date}`).join('.*');
+      expect(stop.textContent).toMatch(new RegExp(inOrder, 's'));
+    }
+  });
+
+  test.each([['en', 'November 20, 2026'], ['cs', '20. listopadu 2026']] as const)(
+    'CHAP-6 the fact beside the minigame has its source next to it (%s)',
+    (locale, date) => {
+      openGarden(locale);
+      const game = within(region(TEXTS[locale].game.title));
+      expect(game.getByText(TEXTS[locale].facts['real-garden'])).toBeVisible();
+      expect(game.getByRole('link', { name: bees.title })).toHaveAttribute('href', bees.url);
+      expect(game.getByText(date)).toBeVisible();
+    },
+  );
+
+  const styles: [Style, keyof typeof en.facts][] = [
+    ['plain', 'gate-old'], ['shout', 'gate-loud'], ['note', 'pond-note'], ['aside', 'pond-frog'], ['arc', 'pond-round'],
+    ['number', 'pond-deep'], ['question', 'gate-who'], ['pin', 'gate-hinge'], ['warn', 'pond-ice'], ['steps', 'gate-how'],
+  ];
+  /** Whether the visitor can read this once they have opened what there is to open, but for the sources. */
+  const canRead = async (text: string) => {
+    for (const id of ['gate-who', 'gate-hinge'] as const) {
+      for (const front of screen.queryAllByText(en.facts[id].front)) await userEvent.click(front);
+    }
+    return within(region(en.stops.gate.name)).queryAllByText(text).some((element) => {
+      try { expect(element).toBeVisible(); return true; } catch { return false; }
+    });
+  };
+
+  test.each(styles)('CHAP-7 an open fact says that scientists argue, a settled one does not: %s', async (style, id) => {
+    const { unmount } = openPiece(december.piece(id, leaves, style, 'left', { open: true }));
+    expect(await canRead(LABELS.en.open)).toBe(true);
+    unmount();
+    openPiece(december.piece(id, leaves, style, 'left'));
+    expect(screen.queryByText(LABELS.en.open)).not.toBeInTheDocument();
+  });
+
+  test('CHAP-7 an open fact beside the minigame says so too, in the language of the page', () => {
+    installBrowser();
+    const open: Story = { ...story, gameFact: november.fact('real-garden', bees, { open: true }) };
+    renderPage(<Chapter site="test-site" story={open} load={load} Game={Game} />, 'cs', messagesOf('cs', {}, cs));
+    expect(within(region(cs.game.title)).getByText(LABELS.cs.open)).toBeVisible();
+  });
+
+  const TODAY = '2026-12-22';
+  test.each([
+    ['today', TODAY, true],
+    ['a month ago', '2026-11-22', true],
+    ['two years ago, less a day', '2024-12-23', true],
+    ['two years ago to the day', '2024-12-22', false],
+    ['two years and a day ago', '2024-12-21', false],
+    ['long ago', '1969-07-20', false],
+    ['tomorrow', '2026-12-23', false],
+    ['next year', '2027-12-22', false],
+    ['no day at all', undefined, false],
+  ])('CHAP-8 is found %s new?', (_case, found, expected) => {
+    expect(isNew(found, TODAY)).toBe(expected);
+  });
+
+  test('CHAP-8 the mark comes on the day itself and is gone on the day two years later, on any day of the calendar', async () => {
+    const day = (days: number) => new Date(days * 86_400_000).toISOString().slice(0, 10);
+    const ages = fc.oneof(fc.integer({ min: -900, max: 2500 }), fc.integer({ min: -2, max: 2 }), fc.integer({ min: 728, max: 733 }));
+    await fc.assert(
+      fc.property(fc.integer({ min: 14_600, max: 25_000 }), ages, (days, age) => {
+        const [found, today] = [day(days), day(days + age)];
+        const twoYearsLater = `${Number(found.slice(0, 4)) + 2}${found.slice(4)}`;
+        // Two years after 29 February there is no such day, and the spec doesn't say whether it is the day before or after.
+        fc.pre(!(found.endsWith('02-29') && today === twoYearsLater.replace('29', '28')));
+        expect(isNew(found, today)).toBe(found <= today && today < twoYearsLater);
+      }),
+      { numRuns: 1000 },
+    );
+  });
+
+  test.each(styles)('CHAP-8 the page marks what is new, and not what is old or lies ahead: %s', async (style, id) => {
+    jest.useFakeTimers({ now: new Date(`${TODAY}T12:00:00Z`), advanceTimers: true });
+    for (const [found, expected] of [['2026-06-01', true], ['2023-06-01', false], ['2027-06-01', false]] as const) {
+      const { unmount } = openPiece(december.piece(id, leaves, style, 'left', { found }));
+      expect(await canRead(LABELS.en.new)).toBe(expected);
+      unmount();
+    }
+  });
+
+  test.each([
+    ['the same day', TODAY, 1],
+    ['on the last day of the two years', '2028-11-30', 1],
+    ['two years later', '2028-12-01', 0],
+  ])('CHAP-8 a page that was built when the fact was new and is opened %s has the right marks, and React finds nothing wrong', async (_case, opened, marks) => {
+    const piece = december.piece('gate-old', leaves, 'plain', 'left', { found: '2026-12-01' });
+    const element = <Chapter site="test-site" story={{ ...story, stops: [{ ...look, id: 'gate', pieces: [piece] }] }} load={load} Game={Game} />;
+    installBrowser();
+    jest.useFakeTimers({ now: new Date(`${TODAY}T12:00:00Z`), advanceTimers: true });
+    const container = document.body.appendChild(document.createElement('div'));
+    container.innerHTML = await serverPage(element);
+
+    jest.setSystemTime(new Date(`${opened}T12:00:00Z`));
+    const told = jest.spyOn(console, 'error').mockImplementation(() => undefined);
+    const onRecoverableError = jest.fn();
+    render(withTexts(element, 'en', messagesOf('en', {}, en)), { container, hydrate: true, onRecoverableError });
+    expect(screen.getByText('hundred')).toBeVisible();
+    expect(screen.queryAllByText(LABELS.en.new)).toHaveLength(marks);
+    expect(onRecoverableError).not.toHaveBeenCalled();
+    expect(told).not.toHaveBeenCalled();
+  });
+});
+
+describe('story.chapter: things to do', () => {
+  test.each(LOCALES)('CHAP-9 a button says what it does, and the page says and announces what happened (%s)', async (locale) => {
+    const { user } = openGarden(locale);
+    const { label, done } = TEXTS[locale].stops.gate.toy;
+    const before = screen.getAllByRole('status');
+    expect(screen.queryByText(done)).not.toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: label }));
+    expect(screen.getByText(done)).toBeVisible();
+    // Screen readers only notice a change in an element that was there before.
+    expect(before.map((status) => status.textContent).join(' ')).toContain(done);
+  });
+
+  test.each(LOCALES)('CHAP-10 a slider with a name says its value in words, one for each third (%s)', async (locale) => {
+    const { visit } = openGarden(locale);
+    visit('pond');
+    const { label, low, middle, high } = TEXTS[locale].stops.pond.toy;
+    const slider = await screen.findByRole('slider', { name: label });
+    expect(slider).toHaveAttribute('aria-valuetext', middle); // where the story starts it
+    for (const [word, places] of [[low, [0, 0.15, 0.32]], [middle, [0.35, 0.5, 0.65]], [high, [0.68, 0.85, 1]]] as const) {
+      for (const place of places) {
+        slide(slider, place);
+        expect(slider).toHaveAttribute('aria-valuetext', word);
+      }
+    }
+  });
+
+  test('CHAP-11 one button stops and starts all motion', async () => {
+    const { user } = openGarden();
+    const { pause, play } = LABELS.en;
+    for (let round = 0; round < 2; round += 1) {
+      expect(screen.getByText('The can is moving')).toBeVisible();
+      expect(screen.queryByRole('button', { name: play })).not.toBeInTheDocument();
+      await user.click(screen.getByRole('button', { name: pause }));
+      expect(screen.getByText('The can is still')).toBeVisible();
+      expect(screen.queryByRole('button', { name: pause })).not.toBeInTheDocument();
+      await user.click(screen.getByRole('button', { name: play }));
+    }
+  });
+
+  test('CHAP-11 begins still when the system asks for less motion, and moves when the visitor asks', async () => {
+    const { user } = openGarden('en', { reducedMotion: true });
+    expect(screen.getByText('The can is still')).toBeVisible();
+    await user.click(screen.getByRole('button', { name: LABELS.en.play }));
+    expect(screen.getByText('The can is moving')).toBeVisible();
+  });
+
+  test.each(LOCALES)('CHAP-12 ends with the next chapter, all chapters, and that the pictures are drawn (%s)', (locale) => {
+    openGarden(locale);
+    const { allChapters, drawn, nextChapter } = LABELS[locale];
+    expect(screen.getByText(nextChapter)).toBeVisible();
+    const next = screen.getByRole('link', { name: new RegExp(NEXT.title) });
+    const all = screen.getByRole('link', { name: allChapters });
+    expect(next).toHaveAttribute('href', `/${locale}${NEXT.href}`);
+    expect(all).toHaveAttribute('href', expect.stringMatching(new RegExp(`^/${locale}/?$`)));
+    expect(screen.getByText(NEXT.question)).toBeVisible();
+    for (const element of [next, all, screen.getByText(drawn)]) {
+      expect(region(TEXTS[locale].game.title).compareDocumentPosition(element)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
+    }
+  });
+
+  test('CHAP-12 the last chapter names no next one', () => {
+    installBrowser();
+    renderPage(<Garden />, 'en', messagesOf('en', {}, en));
+    expect(screen.queryByText(LABELS.en.nextChapter)).not.toBeInTheDocument();
+    expect(screen.getByRole('link', { name: LABELS.en.allChapters })).toBeVisible();
+    expect(screen.getByText(LABELS.en.drawn)).toBeVisible();
+  });
+
+  test('CHAP-13 a dial at one stop does not move the dial of another', async () => {
+    const { visit } = openGarden();
+    const dialAt = async (id: 'pond' | 'hill') => {
+      visit(id);
+      return screen.findByRole('slider', { name: en.stops[id].toy.label });
+    };
+    slide(await dialAt('pond'), 1);
+    expect(await dialAt('pond')).toHaveAttribute('aria-valuetext', en.stops.pond.toy.high);
+    expect(await dialAt('hill')).toHaveAttribute('aria-valuetext', en.stops.hill.toy.low);
+    slide(await dialAt('hill'), 0.5);
+    expect(await dialAt('pond')).toHaveAttribute('aria-valuetext', en.stops.pond.toy.high);
+    expect(await dialAt('hill')).toHaveAttribute('aria-valuetext', en.stops.hill.toy.middle);
+  });
+
+  test('CHAP-13 a press at one stop says nothing at another', async () => {
+    const { visit, user } = openGarden();
+    await user.click(screen.getByRole('button', { name: en.stops.gate.toy.label }));
+    visit('shed');
+    expect(await screen.findByRole('button', { name: en.stops.shed.toy.label })).toBeVisible();
+    for (const id of ['gate', 'shed'] as const) expect(screen.queryByText(en.stops[id].toy.done)).not.toBeInTheDocument();
+  });
+
+  test('CHAP-13 a question that is opened at one stop leaves the questions of others as they are', async () => {
+    const { user } = openGarden();
+    const [gate, hill] = [screen.getByText('blacksmith'), screen.getByText(en.facts['hill-top'].back)];
+    await user.click(screen.getByText(en.facts['gate-who'].front));
+    expect(gate).toBeVisible();
+    expect(hill).not.toBeVisible();
+    await user.click(screen.getByText(en.facts['hill-top'].front));
+    expect(gate).toBeVisible();
+    expect(hill).toBeVisible();
+  });
+});
+
+test('CHAP-14 the address names the place the page came to rest at, whichever way the visitor came', async () => {
+  const { visit, scrollTo } = openGarden();
+  for (const id of ['pond', 'shed', 'game', 'shed', 'gate'] as const) {
+    visit(id);
+    await waitFor(() => expect(window.location.hash).toBe(`#${id}`), { timeout: 2000 });
+  }
+  scrollTo(0);
+  await waitFor(() => expect(window.location.hash).toBe(''), { timeout: 2000 });
+});
+
+describe('the look', () => {
+  const folder = join(__dirname, '..', 'src', 'styles');
+  const styles = readdirSync(folder).filter((name) => name !== 'index.css').map((name) => readFileSync(join(folder, name), 'utf8')).join('\n');
+  const names = { garden: { title: 'The garden' }, orchard: { title: 'The orchard' }, meadow: { title: 'The meadow' } };
+  const chapters = Object.keys(names).map((id) => ({ id }));
+  const site = {
+    site: { name: 'Garden site', description: 'Three walks outside.' },
+    home: { credits: 'Drawn by the gardener.', other: { path: 'sea', title: 'The sea', text: 'is wetter.' } },
+    chapters: names,
+  };
+
+  /** The chapter in its frame, dressed. jsdom works out which rule wins, but not what is where. */
+  function openDressed(address = '/en/garden') {
+    const user = userEvent.setup();
+    installBrowser();
+    layOut();
+    const style = document.createElement('style');
+    style.textContent = styles;
+    document.head.append(style);
+    renderInFrame(<Garden next={NEXT} />, chapters, 'en', messagesOf('en', site, TEXTS.en), address);
+    const header = screen.getAllByRole('banner')[0] as HTMLElement;
+    const menu = within(header).getByRole('navigation', { name: enShared.site.chapters });
+    return { user, header, menu, button: menu.querySelector('summary') as HTMLElement, isOpen: () => menu.querySelector('details')?.open };
+  }
+  afterEach(() => document.head.querySelectorAll('style').forEach((style) => style.remove()));
+
+  test('CHAP-15 the header stays in sight, and leads home, to every chapter and to the other languages', async () => {
+    const { user, header, menu, button } = openDressed();
+    expect(getComputedStyle(header).position).toBe('fixed');
+    const goesTo = (name: string | RegExp) => within(header).getByRole('link', { name }).getAttribute('href');
+    expect(goesTo('Whyverse')).toBe('/#en');
+    expect(goesTo(site.site.name)).toMatch(/^\/en\/?$/);
+    expect(goesTo(/čeština/i)).toBe('/cs/garden');
+    await user.click(button);
+    expect(within(menu).getAllByRole('link').map((link) => [link.textContent, link.getAttribute('href')])).toEqual(chapters.map(({ id }) => [names[id as keyof typeof names].title, `/en/${id}`]));
+  });
+
+  test('CHAP-18 the button says which chapter this is, and the menu marks it', async () => {
+    const { user, menu, button, isOpen } = openDressed('/en/orchard');
+    expect(button).toHaveTextContent(`${enShared.site.chapters}: 2${names.orchard.title}`);
+    expect(isOpen()).toBe(false);
+    await user.click(button);
+    expect(isOpen()).toBe(true);
+    const marked = within(menu).getAllByRole('link').filter((link) => link.getAttribute('aria-current') === 'page');
+    expect(marked.map((link) => link.textContent)).toEqual([names.orchard.title]);
+  });
+
+  test('CHAP-18 outside the chapters, the button is only called "Chapters", and nothing is marked', async () => {
+    const { user, menu, button } = openDressed('/en');
+    expect(button.textContent).toBe(enShared.site.chapters);
+    await user.click(button);
+    expect(menu.querySelector('[aria-current]')).toBeNull();
+  });
+
+  test('CHAP-18 Escape closes the menu and goes back to its button', async () => {
+    const { user, menu, button, isOpen } = openDressed();
+    await user.click(button);
+    act(() => within(menu).getAllByRole('link')[1]?.focus());
+    expect(isOpen()).toBe(true);
+    await user.keyboard('{Escape}');
+    expect(isOpen()).toBe(false);
+    expect(button).toHaveFocus();
+  });
+
+  test.each([
+    ['a press somewhere else', (user: ReturnType<typeof userEvent.setup>) => user.click(screen.getByText(en.intro))],
+    ['the focus somewhere else', () => act(() => screen.getByRole('link', { name: LABELS.en.allChapters }).focus())],
+    ['picking a chapter', (user: ReturnType<typeof userEvent.setup>) => {
+      // jsdom has nowhere to go.
+      document.addEventListener('click', (event) => event.preventDefault(), { once: true });
+      return user.click(within(screen.getAllByRole('banner')[0] as HTMLElement).getByRole('link', { name: names.orchard.title }));
+    }],
+  ])('CHAP-18 %s closes the menu', async (_what, act_) => {
+    const { user, button, isOpen } = openDressed();
+    await user.click(button);
+    expect(isOpen()).toBe(true);
+    await act_(user);
+    expect(isOpen()).toBe(false);
+  });
+
+  test('CHAP-19 every page ends with a footer that says what a visitor can rely on, and leads on', () => {
+    openDressed();
+    const footer = screen.getByRole('contentinfo');
+    expect(screen.getByRole('main').compareDocumentPosition(footer)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
+    for (const words of [enShared.site.about, site.site.description, enShared.site.sources, enShared.home.privacy, site.home.credits]) expect(within(footer).getByText(words)).toBeVisible();
+    const goesTo = (name: string) => within(footer).getByRole('link', { name }).getAttribute('href');
+    for (const { id } of chapters) expect(goesTo(names[id as keyof typeof names].title)).toBe(`/en/${id}`);
+    expect(goesTo(site.home.other.title)).toBe('/sea/en/');
+    expect(goesTo('Whyverse')).toBe('/#en');
+    expect(goesTo(enShared.site.family)).toBe('/#en');
+    expect(goesTo(enShared.site.code)).toBe('https://github.com/monkilabs/whyverse');
+    // Browsers go to the very top for this name, as long as nothing on the page has it.
+    expect(goesTo(enShared.site.top)).toBe('#top');
+    expect(document.getElementById('top')).toBeNull();
+  });
+
+  test('CHAP-20 a page carries its title, its picture and its public addresses', () => {
+    const card = cardOf({ site: 'garden', locale: 'cs', path: 'orchard/', title: 'Sad · Zahrada', description: 'Co roste v sadu?', picture: '/garden/stills/orchard/cover.webp' });
+    expect(card.title).toBe('Sad · Zahrada · Whyverse');
+    expect(card.description).toBe('Co roste v sadu?');
+    expect(String(card.metadataBase)).toBe('https://whyverse.org/');
+    expect(card.alternates).toEqual({ canonical: '/garden/cs/orchard/', languages: { en: '/garden/en/orchard/', cs: '/garden/cs/orchard/' } });
+    expect(card.openGraph).toMatchObject({ siteName: 'Whyverse', title: 'Sad · Zahrada', url: '/garden/cs/orchard/', images: '/garden/stills/orchard/cover.webp', locale: 'cs' });
+  });
+
+  test('CHAP-16 a link is underlined, and amber is the colour of what can be pressed', () => {
+    openDressed();
+    for (const name of [en.facts['gate-who'].front, en.facts['gate-hinge'].front, LABELS.en.sources]) {
+      const words = screen.getAllByText(name)[0] as HTMLElement;
+      expect(words.closest('summary')).not.toBeNull();
+      expect(getComputedStyle(words).textDecoration).toContain('underline');
+    }
+    for (const next of screen.getAllByRole('link', { name: /orchard/ })) expect(getComputedStyle(next).textDecoration).toContain('underline');
+    // Which rules paint words in amber? Only those for links, buttons and what opens.
+    const amber = [...styles.replace(/\/\*[\s\S]*?\*\//g, '').matchAll(/([^{}]+)\{([^{}]*)\}/g)]
+      .filter(([, , rule]) => /(^|[;\s])color: var\(--amber\)/.test(rule ?? ''))
+      .flatMap(([, selectors]) => (selectors ?? '').split(',').map((selector) => selector.trim()));
+    expect(amber).not.toEqual([]);
+    const pressable = 'a, button, summary, input, label';
+    for (const selector of amber) {
+      for (const element of document.querySelectorAll(selector.replace(/:(hover|active|focus-visible)/g, '').replace(/::[a-z-]+/g, ''))) {
+        expect([selector, element.closest(pressable) !== null]).toEqual([selector, true]);
+      }
+    }
+  });
+
+  test('CHAP-17 nothing snaps, and a scroll of the visitor is answered with none by the page', async () => {
+    expect(styles).not.toMatch(/scroll-snap/);
+    const { scrollTo } = openGarden();
+    scrollTo(3333);
+    const byThePage = jest.spyOn(window, 'scrollTo');
+    const intoView = jest.spyOn(Element.prototype, 'scrollIntoView');
+    await act(() => new Promise<void>((done) => setTimeout(done, 700)));
+    expect(byThePage).not.toHaveBeenCalled();
+    expect(intoView).not.toHaveBeenCalled();
+    expect(window.scrollY).toBe(3333);
+  });
+});

@@ -1,0 +1,99 @@
+{
+  "title": "Tady i tam naráz",
+  "intro": "V kvantovém světě může být něco zároveň panna i orel. Dokud se někdo nepodívá.",
+  "stops": {
+    "coin": {
+      "name": "Roztočená mince",
+      "tagline": "Ani panna, ani orel",
+      "toy": {
+        "label": "Zastavit ji",
+        "done": "Teď je to jedno z obojího. Příště to může být to druhé."
+      }
+    },
+    "mix": {
+      "name": "Směs vln",
+      "tagline": "Superpozice jednoduše",
+      "toy": {
+        "label": "Smíchat je",
+        "low": "jen první",
+        "middle": "obě",
+        "high": "jen druhá"
+      }
+    },
+    "cat": {
+      "name": "Kočka v krabici",
+      "tagline": "Myšlenkový pokus, který se proslavil",
+      "toy": {
+        "label": "Otevřít krabici",
+        "done": "Pokaždé, když se podíváte, najdete jednu odpověď. Nikdy obě."
+      }
+    }
+  },
+  "facts": {
+    "coin-both": "Dokud se mince točí, není <big>ani panna, ani orel</big>. S kvantovými věcmi je to podobné, jen doopravdy: jsou obojí naráz.",
+    "coin-look": {
+      "front": "Co se stane, když se podívám?",
+      "back": "Musí se <big>rozhodnout</big>. Dostanete jednu odpověď a kterou, to předem neví ani příroda."
+    },
+    "coin-word": "Vědci tomu říkají <glow>superpozice</glow>.",
+    "mix-ripples": "Hoďte do rybníka dva kameny. Vlnky projdou jedna druhou a voda dělá <big>obojí naráz</big>. To je superpozice.",
+    "mix-share": {
+      "title": "Jakákoli směs",
+      "text": "Nemusí to být půl na půl. Může to být třeba <glow>devět dílů tohle a jeden díl tamto</glow>. Při pohledu se pak skoro vždycky objeví „tohle“."
+    },
+    "cat-story": "Erwin Schrödinger si vymyslel kočku v krabici, která by byla ve <big>dvou stavech naráz</big>. Chtěl ukázat, jak absurdně to zní.",
+    "cat-real": {
+      "front": "Existují takové kočky?",
+      "back": "Ne. Všechno velké a teplé se <big>hned prozradí</big>. Malé „kočky“ z elektrického proudu ale existují. V roce 2025 za ně byla Nobelova cena."
+    },
+    "cat-truth": "V jeho verzi byla kočka zároveň živá i mrtvá. <glow>Tady je vzhůru, nebo spí.</glow>",
+    "turn-real": "Přesně tohle dělají kvantové počítače: kousek po kousku otáčejí minci, která je obojí naráz, a podívají se až úplně na konci."
+  },
+  "game": {
+    "title": "Otáčení mince",
+    "intro": "Tahle kvantová mince začíná na „panně“. Otáčejte ji, až bude šance na „orla“ taková, jakou chceme.",
+    "check": "Podívat se",
+    "controls": {
+      "turn": "Jedno otočení",
+      "times": "Kolikrát"
+    },
+    "values": {
+      "turn": "{n, number}°",
+      "times": "{n, number}×"
+    },
+    "picture": {
+      "label": "Koule se šipkou. Nahoru je panna, dolů orel. Vedle sto zkušebních pohledů.",
+      "heads": "panna",
+      "tails": "orel",
+      "chance": "{n, number, percent} orel"
+    },
+    "levels": {
+      "half": {
+        "title": "Půl na půl",
+        "goal": "Ať je obojí stejně pravděpodobné: 50 % orel.",
+        "takeaway": "Čtvrt otáčky: šipka leží naplocho, přesně mezi nimi."
+      },
+      "twice": {
+        "title": "Ještě jednou",
+        "goal": "Jedno otočení dá 50 %. Kolikrát ho potřebujete, aby byl orel úplně jistý?",
+        "takeaway": "Dvakrát. U obyčejné mince by to zůstalo na 50 %, ať se hodí kolikrát chce. Kvantové věci se sčítají jako vlny."
+      },
+      "quarter": {
+        "title": "Málokdy",
+        "goal": "A teď 25 % orel.",
+        "takeaway": "60 stupňů. Dá se nastavit jakákoli šance, nejen půl na půl."
+      },
+      "small": {
+        "title": "Malé kroky",
+        "goal": "Dostaňte se jistě k orlovi, ale otáčejte nejvýš o 45°.",
+        "takeaway": "Z mnoha malých otočení je jedno velké. Takhle počítá kvantový počítač."
+      }
+    },
+    "hints": {
+      "more": "Orel je pořád moc vzácný. Šipka musí víc dolů.",
+      "less": "Orel je moc častý. Šipka je moc dole.",
+      "far": "Přetočilo se to. Šipka už jde zase nahoru.",
+      "large": "Jedno otočení smí mít nejvýš 45°."
+    }
+  }
+}

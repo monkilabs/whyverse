@@ -1,0 +1,142 @@
+{
+  "title": "Galaxie",
+  "intro": "Hvězdy jsou málokdy samy. Tvoří obrovské ostrovy a ten náš je jen jeden z bilionů. Jaké mají tvary, co se stane, když se dva potkají, a jak hluboko dokážeme dohlédnout.",
+  "stops": {
+    "milky": {
+      "name": "Mléčná dráha",
+      "tagline": "Náš hvězdný ostrov",
+      "toy": {
+        "label": "Kde jsme my?",
+        "done": "Tady! Na půl cesty mezi středem a okrajem."
+      }
+    },
+    "shapes": {
+      "name": "Tři tvary",
+      "tagline": "Koule, víry a žádný řád",
+      "toy": {
+        "label": "Změnit tvar",
+        "low": "eliptická",
+        "middle": "spirální",
+        "high": "nepravidelná"
+      }
+    },
+    "meet": {
+      "name": "Když se dvě potkají",
+      "tagline": "Možná k nám míří Andromeda",
+      "toy": {
+        "label": "Nechat je potkat se",
+        "done": "Hvězdy jsou od sebe tak daleko, že do sebe skoro nikdy nenarazí."
+      }
+    },
+    "deep": {
+      "name": "Pohled do hloubky",
+      "tagline": "Každá tečka je galaxie",
+      "toy": {
+        "label": "Dívat se déle",
+        "low": "vteřinu",
+        "middle": "hodinu",
+        "high": "celé dny"
+      }
+    },
+    "dots": {
+      "name": "Malé rudé tečky",
+      "tagline": "Nejnovější záhada",
+      "toy": {
+        "label": "Ukázat tři možnosti",
+        "done": "Jistě to zatím neví nikdo."
+      }
+    }
+  },
+  "facts": {
+    "milky-size": {
+      "number": "100 000",
+      "text": "světelných let od jednoho okraje k druhému. Světlo, které doletí dnes, vyrazilo dávno před prvními městy na Zemi."
+    },
+    "milky-stars": "Naše galaxie má <big>100 až 400 miliard</big> hvězd. Všechny ještě nikdo nespočítal. Mise Gaia jich změřila asi <glow>2 miliardy</glow>.",
+    "milky-year": {
+      "front": "Jak dlouho trvá Slunci jedno kolečko?",
+      "back": "Asi <big>240 milionů let</big>. Když jsme tu byli naposled, zrovna se objevovali první dinosauři."
+    },
+    "milky-arc": "Jsme uvnitř, takže ji takhle nikdo nikdy neviděl",
+    "shapes-three": {
+      "1": "<glow>Spirální</glow>: plochý disk s rameny, jako ta naše.",
+      "2": "<glow>Eliptická</glow>: koule nebo elipsoid plný starých hvězd.",
+      "3": "<glow>Nepravidelná</glow>: nemá tvar žádný."
+    },
+    "shapes-sizes": "Největší galaxie mají <big>biliony</big> hvězd. Nejmenší jen pár <glow>tisíc</glow>.",
+    "shapes-aside": "Ne každá galaxie sem zapadne. Některé jsou <glow>někde mezi</glow>.",
+    "meet-chance": "Srazí se naše galaxie s Andromedou? Dřív jsme říkali, že ano. Teď to vypadá na <big>hod mincí</big>, někdy v příštích 10 miliardách let.",
+    "meet-after": {
+      "front": "Co by zbylo?",
+      "back": "<big>Jedna</big> nová galaxie. Obě by kolem sebe kroužily, pak by do sebe spadly a promísily se."
+    },
+    "deep-count": {
+      "number": "2 biliony",
+      "text": "galaxií: tolik jich možná je v té části vesmíru, kterou vidíme."
+    },
+    "deep-crowds": "Galaxie žijí ve <big>skupinách a kupách</big>. V těch největších jsou jich tisíce.",
+    "deep-time": {
+      "front": "Proč je pohled do dálky i pohled zpátky?",
+      "back": "Protože světlo letí dlouho. Vzdálené galaxie vidíme <big>takové, jaké byly</big> před miliardami let, když byly mladé."
+    },
+    "dots-what": "Webbův teleskop nachází v mladém vesmíru malé, jasné a <big>hodně rudé</big> tečky. Je jich spousta a do žádné škatulky se nevejdou.",
+    "dots-ideas": {
+      "1": "Rostoucí černé díry zahalené plynem?",
+      "2": "Nový druh: „hvězdy s černou dírou“?",
+      "3": "Hvězdokupy, které se právě rodí?"
+    },
+    "dots-aside": "Takhle čerstvá záhada je vzácná. Znamená, že <glow>je pořád co objevovat</glow>.",
+    "sorter-real": "Třídit galaxie podle tvaru je opravdová práce. Astronomové to dělají asi sto let a pořád potřebují pomoc dobrovolníků."
+  },
+  "game": {
+    "title": "Třídička galaxií",
+    "intro": "Dalekohled poslal nové snímky. Do které škatulky která galaxie patří?",
+    "check": "Zařadit",
+    "controls": {
+      "shape": "Je to"
+    },
+    "options": {
+      "spiral": "spirální",
+      "barred": "spirální s příčkou",
+      "elliptical": "eliptická",
+      "irregular": "nepravidelná"
+    },
+    "picture": {
+      "label": "Kresba galaxie podobná fotce"
+    },
+    "levels": {
+      "whirl": {
+        "title": "Snímek 1",
+        "goal": "Dívejte se na ramena a na střed.",
+        "takeaway": "Ramena vycházejí rovnou z kulatého středu: spirální galaxie."
+      },
+      "egg": {
+        "title": "Snímek 2",
+        "goal": "Je tam vůbec něco vidět?",
+        "takeaway": "Hladká, kulatá, zlatá: eliptická galaxie. Její hvězdy jsou staré a skoro žádné nové se nerodí."
+      },
+      "bar": {
+        "title": "Snímek 3",
+        "goal": "Podívejte se pořádně na střed.",
+        "takeaway": "Ramena začínají na koncích dlouhé příčky. Naše Mléčná dráha ji má taky."
+      },
+      "mess": {
+        "title": "Snímek 4",
+        "goal": "A co je tohle?",
+        "takeaway": "Žádný tvar: nepravidelná. Často ji pocuchala jiná galaxie."
+      },
+      "edge": {
+        "title": "Snímek 5",
+        "goal": "Tahle je záludná. Jak vypadá talíř z boku?",
+        "takeaway": "Plochý disk z boku: spirální galaxie. Tmavá čára je prach, úplně jako v Mléčné dráze."
+      }
+    },
+    "hints": {
+      "arms": "Podívejte se znovu: tahle má ramena.",
+      "noArms": "Vidíte nějaká ramena? Tady ne.",
+      "bar": "Skoro. Je střed kulatý, nebo protáhlý?",
+      "smooth": "Je hladká a rovnoměrná, nebo potrhaná?",
+      "side": "Není to koule, je plochá. Díváte se na ni z boku."
+    }
+  }
+}

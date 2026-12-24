@@ -1,0 +1,142 @@
+{
+  "title": "Jak to víme",
+  "intro": "U hvězdy nikdy nikdo nebyl. Skoro všechno v těchhle kapitolách nám prozradilo světlo. Naučte se v něm číst.",
+  "stops": {
+    "prism": {
+      "name": "Rozložené světlo",
+      "tagline": "V bílé jsou všechny barvy",
+      "toy": {
+        "label": "Otočit hranol",
+        "low": "úzké",
+        "middle": "širší",
+        "high": "široká duha"
+      }
+    },
+    "lines": {
+      "name": "Otisky prstů",
+      "tagline": "Každý prvek má ty svoje",
+      "toy": {
+        "label": "Další prvek",
+        "done": "Jiný prvek, jiný vzor."
+      }
+    },
+    "shift": {
+      "name": "Natažené světlo",
+      "tagline": "Jak poznáme, že prostor roste",
+      "toy": {
+        "label": "Natáhnout vlnu",
+        "low": "modrá",
+        "middle": "zelená",
+        "high": "červená"
+      }
+    },
+    "mirror": {
+      "name": "Zlaté oko",
+      "tagline": "Webbův teleskop",
+      "toy": {
+        "label": "Rozložit ho",
+        "low": "složený do rakety",
+        "middle": "rozkládá se",
+        "high": "připravený"
+      }
+    },
+    "past": {
+      "name": "Stroj času",
+      "tagline": "Kdo se dívá daleko, vidí do minulosti",
+      "toy": {
+        "label": "Vyslat od hvězdy záblesk",
+        "done": "Už letí. Na Zemi bude vidět až později."
+      }
+    }
+  },
+  "facts": {
+    "prism-white": "V bílém světle jsou <big>všechny barvy</big>. Hranol je rozloží. Kapka deště taky: a je z toho duha.",
+    "prism-name": {
+      "front": "Jak tomu říkají vědci?",
+      "back": "<big>Spektrum</big>. V celé astronomii není nic užitečnějšího. Prozradí, jak je hvězda horká, z čeho je a jak rychle se pohybuje."
+    },
+    "prism-more": "Světla je víc, než kolik vidíme: rádiové vlny, teplo, rentgen. <glow>Naše oči zachytí jen úzký proužek.</glow>",
+    "lines-idea": "Každý prvek spolkne <big>svoje vlastní barvy</big>. V duze pak chybějí a zbudou po nich tmavé čáry.",
+    "lines-helium": {
+      "front": "Co lidé našli nejdřív na Slunci a až pak na Zemi?",
+      "back": "<big>Helium.</big> V roce 1868 byla ve slunečním světle neznámá čára. Teprve asi o 27 let později ho někdo našel na Zemi. Jméno má podle řeckého slova pro Slunce, <glow>helios</glow>."
+    },
+    "lines-far": "Tak víme, z čeho je hvězda, <glow>i když jsme tam nikdy nebyli</glow>.",
+    "shift-what": "Když prostor roste, natahuje i světlo, které jím letí. Barva se posune k <red>červené</red>.",
+    "shift-use": {
+      "front": "K čemu to je?",
+      "back": "Čím víc se čáry posunuly, tím je galaxie <big>dál</big>. Každá galaxie tak nosí vlastní cedulku se vzdáleností."
+    },
+    "shift-word": {
+      "title": "Rudý posuv",
+      "text": "Tak se tomu říká. Světlo nejvzdálenějších galaxií se natáhlo na <glow>víc než desetinásobek</glow>."
+    },
+    "mirror-size": {
+      "number": "6,5 m",
+      "text": "měří napříč největší zrcadlo, jaké kdy letělo do vesmíru. Nevešlo se do žádné rakety, a tak se muselo <glow>složit</glow>."
+    },
+    "mirror-why": {
+      "front": "Proč je zlaté?",
+      "back": "Protože zlato výborně odráží <big>tepelné světlo</big>. A právě to Webb hledá. Vrstva je tenčí než vlas."
+    },
+    "mirror-parts": "Je to skládačka z <big>18 dílků</big>. Každým se dá maličko pohnout, dokud se všechny nedívají na tutéž hvězdu.",
+    "past-star": "Světlo hvězdy Betelgeuze k nám letí asi <big>700 let</big>. To, co uvidíte dnes večer, z ní vyletělo ve středověku.",
+    "past-table": {
+      "1": "Slunce: před 8 minutami",
+      "2": "Proxima Centauri: před 4 lety",
+      "3": "Betelgeuze: před 700 lety",
+      "4": "MoM-z14: před víc než 13 miliardami let"
+    },
+    "past-aside": "Takže noční obloha je <glow>album fotek</glow>. Každá hvězda ukazuje jiný rok.",
+    "reader-real": "Astronomové čtou světlo úplně stejně, jen s tisíci čar najednou. Tak zjistili, z čeho hvězdy jsou."
+  },
+  "game": {
+    "title": "Čtení spektra",
+    "intro": "Nahoře je světlo hvězdy a v něm tmavé čáry. Dole je váš vzorek. Najděte, kdy na sebe čáry sednou.",
+    "controls": {
+      "element": "Prvek",
+      "stretch": "Natažení"
+    },
+    "options": {
+      "hydrogen": "vodík",
+      "helium": "helium",
+      "sodium": "sodík",
+      "calcium": "vápník"
+    },
+    "values": {
+      "stretch": "{n, number, percent}"
+    },
+    "picture": {
+      "label": "Dvě duhy nad sebou s tmavými čarami: nahoře hvězda, dole váš vzorek",
+      "star": "hvězda",
+      "sample": "váš vzorek"
+    },
+    "levels": {
+      "common": {
+        "title": "Nejběžnější",
+        "goal": "Který prvek je v téhle hvězdě?",
+        "takeaway": "Vodík. Hvězdy jsou hlavně z něj."
+      },
+      "sun": {
+        "title": "Tajemství Slunce",
+        "goal": "V roce 1868 tyhle čáry nikdo neznal. A dnes?",
+        "takeaway": "Helium, objevené na Slunci dřív než na Zemi."
+      },
+      "galaxy": {
+        "title": "Něco se posunulo",
+        "goal": "Tohle je vodík v daleké galaxii. O kolik se jeho světlo natáhlo?",
+        "takeaway": "Čím víc je natažené, tím je galaxie dál. Přesně tak se měří vesmír."
+      },
+      "both": {
+        "title": "Prvek i natažení",
+        "goal": "Který prvek to je a o kolik se posunul?",
+        "takeaway": "Z čeho to je a jak je to daleko: dvě odpovědi z jediné duhy."
+      }
+    },
+    "hints": {
+      "element": "Vzor je jiný. Porovnejte mezery mezi čarami.",
+      "more": "Prvek sedí! Ale čáry hvězdy leží víc u červené.",
+      "less": "Prvek sedí! Ale natažení je moc."
+    }
+  }
+}

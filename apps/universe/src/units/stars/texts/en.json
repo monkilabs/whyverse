@@ -1,0 +1,164 @@
+{
+  "title": "Types of stars",
+  "intro": "Small red ones that shine almost forever, and blue giants that burn out quickly. What makes them so different, and how they end.",
+  "stops": {
+    "cradle": {
+      "name": "Stellar nursery",
+      "tagline": "Where stars are born",
+      "toy": {
+        "label": "Light the young stars",
+        "done": "Their light now wears the cloud away."
+      }
+    },
+    "colours": {
+      "name": "Hot and cool",
+      "tagline": "A star’s colour gives it away",
+      "toy": {
+        "label": "Raise the temperature",
+        "low": "cool and light",
+        "middle": "like the Sun",
+        "high": "hot and heavy"
+      }
+    },
+    "dwarf": {
+      "name": "Red dwarf",
+      "tagline": "Small, dim, and almost forever",
+      "toy": {
+        "label": "Trigger a flare",
+        "done": "Small stars can throw large flares."
+      }
+    },
+    "giant": {
+      "name": "Red giant",
+      "tagline": "This is the future of our Sun",
+      "toy": {
+        "label": "Move time forward",
+        "low": "today",
+        "middle": "later",
+        "high": "in 5 billion years"
+      }
+    },
+    "nova": {
+      "name": "Supernova",
+      "tagline": "How heavy stars end",
+      "toy": {
+        "label": "Set it off",
+        "done": "What the star has made flies out into space."
+      }
+    },
+    "neutron": {
+      "name": "Neutron star",
+      "tagline": "A star squeezed into a city",
+      "toy": {
+        "label": "Spin it up",
+        "low": "slow",
+        "middle": "faster",
+        "high": "dizzying"
+      }
+    }
+  },
+  "facts": {
+    "cradle-birth": "Stars are born in huge, cold clouds of <big>gas and dust</big>. Gravity pulls a clump together until it is so hot inside that it lights up.",
+    "cradle-count": {
+      "front": "How many stars are there?",
+      "back": "Perhaps one septillion. That is a 1 with <big>24 zeros</big>. Our galaxy alone has more than 100 billion."
+    },
+    "cradle-gas": "A star is a ball of hot gas, mostly <glow>hydrogen</glow>. There is no solid ground on it anywhere.",
+    "colours-rule": "Cool stars glow <red>red</red>. Hot ones shine <blue>blue</blue>.",
+    "colours-mass": {
+      "front": "What makes a star hot?",
+      "back": "Its <big>weight</big>. The more gas a star has, the harder gravity squeezes it, and the hotter it burns."
+    },
+    "colours-price": {
+      "title": "The price of heat",
+      "text": "Heavy stars have more fuel, but they burn it far faster. They are gone after a few <glow>million</glow> years. Light ones last for <glow>billions</glow>."
+    },
+    "dwarf-share": {
+      "number": "73%",
+      "text": "of the stars in our galaxy are red dwarfs. Most stars you will never see are like this one."
+    },
+    "dwarf-life": "A red dwarf saves its fuel. It can shine for <big>trillions of years</big>, far longer than the universe has existed.",
+    "dwarf-near": "Our nearest neighbour, <glow>Proxima Centauri</glow>, is one of them. It is just over 4 light-years away, and still too dim to see without a telescope.",
+    "giant-sun": "In about <big>5 billion years</big>, our Sun will run out of hydrogen in its core. Then it will swell into a giant.",
+    "giant-steps": {
+      "1": "The fuel in the core is used up.",
+      "2": "The star swells and turns red.",
+      "3": "Its outer layers drift off into space.",
+      "4": "A white dwarf stays behind: hot, and only as big as Earth."
+    },
+    "giant-calm": "There is time. A star like the Sun shines for about <glow>10 billion years</glow>, and ours is not even halfway.",
+    "nova-who": {
+      "title": "From eight Suns up",
+      "text": "Stars with more than about <glow>8 times</glow> the mass of the Sun don’t fade away. They explode."
+    },
+    "nova-iron": {
+      "front": "Why does a star explode?",
+      "back": "It burns one fuel after another, until only <big>iron</big> is left. Iron gives no heat. The core falls in, and the rest is thrown out."
+    },
+    "nova-you": "The oxygen you breathe was made <big>inside stars</big>. So was the iron in your blood.",
+    "neutron-size": {
+      "number": "16 km",
+      "text": "across, and yet heavier than our Sun."
+    },
+    "neutron-gravity": "Its gravity is about <big>300,000 times</big> as strong as on Earth.",
+    "neutron-pulsar": {
+      "front": "Why does it blink?",
+      "back": "It sends out two beams and spins, like a <big>lighthouse</big>. Each time a beam sweeps over us, we see a flash."
+    },
+    "neutron-gap": "Even heavier stars don’t stop here. They become <glow>black holes</glow>.",
+    "maker-real": "For a star, weight is fate. How much gas it gathers when it is born decides its colour, its life and its end."
+  },
+  "game": {
+    "title": "Star maker",
+    "intro": "Choose how much gas goes into your star. Then see what becomes of it.",
+    "check": "Light it",
+    "controls": {
+      "mass": "Gas"
+    },
+    "values": {
+      "mass": "{n, number} × the Sun"
+    },
+    "picture": {
+      "label": "A star with {n, number} times the mass of the Sun. Surface: {heat, number} °C.",
+      "heat": "{n, number} °C",
+      "life": "shines for",
+      "end": "ends as",
+      "million": "{n, number} million years",
+      "billion": "{n, number} billion years",
+      "trillion": "trillions of years",
+      "white": "a white dwarf",
+      "neutron": "a neutron star",
+      "hole": "a black hole",
+      "secret": "?"
+    },
+    "levels": {
+      "old": {
+        "title": "Almost forever",
+        "goal": "Make a star that shines for more than 100 billion years.",
+        "takeaway": "Light stars are cool, dim and patient. That is why most stars in the sky are small and red."
+      },
+      "blue": {
+        "title": "Something blue",
+        "goal": "Make a star hotter than 10,000 °C that still lives for at least 100 million years.",
+        "takeaway": "More gas means more pressure, more heat and a bluer light. But the fuel runs out sooner."
+      },
+      "pulsar": {
+        "title": "The lighthouse",
+        "goal": "Make a star that ends as a neutron star.",
+        "takeaway": "From about 8 to 20 Suns, the core gets squeezed into a ball of neutrons."
+      },
+      "hole": {
+        "title": "No way back",
+        "goal": "Make a star that ends as a black hole.",
+        "takeaway": "When a really heavy core falls in, nothing can stop it. What is left lets no light out."
+      }
+    },
+    "hints": {
+      "short": "It burnt out too soon. Try less gas.",
+      "cool": "Not hot enough. It needs more gas.",
+      "light": "Too light. It fades away quietly as a white dwarf.",
+      "heavy": "Too heavy. That one fell in completely.",
+      "neutron": "Close. It stopped as a neutron star."
+    }
+  }
+}

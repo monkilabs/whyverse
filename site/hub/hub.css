@@ -1,0 +1,100 @@
+@font-face { font-family: Spectral; src: url("spectral-200.woff2") format("woff2"); font-weight: 200; font-display: swap; unicode-range: U+0-FF, U+2000-206F; }
+@font-face { font-family: Spectral; src: url("spectral-200-ext.woff2") format("woff2"); font-weight: 200; font-display: swap; unicode-range: U+100-2AF; }
+@font-face { font-family: Spectral; src: url("spectral-200-italic.woff2") format("woff2"); font-weight: 200; font-style: italic; font-display: swap; }
+@font-face { font-family: Spectral; src: url("spectral-300.woff2") format("woff2"); font-weight: 300; font-display: swap; unicode-range: U+0-FF, U+2000-206F; }
+@font-face { font-family: Spectral; src: url("spectral-300-ext.woff2") format("woff2"); font-weight: 300; font-display: swap; unicode-range: U+100-2AF; }
+@font-face { font-family: Spectral; src: url("spectral-300-italic.woff2") format("woff2"); font-weight: 300; font-style: italic; font-display: swap; }
+@font-face { font-family: Karla; src: url("karla.woff2") format("woff2"); font-weight: 200 800; font-display: swap; unicode-range: U+0-FF, U+2000-206F; }
+@font-face { font-family: Karla; src: url("karla-ext.woff2") format("woff2"); font-weight: 200 800; font-display: swap; unicode-range: U+100-2AF; }
+
+/* The same palette, fonts and header as the sites: packages/story/src/styles says what each colour is for. */
+:root { color-scheme: dark; --ink: #001219; --sand: #e9d8a6; --mint: #94d2bd; --text: #f5efdc; --muted: #a5bdb8; --amber: #ee9b00; --raised: #05222b; --line: #1d4a55; --side: clamp(1.25rem, 4.5vw, 5rem); --head: 3.75rem; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+/* Only the visitor's language is shown. Without scripts it is English. */
+html[lang="en"] body [lang="cs"]:not(a), html[lang="cs"] body [lang="en"]:not(a) { display: none; }
+html { font-size: 1.0625rem; scroll-padding-top: var(--head); -webkit-text-size-adjust: 100%; }
+body { background: var(--ink); color: var(--text); font: 400 1rem/1.55 Karla, system-ui, sans-serif; overflow-x: clip; }
+main:focus { outline: none; }
+ul { list-style: none; }
+a { color: var(--amber); text-decoration: underline 1px; text-underline-offset: 0.22em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--amber); outline-offset: 4px; border-radius: 2px; }
+h1, h2 { font-family: Spectral, Georgia, serif; font-weight: 200; letter-spacing: -0.025em; line-height: 1; color: var(--sand); text-wrap: balance; }
+.skip { position: fixed; z-index: 30; top: 0.5rem; left: 0.5rem; padding: 0.6rem 1rem; background: var(--amber); color: var(--ink); }
+.skip:not(:focus) { clip-path: inset(50%); }
+
+header { position: fixed; z-index: 22; inset: 0 0 auto; display: flex; align-items: center; justify-content: space-between; height: var(--head); padding-inline: var(--side); background: var(--ink); }
+header::after { content: ""; position: absolute; inset: 100% 0 auto; height: 1.25rem; background: linear-gradient(to bottom, var(--ink), transparent); pointer-events: none; }
+.brand { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 2.75rem; color: var(--sand); font: 300 1.625rem/1 Spectral, Georgia, serif; letter-spacing: -0.025em; white-space: nowrap; text-decoration: none; }
+.brand:hover { color: var(--text); }
+.sign { flex: none; width: 2.375rem; height: 2.375rem; margin-inline: -0.35rem; overflow: visible; }
+.sign-night { fill: #0b3a45; }
+.sign-day { fill: var(--sand); transform-origin: 32px 24.5px; }
+.sign-moon { fill: var(--mint); }
+nav { display: flex; padding: 0.1875rem; border-radius: 2px; background: var(--raised); }
+nav a { display: grid; place-items: center; min-width: 2.5rem; min-height: 2.25rem; border-radius: 1px; font-size: 0.9375rem; font-weight: 600; text-decoration: none; }
+nav a:hover { background: color-mix(in srgb, var(--amber) 18%, transparent); }
+nav a[aria-current] { background: var(--line); color: var(--text); }
+
+/* The sign as a place: the Earth, with the Sun behind its shoulder, and the Moon. */
+.hero { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: start; gap: 0.5rem; padding: calc(var(--head) + 1rem) var(--side) 3.5rem; }
+.world { grid-row: 1; justify-self: center; width: auto; height: min(56svh, 27rem); }
+.hero-words { display: grid; gap: 1.25rem; }
+.hero h1 { font-size: clamp(3rem, 14vw, 7.5rem); letter-spacing: -0.035em; }
+.hero p { max-width: 33rem; font: 300 clamp(1.25rem, 1.6vw, 1.5rem)/1.45 Spectral, Georgia, serif; text-wrap: pretty; }
+
+.doors { display: grid; gap: 3px; }
+.door { position: relative; display: grid; align-items: end; min-height: 21rem; overflow: clip; color: inherit; text-decoration: none; }
+.door img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.door::before { content: ""; position: absolute; z-index: 1; inset: 0; background: linear-gradient(to top, rgb(0 18 25 / 0.94), transparent 62%); }
+.words { position: relative; z-index: 2; display: grid; grid-template-columns: 1fr auto; gap: 0.5rem 1.5rem; align-items: end; padding: 2rem var(--side) 2.25rem; }
+.words > * { grid-column: 1; }
+.words p { max-width: 28rem; }
+.words::after { content: "→"; grid-column: 2; grid-row: 1 / span 2; display: grid; place-items: center; width: 3.25rem; height: 3.25rem; border: 1px solid var(--amber); border-radius: 50%; color: var(--amber); font-size: 1.375rem; line-height: 1; }
+.door h2 { font-size: clamp(2.25rem, 4.5vw, 4rem); text-decoration: underline 1px var(--amber); text-underline-offset: 0.14em; }
+.door:hover h2 { text-decoration-thickness: 2px; }
+.door:hover .words::after { background: var(--amber); color: var(--ink); }
+.door:focus-visible { outline-offset: -4px; }
+
+/* Every chapter by the question it answers. */
+.questions { display: grid; gap: 3rem clamp(2rem, 5vw, 6rem); padding: clamp(4rem, 9vw, 8rem) var(--side); }
+.questions h2 { font-size: clamp(2.25rem, 5vw, 4.25rem); }
+.questions h3 { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 1.25rem; font-size: 1rem; font-weight: 600; color: var(--muted); }
+.questions h3 img { width: 1.75rem; height: 1.75rem; }
+.questions li { padding-block: 0.6rem; }
+.questions a { color: var(--sand); font: 300 clamp(1.375rem, 2.2vw, 1.875rem)/1.25 Spectral, Georgia, serif; letter-spacing: -0.015em; text-decoration-color: var(--amber); text-wrap: balance; }
+.questions a:hover { color: var(--text); }
+
+footer { overflow: clip; padding-block: clamp(3rem, 6vw, 5rem) clamp(0.75rem, 2vw, 1.5rem); background: var(--raised); color: var(--muted); }
+.foot-columns { display: grid; gap: 2rem clamp(2rem, 4vw, 4.5rem); padding-inline: var(--side); }
+.foot-columns ul { display: grid; align-content: start; gap: 0.9rem; font-size: 0.9375rem; line-height: 1.5; }
+.foot-line { max-width: 22rem; font: 300 1.5rem/1.35 Spectral, Georgia, serif; color: var(--text); }
+.foot-columns a { color: var(--sand); text-decoration-color: var(--amber); }
+.foot-word { display: block; width: calc(100% - 2 * var(--side)); height: auto; margin: clamp(2rem, 4vw, 3rem) var(--side) 0; overflow: visible; pointer-events: none; }
+.foot-word text { font: 200 100px Spectral, Georgia, serif; fill: var(--line); }
+
+@media (min-width: 760px) {
+  .doors { grid-template-columns: 1fr 1fr; }
+  .door { min-height: 30rem; }
+  .questions, .foot-columns { grid-template-columns: 1fr 1fr; }
+  .questions h2, .foot-line { grid-column: 1 / -1; }
+}
+@media (min-width: 900px) {
+  .hero { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: center; padding-block: var(--head) 1.5rem; min-height: min(100svh, 56rem); }
+  .hero-words { gap: 1.75rem; padding-bottom: 3rem; }
+  .hero h1 { font-size: clamp(4.5rem, 8.6vw, 8.5rem); }
+  .world { grid-row: auto; height: min(calc(100svh - var(--head) - 1.5rem), 50rem); max-width: 100%; object-fit: contain; }
+}
+@media (min-width: 1100px) {
+  .foot-columns { grid-template-columns: 1.2fr 1fr 1fr; }
+  .foot-line { grid-column: auto; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  .door img { transition: scale 1.2s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .door:hover img { scale: 1.05; }
+  .words::after { transition: background 0.25s, color 0.25s; }
+  /* The Sun goes once around the world. */
+  .sign-day { transition: rotate 1.4s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .brand:hover .sign-day { rotate: 360deg; }
+}

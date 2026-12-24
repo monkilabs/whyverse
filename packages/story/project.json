@@ -1,0 +1,45 @@
+{
+  "name": "story",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "packages/story/src",
+  "projectType": "library",
+  "tags": [
+    "scope:web",
+    "type:ui"
+  ],
+  "targets": {
+    "test": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "npx jest --config=packages/story/jest.config.ts",
+        "env": {
+          "NODE_OPTIONS": "--experimental-vm-modules"
+        }
+      }
+    },
+    "coverage": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "npx jest --config=packages/story/jest.config.ts --coverage",
+        "env": {
+          "NODE_OPTIONS": "--max-old-space-size=4096 --experimental-vm-modules"
+        }
+      },
+      "outputs": [
+        "{workspaceRoot}/coverage/packages/story"
+      ]
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "eslint 'packages/story/**/*.{ts,tsx}'"
+      }
+    },
+    "typecheck": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "tsc -p packages/story/tsconfig.json --noEmit"
+      }
+    }
+  }
+}

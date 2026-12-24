@@ -1,0 +1,64 @@
+name: Setup CI environment
+description: >
+  Shared setup for the CI jobs: the Nx workspace from monkilabs/.github's
+  setup-nx (the base branch and main, Node, node_modules, the Nx cache), then
+  the checks this repository adds on top.
+
+inputs:
+  base-ref:
+    description: >
+      The PR base to fetch (typically `main`). `nx affected` always compares with
+      `origin/main`, which is fetched too when the base is another branch (a
+      stacked PR).
+    required: true
+  nx-cache-key-prefix:
+    description: >
+      Prefix for the Nx cache key. Pass distinct values per job (e.g. `nx-cache-CI`,
+      `nx-cache-coverage-baseline`) so the jobs don't trample each other's caches.
+      Empty: no Nx cache is restored, for a job whose Nx tasks all run with
+      --skip-nx-cache (E2E), which would read nothing from it.
+    required: false
+    default: ''
+
+outputs:
+  nx-cache-primary-key:
+    description: >
+      The key to save the Nx cache under at the end of the job. Empty when no
+      prefix was given.
+    value: ${{ steps.nx.outputs.nx-cache-key }}
+
+runs:
+  using: composite
+  steps:
+    # The Nx workspace is monkilabs/.github's setup-nx, shared with the other
+    # Nx repositories so a fix to it lands once. Its header gives each step's
+    # reason: the base fetch at --depth=1, forced, with main as well for a
+    # stacked PR; NX_CACHE_DIRECTORY pinned into the checkout and checked
+    # against Nx's own answer; Node and node_modules; the Nx cache restored
+    # with its index (both paths); the restored project graph discarded; the
+    # index adopted under this runner's machine id.
+    #
+    # Saving the Nx cache is the calling job's last step, under the key this
+    # action hands back: a composite action has no post step of its own. Every
+    # save lists `.nx/cache` and `.nx/workspace-data`, in that order, because
+    # actions/cache versions an entry by its path list.
+    #
+    # The base fetch uses the credentials actions/checkout keeps, so a job
+    # that runs this keeps them (no `persist-credentials: false`).
+    #
+    # Pinned by SHA. A new pin is a change to this file, so the pull request
+    # that makes it runs every E2E project (e2e.yml's gate counts this
+    # directory as machinery).
+    - name: Set up Node and the Nx workspace
+      id: nx
+      uses: monkilabs/.github/actions/setup-nx@2c3e6aaf94a2b1af6a31cb205401d4997c9c9c5c # monkilabs/.github#7
+      with:
+        base-ref: ${{ inputs.base-ref }}
+        # A version, not .nvmrc: pages.yml names Node 24 too.
+        node-version: 24
+        # node_modules itself, not npm's download cache, which would be a
+        # second copy of the same packages: restored on every run and read
+        # only on a miss. The key is the runner, the Node major and the lockfile.
+        dependency-cache: node-modules
+        nx-cache-key-prefix: ${{ inputs.nx-cache-key-prefix }}
+

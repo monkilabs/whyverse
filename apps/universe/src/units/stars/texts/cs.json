@@ -1,0 +1,164 @@
+{
+  "title": "Druhy hvězd",
+  "intro": "Malé rudé, které svítí skoro věčně, a modří obři, kteří rychle vyhoří. Proč se tolik liší a jak končí.",
+  "stops": {
+    "cradle": {
+      "name": "Hvězdná porodnice",
+      "tagline": "Tady se hvězdy rodí",
+      "toy": {
+        "label": "Rozsvítit mladé hvězdy",
+        "done": "Jejich světlo teď mračno rozhání."
+      }
+    },
+    "colours": {
+      "name": "Horké a chladné",
+      "tagline": "Hvězdu prozradí barva",
+      "toy": {
+        "label": "Zvýšit teplotu",
+        "low": "chladná a lehká",
+        "middle": "jako Slunce",
+        "high": "horká a těžká"
+      }
+    },
+    "dwarf": {
+      "name": "Rudý trpaslík",
+      "tagline": "Malý, slabý a skoro věčný",
+      "toy": {
+        "label": "Spustit erupci",
+        "done": "I malá hvězda dokáže velkou erupci."
+      }
+    },
+    "giant": {
+      "name": "Rudý obr",
+      "tagline": "Tohle čeká naše Slunce",
+      "toy": {
+        "label": "Posunout čas dopředu",
+        "low": "dnes",
+        "middle": "později",
+        "high": "za 5 miliard let"
+      }
+    },
+    "nova": {
+      "name": "Supernova",
+      "tagline": "Jak končí těžké hvězdy",
+      "toy": {
+        "label": "Odpálit",
+        "done": "Co hvězda vyrobila, letí do vesmíru."
+      }
+    },
+    "neutron": {
+      "name": "Neutronová hvězda",
+      "tagline": "Hvězda namačkaná do města",
+      "toy": {
+        "label": "Roztočit",
+        "low": "pomalu",
+        "middle": "rychleji",
+        "high": "závratně"
+      }
+    }
+  },
+  "facts": {
+    "cradle-birth": "Hvězdy se rodí v obrovských studených mračnech <big>plynu a prachu</big>. Gravitace stahuje chomáč k sobě, až je uvnitř tak horko, že se rozsvítí.",
+    "cradle-count": {
+      "front": "Kolik je hvězd?",
+      "back": "Možná jeden kvadrilion. To je jednička a <big>24 nul</big>. Jen naše galaxie jich má přes 100 miliard."
+    },
+    "cradle-gas": "Hvězda je koule horkého plynu, hlavně <glow>vodíku</glow>. Pevnou půdu byste na ní nenašli nikde.",
+    "colours-rule": "Chladné hvězdy žhnou <red>rudě</red>. Horké svítí <blue>modře</blue>.",
+    "colours-mass": {
+      "front": "Proč je některá hvězda tak horká?",
+      "back": "Protože je <big>těžká</big>. Čím víc má plynu, tím víc ji gravitace mačká a tím žhavěji hoří."
+    },
+    "colours-price": {
+      "title": "Cena za žár",
+      "text": "Těžké hvězdy mají víc paliva, ale spálí ho mnohem rychleji. Vydrží jen pár <glow>milionů</glow> let, lehké <glow>miliardy</glow>."
+    },
+    "dwarf-share": {
+      "number": "73 %",
+      "text": "hvězd v naší galaxii jsou rudí trpaslíci. Většina hvězd, které nikdy neuvidíte, je právě taková."
+    },
+    "dwarf-life": "Rudý trpaslík palivem šetří. Vydrží svítit <big>biliony let</big>, mnohem déle, než vesmír existuje.",
+    "dwarf-near": "Patří k nim i naše nejbližší sousedka, <glow>Proxima Centauri</glow>. Je kousek přes 4 světelné roky daleko, a přesto je bez dalekohledu vidět nedá.",
+    "giant-sun": "Asi za <big>5 miliard let</big> dojde Slunci v jádru vodík. Pak se rozepne v obra.",
+    "giant-steps": {
+      "1": "V jádru dojde palivo.",
+      "2": "Hvězda se rozepne a zrudne.",
+      "3": "Vnější vrstvy odplují do vesmíru.",
+      "4": "Zbude bílý trpaslík: horký a velký jen jako Země."
+    },
+    "giant-calm": "Času je dost. Hvězda jako Slunce svítí asi <glow>10 miliard let</glow> a to naše nemá za sebou ani půlku.",
+    "nova-who": {
+      "title": "Od osmi Sluncí výš",
+      "text": "Hvězdy víc než asi <glow>8krát</glow> těžší než Slunce tiše nezhasnou. Vybuchnou."
+    },
+    "nova-iron": {
+      "front": "Proč hvězda vybuchne?",
+      "back": "Spaluje jedno palivo za druhým, až zbude jen <big>železo</big>. Z toho už se teplo získat nedá. Jádro se zhroutí a zbytek je odmrštěn pryč."
+    },
+    "nova-you": "Kyslík, který dýcháte, vznikl <big>uvnitř hvězd</big>. Železo ve vaší krvi také.",
+    "neutron-size": {
+      "number": "16 km",
+      "text": "na šířku, a přesto těžší než naše Slunce."
+    },
+    "neutron-gravity": "Přitahuje asi <big>300 000krát</big> silněji než Země.",
+    "neutron-pulsar": {
+      "front": "Proč bliká?",
+      "back": "Vysílá dva paprsky a točí se jako <big>maják</big>. Pokaždé, když přes nás paprsek přejede, vidíme záblesk."
+    },
+    "neutron-gap": "Ještě těžší hvězdy tady neskončí. Stanou se z nich <glow>černé díry</glow>.",
+    "maker-real": "U hvězdy rozhoduje váha. Kolik plynu nabere, když se rodí, určí její barvu, život i konec."
+  },
+  "game": {
+    "title": "Tvůrce hvězd",
+    "intro": "Vyberte, kolik plynu do hvězdy dáte. A sledujte, co z ní bude.",
+    "check": "Zapálit",
+    "controls": {
+      "mass": "Plyn"
+    },
+    "values": {
+      "mass": "{n, number} × Slunce"
+    },
+    "picture": {
+      "label": "Hvězda {n, number}krát těžší než Slunce. Povrch: {heat, number} °C.",
+      "heat": "{n, number} °C",
+      "life": "svítí",
+      "end": "skončí jako",
+      "million": "{n, plural, one {# milion} few {# miliony} other {# milionů}} let",
+      "billion": "{n, plural, one {# miliarda} few {# miliardy} other {# miliard}} let",
+      "trillion": "biliony let",
+      "white": "bílý trpaslík",
+      "neutron": "neutronová hvězda",
+      "hole": "černá díra",
+      "secret": "?"
+    },
+    "levels": {
+      "old": {
+        "title": "Skoro navždy",
+        "goal": "Vytvořte hvězdu, která bude svítit déle než 100 miliard let.",
+        "takeaway": "Lehké hvězdy jsou chladné, slabé a trpělivé. Proto je většina hvězd malá a rudá."
+      },
+      "blue": {
+        "title": "Něco modrého",
+        "goal": "Vytvořte hvězdu, která má přes 10 000 °C a přitom vydrží aspoň 100 milionů let.",
+        "takeaway": "Víc plynu znamená větší tlak, víc tepla a modřejší světlo. Palivo ale dojde dřív."
+      },
+      "pulsar": {
+        "title": "Maják",
+        "goal": "Vytvořte hvězdu, ze které zbude neutronová hvězda.",
+        "takeaway": "Asi od 8 do 20 Sluncí se jádro smáčkne v kouli neutronů."
+      },
+      "hole": {
+        "title": "Cesta bez návratu",
+        "goal": "Vytvořte hvězdu, ze které bude černá díra.",
+        "takeaway": "Když se zhroutí opravdu těžké jádro, nic ho nezastaví. Z toho, co zbude, neunikne ani světlo."
+      }
+    },
+    "hints": {
+      "short": "Vyhořela moc brzy. Zkuste méně plynu.",
+      "cool": "Málo horká. Chce to víc plynu.",
+      "light": "Moc lehká. Potichu zhasne jako bílý trpaslík.",
+      "heavy": "Příliš těžká. Tahle se zhroutila úplně.",
+      "neutron": "Skoro. Zastavila se jako neutronová hvězda."
+    }
+  }
+}

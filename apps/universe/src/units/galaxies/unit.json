@@ -1,0 +1,20 @@
+{
+  "id": "universe.galaxies",
+  "spec": null,
+  "built": {
+    "model": null,
+    "tool": null,
+    "date": null,
+    "generator": "@monkilabs/backbone@1.6.0",
+    "edited_by_hand": null
+  },
+  "acceptance_tests_by": null,
+  "strength": null,
+  "parts": {
+    "tests": null,
+    "requirements": null,
+    "production": null,
+    "structure": null,
+    "rebuild": null
+  }
+}

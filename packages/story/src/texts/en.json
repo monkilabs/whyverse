@@ -1,0 +1,56 @@
+{
+  "site": {
+    "skip": "Skip to the content",
+    "language": "Language",
+    "chapters": "Chapters",
+    "journeys": "Journeys",
+    "about": "Science you can touch. Journeys in 3D, for everyone who still asks why.",
+    "family": "Where all journeys start",
+    "code": "Source code on GitHub",
+    "promises": "Good to know",
+    "sources": "Every fact has a source, and the day we last checked it.",
+    "top": "Back to the top"
+  },
+  "home": {
+    "chapters": "Chapters",
+    "stars": "{stars, plural, one {# star} other {# stars}} of {total}",
+    "clear": "Clear my progress",
+    "clearQuestion": "Clear all the stars you have on this device?",
+    "clearYes": "Clear",
+    "clearNo": "Keep",
+    "privacy": "Your stars are kept only in this browser. We don’t know who you are, and we don’t ask.",
+    "otherSite": "The other journey"
+  },
+  "chapter": {
+    "stops": "Stops",
+    "start": "Begin",
+    "sources": "How do we know?",
+    "new": "New",
+    "checked": "Checked",
+    "open": "Scientists still argue",
+    "pause": "Stop the motion",
+    "play": "Start the motion",
+    "scene": "{thing}, drawn by a computer",
+    "toGame": "Try it yourself",
+    "nextChapter": "Next chapter",
+    "allChapters": "All chapters",
+    "drawn": "Everything in 3D here is a drawing, not a photo."
+  },
+  "game": {
+    "start": "Start",
+    "levels": "Levels",
+    "next": "Next level",
+    "retry": "Try again",
+    "again": "Play again",
+    "won": "Solved",
+    "missed": "Not this time",
+    "finished": "That was the last level.",
+    "stars": "{stars, plural, one {# star} other {# stars}} out of 3",
+    "check": "Check it",
+    "less": "{control}: less",
+    "more": "{control}: more"
+  },
+  "notFound": {
+    "home": "Back to all chapters"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "title": "Atoms and light",
+  "intro": "Light comes in portions. Atoms take it in and give it out again, but only in exact amounts. That is where every colour comes from.",
+  "stops": {
+    "drops": {
+      "name": "Drops of light",
+      "tagline": "One photon after another",
+      "toy": {
+        "label": "Dim the lamp",
+        "low": "one by one",
+        "middle": "dim",
+        "high": "bright"
+      }
+    },
+    "energy": {
+      "name": "Blue hits harder",
+      "tagline": "Each colour is a portion of energy",
+      "toy": {
+        "label": "Change the colour",
+        "low": "red",
+        "middle": "green",
+        "high": "violet"
+      }
+    },
+    "ladder": {
+      "name": "The ladder",
+      "tagline": "An electron can’t stand between the steps",
+      "toy": {
+        "label": "Send a photon",
+        "done": "The electron jumps up. When it falls back, it gives the light back."
+      }
+    },
+    "laser": {
+      "name": "All in step",
+      "tagline": "How a laser works",
+      "toy": {
+        "label": "Start the laser",
+        "done": "One photon wakes the next. All the same colour, all in step."
+      }
+    }
+  },
+  "facts": {
+    "drops-what": "Light is not a smooth stream. It comes in tiny portions: <big>photons</big>. Smaller than one photon, there is no light.",
+    "drops-dim": {
+      "front": "What happens when you dim a lamp?",
+      "back": "The photons don’t get weaker. There are just <big>fewer</big> of them. Like rain that turns into a drizzle."
+    },
+    "drops-both": "A photon travels like a wave and lands like a particle. It is <glow>both, or neither</glow>.",
+    "energy-blue": "A <blue>blue</blue> photon carries more energy than a <red>red</red> one. The shorter the wave, the harder the hit.",
+    "energy-family": {
+      "1": "Radio: long, lazy waves",
+      "2": "Light: the small part we can see",
+      "3": "Gamma rays: short and fierce"
+    },
+    "ladder-steps": "In an atom, an electron may only have <big>certain energies</big>, like the rungs of a ladder. In between: nothing.",
+    "ladder-exact": {
+      "front": "Which photon lifts it up?",
+      "back": "Only the one with <big>exactly the right</big> energy. Too little, and it flies past. A little too much, and it flies past as well."
+    },
+    "ladder-colour": "Every element has its own ladder, so every element has <glow>its own colours</glow>. That’s how we know what stars are made of.",
+    "laser-how": "In a laser, a photon meets an atom full of energy. The atom lets go of its light too, and suddenly there are <big>two identical photons</big>.",
+    "laser-many": {
+      "front": "And then?",
+      "back": "Two make four, four make eight, and so on. Mirrors send them back and forth until a <big>thin, strong beam</big> comes out."
+    },
+    "step-real": "These are the real steps of hydrogen. The jump from 3 to 2 gives the red light of glowing clouds in space."
+  },
+  "game": {
+    "title": "Hit the step",
+    "intro": "An electron sits on a ladder. Give your photon exactly the energy for the jump.",
+    "check": "Fire",
+    "controls": {
+      "energy": "Energy of the photon"
+    },
+    "values": {
+      "energy": "{n, number, ::.0} eV"
+    },
+    "picture": {
+      "label": "A ladder of energies with an electron on it, and a photon on its way",
+      "free": "free",
+      "energy": "{n, number, ::.0}"
+    },
+    "levels": {
+      "first": {
+        "title": "One step up",
+        "goal": "From step 1 to step 2. Read the energies on the right.",
+        "takeaway": "10.2, not 10.1 and not 10.3. Only the exact amount works."
+      },
+      "two": {
+        "title": "Two at once",
+        "goal": "Now from 1 straight to 3.",
+        "takeaway": "An electron may skip a step. It just needs the right portion."
+      },
+      "red": {
+        "title": "The red one",
+        "goal": "This electron already sits on step 2. Lift it to 3.",
+        "takeaway": "Higher up, the steps are closer. This one is a red photon you could see."
+      },
+      "out": {
+        "title": "Set free",
+        "goal": "Give it so much energy that it leaves the atom.",
+        "takeaway": "From 13.6 on, any energy works. The electron is free."
+      }
+    },
+    "hints": {
+      "gone": "Far too much. The electron has left the atom for good.",
+      "weak": "Too little. The photon flies past as if nothing were there.",
+      "strong": "Too much. Atoms give no change, so the photon flies past.",
+      "other": "That fits a different step. Look again at the numbers."
+    }
+  }
+}

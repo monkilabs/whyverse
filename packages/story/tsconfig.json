@@ -1,0 +1,6 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "jsx": "react-jsx", "resolveJsonModule": true, "declaration": true, "outDir": "../../dist/packages/story" },
+  "include": ["src/**/*", "acceptance/**/*"],
+  "exclude": ["node_modules", "jest.config.ts"]
+}

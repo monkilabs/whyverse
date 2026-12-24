@@ -1,0 +1,130 @@
+{
+  "title": "How small is small?",
+  "intro": "Take anything: a pebble, a drop of water, your own hand. Look closer, and closer still. Beyond the atoms it becomes truly strange.",
+  "stops": {
+    "atoms": {
+      "name": "All made of atoms",
+      "tagline": "Row after row, here in a crystal of salt",
+      "toy": {
+        "label": "Zoom in",
+        "low": "a grain",
+        "middle": "closer",
+        "high": "single atoms"
+      }
+    },
+    "cloud": {
+      "name": "A cloud, not a planet",
+      "tagline": "What an atom really looks like",
+      "toy": {
+        "label": "Give the electron energy",
+        "low": "calm",
+        "middle": "more",
+        "high": "a lot"
+      }
+    },
+    "core": {
+      "name": "The core",
+      "tagline": "Nearly all the weight, in nearly no space",
+      "toy": {
+        "label": "Show its real size",
+        "done": "Barely visible, and even this is far too large."
+      }
+    },
+    "quarks": {
+      "name": "Three quarks",
+      "tagline": "And a lot of glue",
+      "toy": {
+        "label": "Pull one out",
+        "done": "The tie broke, and its energy made two new quarks. One never comes alone."
+      }
+    },
+    "end": {
+      "name": "Is that the end?",
+      "tagline": "Smaller than small",
+      "toy": {
+        "label": "Keep zooming",
+        "low": "atom",
+        "middle": "proton",
+        "high": "?"
+      }
+    }
+  },
+  "facts": {
+    "atoms-all": "Everything we can touch is made of <big>atoms</big>. Stones, water, air, and we ourselves.",
+    "atoms-hair": {
+      "front": "How many atoms fit across a hair?",
+      "back": "More than <big>200,000</big> gold atoms, side by side. And a hair is already thin."
+    },
+    "atoms-aside": "In salt, two kinds take turns: <glow>sodium and chlorine</glow>.",
+    "cloud-not": "You often see electrons drawn like little planets. That’s <big>wrong</big>. An electron is more like a cloud: it could be here, or there.",
+    "cloud-dots": {
+      "front": "What does the glow mean?",
+      "back": "Where it is bright, you would <big>probably</big> find the electron. Where it is dark, never. Nature doesn’t tell more than “probably”."
+    },
+    "cloud-shapes": "With more energy, the cloud takes on new shapes. Only <glow>certain ones</glow> are allowed.",
+    "core-size": {
+      "number": "10,000×",
+      "text": "smaller than the atom, or even less: that is the core. If the atom were a football stadium, the core would be a pea on the kick-off spot."
+    },
+    "core-parts": "It is made of <red>protons</red> and <blue>neutrons</blue>. The number of protons decides what it is: 1 is hydrogen, 79 is gold.",
+    "core-empty": {
+      "title": "Mostly empty",
+      "text": "Between the core and the edge of the atom there is <glow>no solid stuff</glow> at all, only the cloud of the electrons."
+    },
+    "quarks-three": "Each proton holds <big>three quarks</big>. The strong force ties them together, like a rubber band that never tears.",
+    "quarks-mass": {
+      "front": "Are quarks what makes us heavy?",
+      "back": "Hardly. They make up less than <big>1%</big> of a proton’s mass. The rest is pure energy of the glue. So we consist mostly of energy."
+    },
+    "quarks-alone": "Nobody has ever seen a quark <glow>on its own</glow>.",
+    "end-point": "At CERN, people looked for something inside quarks, down to <big>0.00000​00000​00000​00001 metres</big>. They found nothing.",
+    "end-aside": "Perhaps quarks are the end. Perhaps we only need a <glow>better magnifying glass</glow>. Nobody knows.",
+    "zoom-real": "Each step of this game makes things ten times smaller. From a person to an atom it takes only ten steps, and from the atom to its core another four."
+  },
+  "game": {
+    "title": "Zoom in",
+    "intro": "Set the magnifying glass so that the thing you are looking for fills the picture.",
+    "check": "That’s it",
+    "controls": {
+      "power": "The picture shows"
+    },
+    "values": {
+      "power": "{n, select, 0 {1 m} 1 {10 cm} 2 {1 cm} 3 {1 mm} 4 {a tenth of a mm} 5 {a hundredth of a mm} 6 {a thousandth of a mm} 7 {a ten-thousandth of a mm} 8 {10 nanometres} 9 {1 nanometre} 10 {a tenth of a nanometre} 11 {0.01 nm} 12 {0.001 nm} 13 {0.000 1 nm} 14 {0.000 01 nm} 15 {0.000 001 nm} other {}}"
+    },
+    "picture": {
+      "label": "A round view through a magnifying glass",
+      "child": "you",
+      "ant": "an ant",
+      "cell": "a cell",
+      "virus": "a virus",
+      "atom": "an atom",
+      "core": "the core"
+    },
+    "levels": {
+      "cell": {
+        "title": "A cell",
+        "goal": "Find a cell of your skin.",
+        "takeaway": "About a hundredth of a millimetre. We are built from trillions of them."
+      },
+      "virus": {
+        "title": "A virus",
+        "goal": "Smaller: find a virus.",
+        "takeaway": "A hundred times smaller than a cell. No ordinary microscope can show it."
+      },
+      "atom": {
+        "title": "An atom",
+        "goal": "Smaller still: find an atom.",
+        "takeaway": "A tenth of a nanometre. This is where the quantum world begins."
+      },
+      "core": {
+        "title": "Its core",
+        "goal": "And now the core inside the atom. There is a long empty stretch on the way.",
+        "takeaway": "Three empty steps in between, each ten times smaller. That is how much nothing there is in an atom."
+      }
+    },
+    "hints": {
+      "closer": "It is still smaller. Zoom in further.",
+      "back": "Too close, you are already inside. Zoom out."
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "title": "Nikdy úplně jistě",
+  "intro": "Kde to je? Jak rychle to letí? V kvantovém světě obě odpovědi najednou nedostanete. A nemůžou za to naše přístroje.",
+  "stops": {
+    "trade": {
+      "name": "Něco za něco",
+      "tagline": "Víc jednoho, míň druhého",
+      "toy": {
+        "label": "Zpřesnit polohu",
+        "low": "někde",
+        "middle": "asi tady",
+        "high": "přesně tady"
+      }
+    },
+    "photo": {
+      "name": "Jako fotka",
+      "tagline": "Ostrá, nebo rozmazaná",
+      "toy": {
+        "label": "Prodloužit expozici",
+        "low": "záblesk",
+        "middle": "chvilka",
+        "high": "vteřina"
+      }
+    },
+    "jail": {
+      "name": "Pod zámkem",
+      "tagline": "Čím menší krabice, tím divočejší",
+      "toy": {
+        "label": "Zmenšit krabici",
+        "low": "prostorná",
+        "middle": "těsná",
+        "high": "maličká"
+      }
+    }
+  },
+  "facts": {
+    "trade-rule": "Čím lépe víme, <big>kde</big> něco je, tím hůř víme, <big>jak rychle</big> se to pohybuje. A naopak.",
+    "trade-who": {
+      "front": "Kdo na to přišel?",
+      "back": "<big>Werner Heisenberg</big> v roce 1927. Říká se tomu princip neurčitosti."
+    },
+    "trade-aside": "Není to mezera v našich znalostech. Elektron přesnou polohu a přesnou rychlost zároveň <glow>prostě nemá</glow>.",
+    "photo-idea": "Rychlá fotka ukáže ostře, <big>kde</big> míč je, ale ne kam letí. Pomalá ukáže <big>dráhu</big>, ale ne místo. Trochu jako tady.",
+    "photo-but": {
+      "title": "Kde přirovnání končí",
+      "text": "U míče stačí lepší fotoaparát. U elektronu <glow>nepomůže žádný</glow>. Tam je rozmazaná sama příroda."
+    },
+    "jail-wild": "Uzavřený v maličké krabici začne elektron <big>řádit</big>. Víme tak dobře, kde je, že jeho rychlost může být skoro jakákoli.",
+    "jail-atoms": {
+      "front": "K čemu to je?",
+      "back": "Drží svět pohromadě. I díky tomu elektrony <big>nespadnou do jádra</big>. Jinak by se atomy zhroutily."
+    },
+    "squeeze-real": "Pravidlo platí pro všechno, i pro fotbalový míč. Jenže u něj je to rozmazání mnohem menší než atom, takže si ho nikdy nikdo nevšiml."
+  },
+  "game": {
+    "title": "Dvě brány",
+    "intro": "Vaše částice je malý mrak. Musí projít dvěma branami: jedna pustí jen úzké mraky, druhá jen ty, které mají jasno v rychlosti.",
+    "check": "Pustit",
+    "controls": {
+      "width": "Šířka mraku",
+      "mass": "Jak je těžká"
+    },
+    "values": {
+      "width": "{n, number, ::.0}",
+      "mass": "{n, number}×"
+    },
+    "picture": {
+      "label": "Mrak před dvěma branami. Sloupce ukazují, jak rozmazané má místo a rychlost.",
+      "place": "rozmazané místo",
+      "speed": "rozmazaná rychlost"
+    },
+    "levels": {
+      "narrow": {
+        "title": "Úzká brána",
+        "goal": "Projděte první branou. Sledujte, co to udělá s rychlostí.",
+        "takeaway": "Úzké mraky mají jasno v místě, ale vůbec ne v rychlosti."
+      },
+      "steady": {
+        "title": "Rychlostní brána",
+        "goal": "Teď záleží jen na rychlosti.",
+        "takeaway": "Aby se mrak shodl na jedné rychlosti, musí se roztáhnout."
+      },
+      "both": {
+        "title": "Obě brány",
+        "goal": "Ne moc široký, ne moc úzký. Projde jen tak tak.",
+        "takeaway": "Tohle bylo na hraně. O chlup těsnější a nic takhle lehkého by oběma nikdy neprošlo."
+      },
+      "heavy": {
+        "title": "Nemožné?",
+        "goal": "Tyhle brány jsou pro elektron moc těsné. Částici ale můžete udělat těžší.",
+        "takeaway": "Těžké věci se rozmazávají míň. Proto je míč vždycky přesně tam, kde ho vidíte."
+      }
+    },
+    "hints": {
+      "wide": "Na první bránu je moc široký.",
+      "fast": "Na druhou bránu má moc rozmazanou rychlost.",
+      "neither": "Neprojde ani jednou. Co jiného se dá změnit?"
+    }
+  }
+}

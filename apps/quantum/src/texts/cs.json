@@ -1,0 +1,56 @@
+{
+  "site": {
+    "name": "Kvantový svět",
+    "description": "Osm kapitol o těch nejmenších věcech, jaké existují, od atomů po kvantové počítače. Ve 3D, v každé malá hra."
+  },
+  "home": {
+    "title": "Kvantový svět, až k tomu nejmenšímu",
+    "intro": "Cesta až k velikosti atomů, kde jsou věci na dvou místech naráz a procházejí zdí. Všechno je to pravda a všechno je to vyzkoušené.",
+    "start": "Začít u atomu",
+    "cover": "Atom s mrakem elektronů, nakreslil počítač",
+    "credits": "Všechny obrázky kreslí počítač. Tyto věci nikdo nemůže vidět tak, jak jsou, a tak obrázky ukazují myšlenku, ne snímek.",
+    "other": {
+      "path": "universe",
+      "title": "Vesmír",
+      "text": "Opačným směrem: od našeho Slunce až na okraj toho, co vidíme."
+    }
+  },
+  "notFound": {
+    "title": "Ani tady, ani tam",
+    "text": "Tahle stránka neexistuje."
+  },
+  "chapters": {
+    "how-small": {
+      "title": "Jak malé je malé?",
+      "question": "Co zbude, když budeme pořád přibližovat?"
+    },
+    "light": {
+      "title": "Atomy a světlo",
+      "question": "Odkud se berou barvy?"
+    },
+    "double-slit": {
+      "title": "Dvojštěrbina",
+      "question": "Vlna, nebo částice?"
+    },
+    "superposition": {
+      "title": "Tady i tam naráz",
+      "question": "Může být něco dvěma věcmi zároveň?"
+    },
+    "uncertainty": {
+      "title": "Nikdy úplně jistě",
+      "question": "Proč nemůžeme vědět všechno?"
+    },
+    "tunnelling": {
+      "title": "Skrz zeď",
+      "question": "Jak projít bez dveří?"
+    },
+    "entanglement": {
+      "title": "Propojené",
+      "question": "Jak se můžou dvě věci chovat jako jedna?"
+    },
+    "machines": {
+      "title": "Kvantové stroje",
+      "question": "Co se z toho všeho dá postavit?"
+    }
+  }
+}

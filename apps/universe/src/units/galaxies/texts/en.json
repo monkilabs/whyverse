@@ -1,0 +1,142 @@
+{
+  "title": "Galaxies",
+  "intro": "Stars are hardly ever alone. They form vast islands, and ours is only one of trillions. What shapes they have, what happens when two meet, and how deep we can look.",
+  "stops": {
+    "milky": {
+      "name": "Milky Way",
+      "tagline": "Our own island of stars",
+      "toy": {
+        "label": "Where are we?",
+        "done": "There! Halfway between the middle and the edge."
+      }
+    },
+    "shapes": {
+      "name": "Three shapes",
+      "tagline": "Spheres, whirls, and no order at all",
+      "toy": {
+        "label": "Change its shape",
+        "low": "elliptical",
+        "middle": "spiral",
+        "high": "irregular"
+      }
+    },
+    "meet": {
+      "name": "When two meet",
+      "tagline": "Andromeda may be on its way",
+      "toy": {
+        "label": "Let them meet",
+        "done": "Stars are so far apart that they hardly ever hit each other."
+      }
+    },
+    "deep": {
+      "name": "Looking deeper",
+      "tagline": "Every dot is a galaxy",
+      "toy": {
+        "label": "Look longer",
+        "low": "one second",
+        "middle": "an hour",
+        "high": "for days"
+      }
+    },
+    "dots": {
+      "name": "Little red dots",
+      "tagline": "The newest riddle",
+      "toy": {
+        "label": "Show the three ideas",
+        "done": "Nobody knows for certain yet."
+      }
+    }
+  },
+  "facts": {
+    "milky-size": {
+      "number": "100,000",
+      "text": "light-years from one side to the other. The light that arrives today set off long before there were cities on Earth."
+    },
+    "milky-stars": "Our galaxy has <big>100 to 400 billion</big> stars. Nobody has counted them all. The Gaia mission has measured about <glow>2 billion</glow>.",
+    "milky-year": {
+      "front": "How long is one lap for the Sun?",
+      "back": "About <big>240 million years</big>. When we were last in this place, the first dinosaurs were just appearing."
+    },
+    "milky-arc": "We live inside, so nobody has ever seen it from here",
+    "shapes-three": {
+      "1": "<glow>Spiral</glow>: a flat disk with arms, like ours.",
+      "2": "<glow>Elliptical</glow>: a sphere or an egg full of old stars.",
+      "3": "<glow>Irregular</glow>: no shape at all."
+    },
+    "shapes-sizes": "The biggest galaxies have <big>trillions</big> of stars. The smallest have only a few <glow>thousand</glow>.",
+    "shapes-aside": "Not every galaxy fits. Some are <glow>somewhere in between</glow>.",
+    "meet-chance": "Will our galaxy crash into Andromeda? We used to say yes. Now it looks like <big>a coin toss</big>, some time in the next 10 billion years.",
+    "meet-after": {
+      "front": "What would be left?",
+      "back": "<big>One</big> new galaxy. The two would circle each other, fall together and mix."
+    },
+    "deep-count": {
+      "number": "2 trillion",
+      "text": "galaxies: that many may be out there, in the part of the universe we can see."
+    },
+    "deep-crowds": "Galaxies live in <big>groups and clusters</big>. The largest clusters hold thousands of them.",
+    "deep-time": {
+      "front": "Why is a deep look also a look back?",
+      "back": "Because light takes time. We see faraway galaxies <big>as they were</big>, billions of years ago, when they were young."
+    },
+    "dots-what": "The Webb telescope keeps finding small, bright, <big>very red</big> dots in the young universe. There are many of them, and they fit into no drawer.",
+    "dots-ideas": {
+      "1": "Growing black holes wrapped in gas?",
+      "2": "A new kind: “black hole stars”?",
+      "3": "Clusters of stars being born?"
+    },
+    "dots-aside": "A riddle this fresh is rare. It means there is <glow>something left to find</glow>.",
+    "sorter-real": "Sorting galaxies by shape is real work. Astronomers have done it for about a hundred years, and they still need the help of volunteers."
+  },
+  "game": {
+    "title": "Galaxy sorter",
+    "intro": "A telescope has sent new pictures. Which drawer does each galaxy belong in?",
+    "check": "Put it in",
+    "controls": {
+      "shape": "It is"
+    },
+    "options": {
+      "spiral": "spiral",
+      "barred": "spiral with a bar",
+      "elliptical": "elliptical",
+      "irregular": "irregular"
+    },
+    "picture": {
+      "label": "A photo-like drawing of a galaxy"
+    },
+    "levels": {
+      "whirl": {
+        "title": "Picture 1",
+        "goal": "Look at the arms, and at the middle.",
+        "takeaway": "Arms that start right at the round middle: a spiral galaxy."
+      },
+      "egg": {
+        "title": "Picture 2",
+        "goal": "Is there anything to see in there?",
+        "takeaway": "Smooth, round, golden: an elliptical galaxy. Its stars are old, and hardly any new ones are born."
+      },
+      "bar": {
+        "title": "Picture 3",
+        "goal": "Look closely at the middle.",
+        "takeaway": "Its arms start at the ends of a long bar. Our Milky Way has one too."
+      },
+      "mess": {
+        "title": "Picture 4",
+        "goal": "And what is this?",
+        "takeaway": "No shape at all: irregular. Often another galaxy has pulled it about."
+      },
+      "edge": {
+        "title": "Picture 5",
+        "goal": "A tricky one. Think of how a plate looks from the side.",
+        "takeaway": "A flat disk seen from its edge: a spiral. The dark line is dust, just like in the Milky Way."
+      }
+    },
+    "hints": {
+      "arms": "Look again: this one has arms.",
+      "noArms": "Do you see any arms? Not here.",
+      "bar": "Almost. Is the middle round or long?",
+      "smooth": "Is it smooth and even, or torn?",
+      "side": "Not a ball: it is flat. You are looking at it from the side."
+    }
+  }
+}

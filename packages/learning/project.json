@@ -1,0 +1,45 @@
+{
+  "name": "learning",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "packages/learning/src",
+  "projectType": "library",
+  "tags": [
+    "scope:shared",
+    "type:ui"
+  ],
+  "targets": {
+    "test": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "npx jest --config=packages/learning/jest.config.ts",
+        "env": {
+          "NODE_OPTIONS": "--experimental-vm-modules"
+        }
+      }
+    },
+    "coverage": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "npx jest --config=packages/learning/jest.config.ts --coverage",
+        "env": {
+          "NODE_OPTIONS": "--max-old-space-size=4096 --experimental-vm-modules"
+        }
+      },
+      "outputs": [
+        "{workspaceRoot}/coverage/packages/learning"
+      ]
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "eslint 'packages/learning/**/*.{ts,tsx}'"
+      }
+    },
+    "typecheck": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "tsc -p packages/learning/tsconfig.json --noEmit"
+      }
+    }
+  }
+}

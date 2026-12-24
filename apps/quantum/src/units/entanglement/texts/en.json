@@ -1,0 +1,104 @@
+{
+  "title": "Linked",
+  "intro": "Two particles that belong together, however far apart they are. Einstein never liked it. But it is true.",
+  "stops": {
+    "twins": {
+      "name": "Two like one",
+      "tagline": "Look at one, know the other",
+      "toy": {
+        "label": "Look at one",
+        "done": "One white, one black. Always, and at once."
+      }
+    },
+    "secret": {
+      "name": "No secret note",
+      "tagline": "Nobel Prize 2022",
+      "toy": {
+        "label": "Turn one filter",
+        "low": "same way",
+        "middle": "a bit turned",
+        "high": "crosswise"
+      }
+    },
+    "far": {
+      "name": "Across any distance",
+      "tagline": "But without a message",
+      "toy": {
+        "label": "Pull them apart",
+        "low": "side by side",
+        "middle": "far",
+        "high": "worlds apart"
+      }
+    },
+    "key": {
+      "name": "The perfect secret",
+      "tagline": "Who listens in gets caught",
+      "toy": {
+        "label": "Listen in",
+        "done": "The light has changed. Somebody was listening."
+      }
+    }
+  },
+  "facts": {
+    "twins-grey": "Imagine two balls that are both <big>grey</big>, until you look at one. It turns white. In the same moment the other one is <big>black</big>.",
+    "twins-word": {
+      "front": "What is that called?",
+      "back": "<big>Entanglement.</big> The answer isn’t hidden in one ball or in the other. It is in the link between them."
+    },
+    "secret-idea": "Maybe the two agreed beforehand, like twins with a <big>secret note</big>? That sounds sensible. But it’s wrong.",
+    "secret-bell": {
+      "front": "How can anybody know that?",
+      "back": "John Bell found a test: with secret notes, two particles can agree only <big>so often</big>. Real ones agree more often."
+    },
+    "secret-nobel": "Alain Aspect, John Clauser and Anton Zeilinger did the test, again and again. For that they got the <glow>Nobel Prize in 2022</glow>.",
+    "far-any": "Distance doesn’t matter. One could be here and the other on the <big>other side of the galaxy</big>.",
+    "far-call": {
+      "title": "Not a telephone",
+      "text": "No message can be sent this way. Nobody knows beforehand what will come out, so nobody can <glow>say</glow> anything with it either."
+    },
+    "far-aside": "Nothing travels from one to the other. And yet <glow>the answers fit</glow>.",
+    "key-how": "Whoever listens in on quantum light <big>changes it</big>. There is no way around that. So listening in never goes unnoticed.",
+    "key-use": {
+      "front": "Does anybody use it?",
+      "back": "Yes, for keys that lock up messages. The message itself then travels in the <big>ordinary way</big>."
+    },
+    "odds-real": "With secret notes, nobody can get above 2 points. Nature reaches 2.83. That small difference shook the whole of physics."
+  },
+  "game": {
+    "title": "Beat the odds",
+    "intro": "Four filters measure linked pairs. Set the angle between them. With secret notes, 2 points are the most anybody can get.",
+    "check": "Measure",
+    "controls": {
+      "angle": "Angle between the filters"
+    },
+    "values": {
+      "angle": "{n, number}°"
+    },
+    "picture": {
+      "label": "Four filters like the hands of a clock, and a chart with the points of every angle you tried",
+      "points": "{n, number, ::.00} points",
+      "limit": "limit for secret notes"
+    },
+    "levels": {
+      "beat": {
+        "title": "Over the limit",
+        "goal": "Get more than 2.4 points. No secret note can do that.",
+        "takeaway": "You have just shown that the two did not agree beforehand."
+      },
+      "top": {
+        "title": "The record",
+        "goal": "Find the very best angle.",
+        "takeaway": "2.83 is the most nature allows. Nobody has ever measured more."
+      },
+      "light": {
+        "title": "With light",
+        "goal": "Pairs of photons follow a different angle. Find the best one again.",
+        "takeaway": "For light it is half as much: 22.5 degrees. Alain Aspect set his filters to exactly that."
+      }
+    },
+    "hints": {
+      "small": "Not enough points. Try a larger angle.",
+      "large": "Not enough points. Try a smaller angle."
+    }
+  }
+}

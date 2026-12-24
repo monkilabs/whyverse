@@ -1,0 +1,38 @@
+node_modules/
+dist/
+.nx/cache
+.nx/workspace-data
+.next/
+next-env.d.ts
+out/
+*.log
+.env
+.env.local
+# A local Convex deployment's state and data (`npx convex dev`)
+.convex/
+# Scoped local credentials — only the README + .gitignore are tracked
+# (defense in depth; .env.d/.gitignore is the primary rule).
+.env.d/*.env
+.DS_Store
+ios/
+android/
+coverage/
+test-results/
+playwright-report/
+# >>> OpenCastle managed (do not edit) >>>
+# Generated assistant config is committed on purpose, so teammates get
+# working rules on clone and `npx opencastle sync --check` can verify it in CI.
+# Only local artefacts are ignored.
+.env
+.opencastle.removed/
+.opencastle.removed.*/
+.opencastle/logs/
+.opencastle/runs/
+.opencastle/worktrees/
+.opencastle/artifacts/
+.opencastle/baselines/
+.opencastle/*.db
+.opencastle/*.db-wal
+.opencastle/*.db-shm
+.opencastle/*.ndjson
+# <<< OpenCastle managed <<<

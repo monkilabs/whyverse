@@ -1,0 +1,110 @@
+import { useEffect, useMemo } from 'react';
+import { useFrame, useThree } from '@react-three/fiber';
+import {
+  AdditiveBlending, HalfFloatType, Mesh, NoBlending, OrthographicCamera, PlaneGeometry, RGBAFormat, ShaderMaterial, Vector2, WebGLRenderTarget,
+  type Texture, type WebGLRenderer,
+} from 'three';
+
+const STEPS = 6;
+const QUAD = 'varying vec2 vAt; void main() { vAt = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }';
+
+/** Takes the light that is too bright for the screen, at half the size of the picture before it. */
+const SHRINK = /* glsl */ `
+  uniform sampler2D from; uniform vec2 pixel; uniform float first; varying vec2 vAt;
+  vec3 at(float x, float y) { return min(texture2D(from, vAt + pixel * vec2(x, y)).rgb, vec3(24.0)); }
+  void main() {
+    vec3 c = at(0.0, 0.0) * 0.125 + (at(-2.0, 2.0) + at(2.0, 2.0) + at(-2.0, -2.0) + at(2.0, -2.0)) * 0.03125
+      + (at(0.0, 2.0) + at(-2.0, 0.0) + at(2.0, 0.0) + at(0.0, -2.0)) * 0.0625 + (at(-1.0, 1.0) + at(1.0, 1.0) + at(-1.0, -1.0) + at(1.0, -1.0)) * 0.125;
+    if (first > 0.5) { float bright = max(c.r, max(c.g, c.b)); c *= smoothstep(0.85, 2.0, bright); }
+    gl_FragColor = vec4(c, 1.0);
+  }`;
+const GROW = /* glsl */ `
+  uniform sampler2D from; uniform vec2 pixel; varying vec2 vAt;
+  vec3 at(float x, float y) { return texture2D(from, vAt + pixel * vec2(x, y)).rgb; }
+  void main() {
+    gl_FragColor = vec4((at(-1.0, 1.0) + at(1.0, 1.0) + at(-1.0, -1.0) + at(1.0, -1.0) + 2.0 * (at(0.0, 1.0) + at(-1.0, 0.0) + at(1.0, 0.0) + at(0.0, -1.0)) + 4.0 * at(0.0, 0.0)) / 16.0, 0.82);
+  }`;
+const JOIN = /* glsl */ `
+  uniform sampler2D from, glow; uniform float amount; varying vec2 vAt;
+  void main() {
+    vec3 c = texture2D(from, vAt).rgb + texture2D(glow, vAt).rgb * amount;
+    // Like film: what is brighter than the screen can show gets softer and whiter, and is not cut off.
+    float top = max(c.r, max(c.g, c.b));
+    float held = top < 0.7 ? top : 0.7 + 0.3 * (1.0 - exp(-(top - 0.7) / 0.42));
+    c = mix(c * (held / max(top, 0.0001)), vec3(held), smoothstep(1.2, 7.0, top) * 0.75);
+    // A grain finer than one step of brightness, or soft edges would show as bands.
+    c += (fract(sin(dot(gl_FragCoord.xy, vec2(12.9898, 78.233))) * 43758.5453) - 0.5) / 420.0;
+    gl_FragColor = vec4(c, 1.0);
+    #include <colorspace_fragment>
+  }`;
+
+const shaderOf = (fragmentShader: string, uniforms: Record<string, unknown>, adds = false) =>
+  new ShaderMaterial({
+    vertexShader: QUAD, fragmentShader, depthTest: false, depthWrite: false, transparent: adds, blending: adds ? AdditiveBlending : NoBlending,
+    uniforms: Object.fromEntries(Object.entries(uniforms).map(([name, value]) => [name, { value }])),
+  });
+
+const targetOf = (samples = 0, depth = false) => new WebGLRenderTarget(4, 4, { type: HalfFloatType, format: RGBAFormat, samples, depthBuffer: depth });
+
+/**
+ * The last step of every frame. The scene is drawn with more light than a screen can show,
+ * and the surplus spills over into a glow, as in an eye or a lens.
+ */
+export function Finish({ amount = 0.55 }: { amount?: number }) {
+  const size = useThree((state) => state.size);
+  const dpr = useThree((state) => state.viewport.dpr);
+  const scene = useThree((state) => state.scene);
+  const kit = useMemo(() => {
+    const picture = targetOf(4, true);
+    const glows = Array.from({ length: STEPS }, () => targetOf());
+    const shrink = shaderOf(SHRINK, { from: null, pixel: new Vector2(), first: 0 });
+    const grow = shaderOf(GROW, { from: null, pixel: new Vector2() }, true);
+    const join = shaderOf(JOIN, { from: picture.texture, glow: glows[0]!.texture, amount });
+    const quad = new Mesh(new PlaneGeometry(2, 2));
+    quad.frustumCulled = false;
+    return { picture, glows, shrink, grow, join, quad, eye: new OrthographicCamera(-1, 1, 1, -1, 0, 1) };
+  }, [amount]);
+
+  useEffect(() => {
+    let [width, height] = [Math.max(1, Math.round(size.width * dpr)), Math.max(1, Math.round(size.height * dpr))];
+    kit.picture.setSize(width, height);
+    for (const glow of kit.glows) {
+      [width, height] = [Math.max(1, width >> 1), Math.max(1, height >> 1)];
+      glow.setSize(width, height);
+    }
+    // Scenes that get ready ahead of time have to know what they are drawn into.
+    scene.userData['target'] = kit.picture;
+  }, [kit, size.width, size.height, dpr, scene]);
+
+  useEffect(() => () => {
+    for (const each of [kit.picture, ...kit.glows, kit.shrink, kit.grow, kit.join, kit.quad.geometry]) each.dispose();
+  }, [kit]);
+
+  useFrame(({ gl, scene: all, camera }) => {
+    const { picture, glows, shrink, grow, join, quad, eye } = kit;
+    const paint = (material: ShaderMaterial, onto: WebGLRenderTarget | null, renderer: WebGLRenderer = gl) => {
+      quad.material = material;
+      renderer.setRenderTarget(onto);
+      renderer.render(quad, eye);
+    };
+    const feed = (material: ShaderMaterial, from: WebGLRenderTarget) => {
+      material.uniforms['from']!.value = from.texture satisfies Texture;
+      (material.uniforms['pixel']!.value as Vector2).set(1 / from.width, 1 / from.height);
+    };
+    gl.setRenderTarget(picture);
+    gl.render(all, camera);
+    glows.forEach((glow, i) => {
+      feed(shrink, i === 0 ? picture : glows[i - 1]!);
+      shrink.uniforms['first']!.value = i === 0 ? 1 : 0;
+      paint(shrink, glow);
+    });
+    gl.autoClear = false;
+    for (let i = STEPS - 1; i > 0; i--) {
+      feed(grow, glows[i]!);
+      paint(grow, glows[i - 1]!);
+    }
+    gl.autoClear = true;
+    paint(join, null);
+  }, 1);
+  return null;
+}

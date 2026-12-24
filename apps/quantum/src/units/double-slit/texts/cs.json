@@ -1,0 +1,108 @@
+{
+  "title": "Dvojštěrbina",
+  "intro": "Dvě úzké štěrbiny, jedno stínítko. Nejkrásnější pokus ve fyzice vypadá jednoduše a obrátí svět vzhůru nohama.",
+  "stops": {
+    "waves": {
+      "name": "Když se vlny potkají",
+      "tagline": "Spolu výš, nebo pryč",
+      "toy": {
+        "label": "Oddálit štěrbiny",
+        "low": "blízko",
+        "middle": "dál",
+        "high": "daleko"
+      }
+    },
+    "single": {
+      "name": "Jeden po druhém",
+      "tagline": "Elektrony, které jako by znaly vzor",
+      "toy": {
+        "label": "Vystřelit elektrony",
+        "done": "Nejdřív to vypadá náhodně. Pak se objeví pruhy."
+      }
+    },
+    "peek": {
+      "name": "Cena za pohled",
+      "tagline": "Pozorování změní výsledek",
+      "toy": {
+        "label": "Sledovat štěrbiny",
+        "done": "Teď víme, kudy který letěl. A pruhy jsou pryč."
+      }
+    },
+    "large": {
+      "name": "Jak velké to může být?",
+      "tagline": "Hrudka ze 7 000 atomů, dvěma cestami naráz",
+      "toy": {
+        "label": "Vyslat hrudku",
+        "done": "Šíří se jako vlna a dopadne jako hrudka."
+      }
+    }
+  },
+  "facts": {
+    "waves-meet": "Kde jsou obě vlny nahoře, je to <big>dvakrát výš</big>. Kde je jedna nahoře a druhá dole, není <glow>nic</glow>.",
+    "waves-word": {
+      "front": "Jak se tomu říká?",
+      "back": "<big>Interference.</big> Dělá to i světlo: za dvěma štěrbinami vytvoří světlé a tmavé pruhy. Světlo je tedy vlna."
+    },
+    "waves-wait": "Jenže světlo zároveň chodí po <glow>porcích</glow>. Jak může platit obojí?",
+    "single-story": "V roce 1989 střílel tým v Japonsku elektrony <big>jeden po druhém</big>. Každý udělal jednu tečku. Po tisících teček z toho byly pruhy.",
+    "single-who": {
+      "front": "S čím se ten elektron potkal?",
+      "back": "S ničím. Byl tam sám. Je to, jako by každý prošel <big>oběma štěrbinami</big> a potkal sám sebe."
+    },
+    "single-where": "Kam dopadne další tečka, nikdo říct neumí. Jen <glow>kam jich dopadne hodně</glow>.",
+    "peek-gone": "Jakmile zjistíme, <big>kudy</big> která částice letí, pruhy zmizí. Zbudou dvě obyčejné hromádky.",
+    "peek-why": {
+      "front": "Pozná částice, že se dívám?",
+      "back": "S lidmi to nesouvisí. Aby se cesta dala zjistit, <big>musí se jí něco dotknout</big>, třeba světlo. A to stačí, aby se všechno změnilo."
+    },
+    "large-record": "V lednu 2026 poslal tým ve Vídni skrz mřížky hrudky kovu, každou <big>z víc než 7 000 atomů</big>. I ony se chovaly jako vlny.",
+    "large-limit": {
+      "front": "Šlo by to s kočkou?",
+      "back": "<big>Hranici velikosti</big> zatím nikdo nenašel. Kočka ale hřeje, dýchá a pořád do ní naráží vzduch. To její cestu hned prozradí."
+    },
+    "stripes-real": "Z takových pruhů vědci měří, jak dlouhá je vlna, i u věcí, které nikdo nevidí."
+  },
+  "game": {
+    "title": "Shodné pruhy",
+    "intro": "Nahoře je vzor, který hledáme, dole ten váš. Měňte štěrbiny a vlnu, až budou stejné.",
+    "controls": {
+      "gap": "Vzdálenost štěrbin",
+      "wave": "Délka vlny"
+    },
+    "values": {
+      "gap": "{n, number}",
+      "wave": "{n, number}"
+    },
+    "picture": {
+      "label": "Dva vzory pruhů nad sebou",
+      "wanted": "hledáme",
+      "mine": "váš"
+    },
+    "levels": {
+      "gap": {
+        "title": "Široké pruhy",
+        "goal": "Hýbat můžete jen štěrbinami.",
+        "takeaway": "Čím blíž jsou štěrbiny, tím širší jsou pruhy. Přesně naopak, než by člověk čekal."
+      },
+      "wave": {
+        "title": "Jemné pruhy",
+        "goal": "Teď můžete měnit jen vlnu.",
+        "takeaway": "Krátké vlny dělají jemné pruhy. Tak se dá vlna změřit."
+      },
+      "both": {
+        "title": "Obojí",
+        "goal": "Najděte dvojici, která funguje. Je jich víc.",
+        "takeaway": "Záleží jen na poměru: dvakrát delší vlna a dvakrát větší vzdálenost dají stejné pruhy."
+      },
+      "heavy": {
+        "title": "Těžká hrudka",
+        "goal": "Čím je něco těžší, tím kratší má vlnu. Pruhy jsou hodně jemné.",
+        "takeaway": "Proto nikdo nevidí pruhy od fotbalového míče. Byly by mnohem jemnější než atom."
+      }
+    },
+    "hints": {
+      "wider": "Pruhy musí být širší.",
+      "finer": "Pruhy musí být jemnější."
+    }
+  }
+}
