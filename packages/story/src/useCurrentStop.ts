@@ -67,7 +67,7 @@ export function useCurrentStop(root: RefObject<HTMLElement | null>, stops: reado
   useEffect(() => {
     const turnPage = (event: KeyboardEvent) => {
       const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
-      const busy = event.target instanceof Element && event.target.closest('input, select, textarea, [role="radiogroup"], .game');
+      const busy = event.target instanceof Element && event.target.closest('input, select, textarea, [role="radiogroup"], .game, .more');
       if (!step || busy || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
       const pages = [...stops, 'game'].flatMap((id) => document.getElementById(id) ?? []);
       const open = pages.findLastIndex((page) => page.getBoundingClientRect().top <= readingLine());

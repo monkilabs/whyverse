@@ -71,7 +71,51 @@
       "title": "A new sense",
       "text": "Before, we could only <glow>look</glow> at the universe. Now we can <glow>listen</glow> too, even to things that don’t shine."
     },
-    "chirp-real": "Scientists compare real waves with thousands of ready-made ones, just like in this game. The best match tells them how heavy the black holes were."
+    "chirp-real": "Scientists compare real waves with thousands of ready-made ones, just like in this game. The best match tells them how heavy the black holes were.",
+    "ripple-tiny": {
+      "title": "Less than an atom",
+      "text": "A wave changes the distance from Earth to the Moon by less than the width of an atom."
+    },
+    "ripple-race": {
+      "title": "A race over 130 million years",
+      "text": "In 2017, two neutron stars crashed. The wave and the flash of light arrived only 1.7 seconds apart. So both are equally fast."
+    },
+    "pair-heaviest": {
+      "title": "The heaviest pair so far",
+      "text": "In November 2023, two black holes of about 100 and 140 Suns merged into one of 225."
+    },
+    "pair-lost": {
+      "title": "Where did the rest go?",
+      "text": "One hundred and forty and one hundred make more than 225. What is missing flew away as gravitational waves."
+    },
+    "pair-riddle": {
+      "title": "They shouldn’t exist",
+      "text": "By what we know about dying stars, black holes of such a mass are hard to explain. Perhaps they had merged from smaller ones before."
+    },
+    "ligo-hair": {
+      "title": "Thinner than thin",
+      "text": "What it measures is 700 trillion times smaller than the width of a hair."
+    },
+    "ligo-einstein": {
+      "title": "Not even Einstein expected this",
+      "text": "He worked out the waves himself. But he never dreamed that anyone could measure them."
+    },
+    "ligo-alarm": {
+      "title": "Six minutes to the alarm",
+      "text": "That is how long the computers took in August 2017 to notice a wave in the data. Then telescopes all over the world turned to the same place."
+    },
+    "catch-near": {
+      "title": "The nearest crash",
+      "text": "It was 130 million light-years away. All the others were farther."
+    },
+    "catch-both": {
+      "title": "Heard and seen at once",
+      "text": "One crash of two neutron stars could also be seen in ordinary light, by dozens of telescopes. It was the first time for both."
+    },
+    "catch-faster": {
+      "title": "Faster and faster",
+      "text": "The first three searches together brought 90 waves. The fourth alone brought more than 200."
+    }
   },
   "game": {
     "title": "Match the chirp",

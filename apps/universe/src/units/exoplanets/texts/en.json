@@ -94,7 +94,79 @@
       "back": "About <big>5 million years</big>."
     },
     "next-life": "Is anybody there? <big>We don’t know.</big> So far we have found life in only one place: here.",
-    "hunter-real": "TRAPPIST-1 e, the planet in the last level, is real. It goes around its star in about six days."
+    "hunter-real": "TRAPPIST-1 e, the planet in the last level, is real. It goes around its star in about six days.",
+    "crowd-glass": {
+      "title": "HD 189733 b: rain of glass",
+      "text": "A blue planet, 63 light-years away. It is over 1,000 °C hot there, and the wind drives the glass sideways at 7,000 km/h."
+    },
+    "crowd-lava": {
+      "title": "55 Cancri e: an ocean of lava",
+      "text": "This world circles so close to its star that its rock is liquid."
+    },
+    "crowd-suns": {
+      "title": "Kepler-16 b: two sunsets",
+      "text": "It circles two stars at once. It was found in 2011 and was the first of its kind."
+    },
+    "crowd-egg": {
+      "title": "WASP-12 b: shaped like an egg",
+      "text": "Its star is so near and so strong that it pulls the planet long, and eats it bit by bit."
+    },
+    "crowd-dead": {
+      "title": "Poltergeist: a dead sun",
+      "text": "It circles a pulsar, the remains of an exploded star. Its light is deadly radiation."
+    },
+    "shadow-three": {
+      "title": "How deep is a shadow?",
+      "text": "The large planet HD 189733 b hides about 3% of its star’s light. For a planet that is a lot."
+    },
+    "shadow-year": {
+      "title": "A year of two days",
+      "text": "The planet HD 189733 b is back every 2.2 days. So astronomers never have to wait long for the next shadow."
+    },
+    "shadow-colour": {
+      "title": "How to see the colour of a planet",
+      "text": "One looks at star and planet together, and again when the planet is behind the star. What is missing then is its own light. In this case it was blue."
+    },
+    "seven-far": {
+      "title": "Forty light-years",
+      "text": "That is close for a star. The light we see from them today set out about forty years ago."
+    },
+    "seven-goldilocks": {
+      "title": "Not too hot, not too cold",
+      "text": "English has a nice name for the habitable zone: the Goldilocks zone, after the girl who tasted the porridge of the three bears."
+    },
+    "air-how": {
+      "title": "How to see air from so far away",
+      "text": "When starlight passes through it, the air swallows certain colours. What is missing tells what the air is made of."
+    },
+    "air-lost": {
+      "title": "Air can be blown away",
+      "text": "At another planet, Hubble watched the gas stream away after an eruption on the star."
+    },
+    "air-far": {
+      "title": "A near neighbour, by the standards of space",
+      "text": "This planet is called LHS 1140 b, and it is 48 light-years away."
+    },
+    "rogue-warm": {
+      "title": "Warm without a sun?",
+      "text": "It can work inside. Under the ice of Jupiter’s moon Europa there is probably an ocean. Not the Sun keeps it liquid, but the pull of Jupiter."
+    },
+    "rogue-cold": {
+      "title": "How cold is it out there?",
+      "text": "Far from all stars it is about −270 °C. Only the afterglow of the Big Bang still gives a trace of warmth."
+    },
+    "next-voyager": {
+      "title": "And how long for a probe?",
+      "text": "Voyager 1 took 49 years for one light-day. At that speed, Proxima Centauri would take it about <glow>76,000 years</glow>."
+    },
+    "next-near": {
+      "title": "Perhaps we needn’t go so far",
+      "text": "Life could also hide in our own solar system: in the oceans under the ice of Europa and Enceladus."
+    },
+    "next-measure": {
+      "title": "What is a light-year?",
+      "text": "Not a time, but a distance: 9.46 trillion kilometres. Light covers it in one year."
+    }
   },
   "game": {
     "title": "Planet hunter",

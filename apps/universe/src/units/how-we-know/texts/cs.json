@@ -88,7 +88,63 @@
       "4": "MoM-z14: před víc než 13 miliardami let"
     },
     "past-aside": "Takže noční obloha je <glow>album fotek</glow>. Každá hvězda ukazuje jiný rok.",
-    "reader-real": "Astronomové čtou světlo úplně stejně, jen s tisíci čar najednou. Tak zjistili, z čeho hvězdy jsou."
+    "reader-real": "Astronomové čtou světlo úplně stejně, jen s tisíci čar najednou. Tak zjistili, z čeho hvězdy jsou.",
+    "prism-energy": {
+      "title": "Každá barva má svou sílu",
+      "text": "Kapka modrého světla nese víc energie než červená. Barva tedy prozradí i něco o teplotě."
+    },
+    "prism-planet": {
+      "title": "Barva planety 63 světelných let daleko",
+      "text": "I tu jde změřit. Planeta HD 189733 b je sytě modrá."
+    },
+    "prism-micro": {
+      "title": "Nejstarší světlo oči nevidí",
+      "text": "Záře mladého vesmíru k nám dnes přichází jako mikrovlny. Podobné máme v kuchyni, jen tyhle jsou nesmírně slabé."
+    },
+    "lines-why": {
+      "title": "Proč některé barvy chybí",
+      "text": "Atom si vezme jen světlo s přesně tou správnou energií. Všechno ostatní pustí dál."
+    },
+    "lines-air": {
+      "title": "Čichání k daleké planetě",
+      "text": "V roce 2026 takhle astronomové našli helium u planety LHS 1140 b, 48 světelných let odsud."
+    },
+    "lines-rock": {
+      "title": "Pára z kamene",
+      "text": "U žhavé planety 55 Cancri e se ve vzduchu našly stopy křemičitanů. Z těch je kámen i sklo."
+    },
+    "shift-quasar": {
+      "title": "Jak se z hvězdy stalo něco jiného",
+      "text": "3C 273 vypadala jako hvězda. Její světlo ale bylo tak natažené, že musela být 2,5 miliardy světelných let daleko. Byl to první kvasar."
+    },
+    "shift-most": {
+      "title": "Nejvíc natažené světlo",
+      "text": "Nejstarší světlo začalo jako záře horkého plynu. Dnes jsou jeho vlny dlouhé asi milimetr."
+    },
+    "mirror-far": {
+      "title": "Našel nejvzdálenější galaxii",
+      "text": "MoM-z14 zářila už 280 milionů let po Velkém třesku."
+    },
+    "mirror-first": {
+      "title": "Možná našel první hvězdy",
+      "text": "Známky se objevily v prosinci 2026. Jisté to ještě není."
+    },
+    "mirror-comet": {
+      "title": "A plyn z cizího domova",
+      "text": "Na kometě 3I/ATLAS, která přiletěla zdaleka, našel metan."
+    },
+    "past-mars": {
+      "title": "Mars: před 13 minutami",
+      "text": "Tak dlouho tam letí sluneční světlo. Kdo řídí vozítko na Marsu, musí být trpělivý."
+    },
+    "past-voyager": {
+      "title": "Voyager 1: včera",
+      "text": "Od listopadu 2026 je každý signál ze sondy den starý, když ho zachytíme."
+    },
+    "past-quasar": {
+      "title": "Kvasar 3C 273: před 2,5 miliardy let",
+      "text": "Jeho světlo vyletělo dávno předtím, než byla na Zemi první zvířata."
+    }
   },
   "game": {
     "title": "Čtení spektra",

@@ -1,5 +1,6 @@
 import { checkedOn, source } from '@story/define';
 import type { Story } from '@story/types';
+import { MORE } from './more';
 
 const S = {
   galaxies: source('NASA: Galaxies', 'https://science.nasa.gov/universe/galaxies/'),
@@ -22,6 +23,7 @@ export const STORY: Story = {
         piece('milky-year', S.galaxies, 'question', 'right'),
         piece('milky-arc', S.galaxies, 'arc', 'right'),
       ],
+      more: MORE.milky,
     },
     {
       id: 'shapes', toy: { kind: 'dial', start: 0.5 },
@@ -30,6 +32,7 @@ export const STORY: Story = {
         piece('shapes-three', S.galaxies, 'steps', 'left'),
         piece('shapes-aside', S.galaxies, 'aside', 'left'),
       ],
+      more: MORE.shapes,
     },
     {
       id: 'meet', toy: { kind: 'press', lasts: 18 },
@@ -37,6 +40,7 @@ export const STORY: Story = {
         piece('meet-chance', S.andromeda, 'shout', 'left', { open: true, found: '2025-06-02' }),
         piece('meet-after', S.andromeda, 'question', 'right'),
       ],
+      more: MORE.meet,
     },
     {
       id: 'deep', toy: { kind: 'dial', start: 0.4 },
@@ -45,6 +49,7 @@ export const STORY: Story = {
         piece('deep-count', S.howBig, 'number', 'left'),
         piece('deep-time', S.time, 'question', 'left'),
       ],
+      more: MORE.deep,
     },
     {
       id: 'dots', toy: { kind: 'press', lasts: 11 },
@@ -53,6 +58,7 @@ export const STORY: Story = {
         piece('dots-ideas', S.dots, 'steps', 'right'),
         piece('dots-aside', S.dots, 'aside', 'right'),
       ],
+      more: MORE.dots,
     },
   ],
   gameFact: fact('sorter-real', S.galaxies),

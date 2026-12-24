@@ -106,7 +106,99 @@
       "back": "Vysílá dva paprsky a točí se jako <big>maják</big>. Pokaždé, když přes nás paprsek přejede, vidíme záblesk."
     },
     "neutron-gap": "Ještě těžší hvězdy tady neskončí. Stanou se z nich <glow>černé díry</glow>.",
-    "maker-real": "U hvězdy rozhoduje váha. Kolik plynu nabere, když se rodí, určí její barvu, život i konec."
+    "maker-real": "U hvězdy rozhoduje váha. Kolik plynu nabere, když se rodí, určí její barvu, život i konec.",
+    "cradle-hydrogen": {
+      "title": "Palivo z prvních minut",
+      "text": "Vodík, ze kterého hvězdy jsou, je starší než kterákoli hvězda. Vznikl v prvních minutách vesmíru."
+    },
+    "cradle-planets": {
+      "title": "Ze zbytku jsou planety",
+      "text": "Kolem mladé hvězdy ještě víří plyn a prach. Gravitace je stahuje k sobě a tak před 4,5 miliardy let vznikly i naše planety."
+    },
+    "cradle-fire": {
+      "title": "Neplane v ní oheň",
+      "text": "Hvězda spojuje jádra vodíku v helium. Podle starých zákonů fyziky by na to dokonce byla moc studená. Pomáhá jí kvantový svět."
+    },
+    "colours-blue": {
+      "title": "Proč je modrá žhavější",
+      "text": "Kapka modrého světla nese víc energie než červená. Tolik jí může rozdávat jen velmi žhavá hvězda."
+    },
+    "colours-lives": {
+      "title": "Od milionů po biliony let",
+      "text": "Žádné dva životy se neliší tolik jako život těžké a lehké hvězdy."
+    },
+    "colours-thermometer": {
+      "title": "Teploměr na dálku",
+      "text": "Kvůli měření teploty není třeba nikam létat. Hvězdu prozradí její světlo, když se rozloží na barvy."
+    },
+    "dwarf-first": {
+      "title": "Ještě žádný nezhasl",
+      "text": "Vydrží biliony let a vesmíru je 13,8 miliardy. Každý rudý trpaslík, který se kdy narodil, tedy ještě svítí."
+    },
+    "dwarf-planets": {
+      "title": "Sedm planet pohromadě",
+      "text": "Rudý trpaslík TRAPPIST-1 je 40 světelných let daleko. Krouží kolem něj sedm kamenných světů."
+    },
+    "dwarf-proxima": {
+      "title": "Planeta od sousedů",
+      "text": "Nejméně jednu planetu má i Proxima Centauri. Žádný svět mimo naši soustavu nám není blíž."
+    },
+    "giant-carbon": {
+      "title": "Kuchyně na uhlík",
+      "text": "V rudém obru se helium mění v uhlík. I ten v tužce, ve dřevě a v našich tělech kdysi vznikl ve hvězdách."
+    },
+    "giant-cinder": {
+      "title": "Co po něm zbude",
+      "text": "Bílý trpaslík už nic nespaluje. Jen chladne jako uhlík v ohništi, celé miliardy let."
+    },
+    "nova-crab": {
+      "title": "Hvězda, která vybuchla ve středověku",
+      "text": "Lidé ji viděli před víc než 900 lety. Na jejím místě je dnes Krabí mlhovina a pořád se rozlétá."
+    },
+    "nova-left": {
+      "title": "Co se stane s jádrem",
+      "text": "Pokud byla hvězda nejvýš asi 19krát hmotnější než Slunce, zůstane neutronová hvězda. Pokud víc než 20krát, černá díra."
+    },
+    "nova-lens": {
+      "title": "Výbuch pod lupou",
+      "text": "Světlo vzdálené supernovy ohnula a zvětšila pro Webbův dalekohled celá kupa galaxií. Astronomové podle něj změřili, jak rychle vesmír roste."
+    },
+    "neutron-sugar": {
+      "title": "Kostka cukru těžká jako hora",
+      "text": "Kousek neutronové hvězdy té velikosti by vážil asi <glow>miliardu tun</glow>. Nic jiného, na co se můžeme přímo podívat, tak husté není."
+    },
+    "neutron-lighthouses": {
+      "title": "Pulsary: majáky ve vesmíru",
+      "text": "Neutronová hvězda, jejíž paprsky přejíždějí přes Zemi, se jmenuje pulsar. Známe jich přes 3 000."
+    },
+    "neutron-fast": {
+      "title": "Pulsary: rychlejší než mixér",
+      "text": "Ty nejrychlejší se otočí až <glow>43 000krát za minutu</glow>. A každý z nich je velký jako město."
+    },
+    "neutron-slow": {
+      "title": "Pulsary: pomalejší než velká ručička hodin",
+      "text": "Nejpomalejší, který známe, se otočí jednou za necelých 6,7 hodiny."
+    },
+    "neutron-crab": {
+      "title": "Pulsary: 30 záblesků za vteřinu",
+      "text": "Tak rychle bliká srdce Krabí mlhoviny. Je to všechno, co zbylo z hvězdy, která vybuchla před víc než 900 lety."
+    },
+    "neutron-magnetars": {
+      "title": "Magnetary: nejsilnější magnety vůbec",
+      "text": "Některé neutronové hvězdy mají obludné magnetické pole. I z půlky cesty k Měsíci by vymazalo platební kartu a vytáhlo pero z kapsy."
+    },
+    "neutron-glitch": {
+      "title": "Občas zakopne",
+      "text": "Neutronová hvězda se někdy z ničeho nic roztočí o trochu rychleji. Viděli jsme to už několiksetkrát. U jedné to bylo naopak a to nikdo nečekal."
+    },
+    "neutron-planets": {
+      "title": "Planety kolem mrtvé hvězdy",
+      "text": "K prvním planetám, které jsme u jiných hvězd našli, patří tři u pulsaru. Jmenují se Draugr, Poltergeist a Phobetor."
+    },
+    "neutron-quasars": {
+      "title": "Kvasary: něco úplně jiného",
+      "text": "Znějí podobně jako pulsary, ale kvasar není hvězda. Je to zářící srdce galaxie, kde obří černá díra polyká plyn. Víc o nich je v kapitole o černých dírách."
+    }
   },
   "game": {
     "title": "Tvůrce hvězd",

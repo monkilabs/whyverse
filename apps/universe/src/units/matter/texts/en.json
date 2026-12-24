@@ -79,7 +79,59 @@
       "title": "A hint, not a proof",
       "text": "The map hints that dark energy may be <glow>getting weaker</glow>. If it is, our picture of the future has to change."
     },
-    "puzzle-real": "Vera Rubin did just what this game does: she compared the measured speeds with the stars she could see. They didn’t fit."
+    "puzzle-real": "Vera Rubin did just what this game does: she compared the measured speeds with the stars she could see. They didn’t fit.",
+    "share-first": {
+      "title": "The oldest ingredients",
+      "text": "Of the ordinary matter, nearly all is hydrogen and helium from the first minutes of the universe."
+    },
+    "share-empty": {
+      "title": "Even the familiar part is empty",
+      "text": "More than 99.9% of an atom’s mass sits in its core. And the core fills less than a ten-thousandth of the atom."
+    },
+    "share-glue": {
+      "title": "And most of it is energy",
+      "text": "Protons and neutrons get only 1% of their mass from the particles in them. The other 99% is the energy that holds them together."
+    },
+    "dark-two": {
+      "title": "Two dark things, nothing alike",
+      "text": "Dark matter pulls and holds galaxies together. Dark energy drives them apart. Only the name is similar."
+    },
+    "dark-lens": {
+      "title": "Mass bends light",
+      "text": "A galaxy between us and a quasar works like a funhouse mirror: its gravity bends the light that passes. So even something dark can give itself away."
+    },
+    "web-seeds": {
+      "title": "Its seeds are older than any star",
+      "text": "In the oldest light there are tiny spots, a little warmer or cooler. The threads and knots of today grew out of them."
+    },
+    "web-map": {
+      "title": "47 million points on a map",
+      "text": "The DESI telescope has measured how far away so many galaxies and quasars are. On its map, the web can be seen."
+    },
+    "web-early": {
+      "title": "The first knots",
+      "text": "They were there early. The most distant galaxy we know shone only 280 million years after the Big Bang."
+    },
+    "push-two": {
+      "title": "How fast? Two answers",
+      "text": "From the oldest light one gets a lower speed than from stars and galaxies. Who is right, or whether something is missing, nobody knows yet."
+    },
+    "push-late": {
+      "title": "A young discovery",
+      "text": "That the universe grows faster and faster has been known only since the 1990s."
+    },
+    "push-supernova": {
+      "title": "A third way to measure",
+      "text": "The Webb telescope has used a single exploding star behind a cluster of galaxies to find out how fast space grows."
+    },
+    "doubt-quasars": {
+      "title": "Quasars as milestones",
+      "text": "They are so bright that one still sees them where single galaxies are lost in the dark. So the map reaches very far."
+    },
+    "doubt-goes-on": {
+      "title": "The map is finished, the work is not",
+      "text": "DESI has reached its goal and goes on measuring. The hint has to become a proof, or disappear."
+    }
   },
   "game": {
     "title": "The dark matter puzzle",

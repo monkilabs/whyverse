@@ -47,7 +47,31 @@
       "back": "Ne. Všechno velké a teplé se <big>hned prozradí</big>. Malé „kočky“ z elektrického proudu ale existují. V roce 2025 za ně byla Nobelova cena."
     },
     "cat-truth": "V jeho verzi byla kočka zároveň živá i mrtvá. <glow>Tady je vzhůru, nebo spí.</glow>",
-    "turn-real": "Přesně tohle dělají kvantové počítače: kousek po kousku otáčejí minci, která je obojí naráz, a podívají se až úplně na konci."
+    "turn-real": "Přesně tohle dělají kvantové počítače: kousek po kousku otáčejí minci, která je obojí naráz, a podívají se až úplně na konci.",
+    "coin-clock": {
+      "title": "Je v každých atomových hodinách",
+      "text": "Atomy jsou v nich ve dvou stavech naráz. Díky tomu kmitají a hodiny jejich kmity počítají."
+    },
+    "coin-no-secret": {
+      "title": "Není to jen naše nevědomost",
+      "text": "Někdo by si mohl myslet, že odpověď tam celou dobu je, jen skrytá. Pokusy jednoduché podoby té myšlenky vyvrátily."
+    },
+    "mix-places": {
+      "title": "Jeden atom, dvě místa",
+      "text": "V Curychu byl jediný atom na dvou místech naráz, 240 nanometrů od sebe. Na atom je to obrovská dálka."
+    },
+    "mix-qubit": {
+      "title": "K čemu to je",
+      "text": "S takovými směsmi počítají kvantové počítače. Jejich bity mohou být nula i jedna zároveň, dokud je někdo nezměří."
+    },
+    "cat-fat": {
+      "title": "Tlustá kočka",
+      "text": "V roce 2023 byl ve dvou stavech naráz krystal o hmotnosti 16 mikrogramů. Byla to do té doby nejtěžší „kočka“. Skoro je vidět pouhým okem."
+    },
+    "cat-word": {
+      "title": "Stejný člověk, stejný rok",
+      "text": "Schrödingerova kočka je z roku 1935. Ve stejném roce dal jméno ještě jedné podivnosti: provázání."
+    }
   },
   "game": {
     "title": "Otáčení mince",

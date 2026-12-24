@@ -103,7 +103,71 @@
       "front": "How does one find something black in the dark?",
       "back": "By its companion. A star that <big>circles around nothing</big> gives it away."
     },
-    "bend-real": "Black holes really do bend light. That is why the ring around M87* is a ring from whichever side one looks."
+    "bend-real": "Black holes really do bend light. That is why the ring around M87* is a ring from whichever side one looks.",
+    "hole-made": {
+      "title": "Where they come from",
+      "text": "When a star with more than 20 times the mass of the Sun dies, its core falls in on itself. Nothing can stop it any more."
+    },
+    "hole-quasars": {
+      "title": "Quasars: the brightest darkness",
+      "text": "A black hole itself is black. But the gas around a giant, well-fed one glows so hard that it outshines its <glow>whole galaxy</glow>. That is a quasar."
+    },
+    "hole-record": {
+      "title": "Quasars: a Sun a day",
+      "text": "No object we know shines more strongly than the quasar J0529-4351. Its black hole has the mass of 17 billion Suns and swallows another one every day."
+    },
+    "hole-first": {
+      "title": "Quasars: a star that was none",
+      "text": "In 1963, Maarten Schmidt found out that the little star 3C 273 is 2.5 billion light-years away. No star could shine that far. It was the first known quasar."
+    },
+    "hole-name": {
+      "title": "Quasars: where the name comes from",
+      "text": "It is short for “quasi-stellar radio source”: something that looks like a star and sends out radio waves."
+    },
+    "fall-wind": {
+      "title": "A wind that ploughs through galaxies",
+      "text": "Not everything gets swallowed. The glare of a quasar drives gas outwards, and it sweeps through the whole galaxy like a tsunami."
+    },
+    "fall-beam": {
+      "title": "Looking into the beam",
+      "text": "Sometimes a jet happens to point at us. Then the heart of the galaxy outshines all its stars a hundred or even a thousand times."
+    },
+    "calm-too-light": {
+      "title": "Our Sun will never become one",
+      "text": "It is far too light for that. A star needs more than 20 times its mass."
+    },
+    "calm-near": {
+      "title": "How near is the nearest?",
+      "text": "The closest one we know of may be about 650 light-years away. That is a comfortable distance."
+    },
+    "heart-others": {
+      "title": "Almost every galaxy has one",
+      "text": "A giant black hole sits in the middle of most galaxies. Ours is nothing special."
+    },
+    "heart-small": {
+      "title": "A lightweight among giants",
+      "text": "The black hole of the brightest quasar has the mass of 17 billion Suns. That is about 4,000 times as much as ours."
+    },
+    "heart-shape": {
+      "title": "They shape their galaxy",
+      "text": "While they feed, their winds and jets decide how the galaxy around them goes on."
+    },
+    "photo-jet": {
+      "title": "A fountain from the centre",
+      "text": "A jet shoots out of the heart of M87, and its matter flies almost at the speed of light."
+    },
+    "photo-lens": {
+      "title": "A magnifying glass made of gravity",
+      "text": "Galaxies bend light too. One of them happens to stand in front of a very distant quasar. Like a lens, it makes the quasar visible for us."
+    },
+    "asleep-all": {
+      "title": "Twenty-six so far",
+      "text": "With the 23 new ones, Gaia now knows of 26 sleeping black holes in our galaxy."
+    },
+    "asleep-wake": {
+      "title": "The opposite of a quasar",
+      "text": "A black hole shines only while something falls in. If its food runs out, it goes dark."
+    }
   },
   "game": {
     "title": "Bend the light",

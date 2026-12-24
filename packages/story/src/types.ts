@@ -24,9 +24,14 @@ export interface Piece {
   found?: string;
 }
 
+/** A small fact for whoever wants more. Its text has a `title` and a `text`. */
+export type Detail = Pick<Piece, 'fact' | 'found'>;
+
 export interface Stop {
   id: string;
   pieces: readonly Piece[];
+  /** What a button at the end of the stop opens. */
+  more?: readonly Detail[];
   /**
    * What the visitor can do with the picture: press it, or move a dial that starts somewhere.
    * A press `lasts` so many seconds. What has been done can't be done until it is over, unless each press does something new: `again`.

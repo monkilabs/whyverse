@@ -79,7 +79,67 @@
     "quarks-alone": "Nobody has ever seen a quark <glow>on its own</glow>.",
     "end-point": "At CERN, people looked for something inside quarks, down to <big>0.00000​00000​00000​00001 metres</big>. They found nothing.",
     "end-aside": "Perhaps quarks are the end. Perhaps we only need a <glow>better magnifying glass</glow>. Nobody knows.",
-    "zoom-real": "Each step of this game makes things ten times smaller. From a person to an atom it takes only ten steps, and from the atom to its core another four."
+    "zoom-real": "Each step of this game makes things ten times smaller. From a person to an atom it takes only ten steps, and from the atom to its core another four.",
+    "atoms-neutral": {
+      "title": "In balance",
+      "text": "An atom has as many electrons as protons. Their charges cancel out. That is why nothing sparks when we touch a table."
+    },
+    "atoms-chips": {
+      "title": "We build things almost that small",
+      "text": "Parts of a computer chip are only 5 nanometres wide. That is about as much as 20 atoms side by side."
+    },
+    "atoms-trap": {
+      "title": "Held by light",
+      "text": "With lasers, researchers can catch single atoms, cool them and line them up, tens or hundreds at a time."
+    },
+    "cloud-light": {
+      "title": "A lightweight",
+      "text": "An electron is thousands of times lighter than an atom’s core. And yet its cloud takes up nearly all the room."
+    },
+    "cloud-chemistry": {
+      "title": "All of chemistry",
+      "text": "Whether something burns, rusts or tastes sweet is up to the electrons. They decide which atoms join."
+    },
+    "cloud-nothing-inside": {
+      "title": "Nothing inside",
+      "text": "A proton has parts. An electron has none, as far as anyone knows."
+    },
+    "core-mass": {
+      "title": "Nearly all the weight",
+      "text": "More than <glow>99.9%</glow> of an atom’s mass is in its core. So nearly all of our weight sits in specks that nobody can see."
+    },
+    "core-found": {
+      "title": "Found in 1911",
+      "text": "Until Ernest Rutherford’s experiments, nobody knew that an atom has a core."
+    },
+    "core-neutron": {
+      "title": "The hidden half",
+      "text": "The neutron has no charge, so it stayed unnoticed for longer. James Chadwick found it in 1932."
+    },
+    "core-star": {
+      "title": "A star of nothing but cores",
+      "text": "In a neutron star, all the empty space has been squeezed out. A sugar cube of it weighs a billion tonnes."
+    },
+    "quarks-six": {
+      "title": "Six kinds with odd names",
+      "text": "Up, down, charm, strange, top and bottom. The first two are enough for everything around us."
+    },
+    "quarks-recipe": {
+      "title": "Two and one",
+      "text": "A proton has two up quarks and one down quark. A neutron has it the other way round. That is the whole difference."
+    },
+    "quarks-soup": {
+      "title": "Only extreme heat sets them free",
+      "text": "Then they swim in a kind of soup with the glue between them. Shortly after the Big Bang, the whole universe was like that."
+    },
+    "end-muon": {
+      "title": "The electron has a heavy cousin",
+      "text": "The muon weighs 207 times as much. It lives only 2.2 millionths of a second."
+    },
+    "end-rain": {
+      "title": "It rains muons",
+      "text": "They are made high up in the air, when particles from space hit it. They fall on every place on Earth, all the time, and also through us."
+    }
   },
   "game": {
     "title": "Zoom in",

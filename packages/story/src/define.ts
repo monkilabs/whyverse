@@ -1,5 +1,5 @@
 import type { Fact } from '@learning';
-import type { Piece, Side, Story, Style } from './types';
+import type { Detail, Piece, Side, Story, Style } from './types';
 
 export type Source = Fact['source'];
 export const source = (title: string, url: string): Source => ({ title, url });
@@ -11,7 +11,7 @@ interface Options {
   spot?: [number, number];
 }
 
-/** Makes facts and pieces whose sources were all read on the same day, such as `2026-12-23`. */
+/** Makes facts, pieces and details whose sources were all read on the same day, such as `2026-12-23`. */
 export function checkedOn(checked: string) {
   const fact = (id: string, from: Source, { open = false }: Options = {}): Fact => ({
     id,
@@ -27,11 +27,16 @@ export function checkedOn(checked: string) {
     ...(options.spot && { spot: options.spot }),
     ...(options.found && { found: options.found }),
   });
-  return { fact, piece };
+  /** One of the facts that a stop keeps for whoever wants more. */
+  const detail = (id: string, from: Source, options: Options = {}): Detail => ({
+    fact: fact(id, from, options),
+    ...(options.found && { found: options.found }),
+  });
+  return { fact, piece, detail };
 }
 
 /** Every fact of a chapter, for the audit. */
-export const factsOf = (story: Story): Fact[] => [...story.stops.flatMap((stop) => stop.pieces.map((each) => each.fact)), story.gameFact];
+export const factsOf = (story: Story): Fact[] => [...story.stops.flatMap(({ pieces, more = [] }) => [...pieces, ...more].map((each) => each.fact)), story.gameFact];
 
 /** New for two years from the day it was found. Both are days such as `2026-12-23`. */
 export function isNew(found: string | undefined, today: string): boolean {

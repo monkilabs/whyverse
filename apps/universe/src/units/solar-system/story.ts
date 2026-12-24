@@ -1,6 +1,7 @@
 import { checkedOn, source } from '@story/define';
 import type { Story } from '@story/types';
 import { planetStop } from './src/PlanetData';
+import { MORE } from './more';
 
 const S = {
   sunFacts: source('NASA: Sun facts', 'https://science.nasa.gov/sun/facts'),
@@ -34,6 +35,7 @@ export const STORY: Story = {
         piece('sun-age', S.sunFacts, 'arc', 'right'),
         piece('sun-corona', S.sunFacts, 'pin', 'right', { spot: [0.74, 0.96], open: true }),
       ],
+      more: MORE.sun,
     },
     {
       id: 'mercury', toy: { kind: 'press', lasts: 4.3, again: true }, Extra: planetStop('mercury'),
@@ -42,6 +44,7 @@ export const STORY: Story = {
         piece('mercury-day', S.factSheet, 'question', 'left'),
         piece('mercury-size', S.mercuryFacts, 'note', 'left'),
       ],
+      more: MORE.mercury,
     },
     {
       id: 'venus', toy: { kind: 'press', lasts: 4.3, again: true }, Extra: planetStop('venus'),
@@ -50,6 +53,7 @@ export const STORY: Story = {
         piece('venus-day', S.factSheet, 'question', 'right'),
         piece('venus-spin', S.factSheet, 'aside', 'right'),
       ],
+      more: MORE.venus,
     },
     {
       id: 'earth', toy: { kind: 'press', lasts: 8.5 }, Extra: planetStop('earth'),
@@ -58,6 +62,7 @@ export const STORY: Story = {
         piece('earth-moon', S.factSheet, 'question', 'right'),
         piece('earth-tilt', S.factSheet, 'plain', 'right'),
       ],
+      more: MORE.earth,
     },
     {
       id: 'mars', toy: { kind: 'press', lasts: 5.8 }, Extra: planetStop('mars'),
@@ -66,6 +71,7 @@ export const STORY: Story = {
         piece('mars-life', S.marsRover, 'shout', 'right', { open: true, found: '2025-09-10' }),
         piece('mars-day', S.factSheet, 'note', 'right'),
       ],
+      more: MORE.mars,
     },
     {
       id: 'jupiter', toy: { kind: 'press', lasts: 9 }, Extra: planetStop('jupiter'),
@@ -75,6 +81,7 @@ export const STORY: Story = {
         piece('jupiter-moons', S.moons, 'plain', 'left', { found: '2026-04-01' }),
         piece('jupiter-day', S.jupiterFacts, 'note', 'left'),
       ],
+      more: MORE.jupiter,
     },
     {
       id: 'saturn', toy: { kind: 'press', lasts: 5.1 }, Extra: planetStop('saturn'),
@@ -84,6 +91,7 @@ export const STORY: Story = {
         piece('saturn-wave', S.hubble, 'plain', 'right', { found: '2026-09-02' }),
         piece('saturn-rings', S.factSheet, 'note', 'right'),
       ],
+      more: MORE.saturn,
     },
     {
       id: 'uranus', toy: { kind: 'press', lasts: 5.4 }, Extra: planetStop('uranus'),
@@ -92,6 +100,7 @@ export const STORY: Story = {
         piece('uranus-year', S.factSheet, 'aside', 'right'),
         piece('uranus-moons', S.moons, 'number', 'right'),
       ],
+      more: MORE.uranus,
     },
     {
       id: 'neptune', toy: { kind: 'press', lasts: 4.3, again: true }, Extra: planetStop('neptune'),
@@ -100,6 +109,7 @@ export const STORY: Story = {
         piece('neptune-distance', S.neptuneFacts, 'number', 'right'),
         piece('neptune-year', S.neptuneFacts, 'question', 'right'),
       ],
+      more: MORE.neptune,
     },
     {
       id: 'beyond', toy: { kind: 'press', lasts: 6 },
@@ -107,6 +117,7 @@ export const STORY: Story = {
         piece('beyond-voyager', S.voyager, 'shout', 'left', { found: '2026-11-18' }),
         piece('beyond-visitor', S.visitor, 'aside', 'right', { found: '2025-07-01' }),
       ],
+      more: MORE.beyond,
     },
   ],
   gameFact: fact('slingshot-real', S.spaceFlight),

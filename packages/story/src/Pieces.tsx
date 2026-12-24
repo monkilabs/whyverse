@@ -4,10 +4,10 @@ import { type CSSProperties, type ReactNode, useId, useSyncExternalStore } from 
 import { useLocale, useTranslations } from 'next-intl';
 import { FactNote } from '@learning';
 import { isNew } from './define';
-import type { Piece, Stop } from './types';
+import type { Detail, Piece } from './types';
 
 /** Marks that the texts may use. */
-const MARKS = {
+export const MARKS = {
   big: (words: ReactNode) => <span className="big">{words}</span>,
   glow: (words: ReactNode) => <strong className="glow">{words}</strong>,
   hand: (words: ReactNode) => <em className="hand">{words}</em>,
@@ -21,17 +21,23 @@ const today = () => new Date().toISOString().slice(0, 10);
 /** The page is built on one day and opened on another. Until scripts run, it doesn't know which day it is. */
 const useToday = () => useSyncExternalStore(never, today, () => '');
 
-export function PieceView({ piece: { fact, style, spot, found } }: { piece: Piece }) {
-  const t = useTranslations('story.facts');
-  const common = useTranslations('chapter');
-  const text = (part?: string) => t.rich(part ? `${fact.id}.${part}` : fact.id, MARKS);
+/** What a visitor should know about a fact: that it is new, or that scientists still argue about it. */
+export function Badges({ of: { fact, found } }: { of: Detail }) {
+  const t = useTranslations('chapter');
   const day = useToday();
-  const badges = (
+  return (
     <>
-      {isNew(found, day) && <><span className="badge badge-new">{common('new')}</span>{' '}</>}
-      {fact.certainty === 'open' && <><span className="badge badge-open">{common('open')}</span>{' '}</>}
+      {isNew(found, day) && <><span className="badge badge-new">{t('new')}</span>{' '}</>}
+      {fact.certainty === 'open' && <><span className="badge badge-open">{t('open')}</span>{' '}</>}
     </>
   );
+}
+
+export function PieceView({ piece }: { piece: Piece }) {
+  const { fact, style, spot } = piece;
+  const t = useTranslations('story.facts');
+  const text = (part?: string) => t.rich(part ? `${fact.id}.${part}` : fact.id, MARKS);
+  const badges = <Badges of={piece} />;
 
   switch (style) {
     case 'number':
@@ -107,11 +113,11 @@ function Arc({ text, badges }: { text: string; badges: ReactNode }) {
   );
 }
 
-/** Where all of a stop's facts come from, each source once. */
-export function Sources({ stop }: { stop: Stop }) {
+/** Where these facts come from, each source once. */
+export function Sources({ of: facts }: { of: readonly Detail[] }) {
   const t = useTranslations('chapter');
   const locale = useLocale();
-  const once = [...new Map(stop.pieces.map(({ fact }) => [fact.source.url, fact])).values()];
+  const once = [...new Map(facts.map(({ fact }) => [fact.source.url, fact])).values()];
   return (
     <details className="sources">
       <summary>{t('sources')}</summary>

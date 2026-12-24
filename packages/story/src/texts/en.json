@@ -25,6 +25,8 @@
     "stops": "Stops",
     "start": "Begin",
     "sources": "How do we know?",
+    "more": "{count, plural, one {# more fact} other {# more facts}}",
+    "close": "Close",
     "new": "New",
     "checked": "Checked",
     "open": "Scientists still argue",

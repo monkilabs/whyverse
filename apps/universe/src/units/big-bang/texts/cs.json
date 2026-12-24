@@ -101,7 +101,79 @@
       "3": "Zase se smrští."
     },
     "end-aside": "Většina vědců čeká <glow>první možnost</glow>. Temná energie to ale ještě může změnit.",
-    "timeline-real": "Kdyby celý příběh vesmíru trval jeden rok, první lidé by se objevili 31. prosince pozdě večer."
+    "timeline-real": "Kdyby celý příběh vesmíru trval jeden rok, první lidé by se objevili 31. prosince pozdě večer.",
+    "bang-heat": {
+      "title": "10 miliard stupňů",
+      "text": "Tak horko bylo po jedné vteřině. Střed Slunce je asi 700krát chladnější."
+    },
+    "bang-before": {
+      "title": "A předtím?",
+      "text": "Na nepatrný okamžik rostl prostor rychleji než kdy potom. Říká se tomu inflace. Když skončila, z její energie se stalo světlo a hmota."
+    },
+    "bang-predicted": {
+      "title": "Nejdřív výpočet, pak objev",
+      "text": "Ve 40. letech George Gamow, Ralph Alpher a Robert Herman řekli, že po horkém začátku musela zůstat záře. Našla se skoro o 20 let později."
+    },
+    "soup-trios": {
+      "title": "Po trojicích",
+      "text": "Během první vteřiny se kvarky spojily po třech. Tak vznikly protony a neutrony, ze kterých je dnes všechno."
+    },
+    "soup-five": {
+      "title": "Za pět minut hotovo",
+      "text": "To už existovala většina dnešního helia. Pak byla polévka moc řídká a studená, aby se v ní vařilo dál."
+    },
+    "soup-traces": {
+      "title": "Špetka lithia",
+      "text": "Kromě vodíku a helia vznikly jen stopy lithia a beryllia. Všechno ostatní přišlo až později."
+    },
+    "glow-noise": {
+      "title": "Náhodný nález",
+      "text": "V roce 1964 slyšeli Arno Penzias a Robert Wilson v anténě šum, který nešel odstranit. Bylo to nejstarší světlo ve vesmíru."
+    },
+    "glow-even": {
+      "title": "Všude stejné",
+      "text": "Ať se podíváte kamkoli, má 2,7 stupně nad nejnižší možnou teplotou."
+    },
+    "glow-red": {
+      "title": "Kdysi svítilo jako žárovka",
+      "text": "Když vyletělo, měl vesmír asi 2 700 °C a žhnul. Prostor od té doby to světlo natáhl na vlny dlouhé asi milimetr."
+    },
+    "glow-map": {
+      "title": "Mapa mladého vesmíru",
+      "text": "Družice Planck změřila tohle světlo po celé obloze. Je to nejpřesnější dětská fotka vesmíru, jakou máme."
+    },
+    "dawn-pure": {
+      "title": "Hvězdy jen ze dvou látek",
+      "text": "Ty první měly jen vodík a helium. Železo, kyslík ani uhlík ještě neexistovaly."
+    },
+    "dawn-giants": {
+      "title": "Obři tu byli brzy",
+      "text": "Už miliardu let po Velkém třesku existovaly kvasary: černé díry s hmotností stovek milionů Sluncí."
+    },
+    "far-wall": {
+      "title": "Za ní je zeď",
+      "text": "Ne z kamene, ale z mlhy. Prvních 380 000 let světlo neproniklo ven, a tak dál do minulosti žádný dalekohled nedohlédne."
+    },
+    "far-lens": {
+      "title": "Příroda pomáhá",
+      "text": "Velké kupy galaxií zvětšují to, co je za nimi. Bez těchhle čoček by velká část mladého vesmíru byla slabá i pro Webba."
+    },
+    "far-quasar": {
+      "title": "Maják z dávných dob",
+      "text": "Jeden kvasar z té doby se nám jeví jako 600 bilionů Sluncí. Jeho světlo letělo 12,8 miliardy let."
+    },
+    "end-sun": {
+      "title": "Naše Slunce odejde brzy",
+      "text": "Zbývá mu asi 5 miliard let. Na poměry vesmíru je to brzy."
+    },
+    "end-embers": {
+      "title": "Žhavé uhlíky ve tmě",
+      "text": "Bílí trpaslíci, pozůstatky hvězd, jako je ta naše, budou potom doutnat další miliardy let."
+    },
+    "end-dwarfs": {
+      "title": "Ti poslední jsou ještě mladí",
+      "text": "Rudý trpaslík vydrží svítit biliony let. Zatím nevyhasl ani jediný."
+    }
   },
   "game": {
     "title": "Časová osa vesmíru",

@@ -62,7 +62,39 @@
       "front": "Proč je to důležité?",
       "back": "Protože dřív si lidé mysleli, že to umí jen maličké částice. Takové obvody jsou dnes srdcem mnoha <big>kvantových počítačů</big>."
     },
-    "tunnel-real": "Tunelování vysvětluje i to, proč se některé atomy samy rozpadají. To byl v roce 1928 jeho první úspěch."
+    "tunnel-real": "Tunelování vysvětluje i to, proč se některé atomy samy rozpadají. To byl v roce 1928 jeho první úspěch.",
+    "wall-decay": {
+      "title": "Vysvětluje radioaktivitu",
+      "text": "Z těžkých atomových jader unikají částice, i když na to nemají sílu. V roce 1928 se přišlo na to, že tunelují."
+    },
+    "wall-leak": {
+      "title": "Děravé čipy",
+      "text": "V nejmenších součástkách čipů proklouzávají elektrony stěnami, které je mají zastavit. To omezuje, jak malé mohou čipy být."
+    },
+    "sun-hot-enough": {
+      "title": "15 milionů stupňů",
+      "text": "Tak horko je uprostřed Slunce. Podle staré fyziky by to pořád bylo zdaleka málo."
+    },
+    "sun-long": {
+      "title": "Funguje to 4,5 miliardy let",
+      "text": "Tak dlouho už Slunce svítí. Bez cesty skrz stěnu by nikdy ani nezačalo."
+    },
+    "needle-tip": {
+      "title": "Hrot z jednoho atomu",
+      "text": "Jehla končí jediným atomem. Pohybuje se nad povrchem jako prst po Braillově písmu, jen se ho nikdy nedotkne."
+    },
+    "needle-seen": {
+      "title": "Obraz bez světla",
+      "text": "Do tohohle mikroskopu se nikdo nedívá. Povrch kreslí počítač podle proudu, který přeskakuje."
+    },
+    "hand-wait": {
+      "title": "Cena po čtyřiceti letech",
+      "text": "Pokusy proběhly v letech 1984 a 1985. Nobelova cena přišla v roce 2025."
+    },
+    "hand-portions": {
+      "title": "A bral si jen porce",
+      "text": "Obvod přijímal energii jen v určitých dávkách, jako atom. Věc, která se dá vzít do ruky, se tedy chová jako to nejmenší, co existuje."
+    }
   },
   "game": {
     "title": "Skrz zeď",

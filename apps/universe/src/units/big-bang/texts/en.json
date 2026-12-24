@@ -101,7 +101,79 @@
       "3": "It falls back together."
     },
     "end-aside": "Most scientists expect number <glow>one</glow>. But dark energy could still change that.",
-    "timeline-real": "If the whole story of the universe were one year long, the first people would appear late in the evening on 31 December."
+    "timeline-real": "If the whole story of the universe were one year long, the first people would appear late in the evening on 31 December.",
+    "bang-heat": {
+      "title": "10 billion degrees",
+      "text": "That is how hot it was after one second. The centre of the Sun is about 700 times cooler."
+    },
+    "bang-before": {
+      "title": "And before that?",
+      "text": "For a tiny moment, space grew faster than ever since. This is called inflation. When it ended, its energy became light and matter."
+    },
+    "bang-predicted": {
+      "title": "Worked out before it was seen",
+      "text": "In the 1940s, George Gamow, Ralph Alpher and Robert Herman said that a hot beginning must have left a glow. It was found almost 20 years later."
+    },
+    "soup-trios": {
+      "title": "In threes",
+      "text": "In the first second, quarks joined in groups of three. That made the protons and neutrons that everything consists of today."
+    },
+    "soup-five": {
+      "title": "Done in five minutes",
+      "text": "By then, most of the helium that exists today was already there. After that the soup was too thin and too cool to cook more."
+    },
+    "soup-traces": {
+      "title": "A pinch of lithium",
+      "text": "Besides hydrogen and helium there were only traces of lithium and beryllium. All the rest came later."
+    },
+    "glow-noise": {
+      "title": "Found by accident",
+      "text": "In 1964, Arno Penzias and Robert Wilson heard a hiss in their antenna that would not go away. It was the oldest light in the universe."
+    },
+    "glow-even": {
+      "title": "The same everywhere",
+      "text": "Wherever one looks, it is 2.7 degrees above the coldest cold there is."
+    },
+    "glow-red": {
+      "title": "It used to be as bright as a lamp",
+      "text": "When it set out, the universe was about 2,700 °C hot and glowed. Since then, space has stretched that light into waves a millimetre long."
+    },
+    "glow-map": {
+      "title": "A map of the young universe",
+      "text": "The Planck satellite measured this light all over the sky. It is the most exact baby picture that anyone has."
+    },
+    "dawn-pure": {
+      "title": "Stars of only two things",
+      "text": "The first ones had nothing but hydrogen and helium. Iron, oxygen or carbon did not exist yet."
+    },
+    "dawn-giants": {
+      "title": "Giants came early",
+      "text": "Only a billion years after the Big Bang there were already quasars: black holes with the mass of hundreds of millions of Suns."
+    },
+    "far-wall": {
+      "title": "Behind it there is a wall",
+      "text": "Not of stone, but of fog. For the first 380,000 years no light got through, so no telescope can look back any further."
+    },
+    "far-lens": {
+      "title": "Nature lends a hand",
+      "text": "Large clusters of galaxies magnify what is behind them. Without these lenses, much of the young universe would be too dim even for Webb."
+    },
+    "far-quasar": {
+      "title": "A beacon from the early days",
+      "text": "One quasar from that time appears to us like 600 trillion Suns. Its light was on the way for 12.8 billion years."
+    },
+    "end-sun": {
+      "title": "Our Sun leaves early",
+      "text": "It has about 5 billion years left. For the universe, that is soon."
+    },
+    "end-embers": {
+      "title": "Embers in the dark",
+      "text": "White dwarfs, the remains of stars like ours, still glow for billions of years after that."
+    },
+    "end-dwarfs": {
+      "title": "The last ones are still young",
+      "text": "A red dwarf can shine for trillions of years. Not a single one has burnt out so far."
+    }
   },
   "game": {
     "title": "Cosmic timeline",

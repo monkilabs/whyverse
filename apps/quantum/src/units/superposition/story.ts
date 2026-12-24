@@ -1,5 +1,6 @@
 import { checkedOn, source } from '@story/define';
 import type { Story } from '@story/types';
+import { MORE } from './more';
 
 const S = {
   quantum: source('Caltech: Quantum physics', 'https://scienceexchange.caltech.edu/topics/quantum-science-explained/quantum-physics'),
@@ -19,6 +20,7 @@ export const STORY: Story = {
         piece('coin-look', S.quantum, 'question', 'right'),
         piece('coin-word', S.quantum, 'aside', 'right'),
       ],
+      more: MORE.coin,
     },
     {
       id: 'mix', toy: { kind: 'dial', start: 0.5 },
@@ -26,6 +28,7 @@ export const STORY: Story = {
         piece('mix-ripples', S.quantum, 'shout', 'right'),
         piece('mix-share', S.five, 'warn', 'left'),
       ],
+      more: MORE.mix,
     },
     {
       id: 'cat', toy: { kind: 'press', lasts: 7 },
@@ -34,6 +37,7 @@ export const STORY: Story = {
         piece('cat-real', S.nobel25, 'question', 'right'),
         piece('cat-truth', S.nobel25, 'aside', 'right'),
       ],
+      more: MORE.cat,
     },
   ],
   gameFact: fact('turn-real', S.computing),

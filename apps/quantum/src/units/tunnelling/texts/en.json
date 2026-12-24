@@ -62,7 +62,39 @@
       "front": "Why does that matter?",
       "back": "Because before, people thought only tiny particles could do it. Circuits like this are now the heart of many <big>quantum computers</big>."
     },
-    "tunnel-real": "Tunnelling also explains why some atoms fall apart by themselves. That was its first success, in 1928."
+    "tunnel-real": "Tunnelling also explains why some atoms fall apart by themselves. That was its first success, in 1928.",
+    "wall-decay": {
+      "title": "It explains radioactivity",
+      "text": "Particles break out of heavy atom cores although they lack the strength for it. In 1928 it was understood: they tunnel."
+    },
+    "wall-leak": {
+      "title": "Leaky chips",
+      "text": "In the smallest parts of computer chips, electrons slip through walls that should stop them. That limits how small chips can get."
+    },
+    "sun-hot-enough": {
+      "title": "15 million degrees",
+      "text": "That is how hot it is in the centre of the Sun. For the old physics it would still be far too cold."
+    },
+    "sun-long": {
+      "title": "It has worked for 4.5 billion years",
+      "text": "That is how long the Sun has been shining. Without the way through the wall, it would never have begun."
+    },
+    "needle-tip": {
+      "title": "A tip of one atom",
+      "text": "Its needle ends in a single atom. It moves over the surface like a finger over Braille, without ever touching it."
+    },
+    "needle-seen": {
+      "title": "A picture without light",
+      "text": "Nobody looks through this microscope. A computer draws the surface from the current that jumps across."
+    },
+    "hand-wait": {
+      "title": "A prize after forty years",
+      "text": "The experiments were done in 1984 and 1985. The Nobel Prize came in 2025."
+    },
+    "hand-portions": {
+      "title": "It also ate in portions",
+      "text": "The circuit took up energy only in certain doses, like an atom. So something large enough to hold behaves like the smallest things there are."
+    }
   },
   "game": {
     "title": "Through the wall",

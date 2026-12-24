@@ -1,5 +1,6 @@
 import { checkedOn, source } from '@story/define';
 import type { Story } from '@story/types';
+import { MORE } from './more';
 
 const S = {
   stars: source('NASA: Stars', 'https://science.nasa.gov/universe/stars/'),
@@ -21,6 +22,7 @@ export const STORY: Story = {
         piece('cradle-count', S.stars, 'question', 'right'),
         piece('cradle-gas', S.stars, 'aside', 'right'),
       ],
+      more: MORE.cradle,
     },
     {
       id: 'colours', toy: { kind: 'dial', start: 0.5 },
@@ -29,6 +31,7 @@ export const STORY: Story = {
         piece('colours-mass', S.stars, 'question', 'left'),
         piece('colours-price', S.stars, 'warn', 'left'),
       ],
+      more: MORE.colours,
     },
     {
       id: 'dwarf', toy: { kind: 'press', lasts: 4 },
@@ -37,6 +40,7 @@ export const STORY: Story = {
         piece('dwarf-share', S.exostars, 'number', 'right'),
         piece('dwarf-near', S.proxima, 'plain', 'right'),
       ],
+      more: MORE.dwarf,
     },
     {
       id: 'giant', toy: { kind: 'dial', start: 0.8 },
@@ -45,6 +49,7 @@ export const STORY: Story = {
         piece('giant-steps', S.types, 'steps', 'left'),
         piece('giant-calm', S.exostars, 'aside', 'left'),
       ],
+      more: MORE.giant,
     },
     {
       id: 'nova', toy: { kind: 'press', lasts: 6 },
@@ -53,6 +58,7 @@ export const STORY: Story = {
         piece('nova-iron', S.types, 'question', 'right'),
         piece('nova-you', S.types, 'shout', 'right'),
       ],
+      more: MORE.nova,
     },
     {
       id: 'neutron', toy: { kind: 'dial', start: 0.3 },
@@ -62,6 +68,7 @@ export const STORY: Story = {
         piece('neutron-pulsar', S.types, 'question', 'left'),
         piece('neutron-gap', S.types, 'note', 'right'),
       ],
+      more: MORE.neutron,
     },
   ],
   gameFact: fact('maker-real', S.stars),

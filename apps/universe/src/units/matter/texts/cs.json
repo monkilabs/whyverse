@@ -79,7 +79,59 @@
       "title": "Náznak, ne důkaz",
       "text": "Mapa naznačuje, že temná energie možná <glow>slábne</glow>. Pak bychom museli přepsat svou představu o budoucnosti vesmíru."
     },
-    "puzzle-real": "Vera Rubinová dělala přesně totéž co tahle hra: porovnala změřené rychlosti s hvězdami, které viděla. Nesedělo to."
+    "puzzle-real": "Vera Rubinová dělala přesně totéž co tahle hra: porovnala změřené rychlosti s hvězdami, které viděla. Nesedělo to.",
+    "share-first": {
+      "title": "Nejstarší přísady",
+      "text": "Obyčejná hmota je skoro celá z vodíku a helia, které vznikly v prvních minutách vesmíru."
+    },
+    "share-empty": {
+      "title": "I ta známá část je prázdná",
+      "text": "V atomu je přes 99,9 % hmotnosti v jádru, které zabírá méně než desetitisícinu jeho prostoru."
+    },
+    "share-glue": {
+      "title": "A většina z ní je energie",
+      "text": "Protony a neutrony mají jen 1 % hmotnosti z částic uvnitř. Zbylých 99 % je energie, která je drží pohromadě."
+    },
+    "dark-two": {
+      "title": "Dvě temné věci, nic společného",
+      "text": "Temná hmota přitahuje a drží galaxie pohromadě. Temná energie je žene od sebe. Podobné mají jen jméno."
+    },
+    "dark-lens": {
+      "title": "Hmota ohýbá světlo",
+      "text": "Galaxie mezi námi a kvasarem funguje jako křivé zrcadlo: její gravitace ohýbá světlo, které letí kolem. Prozradit se tak může i něco temného."
+    },
+    "web-seeds": {
+      "title": "Její zárodky jsou starší než hvězdy",
+      "text": "V nejstarším světle jsou nepatrné skvrny, o trochu teplejší nebo chladnější. Z nich vyrostla dnešní vlákna a uzly."
+    },
+    "web-map": {
+      "title": "47 milionů bodů na mapě",
+      "text": "U tolika galaxií a kvasarů změřil dalekohled DESI vzdálenost. Na jeho mapě je síť vidět."
+    },
+    "web-early": {
+      "title": "První uzly",
+      "text": "Byly tu brzy. Nejvzdálenější galaxie, kterou známe, zářila už 280 milionů let po Velkém třesku."
+    },
+    "push-two": {
+      "title": "Jak rychle? Dvě odpovědi",
+      "text": "Z nejstaršího světla vychází menší rychlost než z hvězd a galaxií. Kdo má pravdu, nebo jestli něco chybí, zatím nikdo neví."
+    },
+    "push-late": {
+      "title": "Mladý objev",
+      "text": "Že se vesmír rozpíná čím dál rychleji, víme teprve od 90. let."
+    },
+    "push-supernova": {
+      "title": "Třetí způsob měření",
+      "text": "Webbův dalekohled zjišťoval rychlost rozpínání pomocí jediné vybuchlé hvězdy za kupou galaxií."
+    },
+    "doubt-quasars": {
+      "title": "Kvasary jako milníky",
+      "text": "Jsou tak jasné, že jsou vidět i tam, kde se obyčejné galaxie ztrácejí ve tmě. Díky nim sahá mapa hodně daleko."
+    },
+    "doubt-goes-on": {
+      "title": "Mapa je hotová, práce ne",
+      "text": "DESI svůj cíl splnil a měří dál. Z náznaku se musí stát důkaz, nebo zmizí."
+    }
   },
   "game": {
     "title": "Hádanka temné hmoty",

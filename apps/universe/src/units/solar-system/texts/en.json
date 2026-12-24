@@ -161,7 +161,283 @@
     },
     "beyond-voyager": "Voyager 1 left Earth in 1977. On 18 November 2026 it became the first thing we made that is <big>one light-day</big> away. Its signal travels a whole day to reach us.",
     "beyond-visitor": "In 2025, a comet <glow>from another star</glow> came through. It is only the third such visitor we have ever seen.",
-    "slingshot-real": "Voyager 2 flew past Jupiter, Saturn, Uranus and Neptune. Each planet’s pull sent it on to the next one."
+    "slingshot-real": "Voyager 2 flew past Jupiter, Saturn, Uranus and Neptune. Each planet’s pull sent it on to the next one.",
+    "sun-probe": {
+      "title": "A probe in the Sun’s air",
+      "text": "In 2021, the Parker probe flew through the corona. No spacecraft had ever been inside a star’s air before."
+    },
+    "sun-fastest": {
+      "title": "The fastest thing we ever built",
+      "text": "Close to the Sun, Parker races at about <glow>700,000 km/h</glow>. From New York to Tokyo it would need less than a minute."
+    },
+    "sun-close": {
+      "title": "How close is close?",
+      "text": "About 6.2 million kilometres from the Sun. That is more than seven times closer than any probe before it."
+    },
+    "sun-brake": {
+      "title": "Falling into the Sun is hard",
+      "text": "Earth races around the Sun at about 108,000 km/h, and so does everything we launch. A probe has to lose that speed first."
+    },
+    "sun-wind": {
+      "title": "The Sun blows a wind",
+      "text": "It is made of particles, and it blows all the time. Eugene Parker worked it out in the 1950s, before anyone had measured it. The probe has his name."
+    },
+    "mercury-core": {
+      "title": "Almost all core",
+      "text": "Its core of metal reaches <glow>85%</glow> of the way to the surface. The rock around it is only a shell."
+    },
+    "mercury-ice": {
+      "title": "Ice, right next to the Sun",
+      "text": "Near the poles there are craters that the Sun never reaches into. There is strong evidence of frozen water in them."
+    },
+    "mercury-shrinks": {
+      "title": "A planet that shrinks",
+      "text": "Mercury is slowly getting smaller, and pictures from orbit suggest that it still does today."
+    },
+    "mercury-sun": {
+      "title": "A giant in the sky",
+      "text": "Seen from here, the Sun is more than three times as wide as from Earth. Its light is up to seven times as strong."
+    },
+    "mercury-berry": {
+      "title": "A coin and a blueberry",
+      "text": "If Earth were a coin two centimetres wide, Mercury would be a blueberry beside it."
+    },
+    "mercury-year": {
+      "title": "The shortest year",
+      "text": "No planet is faster. Once around the Sun takes it only 88 days."
+    },
+    "venus-pressure": {
+      "title": "Air as heavy as the deep sea",
+      "text": "On the ground, the air presses <glow>93 times</glow> as hard as on Earth. We would have to dive about 900 metres deep to feel that."
+    },
+    "venus-lead": {
+      "title": "Lead would be a puddle",
+      "text": "The ground is hot enough to melt this metal."
+    },
+    "venus-acid": {
+      "title": "Clouds of acid",
+      "text": "They are not made of water, but of sulphuric acid, and they cover the whole planet."
+    },
+    "venus-twin": {
+      "title": "Almost our size",
+      "text": "Venus is 12,104 kilometres wide, Earth 12,756. Two planets of nearly the same size, and yet only one of them is a place to live."
+    },
+    "venus-volcanoes": {
+      "title": "Mountains and volcanoes",
+      "text": "Under the clouds there is a landscape with both, and its ground still changes."
+    },
+    "earth-moon-size": {
+      "title": "A large moon for a small planet",
+      "text": "The Moon is more than a quarter as wide as Earth."
+    },
+    "earth-moon-pull": {
+      "title": "A sixth of your weight",
+      "text": "That is all the Moon’s pull leaves you. If you weigh 72 kilos here, a scale there would show 12."
+    },
+    "earth-moon-day": {
+      "title": "One day, one month",
+      "text": "From one sunrise on the Moon to the next, 29 and a half of our days go by."
+    },
+    "earth-moon-ice": {
+      "title": "Ice on the Moon",
+      "text": "At its poles there are craters where it is always dark. Frozen water has lasted in them."
+    },
+    "earth-tycho": {
+      "title": "A young scar",
+      "text": "The bright crater Tycho is 82 kilometres wide. It is about 110 million years old, and for the Moon that is young."
+    },
+    "earth-dense": {
+      "title": "The densest of all",
+      "text": "Litre for litre, no other planet is as heavy as Earth. One litre of it weighs five and a half kilos on average."
+    },
+    "earth-speed": {
+      "title": "You are moving",
+      "text": "At this moment, at about <glow>108,000 km/h</glow>, together with everything around you. That is how fast Earth goes around the Sun."
+    },
+    "mars-olympus": {
+      "title": "The largest volcano we know",
+      "text": "Olympus Mons is about 26 kilometres high, almost three times as high as Mount Everest. It is 600 kilometres wide."
+    },
+    "mars-phobos": {
+      "title": "A moon that is coming down",
+      "text": "Phobos sinks towards Mars by almost two metres in a hundred years. In about 50 million years it will crash, or break up into a ring."
+    },
+    "mars-names": {
+      "title": "Fear and Terror",
+      "text": "That is what the names of its two moons mean: Phobos and Deimos. Phobos is only 27 kilometres wide."
+    },
+    "mars-air": {
+      "title": "Hardly any air",
+      "text": "It is less than a hundredth as thick as ours, and 95% of it is carbon dioxide."
+    },
+    "mars-cold": {
+      "title": "From 27 to −128 °C",
+      "text": "Noon at the equator can feel like summer. A winter night at the pole is colder than any place on Earth. On average it is −53 °C."
+    },
+    "mars-dust": {
+      "title": "Storms around the globe",
+      "text": "Some dust storms cover the whole planet. In between, small whirlwinds wander over the plains."
+    },
+    "mars-seasons": {
+      "title": "Four seasons",
+      "text": "Mars leans by 25 degrees, almost like Earth. So it has spring, summer, autumn and winter too, each about twice as long."
+    },
+    "mars-light": {
+      "title": "Thirteen minutes of light",
+      "text": "That is how long sunlight needs to get here. To us it takes eight."
+    },
+    "jupiter-io": {
+      "title": "Io: a moon full of volcanoes",
+      "text": "No world we know is more volcanic. It has hundreds of volcanoes, and some throw lava dozens of kilometres high."
+    },
+    "jupiter-io-tides": {
+      "title": "Io: the ground breathes",
+      "text": "Jupiter and the other moons pull at Io from all sides. Its solid ground rises and falls by up to 100 metres."
+    },
+    "jupiter-europa": {
+      "title": "Europa: an ocean under the ice",
+      "text": "Below its crust there is probably a salty sea with <glow>twice as much water</glow> as in all of Earth’s oceans."
+    },
+    "jupiter-clipper": {
+      "title": "Europa: a visitor on the way",
+      "text": "The Europa Clipper probe set out in October 2024. It will find out whether life could exist down there."
+    },
+    "jupiter-ganymede": {
+      "title": "Ganymede: bigger than a planet",
+      "text": "It is larger than Mercury, and the only moon with a magnetic field of its own."
+    },
+    "jupiter-callisto": {
+      "title": "Callisto: the scarred one",
+      "text": "Its old surface is full of craters. Even here there may be an ocean, deep down between layers of ice."
+    },
+    "jupiter-galilei": {
+      "title": "Four dots that changed the world",
+      "text": "In January 1610, Galileo Galilei saw four small lights beside Jupiter. They were the first moons found anywhere but at Earth."
+    },
+    "jupiter-backwards": {
+      "title": "Many go the wrong way",
+      "text": "Lots of its small outer moons circle against the direction in which Jupiter spins."
+    },
+    "jupiter-comet": {
+      "title": "Hit by a comet",
+      "text": "The Galileo probe was watching when the comet Shoemaker-Levy 9 crashed into Jupiter. Nobody had ever seen such a crash directly."
+    },
+    "saturn-thin": {
+      "title": "Huge, and no thicker than a house is high",
+      "text": "The rings are about 280,000 kilometres wide. In most places they are only some <glow>10 metres</glow> thick."
+    },
+    "saturn-ice": {
+      "title": "Billions of pieces of ice",
+      "text": "That is what the rings are. Some are smaller than a grain of sand, others as big as a mountain."
+    },
+    "saturn-titan": {
+      "title": "Titan: rain and rivers",
+      "text": "This moon is larger than Mercury and has thick air. It rains there, and there are rivers and seas, only not of water. They are of liquid natural gas: methane and ethane."
+    },
+    "saturn-huygens": {
+      "title": "Titan: we have been there",
+      "text": "The Huygens probe sank through its clouds and landed. It was the first landing on a moon of the outer solar system."
+    },
+    "saturn-enceladus": {
+      "title": "Enceladus: geysers into space",
+      "text": "A small moon of ice with an ocean inside. It sprays water vapour and grains of ice far out through its cracks."
+    },
+    "saturn-e-ring": {
+      "title": "Enceladus: a moon that makes a ring",
+      "text": "What it sprays out does not fall back. Much of Saturn’s wide outer ring is made of it."
+    },
+    "saturn-mimas": {
+      "title": "Mimas: almost shattered",
+      "text": "One of its craters is so large that the blow nearly broke the moon apart."
+    },
+    "saturn-iapetus": {
+      "title": "Iapetus: a face in two colours",
+      "text": "One side is dark, the other bright. Along its equator runs a ridge of mountains up to 13 kilometres high."
+    },
+    "saturn-pan": {
+      "title": "Pan: a moon inside the rings",
+      "text": "It circles in a gap of the rings. Two others, Prometheus and Pandora, keep a thin ring in place like shepherds."
+    },
+    "saturn-galilei": {
+      "title": "A riddle for Galileo",
+      "text": "He was the first to see the rings. His telescope was too weak to show him what they were."
+    },
+    "uranus-winter": {
+      "title": "A winter of 21 years",
+      "text": "The planet lies on its side. So for a quarter of its long year, one half of it is turned away from the Sun."
+    },
+    "uranus-shakespeare": {
+      "title": "Moons out of a theatre",
+      "text": "Other moons have names from ancient myths. These are called after characters of Shakespeare and Pope: Ophelia, Puck, Belinda."
+    },
+    "uranus-miranda": {
+      "title": "Miranda: a patchwork",
+      "text": "A moon only 500 kilometres wide, with ridges, valleys and cliffs. It looks as if someone had put it together from parts that don’t fit."
+    },
+    "uranus-rings": {
+      "title": "Rings nobody had expected",
+      "text": "They were found in 1977, when a star behind them flickered. They are so faint that hardly any telescope on Earth shows them."
+    },
+    "uranus-visit": {
+      "title": "Only one visit",
+      "text": "Voyager 2 flew past on 24 January 1986. Much of what we know about Uranus comes from those six hours."
+    },
+    "uranus-herschel": {
+      "title": "The first planet anyone discovered",
+      "text": "The ones up to Saturn had always been known. This one was found by William Herschel on 13 March 1781."
+    },
+    "neptune-unseen": {
+      "title": "You can’t see it without help",
+      "text": "It is the only planet that is never visible to the naked eye."
+    },
+    "neptune-triton": {
+      "title": "Triton: a captured world",
+      "text": "Its largest moon circles the wrong way round. Perhaps Neptune once caught it from the belt of ice bodies farther out."
+    },
+    "neptune-geysers": {
+      "title": "Triton: geysers in the deep frost",
+      "text": "Voyager 2 saw them shoot icy matter more than 8 kilometres high."
+    },
+    "neptune-melon": {
+      "title": "Triton: skin like a melon",
+      "text": "Part of its surface looks like the rind of a cantaloupe."
+    },
+    "neptune-rings": {
+      "title": "Rings with thick places",
+      "text": "Neptune has at least five rings. And there are four bright arcs, where the dust has gathered."
+    },
+    "neptune-visit": {
+      "title": "One guest so far",
+      "text": "Only Voyager 2 has ever been here, in 1989. It found a dark storm, four rings and five new moons."
+    },
+    "neptune-seasons": {
+      "title": "A summer of 40 years",
+      "text": "Neptune leans a little more than Earth, so it has seasons. But its year lasts 164 of ours."
+    },
+    "beyond-pluto": {
+      "title": "Pluto and Charon: a pair",
+      "text": "Charon is half as wide as Pluto. The two always show each other the same face, like dancers."
+    },
+    "beyond-dwarfs": {
+      "title": "Five dwarf planets",
+      "text": "That is how many have been officially named so far. Pluto is one of them."
+    },
+    "beyond-voyager-two": {
+      "title": "The only one to see all four",
+      "text": "Voyager 2 passed Jupiter, Saturn, Uranus and Neptune. It too now flies through the space between the stars."
+    },
+    "beyond-tour": {
+      "title": "A chance every 175 years",
+      "text": "That is how rarely the four large planets stand so well for a trip past all of them. The Voyagers used it."
+    },
+    "beyond-methane": {
+      "title": "Air from another star’s home",
+      "text": "In 2026, the Webb telescope found methane on comet 3I/ATLAS. It was the first time on a body from another star."
+    },
+    "beyond-light-year": {
+      "title": "The measure for what comes next",
+      "text": "Beyond the planets, kilometres are of little use. A light-year is <glow>9.46 trillion kilometres</glow>: as far as light gets in one year."
+    }
   },
   "data": {
     "width": "Width",

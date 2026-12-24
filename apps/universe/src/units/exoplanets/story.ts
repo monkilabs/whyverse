@@ -1,5 +1,6 @@
 import { checkedOn, source } from '@story/define';
 import type { Story } from '@story/types';
+import { MORE } from './more';
 
 const S = {
   exoplanets: source('NASA: Exoplanets', 'https://science.nasa.gov/exoplanets/'),
@@ -22,6 +23,7 @@ export const STORY: Story = {
         piece('crowd-word', S.exoplanets, 'question', 'right'),
         piece('crowd-gaia', S.gaia, 'shout', 'right', { found: '2026-12-02' }),
       ],
+      more: MORE.crowd,
     },
     {
       id: 'shadow', toy: { kind: 'dial', start: 0.6 },
@@ -30,6 +32,7 @@ export const STORY: Story = {
         piece('shadow-size', S.exoplanets, 'question', 'left'),
         piece('shadow-aside', S.exoplanets, 'aside', 'left'),
       ],
+      more: MORE.shadow,
     },
     {
       id: 'seven', toy: { kind: 'press', lasts: 9 },
@@ -38,6 +41,7 @@ export const STORY: Story = {
         piece('seven-zone', S.trappist, 'question', 'right'),
         piece('seven-close', S.trappistWebb, 'note', 'right'),
       ],
+      more: MORE.seven,
     },
     {
       id: 'air', toy: { kind: 'press', lasts: 7 },
@@ -46,6 +50,7 @@ export const STORY: Story = {
         piece('air-helium', S.harvard, 'shout', 'right', { found: '2026-07-01' }),
         piece('air-first', S.harvard, 'plain', 'right'),
       ],
+      more: MORE.air,
     },
     {
       id: 'rogue', toy: { kind: 'dial', start: 0.3 },
@@ -53,6 +58,7 @@ export const STORY: Story = {
         piece('rogue-what', S.exoplanets, 'shout', 'left'),
         piece('rogue-aside', S.exoplanets, 'aside', 'right'),
       ],
+      more: MORE.rogue,
     },
     {
       id: 'next', toy: { kind: 'press', lasts: 4 },
@@ -61,6 +67,7 @@ export const STORY: Story = {
         piece('next-life', S.exoplanets, 'shout', 'left'),
         piece('next-jet', S.lightYear, 'question', 'left'),
       ],
+      more: MORE.next,
     },
   ],
   gameFact: fact('hunter-real', S.trappist),

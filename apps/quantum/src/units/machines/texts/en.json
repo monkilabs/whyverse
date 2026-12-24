@@ -84,7 +84,55 @@
       "back": "Scientists have argued about that for <big>a hundred years</big>. The calculations are always right. But what they tell us about the world is still open."
     },
     "open-aside": "So there is still something <glow>left to find out</glow>.",
-    "door-real": "This is Lov Grover’s trick from 1996. For a million doors, an ordinary search needs half a million tries on average. The quantum one: about 800."
+    "door-real": "This is Lov Grover’s trick from 1996. For a million doors, an ordinary search needs half a million tries on average. The quantum one: about 800.",
+    "pocket-billions": {
+      "title": "Billions in one phone",
+      "text": "That is how many tiny switches are in it. Each of them works by the rules of the quantum world."
+    },
+    "pocket-mri": {
+      "title": "A look inside the body",
+      "text": "Hospitals use the spin of tiny particles in us to make pictures, without a single cut. The method is from the 1970s."
+    },
+    "pocket-roof": {
+      "title": "On the roof too",
+      "text": "Solar panels, LED lamps and motion sensors all turn light into electricity or electricity into light, portion by portion."
+    },
+    "clock-first": {
+      "title": "The first one is from 1949",
+      "text": "Since then, atomic clocks have become better and better."
+    },
+    "clock-oil": {
+      "title": "They can do more than tell the time",
+      "text": "Companies carry atomic clocks out to sea and use them to look for oil under the seabed."
+    },
+    "clock-both": {
+      "title": "Two states at once",
+      "text": "The atoms in the clock are in a superposition. That is what makes them swing."
+    },
+    "qubit-crystal": {
+      "title": "Made of what?",
+      "text": "There are many ways: atoms, tiny circuits, light. In Zurich, researchers are even trying it with a crystal that swings."
+    },
+    "qubit-limit": {
+      "title": "Where ordinary chips come to an end",
+      "text": "Their parts are now as small as 5 nanometres. There, quantum effects disturb an ordinary computer. A quantum computer makes use of them."
+    },
+    "computer-nobel": {
+      "title": "It began with a circuit in 1984",
+      "text": "Three physicists showed that a whole electric circuit can behave like an atom. Many qubits of today are built that way."
+    },
+    "computer-size": {
+      "title": "What 70 qubits mean",
+      "text": "They can hold a mixture of more than a thousand billion billion numbers. An ordinary computer would have to keep track of every single one."
+    },
+    "open-hundred": {
+      "title": "A hundred years old, and not finished",
+      "text": "The theory had its hundredth birthday in 2025. No experiment has ever proved it wrong."
+    },
+    "open-day": {
+      "title": "It has its own holiday",
+      "text": "World Quantum Day is on 14 April, because Planck’s constant, rounded, begins with 4.14."
+    }
   },
   "game": {
     "title": "Find the door",

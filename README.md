@@ -60,7 +60,7 @@ After a change to a 3D scene, photograph it again: `node scripts/make-stills.mjs
 ## A new chapter
 
 1. `npx @monkilabs/backbone unit apps/<site>/src/units/<chapter>`, then write its `SPEC.md`.
-2. `story.ts`: the stops and their pieces, each with its source. `texts/<locale>.json`: the words.
+2. `story.ts`: the stops and their pieces, each with its source. `more.ts`: the small facts behind the button of each stop. `texts/<locale>.json`: the words.
 3. `scenes.tsx`: one scene per stop, from the building blocks in `@stage/things`. A part that only this chapter has goes to `scene/`.
 4. `src/`: the rules of the minigame as plain functions, and its picture. `LabGame` does the rest.
 5. Add it to `chapters.ts`, `site.ts` and `src/texts/`.

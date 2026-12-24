@@ -60,7 +60,43 @@
       "front": "Šlo by to s kočkou?",
       "back": "<big>Hranici velikosti</big> zatím nikdo nenašel. Kočka ale hřeje, dýchá a pořád do ní naráží vzduch. To její cestu hned prozradí."
     },
-    "stripes-real": "Z takových pruhů vědci měří, jak dlouhá je vlna, i u věcí, které nikdo nevidí."
+    "stripes-real": "Z takových pruhů vědci měří, jak dlouhá je vlna, i u věcí, které nikdo nevidí.",
+    "waves-ligo": {
+      "title": "Pruhy, které prozradí chvění prostoru",
+      "text": "Stejný trik se dvěma vlnami světla prozradí, že prošla gravitační vlna. Největší takový přístroj má ramena dlouhá čtyři kilometry."
+    },
+    "waves-pond": {
+      "title": "Projdou jedna druhou",
+      "text": "Dvě vlnky na rybníku se potkají, na okamžik se sečtou a jdou dál, jako by se nic nestalo."
+    },
+    "single-function": {
+      "title": "Co se to vlní?",
+      "text": "Ne elektron sám, ale pravděpodobnost, že ho někde najdeme. Fyzikové tomu říkají vlnová funkce."
+    },
+    "single-year": {
+      "title": "Sto let kvantové teorie",
+      "text": "V roce 2025 oslavil svět její sté narozeniny. Bez ní by nebyly čipy, lasery ani lékařské skenery."
+    },
+    "peek-air": {
+      "title": "Dívat se může cokoli",
+      "text": "Molekula vzduchu, trocha tepla, zbloudilý foton. Jakmile něco v okolí „ví“ o cestě, pruhy zmizí."
+    },
+    "peek-spy": {
+      "title": "Slabina, která se hodí",
+      "text": "Že každý pohled zanechá stopu, je k něčemu dobré: na kvantové lince se prozradí každý, kdo tajně poslouchá."
+    },
+    "large-2019": {
+      "title": "Předchozí rekord",
+      "text": "V roce 2019 to byly molekuly až z 2 000 atomů. Věci, které se umějí vlnit, jsou krok za krokem větší."
+    },
+    "large-why": {
+      "title": "Proč se nevlní míč",
+      "text": "Čím je něco těžší, tím má kratší vlnu. Ta u fotbalového míče by byla mnohem kratší, než je široké jádro atomu."
+    },
+    "large-crystal": {
+      "title": "Jiný způsob, jak být velký",
+      "text": "V Curychu rozkmitali krystal o hmotnosti 16 mikrogramů dvěma způsoby naráz. Tolik váží zrnko jemného písku."
+    }
   },
   "game": {
     "title": "Shodné pruhy",

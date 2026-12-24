@@ -94,7 +94,79 @@
       "back": "Asi <big>5 milionů let</big>."
     },
     "next-life": "Je tam někdo? <big>Nevíme.</big> Zatím jsme život našli jen na jednom místě: tady.",
-    "hunter-real": "TRAPPIST-1 e, kterou hledáte v poslední úrovni, opravdu existuje. Svou hvězdu oběhne asi za šest dní."
+    "hunter-real": "TRAPPIST-1 e, kterou hledáte v poslední úrovni, opravdu existuje. Svou hvězdu oběhne asi za šest dní.",
+    "crowd-glass": {
+      "title": "HD 189733 b: déšť ze skla",
+      "text": "Modrá planeta 63 světelných let daleko. Je na ní přes 1 000 °C a vítr žene skleněné kapky vodorovně rychlostí 7 000 km/h."
+    },
+    "crowd-lava": {
+      "title": "55 Cancri e: oceán lávy",
+      "text": "Tenhle svět obíhá tak blízko své hvězdy, že je na něm hornina tekutá."
+    },
+    "crowd-suns": {
+      "title": "Kepler-16 b: dva západy slunce",
+      "text": "Obíhá dvě hvězdy naráz. Našla se v roce 2011 a byla první svého druhu."
+    },
+    "crowd-egg": {
+      "title": "WASP-12 b: planeta jako vejce",
+      "text": "Její hvězda je tak blízko a tak silná, že planetu vytahuje do délky a kousek po kousku ji ujídá."
+    },
+    "crowd-dead": {
+      "title": "Poltergeist: mrtvé slunce",
+      "text": "Obíhá pulsar, pozůstatek vybuchlé hvězdy. Místo světla na ni dopadá smrtící záření."
+    },
+    "shadow-three": {
+      "title": "Jak hluboký je stín?",
+      "text": "Velká planeta HD 189733 b zakryje asi 3 % světla své hvězdy. Na planetu je to hodně."
+    },
+    "shadow-year": {
+      "title": "Rok dlouhý dva dny",
+      "text": "Planeta HD 189733 b se vrací každých 2,2 dne. Na další stín tedy astronomové nikdy nečekají dlouho."
+    },
+    "shadow-colour": {
+      "title": "Jak zjistit barvu planety",
+      "text": "Změří se světlo hvězdy i s planetou a pak znovu, když je planeta za ní. Co chybí, je světlo planety. V tomhle případě bylo modré."
+    },
+    "seven-far": {
+      "title": "Čtyřicet světelných let",
+      "text": "Na hvězdu je to blízko. Světlo, které od nich vidíme dnes, vyletělo asi před čtyřiceti lety."
+    },
+    "seven-goldilocks": {
+      "title": "Ani horko, ani zima",
+      "text": "Angličtina má pro obyvatelnou zónu hezké jméno: Zlatovláščina zóna. To podle holčičky, která třem medvědům ochutnávala kaši."
+    },
+    "air-how": {
+      "title": "Jak uvidět vzduch na takovou dálku",
+      "text": "Když jím prochází světlo hvězdy, vzduch pohltí určité barvy. Podle toho, co chybí, se pozná, z čeho je."
+    },
+    "air-lost": {
+      "title": "Vzduch může i odletět",
+      "text": "U jiné planety Hubbleův dalekohled sledoval, jak z ní po erupci na hvězdě prchá plyn."
+    },
+    "air-far": {
+      "title": "Na poměry vesmíru soused",
+      "text": "Tahle planeta se jmenuje LHS 1140 b a je 48 světelných let daleko."
+    },
+    "rogue-warm": {
+      "title": "Teplo bez slunce?",
+      "text": "Uvnitř to jde. Pod ledem Jupiterova měsíce Europa je nejspíš oceán. Tekutý ho nedrží Slunce, ale přitažlivost Jupiteru."
+    },
+    "rogue-cold": {
+      "title": "Jaká je tam zima?",
+      "text": "Daleko od všech hvězd je asi −270 °C. Trochu tepla tam zbylo jen po Velkém třesku."
+    },
+    "next-voyager": {
+      "title": "A jak dlouho by letěla sonda?",
+      "text": "Voyager 1 potřeboval na jeden světelný den 49 let. Stejnou rychlostí by k Proximě Centauri letěl asi <glow>76 000 let</glow>."
+    },
+    "next-near": {
+      "title": "Možná není třeba tak daleko",
+      "text": "Život se může skrývat i v naší Sluneční soustavě: v oceánech pod ledem Europy a Encelada."
+    },
+    "next-measure": {
+      "title": "Co je světelný rok?",
+      "text": "Není to čas, ale vzdálenost: 9,46 bilionu kilometrů. Světlo ji urazí za jeden rok."
+    }
   },
   "game": {
     "title": "Lovec planet",

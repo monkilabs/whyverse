@@ -47,7 +47,31 @@
       "back": "No. Anything warm and large gives itself away <big>immediately</big>. But small “cats” made of electric current exist. For them there was a Nobel Prize in 2025."
     },
     "cat-truth": "In his version the cat was alive and dead at once. <glow>Here it is awake or asleep.</glow>",
-    "turn-real": "Quantum computers do exactly this: they turn a coin that is both at once, a little at a time, and look only at the very end."
+    "turn-real": "Quantum computers do exactly this: they turn a coin that is both at once, a little at a time, and look only at the very end.",
+    "coin-clock": {
+      "title": "It is part of every atomic clock",
+      "text": "The atoms in it are in two states at once. That makes them swing, and the clock counts the swings."
+    },
+    "coin-no-secret": {
+      "title": "Not just a lack of knowledge",
+      "text": "One could think the answer is there all along and only hidden. Experiments have ruled out the simple forms of that idea."
+    },
+    "mix-places": {
+      "title": "One atom, two places",
+      "text": "In Zurich, a single atom was at two places at once, 240 nanometres apart. For an atom that is an enormous distance."
+    },
+    "mix-qubit": {
+      "title": "What it is good for",
+      "text": "Quantum computers calculate with such mixtures. Their bits can be zero and one at the same time, until they are measured."
+    },
+    "cat-fat": {
+      "title": "A fat cat",
+      "text": "In 2023, a crystal of 16 micrograms was in two states at once. It was the heaviest “cat” up to then. One can almost see it with the naked eye."
+    },
+    "cat-word": {
+      "title": "The same man, the same year",
+      "text": "Schrödinger’s cat is from 1935. In that year he also gave another strange thing its name: entanglement."
+    }
   },
   "game": {
     "title": "Turn the coin",

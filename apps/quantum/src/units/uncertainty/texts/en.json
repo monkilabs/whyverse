@@ -50,7 +50,31 @@
       "front": "What is that good for?",
       "back": "It keeps the world standing. It is one reason why electrons <big>don’t fall into the core</big>. Without it, atoms would collapse."
     },
-    "squeeze-real": "The rule holds for everything, for footballs too. Only for them the blur is far smaller than an atom, so nobody has ever noticed it."
+    "squeeze-real": "The rule holds for everything, for footballs too. Only for them the blur is far smaller than an atom, so nobody has ever noticed it.",
+    "trade-wave": {
+      "title": "It comes from the wave",
+      "text": "A long, even wave has a clear direction but no exact place. A short burst has a place but no clear direction. Particles are both."
+    },
+    "trade-planck": {
+      "title": "The smallest step in nature",
+      "text": "How large the blur is depends on a tiny number, Planck’s constant. Rounded, it begins with 4.14. So World Quantum Day is on 14 April."
+    },
+    "photo-pairs": {
+      "title": "Only in pairs",
+      "text": "The rule does not forbid exact measurements. One of the two may be as sharp as you like. The other one pays for it."
+    },
+    "photo-exact": {
+      "title": "What can be measured very exactly",
+      "text": "The colours that atoms swallow are known to 18 digits. No other measurement in physics is so precise."
+    },
+    "jail-star": {
+      "title": "When even that is not enough",
+      "text": "In a dying heavy star, gravity presses the electrons into the protons. What is left is a neutron star."
+    },
+    "jail-chips": {
+      "title": "Trouble in small chips",
+      "text": "The parts of computer chips are now so small that electrons no longer stay where engineers want them."
+    }
   },
   "game": {
     "title": "Squeeze it",

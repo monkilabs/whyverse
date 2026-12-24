@@ -86,7 +86,59 @@
       "3": "Hvězdokupy, které se právě rodí?"
     },
     "dots-aside": "Takhle čerstvá záhada je vzácná. Znamená, že <glow>je pořád co objevovat</glow>.",
-    "sorter-real": "Třídit galaxie podle tvaru je opravdová práce. Astronomové to dělají asi sto let a pořád potřebují pomoc dobrovolníků."
+    "sorter-real": "Třídit galaxie podle tvaru je opravdová práce. Astronomové to dělají asi sto let a pořád potřebují pomoc dobrovolníků.",
+    "milky-where": {
+      "title": "Bydlíme na půl cesty",
+      "text": "Naše Slunce je asi v půli mezi středem a okrajem."
+    },
+    "milky-laps": {
+      "title": "Ani ne dvacet koleček",
+      "text": "Jedno trvá 240 milionů let a Slunci je 4,5 miliardy. Má jich tedy za sebou asi 19."
+    },
+    "milky-centre": {
+      "title": "Co je uprostřed?",
+      "text": "Černá díra s hmotností 4,3 milionu Sluncí. Jmenuje se Sagittarius A*."
+    },
+    "milky-map": {
+      "title": "Zatím nejlepší mapa",
+      "text": "V prosinci 2026 zveřejnila mise Gaia 2,8 miliardy světelných bodů. Celkem je měřila 1,5 bilionkrát."
+    },
+    "shapes-hearts": {
+      "title": "Některé mají žhnoucí srdce",
+      "text": "V kvasaru září střed galaxie až 100 000krát jasněji než celá naše Mléčná dráha."
+    },
+    "shapes-wind": {
+      "title": "Srdce umí galaxii vyfoukat",
+      "text": "Vítr kvasaru vytlačuje ven plyn a právě ten nové hvězdy potřebují."
+    },
+    "meet-when": {
+      "title": "Možná u toho nikdo nebude",
+      "text": "Asi za 5 miliard let se ze Slunce stane rudý obr. K setkání může dojít až potom."
+    },
+    "meet-holes": {
+      "title": "Najdou se i černé díry",
+      "text": "Že se spojují, víme z gravitačních vln. Po zatím nejtěžší srážce zůstala černá díra o hmotnosti 225 Sluncí."
+    },
+    "deep-quasar": {
+      "title": "600 bilionů Sluncí",
+      "text": "Tak jasně k nám září jeden kvasar z mladého vesmíru. Jeho světlo letělo 12,8 miliardy let."
+    },
+    "deep-brightest": {
+      "title": "Nejjasnější na naší obloze",
+      "text": "Kvasar 3C 273 patří k nejbližším. Přesto k nám jeho světlo letělo 2,5 miliardy let."
+    },
+    "deep-lens": {
+      "title": "Galaxie jako dalekohled",
+      "text": "Těžká kupa ohýbá světlo toho, co je za ní, a zvětšuje to. Webbův dalekohled takové přírodní čočky využívá."
+    },
+    "dots-before": {
+      "title": "Už jednou jsme to zažili",
+      "text": "V roce 1963 byly takovou hádankou kvasary: hvězdičky příliš jasné a příliš daleko. Dnes víme, co jsou zač."
+    },
+    "dots-eye": {
+      "title": "Proč je vidí jen Webb",
+      "text": "Než k nám jejich světlo dorazí, je z něj tepelné záření a to oči nevidí. Webbovo zlaté zrcadlo je stvořené právě pro něj."
+    }
   },
   "game": {
     "title": "Třídička galaxií",

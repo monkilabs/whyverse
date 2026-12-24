@@ -6,6 +6,7 @@ import { files, Stage } from '@stage';
 import { FactNote } from '@learning';
 import { useLocale } from 'next-intl';
 import { Link } from './navigation';
+import { More } from './More';
 import { PieceView, Sources } from './Pieces';
 import { Toy } from './Toy';
 import type { ChapterProps, Stop } from './types';
@@ -142,7 +143,10 @@ function StopView({ stop, current, number, after }: { stop: Stop; current: boole
       {arc && <PieceView piece={arc} />}
       {pins.length > 0 && <div className="pins">{pins.map((each) => <PieceView key={each.fact.id} piece={each} />)}</div>}
       <div className="stop-foot">
-        <Sources stop={stop} />
+        <div className="stop-know">
+          {stop.more && <More stop={id} name={name} details={stop.more} current={current} />}
+          <Sources of={stop.pieces} />
+        </div>
         <a className="onward" href={`#${after}`}>{after === 'game' ? t('toGame') : text(`stops.${after}.name`)}</a>
       </div>
     </section>

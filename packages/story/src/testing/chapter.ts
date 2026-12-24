@@ -16,7 +16,7 @@ export interface Texts {
 }
 
 /** A fixed day, so that a test doesn't start to fail by itself when a fact gets old. */
-const TODAY = '2026-12-23';
+const TODAY = '2026-12-24';
 
 /** The parts of a text by style, as `types.ts` tells. A style that isn't here has one text. */
 const PARTS: Partial<Record<Style, readonly string[]>> = {
@@ -54,6 +54,8 @@ export function checkChapter(story: Story, catalogs: Record<Locale, Texts>): str
   const allKeys = new Set(leaves.flatMap(({ texts }) => [...texts.keys()]));
   const shapes: [string, Style][] = [
     ...story.stops.flatMap((stop) => stop.pieces.map((piece): [string, Style] => [piece.fact.id, piece.style])),
+    // A detail has the parts of a warning: a title and a text.
+    ...story.stops.flatMap(({ more = [] }) => more.map(({ fact }): [string, Style] => [fact.id, 'warn'])),
     [story.gameFact.id, 'plain'],
   ];
   /** The audit wants one text for each fact, so the parts of a text are joined. */

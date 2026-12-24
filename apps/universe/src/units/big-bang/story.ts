@@ -1,5 +1,6 @@
 import { checkedOn, source } from '@story/define';
 import type { Story } from '@story/types';
+import { MORE } from './more';
 
 const S = {
   overview: source('NASA: The universe’s history', 'https://science.nasa.gov/universe/overview/'),
@@ -24,6 +25,7 @@ export const STORY: Story = {
         piece('bang-age', S.overview, 'number', 'right'),
         piece('bang-where', S.hubble, 'question', 'right'),
       ],
+      more: MORE.bang,
     },
     {
       id: 'soup', toy: { kind: 'dial', start: 0.15 },
@@ -31,6 +33,7 @@ export const STORY: Story = {
         piece('soup-second', S.hubble, 'shout', 'right'),
         piece('soup-minutes', S.hubble, 'question', 'left'),
       ],
+      more: MORE.soup,
     },
     {
       id: 'glow', toy: { kind: 'dial', start: 0.8 },
@@ -39,6 +42,7 @@ export const STORY: Story = {
         piece('glow-now', S.cosmos, 'question', 'right'),
         piece('glow-spots', S.baby, 'aside', 'right'),
       ],
+      more: MORE.glow,
     },
     {
       id: 'dawn', toy: { kind: 'press', lasts: 60 },
@@ -47,6 +51,7 @@ export const STORY: Story = {
         piece('dawn-dark', S.overview, 'number', 'left'),
         piece('dawn-when', S.firstStars, 'question', 'left'),
       ],
+      more: MORE.dawn,
     },
     {
       id: 'far', toy: { kind: 'dial', start: 0.9 },
@@ -54,6 +59,7 @@ export const STORY: Story = {
         piece('far-mom', S.mom, 'shout', 'left', { found: '2025-05-16' }),
         piece('far-red', S.mom, 'question', 'right'),
       ],
+      more: MORE.far,
     },
     {
       id: 'end', toy: { kind: 'dial', start: 0.1 },
@@ -62,6 +68,7 @@ export const STORY: Story = {
         piece('end-how', S.runaway, 'steps', 'left', { open: true }),
         piece('end-aside', S.runaway, 'aside', 'left'),
       ],
+      more: MORE.end,
     },
   ],
   gameFact: fact('timeline-real', S.overview),

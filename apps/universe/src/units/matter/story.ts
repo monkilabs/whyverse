@@ -1,5 +1,6 @@
 import { checkedOn, source } from '@story/define';
 import type { Story } from '@story/types';
+import { MORE } from './more';
 
 const S = {
   blocks: source('NASA: Building blocks of the universe', 'https://science.nasa.gov/universe/overview/building-blocks/'),
@@ -20,6 +21,7 @@ export const STORY: Story = {
         piece('share-us', S.blocks, 'number', 'right'),
         piece('share-aside', S.blocks, 'aside', 'right'),
       ],
+      more: MORE.share,
     },
     {
       id: 'dark', toy: { kind: 'press', lasts: 9 },
@@ -28,6 +30,7 @@ export const STORY: Story = {
         piece('dark-six', S.cern, 'number', 'left'),
         piece('dark-what', S.cern, 'question', 'left'),
       ],
+      more: MORE.dark,
     },
     {
       id: 'web', toy: { kind: 'dial', start: 0.85 },
@@ -35,6 +38,7 @@ export const STORY: Story = {
         piece('web-shape', S.dark, 'shout', 'left'),
         piece('web-who', S.dark, 'question', 'right'),
       ],
+      more: MORE.web,
     },
     {
       id: 'push', toy: { kind: 'dial', start: 0.35 },
@@ -43,6 +47,7 @@ export const STORY: Story = {
         piece('push-raisin', S.runaway, 'aside', 'left'),
         piece('push-nobel', S.runaway, 'question', 'left'),
       ],
+      more: MORE.push,
     },
     {
       id: 'doubt', toy: { kind: 'press', lasts: 5 },
@@ -50,6 +55,7 @@ export const STORY: Story = {
         piece('doubt-map', S.desi, 'shout', 'left', { found: '2026-04-15' }),
         piece('doubt-weak', S.desi, 'warn', 'right', { open: true }),
       ],
+      more: MORE.doubt,
     },
   ],
   gameFact: fact('puzzle-real', S.dark),

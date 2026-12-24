@@ -23,7 +23,7 @@
 - **Every fact has a source,** and the date we last checked it. A visitor can open both.
 - **Open questions look open.** What scientists still argue about is marked as such.
 - **Words around the picture.** Each stop is one picture with a few short pieces of text around it, in different sizes and shapes. Some have to be opened, and every picture can be touched.
-- **Two depths.** Each topic is a sentence or two that anyone can follow, with more behind a question that opens.
+- **Three depths.** Each topic is a sentence or two that anyone can follow. More is behind a question that opens. And for whoever still wants more, a button at the end of each stop opens a sheet of small facts. No long articles.
 - **It looks grown-up.** Detailed pictures, one pair of fonts, one palette, no mascot and no jokes for children ([ADR 5](architecture/adr-0005-one-look.md)).
 - **It works without the show.** The words and the minigames work with a keyboard, a screen reader, reduced motion, and no 3D.
 
