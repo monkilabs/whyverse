@@ -55,3 +55,5 @@ A curious adult who tells another one something they have just understood. It as
 ## Credits
 
 The large picture is drawn from the maps of the Earth and the Moon by [Solar System Scope](https://www.solarsystemscope.com/textures/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). A page that shows it names them.
+
+The [licences of the repository](../README.md#licence) let anyone reuse the code, the words and the pictures, but not the name and the sign.

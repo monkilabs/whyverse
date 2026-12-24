@@ -69,6 +69,20 @@ After a change to a 3D scene, photograph it again: `node scripts/make-stills.mjs
 
 Every merge to `main` puts both sites on [whyverse.org](https://whyverse.org) and makes a new [version](https://github.com/monkilabs/whyverse/releases) (`.github/workflows/pages.yml`). [docs/runbook.md](docs/runbook.md) says how to undo it.
 
-## Credits
+## Licence
 
-Planet maps: [Solar System Scope](https://www.solarsystemscope.com/textures/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); what we changed is in `apps/universe/public/space/LICENSE.txt`. All other pictures are drawn by the code in this repository. Fonts: Spectral and Karla, both under the SIL Open Font License. Palette: "Ocean Sunset" from [coolors.co](https://coolors.co/palettes/trending).
+| What | Licence |
+|---|---|
+| The code, and everything not named below | [MIT](LICENSE) |
+| The words on the sites (`texts/*.json`) and the pictures the code draws (`apps/*/public/stills`, `site/share.jpg`, `site/brand/world.webp`), in the repository or on the screen | [CC BY 4.0](LICENSE-CONTENT) |
+
+Use, change and share them, also commercially. With the code, keep the text of its licence. With words and pictures, give credit ("Whyverse, whyverse.org, CC BY 4.0") and say if you changed something.
+
+The licences don't cover:
+
+- **The planet maps**, which are not ours: [Solar System Scope](https://www.solarsystemscope.com/textures/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). `apps/universe/public/space/LICENSE.txt` lists every file made from them and what we changed. For a picture that shows them, credit both.
+- **The fonts**: Spectral and Karla, under the [SIL Open Font License](https://openfontlicense.org/).
+- **The name Whyverse and its sign.** Give your own version a name and a sign of its own.
+- **The agent files in `.claude/`**, which come from [OpenCastle](https://github.com/monkilabs/opencastle) under its own MIT licence. A skill adapted from somebody else names them at its end.
+
+Palette: "Ocean Sunset" from [coolors.co](https://coolors.co/palettes/trending).
