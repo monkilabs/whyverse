@@ -2,7 +2,7 @@
 export { blackHole } from './black-hole';
 export { card } from './card';
 export { carved } from './carved';
-export { pulse, Rod, SUNLIGHT, together, Turning, useMap } from './common';
+export { beside, held, pulse, Rod, SUNLIGHT, together, Turning, useMap } from './common';
 export { galaxy } from './galaxy';
 export { planet } from './planet';
 export { sheet } from './sheet';

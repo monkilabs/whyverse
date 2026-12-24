@@ -7,8 +7,10 @@ export interface Controls {
   moving: boolean;
   /** Seconds the scene has been moving. */
   time: number;
-  /** Radians the visitor turned the current thing since the last frame. */
+  /** Radians the visitor turned the current thing since the last frame. All of its parts read the same number, and none changes it. */
   turned: number;
+  /** Radians that no frame has seen yet. The next one makes them `turned`. */
+  dragged: number;
   /** Where the pointer is, from -1 to 1. */
   pointer: { x: number; y: number };
   /** How often the visitor pressed the current thing, and how many seconds ago the last time was. */

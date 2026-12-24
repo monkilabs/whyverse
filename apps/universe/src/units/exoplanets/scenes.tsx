@@ -1,5 +1,5 @@
 import type { Scenes, Vec3 } from '@stage';
-import { inBall, pick, planet, specks, star, threads, together, volume, WORLDS } from '@stage/things';
+import { beside, held, inBall, pick, planet, specks, star, threads, together, volume, WORLDS } from '@stage/things';
 
 const CROWD = specks({
   count: 300, solid: true, shine: 0.25, skin: `${WORLDS} vec3 skin(vec3 n, float seed, vec3 colour) { return world(n, seed, colour); }`,
@@ -88,18 +88,16 @@ const scenes: Scenes = {
     radius: 1, room: 1.0, from: [0.1, 0.62, 0.85],
   },
   air: {
-    Thing: together(planet({ radius: 0.7, ground: { kind: 'cracks', colours: ['#0b3f4c', '#3f7f8a', '#b9d2d2', '#eef4f0'], scale: 1.1 }, air: { colour: '#7fd0d0', amount: 1 }, tilt: 12, spin: 0.5 }), TRAIL),
+    Thing: beside(planet({ radius: 0.7, ground: { kind: 'cracks', colours: ['#0b3f4c', '#3f7f8a', '#b9d2d2', '#eef4f0'], scale: 1.1 }, air: { colour: '#7fd0d0', amount: 1 }, tilt: 12, spin: 0.5 }), held(TRAIL)),
     radius: 1, room: 0.95,
   },
   rogue: {
-    Thing: together(
-      // Its own heat glows through the clouds. The dial is the light of a star that it doesn't have.
-      planet({ radius: 0.86, ground: { kind: 'bands', colours: ['#7a2a0c', '#0b2a30', '#1f5058', '#6f9a94'], scale: 0.9, shine: 1.3 }, air: { colour: '#3f9a9a', amount: 0.7 }, tilt: 30, spin: 0.4, lamp: true }),
-    ),
+    // Its own heat glows through the clouds. The dial is the light of a star that it doesn't have.
+    Thing: planet({ radius: 0.86, ground: { kind: 'bands', colours: ['#7a2a0c', '#0b2a30', '#1f5058', '#6f9a94'], scale: 0.9, shine: 1.3 }, air: { colour: '#3f9a9a', amount: 0.7 }, tilt: 30, spin: 0.4, lamp: true }),
     radius: 1, room: 1,
   },
   next: {
-    Thing: together(
+    Thing: beside(
       planet({ radius: 0.72, ground: { kind: 'rough', colours: ['#33160e', '#74381f', '#a8694a', '#d8b08c'], scale: 1.2 }, air: { colour: '#e8895a', amount: 0.6 }, tilt: 8, spin: 0.4, light: [0.8, 0.25, 0.4] }),
       star({ radius: 0.2, at: [0.95, 0.42, -0.5], colours: ['#4a0a00', '#f0501c', '#ffc890'], glow: ['#ff6a3a', '#ffa080'], reach: 4, activity: 1 }),
     ),

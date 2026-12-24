@@ -35,8 +35,6 @@ const FACING_VERTEX = CARD_VERTEX.replace('varying vec2 vAt;', 'varying vec2 vAt
 
 /** A flat picture, painted by a small program. It always faces us, unless it is `flat`. */
 export function card({ size, paint, at = [0, 0, 0], solid = false, front = false, flat = false }: CardLook) {
-  // A card that does not look at `turn` leaves the visitor's hand to the things around it.
-  const turns = /\bturn\b/.test(paint);
   return function Card({ controls, current }: ThingProps) {
     const options = useMemo<ShaderMaterialParameters>(() => ({ ...(solid ? { transparent: true, depthWrite: false } : LIGHT), depthTest: !front }), []);
     const material = useShader(
@@ -59,10 +57,7 @@ export function card({ size, paint, at = [0, 0, 0], solid = false, front = false
         uniforms['dial']!.value = now.dial;
         uniforms['pokes']!.value = now.pokes;
         uniforms['poked']!.value = current ? now.poked : 1e6;
-        if (turns && current && now.turned !== 0) {
-          uniforms['turn']!.value = (uniforms['turn']!.value as number) + now.turned;
-          now.turned = 0;
-        }
+        if (current) (uniforms['turn']!.value as number) += now.turned;
       },
       options,
     );

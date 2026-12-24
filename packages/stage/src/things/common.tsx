@@ -1,9 +1,9 @@
-import { useMemo, useRef, type ReactNode, type RefObject } from 'react';
+import { createContext, useContext, useMemo, useRef, type ReactNode, type RefObject } from 'react';
 import { useFrame, useLoader } from '@react-three/fiber';
 import { NoColorSpace, RepeatWrapping, SRGBColorSpace, TextureLoader, Vector3, type Group, type Texture } from 'three';
 import { clamp, LONGEST_STEP } from '../shader';
 import { files } from '../files';
-import type { Controls, Vec3 } from '../types';
+import type { Controls, ThingProps, Vec3 } from '../types';
 
 /** Where the light of the solar system comes from: a little from the front, so that we see more day than night. */
 export const SUNLIGHT = new Vector3(-0.88, 0.3, 0.33).normalize();
@@ -38,19 +38,24 @@ interface TurnProps {
   children: ReactNode;
 }
 
+/** True for what is inside something that turns: the hand turns that as a whole, and its parts not once more. */
+const Carried = createContext(false);
+
 /** Turns with time, and with the visitor's hand while the camera is at it. */
 export function Turning({ controls, current, spin = 0, start = 0, flipped = false, children }: TurnProps) {
   const group = useRef<Group>(null);
+  const carried = useContext(Carried);
   useFrame((_, delta) => {
     if (!group.current) return;
     const { moving, turned } = controls.current;
     if (moving) group.current.rotation.y += Math.min(delta, LONGEST_STEP) * spin * ((Math.PI * 2) / 60);
-    if (current && turned !== 0) {
-      group.current.rotation.y += flipped ? -turned : turned;
-      controls.current.turned = 0;
-    }
+    if (current && !carried) group.current.rotation.y += flipped ? -turned : turned;
   });
-  return <group ref={group} rotation-y={start}>{children}</group>;
+  return (
+    <Carried value={true}>
+      <group ref={group} rotation-y={start}>{children}</group>
+    </Carried>
+  );
 }
 
 /** A thin round stick from one point to another. */
@@ -68,9 +73,32 @@ export function Rod({ from, to, width, colour = '#b9b6ab', glow = false }: { fro
   );
 }
 
-/** Puts several things into one place. */
-export function together(...parts: ((props: import('../types').ThingProps) => ReactNode)[]) {
-  return function Together(props: import('../types').ThingProps) {
-    return parts.map((Part, index) => <Part key={index} {...props} />);
+type Part = (props: ThingProps) => ReactNode;
+
+/**
+ * Puts things into one scene, each in its place, and the hand turns each by itself. For a planet and the star
+ * that shines on it: if they turned as one, the light would no longer come from the star. Mostly it is `together` that you want.
+ */
+export function beside(...parts: Part[]) {
+  return function Beside(props: ThingProps) {
+    return parts.map((Each, index) => <Each key={index} {...props} />);
+  };
+}
+
+/** Leaves a thing where it is, whatever the hand does. */
+export function held(Thing: Part) {
+  return function Held(props: ThingProps) {
+    return <Carried value={true}><Thing {...props} /></Carried>;
+  };
+}
+
+/** Puts things into one scene, and the hand turns them as one, also those that don't know about it. */
+export function together(...parts: Part[]) {
+  return function Together(props: ThingProps) {
+    return (
+      <Turning controls={props.controls} current={props.current}>
+        {parts.map((Each, index) => <Each key={index} {...props} />)}
+      </Turning>
+    );
   };
 }

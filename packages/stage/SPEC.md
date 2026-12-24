@@ -18,6 +18,8 @@ The picture that a chapter moves through: a 3D scene for each stop. It is there 
 - STAGE-3  When the 3D breaks, the still picture takes its place and the page goes on working.
 - STAGE-4  A press on the picture counts as a press. A drag turns the thing and doesn't count as a press.
 - STAGE-5  On a device that can't keep up, the picture gets less sharp, so that the page stays usable: after a second of slow frames in a row, more the slower they are, and never below a third of the screen's pixels in each direction. A hiccup changes nothing.
+- STAGE-6  Without motion, a press shows at once what the press does, as it looks 1.5 seconds later with motion. It stays until the visitor goes to another stop. What only whirls is turned on by a part of a turn with each press.
+- STAGE-7  A drag turns everything at a stop as one, however many parts it is made of. What is nearest to us follows the hand. Only where a star in the picture lights the others does each turn in its own place, so that the light goes on coming from the star.
 
 ## Not covered
 

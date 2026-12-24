@@ -17,7 +17,7 @@ const REACH = 13;
 
 /**
  * Follows each ray of light around the hole, step by step, as Einstein's equations bend it
- * (a hole that doesn't spin). The dial tips the disk; a press throws a star in.
+ * (a hole that doesn't spin). The dial tips the disk, from below to above; a press throws a star in.
  */
 export function blackHole({ radius, disk = ['#ffe2b4', '#e2560f'], diskAmount = 1, haze = '#06222b' }: BlackHoleLook) {
   return function BlackHole({ controls, current }: ThingProps) {
@@ -48,7 +48,8 @@ export function blackHole({ radius, disk = ['#ffe2b4', '#e2560f'], diskAmount = 
             // In units of the horizon, with the disk lying flat.
             vec3 eye = (cameraPosition - vCentre) / radius;
             vec3 way = normalize(vPoint - cameraPosition);
-            float tip = (dial - 0.5) * 1.5;
+            // Tipped towards us, we see it from above.
+            float tip = (0.5 - dial) * 1.5;
             mat3 lay = mat3(1.0, 0.0, 0.0, 0.0, cos(tip), sin(tip), 0.0, -sin(tip), cos(tip));
             vec3 p = lay * eye; way = lay * way;
             // Jump to where the bending starts to matter.
@@ -76,8 +77,9 @@ export function blackHole({ radius, disk = ['#ffe2b4', '#e2560f'], diskAmount = 
                   // Closer in, everything goes around faster.
                   float speed = 1.0 / sqrt(at);
                   float turned = around - time * 1.6 * speed / at * 2.6;
-                  vec3 q = vec3(cos(turned) * at, sin(turned) * at, at * 1.7);
-                  float cloud = fbm(q * vec3(0.9, 0.9, 2.4)) * 0.62 + noise(vec3(at * 7.0, turned * 0.8, 2.0)) * 0.34 + noise(vec3(at * 24.0, turned * 1.5, 5.0)) * 0.24;
+                  // A direction and not an angle: an angle jumps where the circle closes, and the clouds would show a seam there.
+                  vec2 to = vec2(cos(turned), sin(turned));
+                  float cloud = fbm(vec3(to * at * 0.9, at * 4.08)) * 0.62 + noise(vec3(at * 7.0, to * 0.8 + 2.0)) * 0.34 + noise(vec3(at * 24.0, to * 1.5 + 5.0)) * 0.24;
                   float body = smoothstep(2.6, 3.2, at) * smoothstep(9.0, 4.2, at) * (0.10 + 1.7 * cloud * cloud * cloud);
                   // What comes towards us looks brighter, what goes away dimmer.
                   vec3 run = normalize(vec3(-hit.z, 0.0, hit.x));
@@ -108,10 +110,7 @@ export function blackHole({ radius, disk = ['#ffe2b4', '#e2560f'], diskAmount = 
         uniforms['time']!.value = now.time;
         uniforms['dial']!.value = now.dial;
         uniforms['poked']!.value = current ? now.poked : 1e6;
-        if (current && now.turned !== 0) {
-          uniforms['turn']!.value = (uniforms['turn']!.value as number) - now.turned;
-          now.turned = 0;
-        }
+        if (current) (uniforms['turn']!.value as number) += now.turned;
       },
       { transparent: true, depthWrite: false },
     );

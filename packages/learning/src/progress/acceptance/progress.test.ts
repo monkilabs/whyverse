@@ -239,6 +239,41 @@ describe('learning.progress', () => {
     expect(createProgress(SITE, store).finishedLevels('solar-system')).toBe(2);
   });
 
+  it('PROG-8 a new result in one tab keeps what another tab finished since', () => {
+    const { store } = browserStore();
+    const [one, other] = [createProgress(SITE, store), createProgress(SITE, store)];
+    one.record(moon, 3);
+    other.record(venus, 2);
+    other.record(moon, 1);
+    expect([other.starsFor(moon), other.starsFor(venus)]).toEqual([3, 2]);
+    const third = createProgress(SITE, store);
+    expect([third.starsFor(moon), third.starsFor(venus)]).toEqual([3, 2]);
+  });
+
+  it('PROG-8 a new result in one tab brings nothing back that was cleared in another', () => {
+    const { store } = browserStore();
+    const [one, other] = [createProgress(SITE, store), createProgress(SITE, store)];
+    one.record(moon, 3);
+    other.record(venus, 2);
+    one.clear();
+    other.record(chirp, 1);
+    for (const progress of [other, createProgress(SITE, store)]) {
+      expect([progress.starsFor(moon), progress.starsFor(venus), progress.starsFor(chirp)]).toEqual([0, 0, 1]);
+    }
+  });
+
+  it('PROG-8 PROG-5 tells once when a result brings the news of another tab with it, better or not', () => {
+    const { store } = browserStore();
+    const [one, other] = [createProgress(SITE, store), createProgress(SITE, store)];
+    const listener = jest.fn();
+    other.subscribe(listener);
+    one.record(moon, 3);
+    other.record(moon, 1);
+    expect(listener).toHaveBeenCalledTimes(1);
+    other.record(moon, 2);
+    expect(listener).toHaveBeenCalledTimes(1);
+  });
+
   // Names that are easy to mix up when they are joined, and one that every object already has.
   const NAMES = ['moon', 'a', 'b', 'a:b', 'b:a', 'a/b', 'a.b', 'constructor'];
   const level = fc.record({ chapter: fc.constantFrom(...NAMES), level: fc.constantFrom(...NAMES) });

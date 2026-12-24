@@ -2,10 +2,10 @@
 // WebGL, and the wide ones for the doors on the home and entry pages.
 // Needs a fresh build of the site:
 //
-//   npx nx build universe && node scripts/make-stills.mjs universe [chapter]
+//   npm run build:site && node scripts/make-stills.mjs universe [chapter]
 //
 // CHROMIUM may name the browser to use. Without a graphics card it is slow, but it works.
-import { mkdirSync, readdirSync, existsSync } from 'node:fs';
+import { mkdirSync, readdirSync, readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { chromium } from '@playwright/test';
 import sharp from 'sharp';
@@ -28,7 +28,9 @@ if (!COVERS[site]) throw new Error('Which site? node scripts/make-stills.mjs uni
 const root = join(import.meta.dirname, '..', 'apps', site);
 const out = join(root, 'out');
 if (!existsSync(out)) throw new Error(`Build ${site} first: ${out} is missing`);
-const base = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
+// The address the site was built for: `npm run build:site` puts it into a folder, `nx build` at the root. Its own files say which.
+const base = /"([^"]*)\/_next\//.exec(readFileSync(join(out, 'en', 'index.html'), 'utf8'))?.[1];
+if (base === undefined) throw new Error(`${out} doesn't look like a built site`);
 const server = await serve(out, { base });
 const at = `http://127.0.0.1:${server.port}${base}/en`;
 
@@ -77,7 +79,11 @@ async function open(page, path, css) {
   await page.addStyleTag({ content: css });
   await page.waitForSelector('.stage[data-mode="3d"]', { timeout: 120_000 });
 }
-const go = (page, stop) => page.evaluate((id) => document.getElementById(id)?.scrollIntoView({ behavior: 'instant' }), stop);
+async function go(page, stop) {
+  await page.evaluate((id) => document.getElementById(id)?.scrollIntoView({ behavior: 'instant' }), stop);
+  // While the next scene loads, the sky or the scene before it stands still too.
+  await page.waitForSelector(`.stage[data-drawn="${stop}"]`, { timeout: 120_000 });
+}
 
 const page = await browser.newPage({ viewport: { width: SIZE, height: SIZE * 2 }, reducedMotion: 'reduce' });
 const chapters = readdirSync(join(out, 'en'), { withFileTypes: true }).filter((entry) => entry.isDirectory() && existsSync(join(out, 'en', entry.name, 'index.html'))).map((entry) => entry.name);

@@ -1,6 +1,6 @@
 'use client';
 
-import { Suspense, useEffect, useMemo, useRef, useState, type RefObject } from 'react';
+import { Suspense, useEffect, useLayoutEffect, useMemo, useRef, useState, type RefObject } from 'react';
 import { Canvas, useFrame, useLoader, useThree } from '@react-three/fiber';
 import {
   BackSide, BufferAttribute, BufferGeometry, Color, DataTexture, FileLoader, LinearFilter, MirroredRepeatWrapping,
@@ -51,8 +51,8 @@ export interface StageViewProps {
   /** False while nobody can see it. */
   awake: boolean;
   controls: RefObject<Controls>;
-  /** Called when the first thing is on the screen. */
-  onReady(): void;
+  /** Called when the thing of a stop is on the screen, with the name of the stop. */
+  onReady(stop: string): void;
   /** Hands out the function that draws one more frame, for a scene that stands still. */
   onDraw(draw: () => void): void;
   onLost(): void;
@@ -101,7 +101,7 @@ export function StageView({ scenes, backdrop, stop, moving, awake, controls, onR
                 <Thing controls={controls} current={id === stop} at={places[id]!} />
               </group>
               <Warm />
-              {id === stop && <Ready onReady={onReady} />}
+              {id === stop && <Ready onReady={() => onReady(id)} />}
             </Suspense>
           );
         })}
@@ -160,11 +160,15 @@ function Clock({ running, controls, onDraw }: { running: boolean; controls: RefO
     return () => cancelAnimationFrame(frame);
   }, [running, invalidate, setDpr, dpr, pace]);
 
+  // Before everything else in the frame, so that all things see the same moment and the same turn.
   useFrame((_, delta) => {
-    if (!controls.current.moving) return;
+    const now = controls.current;
+    now.turned = now.dragged;
+    now.dragged = 0;
+    if (!now.moving) return;
     const step = Math.min(delta, LONGEST_STEP);
-    controls.current.time += step;
-    controls.current.poked += step;
+    now.time += step;
+    now.poked += step;
   }, -1);
   return null;
 }
@@ -186,7 +190,8 @@ function Pilot({ def, at, stop, controls }: { def: SceneDef; at: Vec3; stop: str
   }, [def, at, size.width, size.height]);
 
   const lastStop = useRef(stop);
-  useEffect(() => {
+  // Before the next frame, and not some time after it: without motion there is no later one that would show the new place.
+  useLayoutEffect(() => {
     const newStop = lastStop.current !== stop;
     lastStop.current = stop;
     if (!placed.current || !newStop || !controls.current.moving) {

@@ -37,9 +37,11 @@ const PRESS_PIXELS = 6;
 
 export function Stage({ load, stop, moving, label, still, dial = 0.5, pokes = 0, onPoke }: StageProps) {
   const frame = useRef<HTMLDivElement>(null);
-  const controls = useRef<Controls>({ moving, time: START, turned: 0, pointer: { x: 0, y: 0 }, pokes, poked: UNTOUCHED, dial });
+  const controls = useRef<Controls>({ moving, time: START, turned: 0, dragged: 0, pointer: { x: 0, y: 0 }, pokes, poked: UNTOUCHED, dial });
   const draw = useRef<() => void>(() => undefined);
   const [mode, setMode] = useState<'still' | 'loading' | '3d'>('still');
+  /** The stop whose thing has been drawn. It lags behind `stop` while the next one loads. */
+  const [drawn, setDrawn] = useState<string>();
   const [awake, setAwake] = useState(true);
 
   // Three.js is large. It loads after the page can be read.
@@ -62,8 +64,8 @@ export function Stage({ load, stop, moving, label, still, dial = 0.5, pokes = 0,
     now.dial = dial;
     if (pokes !== now.pokes) {
       now.pokes = pokes;
-      // Without motion a press shows the middle of what would happen, and the next press takes it away.
-      now.poked = moving ? 0 : now.poked < UNTOUCHED ? HALFWAY : UNTOUCHED;
+      // Without motion a press shows the middle of what would happen. It stays, as the words beside it do.
+      now.poked = moving ? 0 : HALFWAY;
     }
     draw.current();
   }, [moving, dial, pokes, stop]);
@@ -89,7 +91,10 @@ export function Stage({ load, stop, moving, label, still, dial = 0.5, pokes = 0,
   }, []);
 
   const giveUp = useCallback(() => setMode('still'), []);
-  const ready = useCallback(() => setMode('3d'), []);
+  const ready = useCallback((shown: string) => {
+    setMode('3d');
+    setDrawn(shown);
+  }, []);
   const takeDraw = useCallback((drawOne: () => void) => {
     draw.current = drawOne;
   }, []);
@@ -99,7 +104,7 @@ export function Stage({ load, stop, moving, label, still, dial = 0.5, pokes = 0,
     if (!hand.current) return;
     const by = event.clientX - hand.current.x;
     hand.current = { x: event.clientX, travelled: hand.current.travelled + Math.abs(by) };
-    controls.current.turned += by * 0.006;
+    controls.current.dragged += by * 0.006;
     draw.current();
   };
   const letGo = () => {
@@ -112,6 +117,7 @@ export function Stage({ load, stop, moving, label, still, dial = 0.5, pokes = 0,
       ref={frame}
       className="stage"
       data-mode={mode}
+      data-drawn={mode === '3d' ? drawn : undefined}
       role="img"
       aria-label={label}
       onPointerDown={(event) => {

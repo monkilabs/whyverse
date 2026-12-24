@@ -20,6 +20,7 @@ A visitor who comes back sees what they have already finished, without an accoun
 - PROG-5  When progress changes, everyone who listens is told once. After they stop listening they are told nothing.
 - PROG-6  Two sites on the same address don't see or clear each other's progress.
 - PROG-7  It counts how many levels of a chapter are finished.
+- PROG-8  Two tabs of one browser don't work against each other: a new result in one keeps the results of the other, and doesn't bring back what was cleared there.
 
 ## Always true
 
