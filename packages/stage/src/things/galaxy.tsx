@@ -1,4 +1,3 @@
-import { useMemo } from 'react';
 import { BackSide } from 'three';
 import { useGrain } from '../grain';
 import { GRAIN } from '../glsl';
@@ -134,11 +133,10 @@ export function galaxy(look: GalaxyLook) {
     }),
   );
   return function Galaxy(props: ThingProps) {
-    const still = useMemo<ThingProps>(() => ({ ...props, current: props.current }), [props]);
     return (
       <group position={at} rotation={tilt}>
         <Turning controls={props.controls} current={props.current} spin={spin}>
-          <Both {...still} />
+          <Both {...props} />
         </Turning>
       </group>
     );

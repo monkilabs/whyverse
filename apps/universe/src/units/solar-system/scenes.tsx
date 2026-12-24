@@ -21,15 +21,15 @@ const TRIP = specks({
     }`,
 });
 
-/** The four moons that Galileo saw. They come out when asked. */
+/** The four moons that Galileo saw, too close and too large. They come out when asked. Each has its distance, its number and the angle that puts it in front of Jupiter when the scene begins. */
 const FOUR_MOONS = specks({
   count: 4,
   solid: true,
-  make: (_, i) => ({ at: [[14.5, 18, 22.5, 28][i] ?? 14, i, 0], colour: ['#f3d56b', '#d9d2c3', '#a99c8a', '#7a6f66'][i] ?? '#fff', size: [1.1, 0.95, 1.6, 1.45][i] ?? 1 }),
+  make: (_, i) => ({ at: [[17.5, 20.5, 24, 28.5][i] ?? 18, i, [0.3, 0.1, 0, 0.1][i] ?? 0], colour: ['#f3d56b', '#d9d2c3', '#a99c8a', '#7a6f66'][i] ?? '#fff', size: [1.1, 0.95, 1.6, 1.45][i] ?? 1 }),
   move: /* glsl */ `
     vec3 move(vec3 p) {
       grow = clamp(poked * 1.4 - p.y * 0.35, 0.0, 1.0) * clamp(9.0 - poked, 0.0, 1.0);
-      float a = time * 9.0 / pow(p.x, 1.25) + p.y * 1.7 + 0.6;
+      float a = time * 9.0 / pow(p.x, 1.25) + p.z;
       return vec3(cos(a) * p.x * 0.72, sin(a) * 1.4, sin(a) * p.x * 0.72);
     }`,
 });

@@ -1,5 +1,5 @@
 import type { Scenes } from '@stage';
-import { card, planet, star, threads, together, volume } from '@stage/things';
+import { beside, card, held, planet, star, threads, together, volume } from '@stage/things';
 import { Prism, RAINBOW } from './scene/Prism';
 import { Webb } from './scene/Webb';
 
@@ -83,7 +83,7 @@ const ARRIVAL = threads({
 });
 
 const scenes: Scenes = {
-  prism: { Thing: Prism, radius: 1, room: 1.06, from: [-0.12, 0.34, 0.94] },
+  prism: { Thing: together(Prism), radius: 1, room: 1.06, from: [-0.12, 0.34, 0.94] },
   lines: {
     Thing: together(BAND, star({ radius: 0.3, colours: ['#7a2a02', '#ffb24a', '#fff0c4'], glow: ['#ffcf8a', '#ffe9cf'], reach: 1.7, activity: 0.3 })),
     radius: 1, room: 1, from: [0, 0, 1],
@@ -91,10 +91,10 @@ const scenes: Scenes = {
   shift: { Thing: together(TUNNEL, WAVE), radius: 1, room: 0.9, from: [-0.42, 0.26, 0.87] },
   mirror: { Thing: Webb, radius: 1, room: 0.9, from: [0.42, 0.24, 0.9] },
   past: {
-    Thing: together(
+    Thing: beside(
       star({ radius: 0.34, at: [-0.78, 0.26, 0], colours: ['#5a1000', '#ff6a2a', '#ffd0a0'], glow: ['#ff8a4a', '#ffc0a0'], reach: 2.6, bubbles: 2.6, activity: 0.6 }),
       planet({ map: 'earth', home: true, relief: 2.4, radius: 0.24, at: [0.85, -0.3, 0.2], tilt: 23, start: -2.6, air: { colour: '#5aa9ff', amount: 1 }, light: [-0.95, 0.35, 0.35] }),
-      NEWS, ARRIVAL,
+      held(NEWS), held(ARRIVAL),
     ),
     radius: 1, room: 1.12, from: [0, 0.08, 1],
   },

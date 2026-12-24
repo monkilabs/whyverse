@@ -47,10 +47,7 @@ export function Pulsar(props: ThingProps) {
     const { moving, dial, turned } = props.controls.current;
     if (!axis.current) return;
     if (moving) axis.current.rotation.y += Math.min(delta, LONGEST_STEP) * (0.5 + 9 * dial ** 2);
-    if (props.current && turned !== 0) {
-      axis.current.rotation.y += turned;
-      props.controls.current.turned = 0;
-    }
+    if (props.current) axis.current.rotation.y += turned;
   });
   const calm = { ...props, current: false };
   return (

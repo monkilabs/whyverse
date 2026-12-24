@@ -1,5 +1,5 @@
-import type { Backdrop, Scenes } from '@stage';
-import { sheet, threads, together } from '@stage/things';
+import type { Backdrop, Scenes, ThingProps } from '@stage';
+import { sheet, threads } from '@stage/things';
 import { Box } from './scene/Box';
 import { Coin } from './scene/Coin';
 
@@ -20,8 +20,11 @@ const BOTH = threads({
     }`,
 });
 
+/** Not put `together`: whichever way a hand has turned it, a coin that stops shows us its face. */
+const Toss = (props: ThingProps) => <><Coin {...props} /><BOTH {...props} /></>;
+
 const scenes: Scenes = {
-  coin: { Thing: together(Coin, BOTH), radius: 1, room: 0.74, from: [0, 0.1, 1] },
+  coin: { Thing: Toss, radius: 1, room: 0.74, from: [0, 0.1, 1] },
   mix: {
     Thing: sheet({
       size: 1.15, colours: ['#7a2408', '#063c47', '#94d2bd'], high: 0.085, lines: 0, glow: 0.12,

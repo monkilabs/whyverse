@@ -40,6 +40,9 @@ export interface PlanetLook {
   lamp?: boolean;
 }
 
+/** Without motion there is no whirl to see, only where it ends: a press turns the planet on by this much, in radians. */
+const TURNED_ON = 2;
+
 /** Saturn's rings from the C ring to the edge of the A ring, in Saturn's radii. */
 const RINGS = { inner: 1.163, outer: 2.27 };
 
@@ -61,10 +64,15 @@ export function planet(look: PlanetLook) {
     const centre = useMemo(() => new Vector3(props.at[0] + at[0], props.at[1] + at[1], props.at[2] + at[2]), [props.at]);
     const axis = useRef<Group>(null);
     const whirl = useRef<Group>(null);
+    const seen = useRef<number>(undefined);
     useFrame((_, delta) => {
-      const { poked, moving } = controls.current;
+      const { poked, pokes, moving } = controls.current;
       const strength = current ? pulse(poked, 0.5, 1.4, 2.4) : 0;
-      if (press === 'whirl' && whirl.current && moving) whirl.current.rotation.y += strength * Math.min(delta, LONGEST_STEP) * 5;
+      if (press === 'whirl' && whirl.current) {
+        if (moving) whirl.current.rotation.y += strength * Math.min(delta, LONGEST_STEP) * 5;
+        else if (current && pokes !== (seen.current ?? pokes)) whirl.current.rotation.y += TURNED_ON;
+      }
+      seen.current = pokes;
       if (press === 'upright' && axis.current) axis.current.rotation.z = lean.z * (1 - pulse(current ? poked : 1e6, 1.6, 1.6, 2.2) ** 2);
     });
     return (

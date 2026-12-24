@@ -1,5 +1,5 @@
 // Every 3D scene is drawn once, and nothing goes wrong while it is.
-import { expect, test } from '@playwright/test';
+import { expect, type Page, test } from '@playwright/test';
 import { chapterTexts, SITES, watch } from './sites';
 
 for (const { site, chapters } of SITES) {
@@ -21,7 +21,7 @@ for (const { site, chapters } of SITES) {
         if (at) await page.mouse.click(at.x + at.width / 2, at.y + at.height / 2);
         else await page.locator('.toy-dial input').fill('0.9');
         await page.waitForTimeout(700);
-        await expect(page.locator('.stage')).toHaveAttribute('data-mode', '3d');
+        await expect(page.locator('.stage')).toHaveAttribute('data-drawn', stop);
       }
       expect(warnings).toEqual([]);
       expect(errors).toEqual([]);
@@ -34,3 +34,39 @@ for (const { site, chapters } of SITES) {
     expect(errors).toEqual([]);
   });
 }
+
+test.describe('without motion', () => {
+  test.use({ contextOptions: { reducedMotion: 'reduce' } });
+
+  /** The picture, once it has stopped changing. */
+  async function settled(page: Page) {
+    let before: Buffer = Buffer.alloc(0);
+    await expect(async () => {
+      const now = await page.locator('.stage').screenshot();
+      const same = now.equals(before);
+      before = now;
+      expect(same).toBe(true);
+    }).toPass({ timeout: 90_000, intervals: [700] });
+    return before;
+  }
+  const go = async (page: Page, stop: string) => {
+    await page.locator(`section#${stop}`).evaluate((section) => section.scrollIntoView({ behavior: 'instant' }));
+    await expect(page.locator('.stage')).toHaveAttribute('data-drawn', stop);
+  };
+
+  test('STAGE-6 a press changes the picture, it stays so, and the next visit starts untouched', async ({ page }) => {
+    await page.goto('universe/en/black-holes/');
+    // Only the picture counts here, and not the words over it.
+    await page.addStyleTag({ content: '.stop > *, .opening > *, .toy, .rail, .motion, .site-header { opacity: 0 !important; transition: none !important; }' });
+    await go(page, 'calm');
+    const untouched = await settled(page);
+    await page.locator('.toy-press').click();
+    const pressed = await settled(page);
+    expect(pressed.equals(untouched)).toBe(false);
+    await page.locator('.toy-press').click();
+    expect((await settled(page)).equals(pressed)).toBe(true);
+    await go(page, 'photo');
+    await go(page, 'calm');
+    expect((await settled(page)).equals(untouched)).toBe(true);
+  });
+});

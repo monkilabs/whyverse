@@ -12,6 +12,6 @@ exceptions:
   - rule: 8
     owner: etylsarin
     reason: >-
-      The tests of CHAP-14 to CHAP-20, SLING-16 and STAGE-5 came from the
-      session that wrote the code.
+      The tests of CHAP-14 to CHAP-20, SLING-16, STAGE-5 to STAGE-7 and PROG-8
+      came from the session that wrote the code.
     until: 2027-03-31

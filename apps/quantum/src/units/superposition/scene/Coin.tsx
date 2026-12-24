@@ -80,11 +80,8 @@ export function Coin({ controls, current }: ThingProps) {
     if (!coin.current) return;
     const { moving, poked, pokes, turned } = controls.current;
     const stopped = current && poked < 5;
-    if (current && turned !== 0) {
-      coin.current.rotation.y += turned;
-      controls.current.turned = 0;
-    }
-    if (stopped) {
+    if (current && turned !== 0) coin.current.rotation.y += turned;
+    else if (stopped) {
       // Slows down and shows one face to the camera.
       const face = -0.3 + (tailsAfter(pokes) ? Math.PI : 0);
       const now = ((coin.current.rotation.y % TURN) + TURN) % TURN;

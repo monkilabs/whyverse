@@ -164,7 +164,7 @@ const SWARM = specks({
 const scenes: Scenes = {
   milky: { Thing: together(MILKY, HERE), radius: 1, room: 0.74, from: [0.05, 0.75, 0.8] },
   shapes: { Thing: together(BALL, WHIRL, TORN, MORPH), radius: 1, room: 0.76, from: [0, 0.6, 0.85] },
-  meet: { Thing: Meeting, radius: 1, room: 0.92, from: [0, 0.3, 1] },
+  meet: { Thing: together(Meeting), radius: 1, room: 0.92, from: [0, 0.3, 1] },
   deep: { Thing: DEEP, radius: 1.2, room: 0.95 },
   dots: { Thing: together(DOTS, GUESSES, SWARM), radius: 1, room: 1.02, from: [0, 0.12, 1] },
 };

@@ -34,7 +34,8 @@ async function setByKeys(page: Page, slider: Locator, value: number) {
   await expect(slider).toHaveValue(String(value));
 }
 
-test('LAB-9 a quantum minigame can be won with the keyboard alone, and the home page shows its stars', async ({ page }) => {
+/** Plays the first level of the tunnelling chapter with the keyboard alone, and wins it at once. */
+async function winTunnelling(page: Page) {
   const { game } = chapterTexts('quantum', 'tunnelling', 'en');
   await page.goto('quantum/en/tunnelling/');
   const area = page.locator('#game');
@@ -44,10 +45,23 @@ test('LAB-9 a quantum minigame can be won with the keyboard alone, and the home 
   await tabTo(page, area.getByRole('button', { name: game.check ?? '' }));
   await page.keyboard.press('Enter');
   await expect(area.getByText(game.levels['half']?.takeaway ?? '')).toBeVisible();
+}
+const doorOfTunnelling = (page: Page) => page.getByRole('main').getByRole('listitem').filter({ hasText: siteTexts('quantum', 'en').chapters['tunnelling']?.title ?? '' });
 
+test('LAB-9 a quantum minigame can be won with the keyboard alone, and the home page shows its stars', async ({ page }) => {
+  await winTunnelling(page);
   await page.goto('quantum/en/');
-  const door = page.getByRole('main').getByRole('listitem').filter({ hasText: siteTexts('quantum', 'en').chapters['tunnelling']?.title ?? '' });
-  await expect(door).toContainText('3 stars of 9');
+  await expect(doorOfTunnelling(page)).toContainText('3 stars of 9');
+});
+
+test('PROG-3 a browser that keeps nothing still shows the stars on the way from the chapter to the home page', async ({ page }) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(window, 'localStorage', { get: () => { throw new DOMException('The operation is insecure.', 'SecurityError'); } });
+  });
+  await winTunnelling(page);
+  await page.getByRole('link', { name: shared.chapter['allChapters'] ?? '' }).click();
+  await expect(page).toHaveURL(/\/quantum\/en\/$/);
+  await expect(doorOfTunnelling(page)).toContainText('3 stars of 9');
 });
 
 test('SLING-11 the first level of Slingshot can be won with the keyboard alone', async ({ page }) => {

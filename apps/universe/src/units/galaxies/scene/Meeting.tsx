@@ -20,8 +20,9 @@ const Stars = specks({
   },
   move: /* glsl */ `
     vec3 tip(vec3 p, float a, float b) {
-      p.yz = mat2(cos(a), -sin(a), sin(a), cos(a)) * p.yz;
-      p.xy = mat2(cos(b), -sin(b), sin(b), cos(b)) * p.xy;
+      // The same angles and the same way round as the glow of the two, at the end of this file.
+      p.yz = mat2(cos(a), sin(a), -sin(a), cos(a)) * p.yz;
+      p.xy = mat2(cos(b), sin(b), -sin(b), cos(b)) * p.xy;
       return p;
     }
     vec3 move(vec3 p) {
