@@ -1,0 +1,146 @@
+{
+  "title": "Led, voda, pára",
+  "intro": "Vodu zná každý, a přitom se málokterá látka chová tak divně. Když mrzne, roste. Když ji ohříváte, chvíli zůstává studená. A ledu je víc než dvacet druhů.",
+  "stops": {
+    "ice": {
+      "name": "Led plave",
+      "tagline": "Je to divnější, než se zdá",
+      "toy": {
+        "label": "Potopit ho",
+        "done": "Zase vyplave. Led je lehčí než voda."
+      }
+    },
+    "melt": {
+      "name": "Na délku paže",
+      "tagline": "Taje vlastně řád",
+      "toy": {
+        "label": "Zahřívat",
+        "low": "led",
+        "middle": "voda",
+        "high": "pára"
+      }
+    },
+    "boil": {
+      "name": "Dlouhé loučení",
+      "tagline": "Nejvíc stojí var",
+      "toy": {
+        "label": "Přidat plamen",
+        "done": "Víc bublin, víc páry. Ale ani o stupeň tepleji."
+      }
+    },
+    "kinds": {
+      "name": "Dvacet druhů ledu",
+      "tagline": "Jeden z nich je horký",
+      "toy": {
+        "label": "Stlačit ho",
+        "low": "v mrazáku",
+        "middle": "pod velkým tlakem",
+        "high": "uvnitř obří planety"
+      }
+    }
+  },
+  "facts": {
+    "ice-grows": "Když voda zmrzne, <big>zabere o devět procent víc místa</big>. To skoro žádná jiná látka nedělá. Led je proto lehčí než voda a <glow>plave</glow>.",
+    "ice-berg": {
+      "number": "90 procent",
+      "text": "ledovce není vidět. Je pod vodou."
+    },
+    "ice-lake": {
+      "front": "Jak ryby přežijí zimu?",
+      "back": "Jezero zamrzá odshora. Led na něm leží jako poklička a pod ním zůstává voda."
+    },
+    "ice-four": {
+      "title": "Nejtěžší při čtyřech stupních",
+      "text": "Voda se při chladnutí smršťuje jako všechno, ale jen asi do 4 °C. Pak se začne zase rozpínat."
+    },
+    "ice-weight": {
+      "title": "Na váze",
+      "text": "Metr krychlový vody váží 1 000 kilogramů, metr krychlový ledu jen 917."
+    },
+    "melt-arms": "V ledu se molekuly <big>drží na délku paže</big>, v šestiúhelnících, kde je uvnitř spousta místa. Když taje, řád se rozpadne a molekuly se <glow>přiblíží k sobě</glow>.",
+    "melt-stays": {
+      "front": "Proč pití s ledem nezteplá?",
+      "back": "Dokud je v něm led, spotřebuje se všechno teplo na rozebírání řádu. Teprve když zmizí poslední krystal, začne se voda ohřívat."
+    },
+    "melt-cloud": {
+      "title": "Studenější než led, a pořád voda",
+      "text": "V oblacích můžou kapky zůstat tekuté i hluboko pod nulou. Když jimi proletí letadlo, namrznou mu na křídla."
+    },
+    "melt-hot": {
+      "title": "Horká vyhrává",
+      "text": "Někdy zmrzne horká voda rychleji než studená. Proč, to nikdo neví jistě."
+    },
+    "boil-five": {
+      "number": "5krát",
+      "text": "víc energie než na ohřátí ledové vody až k varu je potřeba, aby se všechna vyvařila."
+    },
+    "boil-sweat": {
+      "front": "Proč se potíme?",
+      "back": "Každá kapka, která se odpaří, si tuhle energii odnese. A vezme si ji z vaší kůže."
+    },
+    "boil-neither": {
+      "title": "Ani to, ani ono",
+      "text": "Nad 374 °C a pod velkým tlakem už mezi vodou a párou není rozdíl."
+    },
+    "boil-titan": {
+      "title": "Déšť z něčeho jiného",
+      "text": "Na Saturnově měsíci Titanu taky prší a jsou tam řeky a moře. Jsou z tekutého zemního plynu."
+    },
+    "kinds-many": "Led ve sklenici je jen jeden z mnoha. Vědci znají <big>víc než dvacet druhů</big> a v každém <glow>stojí molekuly jinak</glow>.",
+    "kinds-planet": {
+      "front": "Může být led horký?",
+      "back": "Ano, když je tlak dost vysoký. Horký pevný led je nejspíš hluboko uvnitř Uranu a Neptunu."
+    },
+    "kinds-rings": {
+      "title": "Prstence z ledu",
+      "text": "Saturnovy prstence jsou miliardy kusů ledu. Některé jsou menší než zrnko písku, jiné velké jako hora."
+    },
+    "kinds-europa": {
+      "title": "Poklička na oceánu",
+      "text": "Pod ledem Jupiterova měsíce Europy je nejspíš slané moře s <glow>dvakrát víc vodou</glow>, než mají všechny oceány Země."
+    },
+    "game-heat": "Roztát kilogram ledu stojí tolik energie, kolik pak ohřát vodu na 80 °C."
+  },
+  "game": {
+    "title": "Kolik tepla?",
+    "intro": "Tady je kilogram ledu o teplotě 0 °C. Roztát stojí 334 kilojoulů. Každý další stupeň stojí 4,2 a vyvařit všechnu vodu 2 256.",
+    "check": "Zahřát",
+    "controls": {
+      "energy": "Teplo"
+    },
+    "values": {
+      "energy": "{n, number} kJ"
+    },
+    "picture": {
+      "label": "Sklenice s ledem a pod ní plamen",
+      "result": "led {ice, number, percent}, pára {steam, number, percent}, {celsius} °C",
+      "before": "1 kg ledu, 0 °C"
+    },
+    "levels": {
+      "melt": {
+        "title": "Právě roztálo",
+        "goal": "Rozpusťte všechen led, ale vodu neohřejte.",
+        "takeaway": "Tolik tepla, a teploměr pořád ukazuje nulu."
+      },
+      "half": {
+        "title": "Půl na půl",
+        "goal": "Půlka ledu, půlka vody.",
+        "takeaway": "Takové pití má přesně 0 °C, dokud led nezmizí."
+      },
+      "boil": {
+        "title": "Na čaj",
+        "goal": "Začněte ledem a přiveďte vodu k varu. Ale ať se nevyvaří.",
+        "takeaway": "Skoro polovina tepla padla na led."
+      },
+      "gone": {
+        "title": "Fuč",
+        "goal": "Změňte všechno v páru a neplýtvejte.",
+        "takeaway": "Vyvařit ji stálo třikrát tolik co všechno předtím."
+      }
+    },
+    "hints": {
+      "more": "Tepla ještě není dost.",
+      "less": "Tolik tepla už je moc."
+    }
+  }
+}

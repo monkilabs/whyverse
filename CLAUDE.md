@@ -42,7 +42,7 @@ The project's own instructions win: the Project Context loaded with these, the r
 
 # Project Context
 
-**Whyverse** (whyverse.org) is a family of interactive websites about science, for curious adults who don't work in it. There are two: **Universe** and **Quantum world**. `docs/HLD.md` says what it promises and what it will not do: read section 1 before you design anything.
+**Whyverse** (whyverse.org) is a family of interactive websites about science, for curious adults who don't work in it. There are three: **Universe**, **Matter** and **Quantum world**. `docs/HLD.md` says what it promises and what it will not do: read section 1 before you design anything.
 
 ## How it fits together
 
@@ -50,14 +50,14 @@ One Nx repository, no backend, no database, no accounts (`docs/architecture/adr-
 
 | Path | What it is |
 |---|---|
-| `apps/universe`, `apps/quantum` | The sites: Next.js apps that build into plain files and hold only content. A chapter is a unit in `src/units/`: `story.ts`, `texts/`, `scenes.tsx`, and its minigame in `src/` |
-| `apps/sites-e2e` | Playwright tests of both, on the files that go online |
+| `apps/universe`, `apps/matter`, `apps/quantum` | The sites: Next.js apps that build into plain files and hold only content. A chapter is a unit in `src/units/`: `story.ts`, `texts/`, `scenes.tsx`, and its minigame in `src/` |
+| `apps/sites-e2e` | Playwright tests of all of them, on the files that go online |
 | `packages/story` | Turns a chapter's content into a page; the home page, languages, the `LabGame` minigame engine, the test rig |
 | `packages/stage` | The 3D: `Stage`, and building blocks in `src/things/` |
 | `packages/learning` | `facts`, `progress`, `minigame` |
 | `packages/ui` | Plain interface components, with Storybook |
 | `docs/` | What the project is as a whole; `docs/README.md` is the index |
-| `site/` | The entry page that leads to both sites and the 404 page (`page.html`, `texts/`), and the icons |
+| `site/` | The entry page that leads to all sites and the 404 page (`page.html`, `texts/`), and the icons |
 
 ## Rules of this project
 
@@ -80,7 +80,7 @@ What every change needs, from a fresh clone to done. It is derived from `package
 ## Key Commands
 
 ```bash
-npx nx serve universe                  # http://localhost:4200, quantum on 4201
+npx nx serve universe                  # http://localhost:4200, quantum on 4201, matter on 4202
 npx nx affected -t lint typecheck test
 npm run build:site                     # what goes online, in dist/site
 node scripts/make-stills.mjs quantum light    # after a change to a 3D scene; needs a build

@@ -1,0 +1,144 @@
+{
+  "title": "Pevná půda",
+  "intro": "Atomy jsou skoro prázdné, a přesto vás podlaha drží. Může za to jedno pravidlo o elektronech. Totéž pravidlo drží i mrtvé hvězdy.",
+  "stops": {
+    "empty": {
+      "name": "Skoro samé nic",
+      "tagline": "Vy, židle i podlaha",
+      "toy": {
+        "label": "Vymačkat prázdno",
+        "low": "jak vás známe",
+        "middle": "menší",
+        "high": "zrnko prachu"
+      }
+    },
+    "push": {
+      "name": "Stolu se nikdy nedotknete",
+      "tagline": "Vždycky mezi vámi něco zůstane",
+      "toy": {
+        "label": "Zatlačit víc",
+        "low": "jen položená ruka",
+        "middle": "tlak",
+        "high": "celá váha"
+      }
+    },
+    "seats": {
+      "name": "Jedno místo, jeden elektron",
+      "tagline": "Nejpřísnější pravidlo v přírodě",
+      "toy": {
+        "label": "Přidat elektron",
+        "done": "Sedl si na nejnižší volné místo."
+      }
+    },
+    "star": {
+      "name": "Drží dokonce hvězdy",
+      "tagline": "Stejné pravidlo, jen ve velkém",
+      "toy": {
+        "label": "Nechat hvězdu dohořet",
+        "low": "hoří",
+        "middle": "smršťuje se",
+        "high": "drží ji elektrony"
+      }
+    }
+  },
+  "facts": {
+    "empty-share": "Víc než <big>99,9999999 procenta</big> atomu je <glow>prázdno</glow>. Z atomů je podlaha a z atomů jste i vy.",
+    "empty-feel": {
+      "front": "Proč je tedy podlaha pevná?",
+      "back": "Kolem každého atomu je oblak elektronů. Když se dva oblaky přiblíží, odpuzují se."
+    },
+    "empty-dust": "Kdyby se z atomů člověka odstranilo všechno prázdno, zbylo by zrnko prachu.",
+    "empty-size": {
+      "title": "Prázdný, ale ne placatý",
+      "text": "Atom má svou velikost, protože jeho elektrony nesmějí být všechny ve stejném stavu. Musí se rozprostřít a na to potřebují místo."
+    },
+    "empty-weight": {
+      "title": "Skoro celá váha",
+      "text": "V jádru je přes <glow>99,9 %</glow> hmotnosti atomu. Skoro všechno, co vážíte, je tedy v zrnkách, která nikdo nevidí."
+    },
+    "push-hover": "Ruka na stole se ho <big>nikdy úplně nedotkne</big>. Vznáší se kousíček nad ním a drží ji <glow>elektrony, které tlačí zpátky</glow>.",
+    "push-harder": {
+      "front": "A když zatlačím víc?",
+      "back": "Elektrony musí na místa, která stojí víc energie. A tak i ony tlačí víc."
+    },
+    "push-fall": {
+      "title": "Proč se nepropadnete",
+      "text": "Elektrony ve vašich nohou nemůžou do stavů, které už mají obsazené elektrony podlahy. Proto na ní stojíte, i když jste oba skoro prázdní."
+    },
+    "push-balance": {
+      "title": "A nic nejiskří",
+      "text": "Atom má stejně elektronů jako protonů a jejich náboje se vyruší. Stůl vás proto nekopne."
+    },
+    "seats-rule": "Dva elektrony nikdy <big>nemůžou být na stejném místě</big>. Když jsou nejnižší místa obsazená, musí si další <glow>sednout výš</glow>.",
+    "seats-size": {
+      "front": "Proč nejsou atomy jen tečky?",
+      "back": "Kvůli tomuhle pravidlu. Bez něj by se všechny elektrony nacpaly dolů a věci by se smrskly skoro na nic."
+    },
+    "seats-name": "Fyzikové mu říkají Pauliho vylučovací princip. Díky němu se hmota neshlukne na jednu hromádku.",
+    "seats-others": {
+      "title": "Není to tak přísné pro všechny",
+      "text": "Existuje druhý druh částic, pro které pravidlo neplatí. Můžou být všechny naráz ve stejném stavu a těsně nad absolutní nulou taky jsou."
+    },
+    "seats-chemistry": {
+      "title": "Celá chemie",
+      "text": "Jestli něco hoří, rezaví nebo chutná sladce, záleží na elektronech. Rozhodují, které atomy se spojí."
+    },
+    "star-dwarf": "Vyhaslá hvězda se hroutí do sebe, <big>dokud ji nezastaví pravidlo</big>. Elektrony už nemají kam a zůstane <glow>bílý trpaslík</glow>.",
+    "star-you": "Co brání zhroucení bílých trpaslíků a neutronových hvězd, drží v kuse i vás.",
+    "star-more": {
+      "title": "Když ani to nestačí",
+      "text": "V umírající těžké hvězdě vtlačí gravitace elektrony do protonů. Zbude neutronová hvězda."
+    },
+    "star-sugar": {
+      "title": "Už žádné prázdno",
+      "text": "Kousek neutronové hvězdy velký jako kostka cukru by vážil asi <glow>miliardu tun</glow>."
+    },
+    "game-seats": "Atomy se takhle plní doopravdy: každý elektron zabere nejnižší volné místo."
+  },
+  "game": {
+    "title": "Posaďte elektrony",
+    "intro": "Atom má tolik elektronů, kolik nábojů má jeho jádro. Do první řady se vejdou dva, do druhé osm, do třetí taky osm. Nejdřív se vždycky plní nižší řada.",
+    "check": "Sedí všichni?",
+    "controls": {
+      "first": "První řada",
+      "second": "Druhá řada",
+      "third": "Třetí řada"
+    },
+    "values": {
+      "first": "{n}",
+      "second": "{n}",
+      "third": "{n}"
+    },
+    "picture": {
+      "label": "Jádro s {charge} náboji a kolem něj {first}, {second} a {third} elektronů ve třech řadách"
+    },
+    "levels": {
+      "helium": {
+        "title": "Helium",
+        "goal": "Dva náboje, dva elektrony. Kde sedí?",
+        "takeaway": "První řada je plná. Proto helium od nikoho nic nechce."
+      },
+      "carbon": {
+        "title": "Uhlík",
+        "goal": "Šest elektronů. Z tohohle je uhlí, diamant i vy.",
+        "takeaway": "Čtyři ve druhé řadě a čtyři místa volná. Uhlík se tak může držet čtyř dalších naráz."
+      },
+      "neon": {
+        "title": "Neon",
+        "goal": "Deset elektronů a žádný nesmí sedět moc vysoko.",
+        "takeaway": "Dvě plné řady. Ani neon se s ničím neváže."
+      },
+      "sodium": {
+        "title": "Sodík",
+        "goal": "Jedenáct. Na dvě řady o jeden víc.",
+        "takeaway": "Jeden sedí nahoře sám a sodík ho snadno pustí. Tak se stane součástí soli."
+      }
+    },
+    "hints": {
+      "full": "V jedné řadě je víc elektronů než míst.",
+      "few": "Pár elektronů chybí. Spočítejte náboje v jádru.",
+      "many": "Elektronů je moc. Má jich být tolik, kolik je nábojů v jádru.",
+      "low": "Níž je ještě volné místo."
+    }
+  }
+}

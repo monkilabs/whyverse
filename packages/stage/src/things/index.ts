@@ -4,6 +4,7 @@ export { card } from './card';
 export { carved } from './carved';
 export { beside, held, pulse, Rod, SUNLIGHT, together, Turning, useMap } from './common';
 export { galaxy } from './galaxy';
+export { person } from './person';
 export { planet } from './planet';
 export { sheet } from './sheet';
 export { bell, inBall, pick, specks, type Speck } from './specks';

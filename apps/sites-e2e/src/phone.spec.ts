@@ -75,7 +75,7 @@ test('CHAP-23 an address opens right at its place, without gliding through what 
   expect(Math.abs(gap)).toBeLessThanOrEqual(1);
 });
 
-for (const [site, id] of [['universe', 'black-holes'], ['quantum', 'uncertainty']] as const) {
+for (const [site, id] of [['universe', 'black-holes'], ['matter', 'water'], ['quantum', 'uncertainty']] as const) {
   test(`CHAP-22 in ${site}/${id} each stop brings its own picture, and its words then have the whole window`, async ({ page }) => {
     test.slow();
     await page.goto(`${site}/en/${id}/`);

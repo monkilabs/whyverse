@@ -5,7 +5,7 @@ shows it was wrong.
 
 ## Publish
 
-A merge to `main` runs **Publish** (`pages.yml`). It builds both sites, joins
+A merge to `main` runs **Publish** (`pages.yml`). It builds all sites, joins
 them with the entry page, hands them to GitHub Pages and then gives what is
 online a version, as a tag and a release. It takes a few minutes.
 

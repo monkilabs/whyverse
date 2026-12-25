@@ -84,9 +84,13 @@ footer { overflow: clip; padding-block: clamp(3rem, 6vw, 5rem) clamp(0.75rem, 2v
 .foot-word { display: block; width: calc(100% - 2 * var(--side)); height: auto; margin: clamp(2rem, 4vw, 3rem) var(--side) 0; fill: var(--line); }
 
 @media (min-width: 760px) {
+  /* Three doors: the first is as wide as the page, and two stand below it. */
   .doors { grid-template-columns: 1fr 1fr; }
-  .door { min-height: 30rem; }
-  .questions, .foot-columns { grid-template-columns: 1fr 1fr; }
+  .door { min-height: 27rem; }
+  .door:first-child { grid-column: 1 / -1; min-height: 32rem; }
+  .door:last-child .words { padding-left: 2rem; }
+  .foot-columns { grid-template-columns: 1fr 1fr; }
+  .questions { grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); }
   .questions h2, .foot-line { grid-column: 1 / -1; }
 }
 @media (min-width: 900px) {

@@ -1,0 +1,144 @@
+{
+  "title": "Solid ground",
+  "intro": "Atoms are nearly empty, and still the floor holds you. The reason is a rule about electrons, and the same rule holds up dead stars.",
+  "stops": {
+    "empty": {
+      "name": "Mostly nothing",
+      "tagline": "You, the chair and the floor",
+      "toy": {
+        "label": "Squeeze out the emptiness",
+        "low": "as you are",
+        "middle": "smaller",
+        "high": "a grain of dust"
+      }
+    },
+    "push": {
+      "name": "You never touch the table",
+      "tagline": "Something always stays between",
+      "toy": {
+        "label": "Press harder",
+        "low": "just resting",
+        "middle": "pressing",
+        "high": "all your weight"
+      }
+    },
+    "seats": {
+      "name": "One seat, one electron",
+      "tagline": "The strictest rule in nature",
+      "toy": {
+        "label": "Add an electron",
+        "done": "It took the lowest seat that was free."
+      }
+    },
+    "star": {
+      "name": "It even holds up stars",
+      "tagline": "The same rule, only much larger",
+      "toy": {
+        "label": "Let the star go out",
+        "low": "burning",
+        "middle": "sinking",
+        "high": "held by electrons"
+      }
+    }
+  },
+  "facts": {
+    "empty-share": "More than <big>99.9999999 percent</big> of an atom is <glow>empty space</glow>. The floor is made of atoms, and so are you.",
+    "empty-feel": {
+      "front": "So why does the floor feel solid?",
+      "back": "Around every atom is a cloud of electrons. When two clouds come close, they push each other away."
+    },
+    "empty-dust": "Take all the emptiness out of a person’s atoms, and what is left is the size of a grain of dust.",
+    "empty-size": {
+      "title": "Empty, but not flat",
+      "text": "An atom has its size because its electrons may not all be in the same state. They have to spread out, and that takes room."
+    },
+    "empty-weight": {
+      "title": "Nearly all the weight",
+      "text": "More than <glow>99.9%</glow> of an atom’s mass is in its core. So nearly all of your weight sits in specks that nobody can see."
+    },
+    "push-hover": "Your hand on the table <big>never quite touches it</big>. It hovers a tiny bit above, held up by <glow>electrons that push back</glow>.",
+    "push-harder": {
+      "front": "And if I press harder?",
+      "back": "The electrons have to move up to places that cost more energy. So they push back harder too."
+    },
+    "push-fall": {
+      "title": "Why you don’t fall through",
+      "text": "The electrons in your feet can’t move into the states that the floor’s electrons already hold. So you stand on it, although both of you are almost empty."
+    },
+    "push-balance": {
+      "title": "And nothing sparks",
+      "text": "An atom has as many electrons as protons, and their charges cancel out. So a table gives you no electric shock."
+    },
+    "seats-rule": "Two electrons can <big>never share a place</big>. When the lowest seats are taken, the next one has to <glow>sit farther up</glow>.",
+    "seats-size": {
+      "front": "Why aren’t atoms just dots?",
+      "back": "Because of this rule. Without it, all electrons would crowd in at the bottom, and things would shrink to almost nothing."
+    },
+    "seats-name": "Physicists call it the Pauli exclusion principle. It is the reason why matter doesn’t bunch up.",
+    "seats-others": {
+      "title": "Not everything is so strict",
+      "text": "There is a second kind of particles that this rule doesn’t bind. They can all be in the same state at once, and near absolute zero they are."
+    },
+    "seats-chemistry": {
+      "title": "All of chemistry",
+      "text": "Whether something burns, rusts or tastes sweet is up to the electrons. They decide which atoms join."
+    },
+    "star-dwarf": "A star that has burnt out falls in on itself, <big>until the rule stops it</big>. Its electrons find no free place any more, and <glow>a white dwarf</glow> remains.",
+    "star-you": "What keeps white dwarfs and neutron stars from falling in on themselves keeps you in shape too.",
+    "star-more": {
+      "title": "When even that is not enough",
+      "text": "In a dying heavy star, gravity presses the electrons into the protons. What is left is a neutron star."
+    },
+    "star-sugar": {
+      "title": "No emptiness left",
+      "text": "A piece of a neutron star as large as a sugar cube would weigh about <glow>a billion tonnes</glow>."
+    },
+    "game-seats": "Atoms fill up like this for real: each electron takes the lowest place that is still free."
+  },
+  "game": {
+    "title": "Take a seat",
+    "intro": "An atom has as many electrons as its nucleus has charges. Two fit into the first row, eight into the second, eight into the third. Always fill the lower row first.",
+    "check": "Is everybody seated?",
+    "controls": {
+      "first": "First row",
+      "second": "Second row",
+      "third": "Third row"
+    },
+    "values": {
+      "first": "{n}",
+      "second": "{n}",
+      "third": "{n}"
+    },
+    "picture": {
+      "label": "A nucleus with {charge} charges, and around it {first}, {second} and {third} electrons in three rows"
+    },
+    "levels": {
+      "helium": {
+        "title": "Helium",
+        "goal": "Two charges, two electrons. Where do they sit?",
+        "takeaway": "The first row is full. That is why helium wants nothing from anybody."
+      },
+      "carbon": {
+        "title": "Carbon",
+        "goal": "Six electrons. Coal, diamond and you are made of this.",
+        "takeaway": "Four in the second row, and four seats free. So carbon can hold on to four others at once."
+      },
+      "neon": {
+        "title": "Neon",
+        "goal": "Ten electrons, and none of them may sit too high.",
+        "takeaway": "Two full rows. Neon doesn’t bind to anything either."
+      },
+      "sodium": {
+        "title": "Sodium",
+        "goal": "Eleven. One too many for two rows.",
+        "takeaway": "One sits all alone on top, and sodium gives it away easily. That is how it becomes part of salt."
+      }
+    },
+    "hints": {
+      "full": "One row has more electrons than seats.",
+      "few": "Some electrons are missing. Count the charges in the nucleus.",
+      "many": "Too many electrons. There are as many as charges in the nucleus.",
+      "low": "There is a free seat farther down."
+    }
+  }
+}

@@ -17,6 +17,9 @@ const COVERS = {
     'solar-system': ['saturn'], galaxies: ['milky'], stars: ['cradle'], 'black-holes': ['hole', 0.5], exoplanets: ['crowd'],
     'gravitational-waves': ['pair', 0.7], neutrinos: ['ice'], matter: ['web', 1], 'big-bang': ['glow', 1], 'how-we-know': ['mirror', 1],
   },
+  matter: {
+    solid: ['push', 0.5], water: ['ice'], magnets: ['spins', 0.35], switch: ['chip'], light: ['led'], floating: ['float'], climbing: ['cup', 1], thin: ['net', 0.9],
+  },
   quantum: {
     'how-small': ['core'], light: ['ladder'], 'double-slit': ['single'], superposition: ['coin'],
     uncertainty: ['jail', 0.3], tunnelling: ['needle', 0.9], entanglement: ['secret', 0.3], antimatter: ['trap'], machines: ['computer'],

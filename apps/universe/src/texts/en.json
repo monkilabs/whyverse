@@ -10,9 +10,14 @@
     "cover": "A spiral galaxy, drawn by a computer",
     "credits": "The stars in the sky are where the real ones are. Star and planet maps: Solar System Scope, CC BY 4.0.",
     "other": {
-      "path": "quantum",
-      "title": "Quantum world",
-      "text": "The other way: into the smallest things there are."
+      "matter": {
+        "title": "Matter",
+        "text": "What the things in your hand are made of."
+      },
+      "quantum": {
+        "title": "Quantum world",
+        "text": "Into the smallest things there are."
+      }
     }
   },
   "notFound": {

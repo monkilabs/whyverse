@@ -4,6 +4,7 @@ import { Brand } from './Brand';
 import brand from './brand.json';
 import { Link } from './navigation';
 import { SiteName } from './SiteName';
+import { useOthers } from './useOthers';
 import word from './word.json';
 
 const { maker } = brand;
@@ -14,7 +15,7 @@ export function SiteFoot({ ids }: { ids: readonly string[] }) {
   const home = useTranslations('home');
   const text = useTranslations('chapters');
   const locale = useLocale();
-  const other = `${FAMILY}/${home('other.path')}`;
+  const others = useOthers();
   return (
     <footer className="site-foot">
       <div className="foot-columns">
@@ -38,13 +39,15 @@ export function SiteFoot({ ids }: { ids: readonly string[] }) {
               <SiteName />
               <p>{t('description')}</p>
             </li>
-            <li>
-              <a href={`${other}/${locale}/`} className="site-name">
-                <img src={`${other}/sign.svg`} alt="" loading="lazy" width={64} height={64} />
-                <span>{home('other.title')}</span>
-              </a>
-              <p>{home('other.text')}</p>
-            </li>
+            {others.map(({ path, href, sign, title, text: about }) => (
+              <li key={path}>
+                <a href={href} className="site-name">
+                  <img src={sign} alt="" loading="lazy" width={64} height={64} />
+                  <span>{title}</span>
+                </a>
+                <p>{about}</p>
+              </li>
+            ))}
           </ul>
         </nav>
         <div className="foot-promises">

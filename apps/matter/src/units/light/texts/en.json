@@ -1,0 +1,136 @@
+{
+  "title": "Light from a crystal",
+  "intro": "The lamp above you, the camera in your pocket and the cable under the ocean have one thing in common. In each of them, a crystal or a thread of glass tells light what to do.",
+  "stops": {
+    "led": {
+      "name": "Straight into light",
+      "tagline": "What happens inside an LED",
+      "toy": {
+        "label": "Switch it on",
+        "done": "Each electron that dropped sent off one flash."
+      }
+    },
+    "white": {
+      "name": "The missing blue",
+      "tagline": "Without it there is no white",
+      "toy": {
+        "label": "Add the blue",
+        "low": "only red and green",
+        "middle": "a little",
+        "high": "white"
+      }
+    },
+    "eye": {
+      "name": "The other way round",
+      "tagline": "How a camera sees",
+      "toy": {
+        "label": "Let light in",
+        "low": "a moment",
+        "middle": "longer",
+        "high": "long enough"
+      }
+    },
+    "fibre": {
+      "name": "Light around the corner",
+      "tagline": "Your message is a flash in a thread of glass",
+      "toy": {
+        "label": "Send a flash",
+        "done": "It went round every bend and lost hardly anything."
+      }
+    }
+  },
+  "facts": {
+    "led-direct": "In an LED, electricity turns <big>straight into light</big>. An electron drops into an empty place in the crystal, and <glow>the energy flies off as a flash</glow>.",
+    "led-hours": {
+      "number": "100,000 hours",
+      "text": "is how long an LED can shine. An old light bulb managed about 1,000."
+    },
+    "led-bulb": "For the same electricity, the best LEDs give almost twenty times as much light as a light bulb.",
+    "led-tube": {
+      "title": "What came in between",
+      "text": "A fluorescent lamp shines for about 10,000 hours. That is ten times as long as a light bulb, and a tenth of an LED."
+    },
+    "white-three": "Red, green and blue together make <big>white</big>. Only when somebody made a bright blue LED could <glow>the lamps in our homes</glow> be made of crystals too.",
+    "white-quarter": {
+      "front": "Why does that matter so much?",
+      "back": "In 2014, about a quarter of all electricity in the world went into lighting. Whatever a lamp saves there, it saves everywhere."
+    },
+    "white-prize": {
+      "title": "Three inventors",
+      "text": "Isamu Akasaki, Hiroshi Amano and Shuji Nakamura made the bright blue LED, and received the Nobel Prize for it in 2014."
+    },
+    "eye-back": "It works <big>backwards</big> too. Light falls on a crystal and knocks electrons loose. The camera <glow>counts them</glow>, dot by dot, and has a picture.",
+    "eye-ccd": "The first electronic eye of this kind was called a CCD. Willard Boyle and George Smith won the Nobel Prize for it in 2009.",
+    "eye-solar": {
+      "title": "On the roof too",
+      "text": "A solar panel does the same. Each portion of light that is strong enough sets an electron moving, and that makes the current."
+    },
+    "fibre-length": {
+      "number": "1 billion km",
+      "text": "of glass fibre lay around the world in 2009, enough to go round it 25,000 times. Every hour, thousands of kilometres were added."
+    },
+    "fibre-inside": {
+      "front": "Why doesn’t the light get out?",
+      "back": "When it meets the wall of the glass at a flat angle, the wall works like a mirror. So it stays inside, even in a bend."
+    },
+    "fibre-first": {
+      "title": "The first kilometre",
+      "text": "The first glass fibre that was a kilometre long and clear enough was made in 1971."
+    },
+    "fibre-single": {
+      "title": "When every photon counts",
+      "text": "One single photon gets lost in such a fibre after about 100 kilometres. That is why quantum messages also travel by satellite."
+    },
+    "game-mix": "Every dot on your screen does this with three tiny lamps: one red, one green, one blue."
+  },
+  "game": {
+    "title": "Mix the light",
+    "intro": "On the left is the light you want. On the right you mix your own from three lamps. Light adds up: the more of it, the brighter.",
+    "check": "Compare",
+    "controls": {
+      "red": "Red",
+      "green": "Green",
+      "blue": "Blue"
+    },
+    "values": {
+      "red": "{n}",
+      "green": "{n}",
+      "blue": "{n}"
+    },
+    "picture": {
+      "label": "Two half circles of light: on the left the colour you want, on the right your mix",
+      "wanted": "wanted",
+      "yours": "yours"
+    },
+    "levels": {
+      "white": {
+        "title": "White",
+        "goal": "Red and green are on. What is missing?",
+        "takeaway": "It was the blue. For a long time, that was the problem with LEDs too."
+      },
+      "yellow": {
+        "title": "Yellow",
+        "goal": "There is no yellow lamp. You need two others.",
+        "takeaway": "Red and green light make yellow. With paint it would be brown."
+      },
+      "violet": {
+        "title": "Violet",
+        "goal": "Something between red and blue.",
+        "takeaway": "Leave out the green, and it turns violet."
+      },
+      "candle": {
+        "title": "Candlelight",
+        "goal": "Warm and soft. All three lamps, but not equally.",
+        "takeaway": "That is the difference between cold and warm light: a little less blue."
+      }
+    },
+    "hints": {
+      "red-more": "Not yet. It needs more red.",
+      "red-less": "Not yet. It needs less red.",
+      "green-more": "Not yet. It needs more green.",
+      "green-less": "Not yet. It needs less green.",
+      "blue-more": "Not yet. It needs more blue.",
+      "blue-less": "Not yet. It needs less blue."
+    }
+  }
+}

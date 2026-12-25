@@ -10,9 +10,14 @@
     "cover": "Atom s mrakem elektronů, nakreslil počítač",
     "credits": "Všechny obrázky kreslí počítač. Tyto věci nikdo nemůže vidět tak, jak jsou, a tak obrázky ukazují myšlenku, ne snímek.",
     "other": {
-      "path": "universe",
-      "title": "Vesmír",
-      "text": "Opačným směrem: od našeho Slunce až na okraj toho, co vidíme."
+      "universe": {
+        "title": "Vesmír",
+        "text": "Od našeho Slunce až na okraj toho, co vidíme."
+      },
+      "matter": {
+        "title": "Hmota",
+        "text": "Z čeho jsou věci, které držíte v ruce."
+      }
     }
   },
   "notFound": {

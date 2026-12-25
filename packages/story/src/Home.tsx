@@ -67,7 +67,7 @@ export function Home({ site, chapters, load }: HomeProps) {
           <ClearProgress onClear={() => progress.clear()} />
         </div>
       )}
-      <OtherSite />
+      <OtherSite all />
     </div>
   );
 }

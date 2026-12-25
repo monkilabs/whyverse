@@ -1,0 +1,140 @@
+{
+  "title": "Magnety",
+  "intro": "Magnet na ledničce je kvantový jev, který ucítíte v prstech. Uvnitř se nesčetné elektrony shodly na jednom směru.",
+  "stops": {
+    "spins": {
+      "name": "Dav, který se shodl",
+      "tagline": "Dokud není moc horko",
+      "toy": {
+        "label": "Zahřát železo",
+        "low": "studené",
+        "middle": "rozžhavené",
+        "high": "nad 770 °C"
+      }
+    },
+    "half": {
+      "name": "Nikdy jen jeden pól",
+      "tagline": "Krájejte ho, jak chcete",
+      "toy": {
+        "label": "Přeříznout ho",
+        "done": "Dvě půlky a každá má zase sever i jih."
+      }
+    },
+    "patches": {
+      "name": "Proč hřebík drží",
+      "tagline": "Magnet dělá magnet",
+      "toy": {
+        "label": "Přiblížit silný magnet",
+        "low": "daleko",
+        "middle": "blíž",
+        "high": "těsně u něj"
+      }
+    },
+    "earth": {
+      "name": "Na jednom žijeme",
+      "tagline": "To je to, co cítí kompas",
+      "toy": {
+        "label": "Jít k pólu",
+        "low": "rovník",
+        "middle": "napůl cesty",
+        "high": "pól"
+      }
+    }
+  },
+  "facts": {
+    "spins-tiny": "Každý elektron je <big>maličký magnet</big>. V železe se <glow>všechny shodnou na jednom směru</glow> a jejich síly se sečtou.",
+    "spins-hot": {
+      "front": "Dá se magnet vypnout?",
+      "back": "Ano, teplem. Při 770 °C se v železe všechno třese tak, že se elektrony přestanou shodovat. A je po magnetismu."
+    },
+    "spins-copper": "V mědi jsou elektrony ve dvojicích a každá dvojice se navzájem vyruší. Měď proto magnet nezajímá.",
+    "spins-others": {
+      "title": "Každý kov má svou hranici",
+      "text": "Nikl přestane být magnetický při 358 °C, kobalt až při 1 115 °C."
+    },
+    "half-whole": "Když magnet rozříznete, nedostanete severní a jižní pól. Dostanete <big>dva celé magnety</big>.",
+    "half-alone": {
+      "front": "Existuje severní pól sám o sobě?",
+      "back": "Ať jsou kousky jakkoli malé, vždycky mají oba póly. Až po jediný elektron, i ten má sever a jih."
+    },
+    "half-metals": {
+      "title": "Vzácné nadání",
+      "text": "Železo, nikl a kobalt to umějí. Většina ostatních kovů si magnetu nevšimne."
+    },
+    "patches-grow": "Železo je plné malých oblastí a každá míří jinam. Vedle silného magnetu ty, které s ním souhlasí, <big>rostou</big>, až je <glow>z hřebíku taky magnet</glow>.",
+    "patches-stay": {
+      "front": "Proč magnet na ledničce vydrží?",
+      "back": "V některých materiálech se oblasti po odchodu silného magnetu už nevrátí. Řád v nich zůstane."
+    },
+    "patches-forge": {
+      "title": "Jde to i jinak",
+      "text": "Zahřejte železo nad 770 °C a nechte ho chladnout vedle silného magnetu. Elektrony se při chladnutí srovnají podle něj."
+    },
+    "earth-compass": "<big>I Země je magnet.</big> Střelka kompasu je malý magnet a <glow>otočí se tak, aby s tím velkým souhlasila</glow>.",
+    "earth-current": {
+      "front": "Co mají magnety společného s elektřinou?",
+      "back": "Jsou to dvě strany jedné věci. Proud vytvoří magnet a magnet v pohybu vytvoří proud."
+    },
+    "earth-magnetars": {
+      "title": "Nejsilnější magnety vůbec",
+      "text": "Jsou to mrtvé hvězdy a říká se jim magnetary. I z půlky cesty k Měsíci by taková hvězda vymazala platební kartu a vytáhla pero z kapsy."
+    },
+    "earth-ganymede": {
+      "title": "Měsíc, který je magnet",
+      "text": "Ganymed, který krouží kolem Jupiteru, má jako jediný měsíc vlastní magnetické pole."
+    },
+    "game-needle": "Střelka kompasu se vždycky natočí podle pole kolem sebe, ať už pochází odkudkoli."
+  },
+  "game": {
+    "title": "Otočte střelkou",
+    "intro": "Uprostřed leží magnet, vedle něj kompas. Otáčejte magnetem, dokud by střelka nemířila stejně jako čárkovaná šipka. Červený konec je sever.",
+    "check": "Uvolnit střelku",
+    "controls": {
+      "turn": "Otočit magnet"
+    },
+    "values": {
+      "turn": "{n}°"
+    },
+    "picture": {
+      "label": "Uprostřed magnet, kompas {side}. Střelka má mířit {wish}.",
+      "sides": {
+        "above": "nad ním",
+        "beside": "vpravo od něj",
+        "corner": "vpravo nahoře",
+        "far": "vpravo a trochu výš"
+      },
+      "wishes": {
+        "above": "nahoru",
+        "beside": "nahoru",
+        "corner": "nahoru",
+        "far": "doprava"
+      }
+    },
+    "levels": {
+      "above": {
+        "title": "V jedné přímce",
+        "goal": "Kompas je nad magnetem. Střelka má mířit nahoru.",
+        "takeaway": "Před severním pólem míří střelka stejně jako magnet."
+      },
+      "beside": {
+        "title": "Bok po boku",
+        "goal": "Teď je vpravo. A zase nahoru.",
+        "takeaway": "Vedle magnetu míří střelka přesně opačně."
+      },
+      "corner": {
+        "title": "Na rohu",
+        "goal": "Ani nad ním, ani vedle něj.",
+        "takeaway": "Když se magnet otočí na jednu stranu, střelka se točí na druhou."
+      },
+      "far": {
+        "title": "Trochu stranou",
+        "goal": "Tentokrát má mířit doprava.",
+        "takeaway": "Čáry kolem magnetu jsou oblouky. Právě jste po jednom šli."
+      }
+    },
+    "hints": {
+      "right": "Ještě ne. Otočte magnet po směru hodinových ručiček.",
+      "left": "Ještě ne. Otočte magnet proti směru hodinových ručiček."
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "title": "Vznášení na mrazu",
+  "intro": "Některé materiály stačí dost zchladit a elektřina jimi teče zadarmo a napořád. A magnet nad nimi se vznáší ve vzduchu.",
+  "stops": {
+    "zero": {
+      "name": "Vůbec žádný odpor",
+      "tagline": "Proud, který se nezastaví",
+      "toy": {
+        "label": "Ochladit",
+        "low": "teplý",
+        "middle": "velmi studený",
+        "high": "těsně nad absolutní nulou"
+      }
+    },
+    "pairs": {
+      "name": "Po dvou",
+      "tagline": "Elektrony, které se jinak nesnesou",
+      "toy": {
+        "label": "Pustit dvojici",
+        "done": "Atomy se k nim naklonily a nic jim nestálo v cestě."
+      }
+    },
+    "float": {
+      "name": "Vznáší se",
+      "tagline": "Bez provázků a bez baterií",
+      "toy": {
+        "label": "Nechat ohřát",
+        "low": "ledový",
+        "middle": "teplejší",
+        "high": "moc teplý"
+      }
+    },
+    "race": {
+      "name": "Závod o teplo",
+      "tagline": "Kdo se udrží, když se oteplí?",
+      "toy": {
+        "label": "Zvýšit teplotu",
+        "low": "dva stupně",
+        "middle": "deset stupňů",
+        "high": "čtyřicet stupňů"
+      }
+    }
+  },
+  "facts": {
+    "zero-none": "Některé kovy stačí dost zchladit a elektřina jimi teče <big>bez odporu</big>. Ne s malým. <glow>S žádným.</glow>",
+    "zero-years": {
+      "number": "100 000 let",
+      "text": "by proud v takovém prstenci vydržel přinejmenším, a to bez baterie. Při jednom pokusu tekl rok a neztratil nic, co by se dalo změřit."
+    },
+    "zero-mercury": "Objevil to v roce 1911 Heike Kamerlingh Onnes ve rtuti, kterou ochladil na −269 °C.",
+    "zero-space": {
+      "title": "Ve vesmíru by to šlo",
+      "text": "Ať se podíváte kamkoli, vesmír má 2,7 stupně nad absolutní nulou. Pro rtuť by to stačilo."
+    },
+    "pairs-pair": "V mrazu se elektrony <big>spojí do dvojic</big>. Všechny dvojice se pohybují společně a <glow>žádná do ničeho nenarazí</glow>.",
+    "pairs-late": {
+      "front": "Pochopili to hned?",
+      "back": "Kdepak. Trvalo 46 let, než tři fyzikové v roce 1957 vysvětlili, co se uvnitř děje."
+    },
+    "pairs-computers": {
+      "title": "Umějí i počítat",
+      "text": "Supravodiče nejsou jen na silné magnety. Staví se z nich i kvantové počítače."
+    },
+    "float-out": "Supravodič <big>do sebe magnetické pole nepustí</big>. Malý magnet nad ním je odpuzován ze všech stran, a tak <glow>se vznáší</glow>, klidně a potichu.",
+    "float-use": {
+      "front": "K čemu je to dobré?",
+      "back": "Pro velmi silné magnety. Jsou v nemocnicích v magnetické rezonanci, v urychlovačích částic a ve vlacích, které se vznášejí nad tratí."
+    },
+    "float-1933": {
+      "title": "Objeveno o 22 let později",
+      "text": "Že supravodič magnetické pole vytlačí, se zjistilo v roce 1933. Říká se tomu Meissnerův jev."
+    },
+    "race-ceramic": "75 let to šlo jen v extrémním mrazu. V roce 1986 zkusili Georg Bednorz a Alex Müller <big>keramiku</big> a ta zvládla <glow>asi 30 stupňů</glow> nad absolutní nulou. Další se brzy dostali přes 77.",
+    "race-room": {
+      "title": "A u vás v obýváku?",
+      "text": "Supravodič pro pokojovou teplotu by změnil svět. Někteří už tvrdili, že ho mají, a museli to vzít zpátky."
+    },
+    "race-press": {
+      "title": "Hrubou silou",
+      "text": "Pod obrovským tlakem to některé materiály dokážou při mnohem vyšších teplotách. Odtud jsou dnešní rekordy."
+    },
+    "game-limits": "Hranice jsou skutečné: rtuť 4,2, olovo 7,2 a niob 9,2 stupně nad absolutní nulou."
+  },
+  "game": {
+    "title": "Kdo se udrží?",
+    "intro": "Čtyři materiály a nad každým magnet. Každý z nich funguje jen do své teploty. Nastavte jednu pro všechny a uvidíte, kdo spadne.",
+    "check": "Pustit magnety",
+    "controls": {
+      "kelvin": "Nad absolutní nulou"
+    },
+    "values": {
+      "kelvin": "{n, plural, one {# stupeň} few {# stupně} other {# stupňů}}"
+    },
+    "picture": {
+      "label": "Čtyři kotouče, nad každým magnet: rtuť, olovo, niob a keramika",
+      "mercury": "rtuť",
+      "lead": "olovo",
+      "niobium": "niob",
+      "ceramic": "keramika"
+    },
+    "levels": {
+      "all": {
+        "title": "Všechny čtyři",
+        "goal": "Vznášet se mají všechny. Ať je přitom co nejtepleji.",
+        "takeaway": "Rozhoduje ten nejslabší. Pro rtuť je už pět stupňů moc."
+      },
+      "two": {
+        "title": "Jen dva",
+        "goal": "Niob a keramika se vznášejí, ostatní dva ne.",
+        "takeaway": "O tom, kdo se vznáší a kdo spadne, rozhodují dva stupně."
+      },
+      "one": {
+        "title": "Jediný",
+        "goal": "Vznáší se jen keramika. Ať je přitom co největší zima.",
+        "takeaway": "To bylo překvapení roku 1986: keramika porazila všechny kovy."
+      },
+      "warm": {
+        "title": "Co nejtepleji",
+        "goal": "Keramika se má vznášet jen tak tak.",
+        "takeaway": "Pořád −243 °C. Ale o hodně tepleji, než kdo čekal."
+      }
+    },
+    "hints": {
+      "colder": "Moc teplo. Spadl někdo, kdo se má vznášet.",
+      "warmer": "Mohlo by být tepleji.",
+      "cooler": "Mohla by být větší zima a pořád by se vznášela jen keramika."
+    }
+  }
+}

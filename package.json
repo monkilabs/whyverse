@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "nx run-many --target=build --all",
-    "build:site": "NEXT_PUBLIC_BASE_PATH=\"$BASE_PATH/universe\" nx build universe && NEXT_PUBLIC_BASE_PATH=\"$BASE_PATH/quantum\" nx build quantum && node scripts/assemble-site.mjs",
+    "build:site": "NEXT_PUBLIC_BASE_PATH=\"$BASE_PATH/universe\" nx build universe && NEXT_PUBLIC_BASE_PATH=\"$BASE_PATH/matter\" nx build matter && NEXT_PUBLIC_BASE_PATH=\"$BASE_PATH/quantum\" nx build quantum && node scripts/assemble-site.mjs",
     "start:site": "node scripts/serve-static.mjs dist/site",
     "test": "nx run-many --target=test --all",
     "test:coverage": "nx run-many --target=coverage --all --parallel=2",

@@ -1,0 +1,146 @@
+{
+  "title": "Ice, water, steam",
+  "intro": "We all know water, and yet hardly anything behaves as oddly. It grows when it freezes, it stays cold while you heat it, and there are more than twenty kinds of ice.",
+  "stops": {
+    "ice": {
+      "name": "Ice floats",
+      "tagline": "That is stranger than it looks",
+      "toy": {
+        "label": "Push it under",
+        "done": "It comes back up. Ice is lighter than water."
+      }
+    },
+    "melt": {
+      "name": "At arm’s length",
+      "tagline": "What melts is the order",
+      "toy": {
+        "label": "Warm it up",
+        "low": "ice",
+        "middle": "water",
+        "high": "steam"
+      }
+    },
+    "boil": {
+      "name": "The long goodbye",
+      "tagline": "Boiling takes the most",
+      "toy": {
+        "label": "Turn up the flame",
+        "done": "More bubbles, more steam. But not a single degree hotter."
+      }
+    },
+    "kinds": {
+      "name": "Twenty kinds of ice",
+      "tagline": "One of them is hot",
+      "toy": {
+        "label": "Squeeze it",
+        "low": "in your freezer",
+        "middle": "under great pressure",
+        "high": "inside a giant planet"
+      }
+    }
+  },
+  "facts": {
+    "ice-grows": "When water freezes, it <big>takes up nine percent more room</big>. Hardly any other substance does that. So ice is lighter than water, and <glow>it floats</glow>.",
+    "ice-berg": {
+      "number": "90 percent",
+      "text": "of an iceberg is out of sight, under the water."
+    },
+    "ice-lake": {
+      "front": "How do fish get through the winter?",
+      "back": "A lake freezes from the top down. The ice lies on it like a lid, and below it the water stays liquid."
+    },
+    "ice-four": {
+      "title": "Heaviest at four degrees",
+      "text": "Water shrinks as it cools, like everything else, but only down to about 4 °C. Then it starts to grow again."
+    },
+    "ice-weight": {
+      "title": "On the scales",
+      "text": "A cubic metre of water weighs 1,000 kilograms, a cubic metre of ice only 917."
+    },
+    "melt-arms": "In ice, the molecules <big>hold each other at arm’s length</big>, in hexagons with a lot of room inside. When it melts, the order falls apart and they <glow>move closer together</glow>.",
+    "melt-stays": {
+      "front": "Why doesn’t a drink with ice get warm?",
+      "back": "While there is ice, all the heat goes into taking the order apart. Only when the last crystal is gone does the water get warmer."
+    },
+    "melt-cloud": {
+      "title": "Colder than ice, and still water",
+      "text": "In clouds, droplets can stay liquid far below zero. When a plane flies through, they freeze onto its wings."
+    },
+    "melt-hot": {
+      "title": "The hot one wins",
+      "text": "Sometimes hot water freezes faster than cold water. Why that is, nobody knows for sure."
+    },
+    "boil-five": {
+      "number": "5 times",
+      "text": "as much energy as it takes to bring ice-cold water to the boil goes into boiling it away."
+    },
+    "boil-sweat": {
+      "front": "Why do we sweat?",
+      "back": "Each drop that dries up takes that energy with it, and it takes it from your skin."
+    },
+    "boil-neither": {
+      "title": "Neither one nor the other",
+      "text": "Above 374 °C and under great pressure, there is no difference any more between water and steam."
+    },
+    "boil-titan": {
+      "title": "Rain of something else",
+      "text": "On Titan, a moon of Saturn, it rains too, and there are rivers and seas. They are of liquid natural gas."
+    },
+    "kinds-many": "The ice in your glass is only one of many. Scientists know <big>more than twenty kinds</big>, and in each one the molecules <glow>stand in a different order</glow>.",
+    "kinds-planet": {
+      "front": "Can ice be hot?",
+      "back": "Yes, if the pressure is high enough. Hot, solid ice is thought to lie deep inside Uranus and Neptune."
+    },
+    "kinds-rings": {
+      "title": "Rings of ice",
+      "text": "The rings of Saturn are billions of pieces of ice. Some are smaller than a grain of sand, others as big as a mountain."
+    },
+    "kinds-europa": {
+      "title": "A lid on an ocean",
+      "text": "Below the ice of Jupiter’s moon Europa there is probably a salty sea with <glow>twice as much water</glow> as in all of Earth’s oceans."
+    },
+    "game-heat": "Melting a kilogram of ice takes as much energy as warming the water afterwards to 80 °C."
+  },
+  "game": {
+    "title": "How much heat?",
+    "intro": "Here is a kilogram of ice at 0 °C. Melting it takes 334 kilojoules. Each degree warmer takes 4.2 more, and boiling it all away 2,256.",
+    "check": "Heat it",
+    "controls": {
+      "energy": "Heat"
+    },
+    "values": {
+      "energy": "{n, number} kJ"
+    },
+    "picture": {
+      "label": "A glass with ice, and a flame under it",
+      "result": "{ice, number, percent} ice, {steam, number, percent} steam, {celsius} °C",
+      "before": "1 kg of ice, 0 °C"
+    },
+    "levels": {
+      "melt": {
+        "title": "Just melted",
+        "goal": "Melt all of it, but don’t warm the water.",
+        "takeaway": "All that heat, and the thermometer still says zero."
+      },
+      "half": {
+        "title": "Half and half",
+        "goal": "Half ice, half water.",
+        "takeaway": "A drink like this stays at exactly 0 °C."
+      },
+      "boil": {
+        "title": "Ready for tea",
+        "goal": "Bring it to the boil, starting from ice. Don’t let it boil away.",
+        "takeaway": "Almost half of the heat went into the ice."
+      },
+      "gone": {
+        "title": "Gone",
+        "goal": "Turn everything into steam, with nothing wasted.",
+        "takeaway": "Boiling it away took three times as much as everything before."
+      }
+    },
+    "hints": {
+      "more": "Not enough heat yet.",
+      "less": "That was too much heat."
+    }
+  }
+}

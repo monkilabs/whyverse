@@ -1,0 +1,129 @@
+{
+  "title": "Floating on the cold",
+  "intro": "Cool some materials far enough, and electricity runs through them for free, for ever. And a magnet above them floats in the air.",
+  "stops": {
+    "zero": {
+      "name": "No resistance at all",
+      "tagline": "A current that never stops",
+      "toy": {
+        "label": "Cool it down",
+        "low": "warm",
+        "middle": "very cold",
+        "high": "near absolute zero"
+      }
+    },
+    "pairs": {
+      "name": "Two by two",
+      "tagline": "Electrons that otherwise can’t stand each other",
+      "toy": {
+        "label": "Let a pair through",
+        "done": "The atoms leaned towards them, and nothing got in their way."
+      }
+    },
+    "float": {
+      "name": "It floats",
+      "tagline": "No strings, no batteries",
+      "toy": {
+        "label": "Let it warm up",
+        "low": "ice-cold",
+        "middle": "warmer",
+        "high": "too warm"
+      }
+    },
+    "race": {
+      "name": "The race for warmth",
+      "tagline": "Who still floats when it gets warmer?",
+      "toy": {
+        "label": "Turn up the temperature",
+        "low": "two degrees",
+        "middle": "ten degrees",
+        "high": "forty degrees"
+      }
+    }
+  },
+  "facts": {
+    "zero-none": "Make some metals cold enough, and electricity flows through them with <big>no resistance</big>. Not little. <glow>None at all.</glow>",
+    "zero-years": {
+      "number": "100,000 years",
+      "text": "is the least that a current in such a ring would last, without any battery. In one test it flowed for a year and lost nothing that could be measured."
+    },
+    "zero-mercury": "Heike Kamerlingh Onnes discovered it in 1911, in mercury that he had cooled to −269 °C.",
+    "zero-space": {
+      "title": "Cold enough in space",
+      "text": "Wherever one looks, space is 2.7 degrees above absolute zero. That would be cold enough for mercury."
+    },
+    "pairs-pair": "In the cold, the electrons <big>pair up</big>. All pairs move together, and <glow>none of them bumps into anything</glow>.",
+    "pairs-late": {
+      "front": "Did they understand it right away?",
+      "back": "Not at all. It took 46 years until three physicists could explain in 1957 what goes on in there."
+    },
+    "pairs-computers": {
+      "title": "They can calculate too",
+      "text": "Superconductors are not only for strong magnets. Quantum computers are built from them as well."
+    },
+    "float-out": "A superconductor <big>lets no magnetic field in</big>. A small magnet above it is pushed away from all sides, and so <glow>it floats</glow>, steady and in silence.",
+    "float-use": {
+      "front": "What is it good for?",
+      "back": "For very strong magnets. They are in MRI scanners in hospitals, in particle accelerators, and in trains that float above their track."
+    },
+    "float-1933": {
+      "title": "Found 22 years later",
+      "text": "That a superconductor pushes magnetic fields out was discovered in 1933. It is called the Meissner effect."
+    },
+    "race-ceramic": "For 75 years it only worked in extreme cold. In 1986 Georg Bednorz and Alex Müller tried <big>a ceramic</big>, and it managed <glow>about 30 degrees</glow> above absolute zero. Others soon got past 77.",
+    "race-room": {
+      "title": "And in your living room?",
+      "text": "A superconductor for room temperature would change the world. Some have already claimed to have one, and had to take it back."
+    },
+    "race-press": {
+      "title": "With brute force",
+      "text": "Under enormous pressure, some materials do it at much higher temperatures. That is where the records come from."
+    },
+    "game-limits": "The limits are real: mercury 4.2, lead 7.2 and niobium 9.2 degrees above absolute zero."
+  },
+  "game": {
+    "title": "Who still floats?",
+    "intro": "Four materials, a magnet above each. Every one of them works only up to a temperature of its own. Set one for all four and see who falls.",
+    "check": "Let go",
+    "controls": {
+      "kelvin": "Above absolute zero"
+    },
+    "values": {
+      "kelvin": "{n} degrees"
+    },
+    "picture": {
+      "label": "Four pucks with a magnet above each: mercury, lead, niobium and ceramic",
+      "mercury": "mercury",
+      "lead": "lead",
+      "niobium": "niobium",
+      "ceramic": "ceramic"
+    },
+    "levels": {
+      "all": {
+        "title": "All four",
+        "goal": "All four should float. Make it as warm as you can.",
+        "takeaway": "The weakest one decides. For mercury, five degrees are already too many."
+      },
+      "two": {
+        "title": "Two of them",
+        "goal": "Niobium and ceramic float, the other two don’t.",
+        "takeaway": "Two degrees decide between floating and falling."
+      },
+      "one": {
+        "title": "Only one",
+        "goal": "Only the ceramic floats. Keep it as cold as you can.",
+        "takeaway": "That was the surprise of 1986: a ceramic beat all metals."
+      },
+      "warm": {
+        "title": "As warm as it gets",
+        "goal": "The ceramic should just manage to float.",
+        "takeaway": "Still −243 °C. But a lot warmer than anybody had thought possible."
+      }
+    },
+    "hints": {
+      "colder": "Too warm. Someone fell who should float.",
+      "warmer": "It could be warmer.",
+      "cooler": "It could be colder, and still only the ceramic would float."
+    }
+  }
+}

@@ -18,5 +18,5 @@ A visitor sees what the site is about, picks a chapter, and finds back to where 
 - HOME-3  A chapter whose minigame the visitor has played shows how many stars they have, out of how many. The levels that the page counts are the levels that the minigame has.
 - HOME-4  When there is progress, the visitor can clear it. The page asks once more before it does.
 - HOME-5  The page says that nothing about the visitor is sent anywhere, and who made the pictures.
-- HOME-6  The page leads to Quantum world.
+- HOME-6  The page leads to Matter and to Quantum world.
 - HOME-7  Every text exists in every language of the site.

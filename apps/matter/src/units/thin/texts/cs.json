@@ -1,0 +1,109 @@
+{
+  "title": "Tlusté jeden atom",
+  "intro": "S každou čarou tužkou po sobě možná necháváte nejtenčí materiál na světě. Dva fyzikové ho chytili na lepicí pásku.",
+  "stops": {
+    "pencil": {
+      "name": "Co je v tužce",
+      "tagline": "Listy, které po sobě kloužou",
+      "toy": {
+        "label": "Zatáhnout páskou",
+        "done": "Vrchní list je dole. Je z jediné vrstvy atomů."
+      }
+    },
+    "net": {
+      "name": "Síť z atomů",
+      "tagline": "Tenká a houževnatá",
+      "toy": {
+        "label": "Lehnout si do ní",
+        "low": "prázdná",
+        "middle": "malá kočka",
+        "high": "velká kočka"
+      }
+    },
+    "clear": {
+      "name": "Průhledný, a přece těsný",
+      "tagline": "Projde světlo a nic jiného",
+      "toy": {
+        "label": "Házet po něm helium",
+        "done": "Všechno se odrazilo. Jen světlo letělo dál."
+      }
+    }
+  },
+  "facts": {
+    "pencil-tape": "Tuha v tužce je grafit: <big>list na listu</big> z atomů uhlíku, které spolu skoro nedrží. V roce 2004 je dva fyzikové trhali od sebe <glow>lepicí páskou</glow>, dokud nezbyl jen jeden.",
+    "pencil-million": {
+      "number": "3 miliony",
+      "text": "takových listů dají jeden milimetr grafitu."
+    },
+    "pencil-write": "Kdykoli píšete tužkou, zůstanou na papíře tenké šupinky. Pár z nich může mít tloušťku jediného atomu.",
+    "pencil-play": {
+      "title": "Cena za hraní",
+      "text": "Andre Geim a Konstantin Novoselov dostali v roce 2010 Nobelovu cenu. Akademie ocenila i to, jak si umějí hrát."
+    },
+    "pencil-star": {
+      "title": "Z hvězdné kuchyně",
+      "text": "Uhlík v tužce, ve dřevě i v našich tělech kdysi vznikl ve hvězdách, z helia."
+    },
+    "net-steel": "Tenhle list se jmenuje grafen. Vypadá jako <big>králičí pletivo</big> z atomů a je <glow>stokrát pevnější než ocel</glow>.",
+    "net-cat": {
+      "front": "Mohla by na něm spát kočka?",
+      "back": "Ano. Houpací síť o jednom metru čtverečním by udržela čtyřkilovou kočku. Sama by vážila tolik co jeden její vous."
+    },
+    "net-three": {
+      "title": "Každý má tři sousedy",
+      "text": "Každý atom v síti se drží tří dalších. Proto síť vypadá jako včelí plástev."
+    },
+    "clear-see": "Je <big>vidět skrz něj</big>. Zadrží jen dvě procenta světla, a přitom <glow>vede elektřinu</glow>.",
+    "clear-tight": {
+      "front": "Co ještě skrz něj projde?",
+      "back": "Nic. Ani helium, které má ze všech prvků nejmenší atomy."
+    },
+    "clear-screen": "Něco průhledného, co vede proud, potřebují dotykové displeje i solární články.",
+    "clear-thin": {
+      "title": "Jak tenký je tenký?",
+      "text": "Jeden list má na tloušťku 0,34 nanometru. Nanometr je miliontina milimetru."
+    },
+    "game-pulls": "I ve skutečné laboratoři to bylo deset až dvacet zatáhnutí. S každým jsou šupinky tenčí."
+  },
+  "game": {
+    "title": "Kolikrát zatáhnout?",
+    "intro": "Přilepte pásku z obou stran a zatáhněte. Štos se rozdělí napůl. Pak vezměte jednu půlku a pokračujte. Kolik zatáhnutí nejméně stačí na jediný list?",
+    "check": "Zatáhnout",
+    "controls": {
+      "pulls": "Zatáhnutí"
+    },
+    "values": {
+      "pulls": "{n}"
+    },
+    "picture": {
+      "label": "Štos listů mezi dvěma kousky pásky",
+      "sheets": "{n, plural, one {# list} few {# listy} other {# listů}}"
+    },
+    "levels": {
+      "flake": {
+        "title": "Malá šupinka",
+        "goal": "Osm listů na sobě.",
+        "takeaway": "Osm, čtyři, dva, jeden."
+      },
+      "speck": {
+        "title": "Zrnko",
+        "goal": "Tohle má 500 listů. Nejdřív si tipněte.",
+        "takeaway": "Jen devět. Půlení je rychlejší, než by si člověk myslel."
+      },
+      "line": {
+        "title": "Tenčí než vlas",
+        "goal": "Teď 20 000 listů.",
+        "takeaway": "Čtyřicetkrát víc listů, a jen o šest zatáhnutí víc."
+      },
+      "lead": {
+        "title": "Celý milimetr",
+        "goal": "Tři miliony listů.",
+        "takeaway": "Od něčeho, co udržíte v ruce, k jediné vrstvě atomů za 22 zatáhnutí."
+      }
+    },
+    "hints": {
+      "more": "Zbývá víc než jeden list. Ještě zatáhněte.",
+      "less": "Jediný list jste měli už dřív."
+    }
+  }
+}

@@ -28,7 +28,7 @@ export const chapterTexts = (site: string, chapter: string, locale: Locale) => r
 export const sharedTexts = (locale: Locale) => read(`packages/story/src/texts/${locale}.json`) as Shared;
 
 /** Each site with its chapters, in their order. */
-export const SITES = ['universe', 'quantum'].map((site) => ({ site, chapters: Object.keys(siteTexts(site, 'en').chapters).map((id) => ({ id })) }));
+export const SITES = ['universe', 'matter', 'quantum'].map((site) => ({ site, chapters: Object.keys(siteTexts(site, 'en').chapters).map((id) => ({ id })) }));
 
 export const WCAG = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'];
 

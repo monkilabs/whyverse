@@ -10,9 +10,14 @@
     "cover": "An atom with its cloud of electrons, drawn by a computer",
     "credits": "All pictures are drawn by a computer. Nobody can see these things as they are, so they show an idea, not a photo.",
     "other": {
-      "path": "universe",
-      "title": "Universe",
-      "text": "The other way: from our Sun to the edge of what we can see."
+      "universe": {
+        "title": "Universe",
+        "text": "From our Sun to the edge of what we can see."
+      },
+      "matter": {
+        "title": "Matter",
+        "text": "What the things in your hand are made of."
+      }
     }
   },
   "notFound": {

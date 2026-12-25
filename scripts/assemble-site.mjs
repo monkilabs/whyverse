@@ -9,7 +9,7 @@
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 
-const SITES = ['universe', 'quantum'];
+const SITES = ['universe', 'matter', 'quantum'];
 const LANGUAGES = ['en', 'cs'];
 const base = (process.env.BASE_PATH ?? '').replace(/\/$/, '');
 const root = join(import.meta.dirname, '..');

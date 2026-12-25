@@ -1,0 +1,61 @@
+{
+  "site": {
+    "name": "Hmota",
+    "description": "Osm kapitol o věcech, které můžete držet v ruce, od ledu po počítačový čip. Ve 3D, v každé malá hra."
+  },
+  "home": {
+    "title": "Hmota aneb z čeho jsou věci",
+    "intro": "Podlaha vás drží, led plave, magnet přitahuje. Stačí se dost zblízka podívat na ty nejobyčejnější věci a každá se ukáže být zvláštní.",
+    "start": "Začít podlahou",
+    "cover": "Krystal, který se mění ve své atomy, nakreslený počítačem",
+    "credits": "Všechny obrázky kreslí počítač. Atomy jsou příliš malé, než aby šly takhle vidět, jejich barvy a tvary jsme zvolili my.",
+    "other": {
+      "quantum": {
+        "title": "Kvantový svět",
+        "text": "Do těch nejmenších věcí, jaké existují."
+      },
+      "universe": {
+        "title": "Vesmír",
+        "text": "Od našeho Slunce až na okraj toho, co vidíme."
+      }
+    }
+  },
+  "notFound": {
+    "title": "Tady nic pevného není",
+    "text": "Tahle stránka neexistuje."
+  },
+  "chapters": {
+    "solid": {
+      "title": "Pevná půda",
+      "question": "Proč nepropadneme podlahou?"
+    },
+    "water": {
+      "title": "Led, voda, pára",
+      "question": "Proč led plave?"
+    },
+    "magnets": {
+      "title": "Magnety",
+      "question": "Proč magnety přitahují?"
+    },
+    "switch": {
+      "title": "Vypínač v každém čipu",
+      "question": "Z čeho je telefon až úplně uvnitř?"
+    },
+    "light": {
+      "title": "Světlo z krystalu",
+      "question": "Jak krystal rozsvítí pokoj?"
+    },
+    "floating": {
+      "title": "Vznášení na mrazu",
+      "question": "Může proud téct věčně?"
+    },
+    "climbing": {
+      "title": "Kapalina, která uteče",
+      "question": "Co se děje těsně nad absolutní nulou?"
+    },
+    "thin": {
+      "title": "Tlusté jeden atom",
+      "question": "Co je nejtenčí věc na světě?"
+    }
+  }
+}
