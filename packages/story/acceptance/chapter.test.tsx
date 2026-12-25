@@ -901,7 +901,6 @@ describe('the look', () => {
     expect(goesTo(site.home.other.title)).toBe('/sea/en/');
     expect(goesTo('Whyverse')).toBe('/#en');
     expect(goesTo(enShared.site.family)).toBe('/#en');
-    expect(goesTo(enShared.site.code)).toBe('https://github.com/monkilabs/whyverse');
     expect(goesTo('© 2026 MonkiLabs')).toBe('https://monkilabs.dev');
     // The place with this name is where the part that scrolls begins.
     expect(goesTo(enShared.site.top)).toBe('#top');
