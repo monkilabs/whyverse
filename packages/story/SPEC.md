@@ -9,10 +9,11 @@ depends_on: [learning.facts, learning.minigame, learning.progress, stage.view]
 
 ## Purpose
 
-A chapter is a journey past a few pictures, with words around each one, things to press, and a minigame at the end. Every site builds its chapters from this unit, so a visitor learns once how they work, and an author only writes what is in them. The public types are in `src/types.ts`; `src/index.ts` exports `Chapter`, `chapter` and `Home`; `src/SiteFrame.tsx` exports `SiteFrame`, the header and the footer around every page; `src/brand.json` holds the name, the public address and the sign; `src/styles` has the look; `src/useCurrentStop.ts` exports `stopAt`; `src/useSettle.ts` exports `settleAt`; `src/define.ts` exports `isNew`, `factsOf` and `checkedOn`.
+A chapter is a journey past a few pictures, with words around each one, things to press, and a minigame at the end. Every site builds its chapters from this unit, so a visitor learns once how they work, and an author only writes what is in them. The public types are in `src/types.ts`; `src/index.ts` exports `Chapter`, `chapter` and `Home`; `src/SiteFrame.tsx` exports `SiteFrame`, the header and the footer around every page; `src/brand.json` holds the name, the public address and the sign; `src/styles` has the look; `src/useCurrentStop.ts` exports `stopAt` and `pictureAt`; `src/useSettle.ts` exports `settleAt`; `src/define.ts` exports `isNew`, `factsOf` and `checkedOn`.
 
 ```ts
 stopAt(sections: { id; top: number }[], line: number): id
+pictureAt(sections: { id; top: number; words: number }[], room: { top: number; bottom: number; height: number }): { id; … }
 settleAt(starts: number[], from: number, to: number, reach: number): number | undefined
 isNew(found: string | undefined, today: string): boolean   // days such as 2026-12-23
 factsOf(story: Story): Fact[]
@@ -41,6 +42,9 @@ factsOf(story: Story): Fact[]
 - CHAP-19  Every page of a site ends with a footer. It says what Whyverse and the site are about, that every fact has a source, that nothing about the visitor is sent anywhere, and who made the pictures. It has the copyright and the logo of MonkiLabs, which leads to its site. It leads to every chapter, to the other site and the page of all sites in the same language, to the source code, and back to the top.
 - CHAP-20  Every page carries what search engines and shared links show: its title with the site's name and Whyverse, what it is about, a picture, its public address, and its addresses in the other languages. The addresses start with `https://whyverse.org`, wherever the page was built for.
 - CHAP-21  A stop can keep more facts for whoever wants them. A button says how many, and opens a sheet with the stop's name, each fact with a title and a text, and at the end their sources as in CHAP-6. What is open or new is marked as in CHAP-7 and CHAP-8. The sheet opens and closes with a mouse, a finger or the keyboard, also without scripts. Escape or a press beside it closes it, and the focus is back on the button. It closes when the visitor goes on to another stop.
+- CHAP-22  Where the window is too narrow for words beside the picture, each stop brings its picture up with it. The picture then stays in the upper half, and the words slide over it, so that they have the whole window below the header to move in. There is one picture for all stops. It changes only while nobody sees it: after the words of a stop have hidden it, and before the next stop comes into the window.
+- CHAP-23  On a touch screen, nothing of a page is ever above its header, where phones show the page through the browser's address bar: the page itself stands still, and what is below the header scrolls. All else works as on any page. A new page begins at its top, an address with a place in it leads there, and going back leads to where the visitor was.
+- CHAP-24  The page looks the same to every browser before and after its scripts start. No word in it depends on what a browser knows, such as the names of languages. Otherwise the browser would throw the page away and build it again.
 
 ## The look
 

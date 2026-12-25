@@ -38,5 +38,5 @@ There is no server-side data. Three kinds of data exist:
 
 - **Acceptance tests** beside each unit prove its spec, in Jest.
 - **`packages/story/src/testing`** puts a page around a chapter and plays its minigame, for all of those tests.
-- **`apps/sites-e2e`** opens the files that go online in a browser, on a desktop and a phone and in every language: every stop down and up again, accessibility at every stop, pages without scripts, minigames with the keyboard, and every 3D scene once.
+- **`apps/sites-e2e`** opens the files that go online in a browser, on a desktop and a phone, some of it also in Safari's engine, and in every language: every stop down and up again, accessibility at every stop, pages without scripts, minigames with the keyboard, and every 3D scene once.
 - `coverage-baseline.json` keeps coverage from falling.

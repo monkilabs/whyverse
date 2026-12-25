@@ -59,6 +59,8 @@ export interface StageProps {
   load: () => Promise<SceneFile>;
   stop: string;
   moving: boolean;
+  /** Something hides the whole picture, so there is nothing to draw for. */
+  covered?: boolean;
   /** Names the picture for screen readers. */
   label: string;
   /** Shown until the 3D is ready, and where there is none. */

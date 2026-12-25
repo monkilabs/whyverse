@@ -5,28 +5,24 @@
   /* Words come in from the sides. Not `hidden`: that would make the picture's place scroll away. */
   overflow-x: clip;
   --top: calc(var(--head) + var(--bar));
-  --high: 44svh;
+  padding-top: var(--top);
+  --high: 52svh;
   /* The radius of the thing on the screen. The camera (viewOf in StageView.tsx) uses the same shares. */
-  --r: min(0.33 * var(--high), 35vw);
+  /* On a phone the lower edge of the scene is for what can be done with it. */
+  --edge: 2.5rem;
+  --r: min(0.33 * (var(--high) - var(--edge)), 35vw);
 }
 .chapter { background: var(--ink); }
 
-/* On a phone the picture has the upper part. The words come up from below and pass under it. */
-.voyage-scene {
-  position: sticky;
-  z-index: 5;
-  top: var(--top);
-  height: var(--high);
-  margin-top: var(--top);
-  overflow: clip;
-  background: var(--ink);
-}
-.voyage-scene .stage { mask-image: linear-gradient(to bottom, #000 calc(100% - 1rem), transparent); }
+/* The scene stays, and the words slide over it. On a phone it has the upper part of the screen, and comes in with its stop (`--from`, useCurrentStop.ts). */
+.voyage-way { position: absolute; z-index: 0; inset: var(--from, var(--top)) 0 0; }
+.voyage-scene { position: sticky; top: var(--top); height: var(--high); overflow: clip; }
+.voyage-scene .stage { inset: 0 0 var(--edge); mask-image: linear-gradient(to bottom, transparent, #000 4rem calc(100% - 1.5rem), transparent); }
 /* In a still, the radius of the thing is a third of the picture. So it is as large as the 3D one that takes its place, and stays clear of the words. */
 .voyage-scene .stage-still { inset: 50% auto auto 50%; width: calc(var(--r) / 0.33); height: calc(var(--r) / 0.33); max-width: none; translate: -50% -50%; }
 
 /* What can be done with the picture. */
-.toy { position: absolute; z-index: 4; inset: auto 0 0.75rem; display: grid; justify-items: center; gap: 0.5rem; padding-inline: 1rem; pointer-events: none; }
+.toy { position: absolute; z-index: 4; inset: auto 0 1.1rem; display: grid; justify-items: center; gap: 0.5rem; padding-inline: 1rem; pointer-events: none; }
 .toy > * { pointer-events: auto; }
 .toy-press { min-height: 2.75rem; padding: 0.45rem 1.25rem; font-size: 1rem; }
 .toy-says { max-width: 26rem; font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 1.125rem; line-height: 1.3; text-align: center; text-shadow: 0 0 0.6rem var(--ink), 0 0 0.25rem var(--ink); }
@@ -45,18 +41,18 @@
 .voyage input[type="range"]::-moz-range-thumb, .game input[type="range"]::-moz-range-thumb { width: 1.5rem; height: 1.5rem; border: 0; border-radius: 50%; background: var(--amber); box-shadow: 0 0 0 0.3rem var(--ink); }
 
 /* The words. */
-.opening, .stop { position: relative; z-index: 1; padding-inline: var(--side); scroll-margin-top: calc(var(--bar) + var(--high) - 1rem); }
-.opening { display: grid; align-content: start; gap: 1.25rem; padding-top: 1.75rem; padding-bottom: 4rem; min-height: 50svh; }
-.opening h1 { font-size: clamp(3.25rem, 15vw, 9.5rem); line-height: 0.92; letter-spacing: -0.04em; }
+.opening, .stop { position: relative; z-index: 1; padding-inline: var(--side); scroll-margin-top: var(--bar); }
+.opening { display: grid; align-content: start; gap: 1.25rem; }
+.opening h1 { font-size: clamp(3.25rem, min(15vw, 26svh), 9.5rem); line-height: 0.92; letter-spacing: -0.04em; }
 .opening p { font-family: var(--serif); font-weight: 300; font-size: 1.4375rem; line-height: 1.35; max-width: 30rem; margin-bottom: 1.5rem; }
 
 .onward { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; font-weight: 600; }
 .onward::after { content: "↓"; }
 
-.stop { display: grid; gap: 1.75rem; padding-block: 2rem 5rem; }
+.stop { display: grid; gap: 1.75rem; }
 .stop-main, .stop-more { display: grid; gap: 1.75rem; justify-items: start; align-content: start; }
 /* A name is as large as its longest word allows. `--letter` is how wide a letter is. */
-.stop h2 { --letter: 0.5; --room: calc(100vw - 2 * var(--side)); --most: 17vw; --tall: 46vw; font-size: min(var(--most), var(--tall) / var(--lines), var(--room) / (var(--letters) * var(--letter))); line-height: 0.92; letter-spacing: -0.035em; }
+.stop h2 { --letter: 0.5; --room: calc(100vw - 2 * var(--side)); --most: min(17vw, 26svh); --tall: 46vw; font-size: min(var(--most), var(--tall) / var(--lines), var(--room) / (var(--letters) * var(--letter))); line-height: 0.92; letter-spacing: -0.035em; }
 .tagline { margin-top: 0.8rem; font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 1.4375rem; line-height: 1.2; color: var(--mint); }
 
 /* Weights and sizes do the work, with one colour to help: mint is what matters. */
@@ -167,15 +163,26 @@
 .chapter-notes { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.75rem 3rem; padding: 2.5rem var(--side); }
 .chapter-honest { max-width: 44rem; color: var(--muted); font-size: 0.9375rem; }
 
+/* On a phone each stop first leaves the picture free. Then its words come up on a ground of their own and cover the whole screen. */
+@media (max-width: 899px) {
+  .opening, .stop { padding-top: var(--high); }
+  /* Long enough to hide the whole picture before the next one comes in. */
+  .opening, .stop { min-height: calc(var(--high) + 100svh - var(--top)); padding-bottom: 4.5rem; pointer-events: none; }
+  .stop { align-content: start; }
+  .opening::before, .stop::before { content: ""; position: absolute; z-index: -1; inset: calc(var(--high) - 1rem) 0 0; background: linear-gradient(to bottom, transparent, var(--ink) 1rem calc(100% - 4rem), transparent); }
+  /* No picture comes after the last one. */
+  .stop:last-child::before { background: linear-gradient(to bottom, transparent, var(--ink) 1rem); }
+  .opening > *, .stop > *, .opening::before, .stop::before { pointer-events: auto; }
+}
+
 @media (min-width: 900px) {
-  .voyage { --high: calc(100svh - var(--top)); --r: min(0.31 * var(--high), 19vw); --third: calc(2 * var(--r) + 1rem); }
+  .voyage { --high: calc(100svh - var(--top)); --edge: 0rem; --r: min(0.31 * var(--high), 19vw); --third: calc(2 * var(--r) + 1rem); }
   .voyage-scene .stage { mask-image: none; }
 
   .toy { inset: auto calc(50% - 13rem) 1.6rem; }
 
-  /* The scene stays, and the words slide over it: each stop is a spread of its own. */
-  .voyage-scene { z-index: 0; margin-bottom: calc(-1 * var(--high)); }
-  .opening, .stop { scroll-margin-top: var(--bar); pointer-events: none; min-height: var(--high); }
+  /* Each stop is a spread of its own. */
+  .opening, .stop { min-height: var(--high); pointer-events: none; }
   .opening > *, .stop a, .stop button, .stop summary, .stop input, .stop details[open], .stop .piece { pointer-events: auto; }
   /* The buttons of the picture lie over the words' empty middle. */
   .toy { z-index: 2; }

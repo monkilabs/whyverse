@@ -1,17 +1,13 @@
 // The look that all pages share (story.chapter, "The look"): a header that stays, things to press that can be told
 // from things to read, a page that moves only with the visitor, one pair of fonts.
 import AxeBuilder from '@axe-core/playwright';
-import { expect, type Page, test } from '@playwright/test';
-import { chapterTexts, cutWords, expectNoSideways, sharedTexts, SITES, siteTexts, WCAG } from './sites';
+import { expect, test } from '@playwright/test';
+import { chapterTexts, cutWords, expectNoSideways, scrolled, scrollPage, sharedTexts, SITES, siteTexts, WCAG } from './sites';
 
 const PAGES = SITES.flatMap(({ site, chapters }) => [
   { name: `home of ${site}`, site, path: `${site}/en/` },
   { name: `${site}/${chapters[0]?.id}`, site, path: `${site}/en/${chapters[0]?.id}/` },
 ]);
-
-const scrollTo = (page: Page, share: number) =>
-  page.evaluate((part) => window.scrollTo({ top: (document.documentElement.scrollHeight - innerHeight) * part, behavior: 'instant' }), share);
-const scrolled = (page: Page) => page.evaluate(() => Math.round(window.scrollY));
 
 for (const { name, site, path } of PAGES) {
   test.describe(name, () => {
@@ -19,7 +15,7 @@ for (const { name, site, path } of PAGES) {
       await page.goto(path);
       const header = page.locator('.site-header');
       for (const share of [0.3, 0.6, 1]) {
-        await scrollTo(page, share);
+        await scrollPage(page, { share });
         await expect(header).toBeInViewport({ ratio: 1 });
         // In sight means on top: a press in the middle of the name reaches the name.
         const link = header.getByRole('link', { name: siteTexts(site, 'en').site.name });
@@ -69,7 +65,7 @@ for (const { name, site, path } of PAGES) {
       await page.goto(path);
       await page.waitForLoadState('networkidle');
       for (const share of [0.13, 0.37, 0.52, 0.81, 0.44, 0.2]) {
-        await scrollTo(page, share);
+        await scrollPage(page, { share });
         const place = await scrolled(page);
         await page.waitForTimeout(700);
         expect(await scrolled(page)).toBe(place);
@@ -171,9 +167,9 @@ test('CHAP-2 a press on a stop leads exactly there: nothing of the stop before i
   await page.goto('universe/en/stars/');
   for (const stop of [stops[2], stops[1], stops.at(-1)]) {
     await page.locator(`.rail a[href="#${stop}"]`).click();
-    // The words begin where the header, or on a phone the picture, ends.
+    // It begins where the header ends.
     const gap = () => page.evaluate((id) => {
-      const above = Array.from(document.querySelectorAll('.site-header, .rail, .voyage-scene')).filter((element) => innerWidth < 900 || !element.matches('.voyage-scene')).map((element) => element.getBoundingClientRect().bottom);
+      const above = Array.from(document.querySelectorAll('.site-header, .rail')).map((element) => element.getBoundingClientRect().bottom);
       return Math.round((document.getElementById(id ?? '')?.getBoundingClientRect().top ?? NaN) - Math.max(...above));
     }, stop);
     await expect.poll(gap).toBeLessThanOrEqual(1);

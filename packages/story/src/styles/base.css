@@ -45,6 +45,18 @@ html {
 }
 
 body { min-height: 100svh; overflow-x: clip; }
+
+/*
+ * On a touch screen the page stands still, and everything below the header scrolls in a part of its own.
+ * Phone browsers show the page through their address bar: when the page itself scrolled, its words ran on above the header.
+ */
+@media screen and (hover: none) and (pointer: coarse) {
+  html, body { overflow: hidden; overscroll-behavior: none; }
+  .site-scroll { height: 100dvh; overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; scroll-padding-top: var(--head); }
+}
+@media screen and (hover: none) and (pointer: coarse) and (prefers-reduced-motion: no-preference) {
+  .site-scroll { scroll-behavior: smooth; }
+}
 main:focus { outline: none; }
 
 h1, h2, h3 {

@@ -112,7 +112,7 @@ jobs:
           echo "version=$version" >> "$GITHUB_OUTPUT"
           echo "Playwright version: $version"
 
-      # Chromium only. cache-maintenance.yml keeps a copy of this key on main,
+      # Chromium, and WebKit for the iPhone tests. cache-maintenance.yml keeps a copy of this key on main,
       # where every pull request can read it, so a PR restores it instead of
       # saving its own copy.
       - name: Restore Playwright browser cache
@@ -123,16 +123,16 @@ jobs:
           path: ~/.cache/ms-playwright
           # The architecture is part of the key: browser binaries are native,
           # so an x64 entry restored on an arm64 runner would not start.
-          key: playwright-${{ runner.os }}-${{ runner.arch }}-${{ steps.playwright-version.outputs.version }}
+          key: playwright-chromium-webkit-${{ runner.os }}-${{ runner.arch }}-${{ steps.playwright-version.outputs.version }}
 
       - name: Install Playwright browsers
         if: steps.gate.outputs.verdict == 'run' && steps.playwright-cache.outputs.cache-hit != 'true'
-        run: npx playwright install chromium --with-deps
+        run: npx playwright install chromium webkit --with-deps
 
       - name: Install Playwright system deps only
         # System libs aren't part of ~/.cache/ms-playwright, so install them every run.
         if: steps.gate.outputs.verdict == 'run' && steps.playwright-cache.outputs.cache-hit == 'true'
-        run: npx playwright install-deps chromium
+        run: npx playwright install-deps chromium webkit
 
       # What goes online: both sites and the entry page, under the path that
       # playwright.config.ts opens.
