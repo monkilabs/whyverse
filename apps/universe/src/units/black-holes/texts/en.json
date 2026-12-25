@@ -61,7 +61,7 @@
     "hole-what": "A black hole pulls so hard that <big>not even light</big> gets away.",
     "hole-why": {
       "title": "What can hold on to light?",
-      "text": "Gravity bends space, and light has to follow the bend. Starlight that passes close by the Sun arrives a little bent. The more mass there is in a small space, the stronger the bend. Squeeze the core of a heavy star into a ball as wide as a city, and space around it is bent so much that <glow>every way out leads back in</glow>. That is a black hole. Nothing holds the light. It finds no way out. Most began when a heavy star died."
+      "text": "Gravity bends space, and light has to follow the bend. Starlight that passes the Sun arrives a little bent. The more mass there is in a small space, the stronger the bend. When a very heavy star dies, its core falls in, and nothing is strong enough to stop it. In the end, space around it is bent so much that <glow>every way out leads back in</glow>. That is a black hole. Light that gets inside goes straight on, and still finds no way out."
     },
     "hole-horizon": {
       "front": "Where does it begin?",
@@ -99,7 +99,7 @@
     "photo-when": "In 2019, we saw one <big>for the first time</big>: M87*, a giant 55 million light-years away.",
     "photo-why": {
       "title": "Why does it take the whole Earth?",
-      "text": "The wider a telescope, the finer the detail. For this one, it would have to be as wide as our planet. But a mirror needn’t be whole. What gives the detail is <glow>the tiny delay</glow> between a wave’s arrival at one edge and at the other. So telescopes on several continents recorded the same radio waves, each with an atomic clock. A computer compared them in pairs and worked out where each wave had come from. The more pairs, the fewer gaps in the picture."
+      "text": "You hear where a sound comes from, because it reaches one ear a moment before the other. The farther apart the ears, the more exactly that works. Telescopes can do the same with radio waves. For something this small and far away, the “ears” had to be on different continents. Each recorded the same waves, with an atomic clock. A computer compared the recordings in pairs, and <glow>the tiny delays</glow> told it from which point each wave had come. Many pairs make a picture."
     },
     "photo-shadow": "The ring is hot gas that circles the hole and glows. The dark spot is the hole’s <glow>shadow</glow>, about twice as big as the hole itself.",
     "asleep-gaia": "In December 2026, the Gaia mission found <big>23 sleeping black holes</big> at once. Nothing falls into them, so nothing glows.",

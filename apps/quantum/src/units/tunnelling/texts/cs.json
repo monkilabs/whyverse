@@ -63,7 +63,7 @@
     "hand-circuit": "John Clarke, Michel Devoret a John Martinis postavili elektrický obvod <big>velký jako čip do dlaně</big>. Skrz zeď prošel celý najednou.",
     "hand-why": {
       "title": "Co prošlo jakou zdí?",
-      "text": "V supravodiči se miliardy elektronů pohybují jako jeden celek, jako jediná velká částice. Tahle měla dva stavy: chycená, bez jakéhokoli napětí, nebo volná, a pak se dalo napětí změřit. Mezi nimi stála zeď, ne z kamene, ale z energie: aby se uvolnila, potřebovala <glow>víc energie, než měla</glow>. Trochu může půjčit teplo. Ti tři proto obvod ochladili skoro na absolutní nulu, až nebylo co si půjčit. Napětí se stejně objevilo. Všechny ty elektrony najednou prošly zdí."
+      "text": "V supravodiči se miliardy elektronů pohybují jako jeden celek, jako jediná velká částice. V tomhle obvodu byla navíc <glow>tenká vrstva, která nevede</glow>. Dokud byla ta velká částice chycená, tekl proud bez napětí. Na volnost potřebovala víc energie, než měla: to byla ta zeď. Jakmile byla volná, objevilo se napětí. Energii může půjčit teplo. Ti tři proto obvod ochladili skoro na absolutní nulu, až nebylo co si půjčit. Napětí se stejně objevilo. Všechny ty elektrony najednou prošly zdí."
     },
     "hand-use": {
       "front": "Proč je to důležité?",

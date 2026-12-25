@@ -73,7 +73,7 @@
     "qubit-what": "Obyčejný bit je <big>0 nebo 1</big>. Qubit může být <big>0 i 1</big> naráz, dokud se někdo nepodívá.",
     "qubit-why": {
       "title": "K čemu je mnoho odpovědí, když pohled dá jen jednu?",
-      "text": "Máte klíč a čtvery dveře a on pasuje jen do jedněch. Zkoušeli byste je jedny po druhých. Qubity zkusí všechny čtvery najednou, jako směs čtyř vln. Kde klíč pasuje, tam se vlna <glow>převrátí vzhůru nohama</glow>: z vrcholu je dolík. Vidět to zatím není. Pak se ale vlny potkají a všechno, co mají společné, se zruší. Zbude jen ta, která se liší: odpověď. Nikdo ty dveře nemusel znát, jen umět zkusit klíč. Takové triky známe jen pro několik druhů úloh."
+      "text": "Máte klíč a čtvery dveře a on pasuje jen do jedněch. Zkoušeli byste je jedny po druhých. Qubity zkusí všechny čtvery najednou, jako směs čtyř vln. Kde klíč pasuje, tam se vlna <glow>převrátí vzhůru nohama</glow>: z vrcholu je dolík. Vidět to zatím není. Pak se vlny pošlou cestami postavenými tak, že se stejné navzájem zruší. Zbude jen ta, která se liší: odpověď. Nikdo ty dveře nemusel znát, jen umět zkusit klíč. Takové triky známe jen pro několik druhů úloh."
     },
     "qubit-shy": {
       "title": "Snadno je něco vyruší",

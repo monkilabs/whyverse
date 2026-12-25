@@ -61,7 +61,7 @@
     "sun-core": "Deep in the Sun, nuclei of atoms join. That is why it shines, and <big>that is where neutrinos are born</big>. They fly straight out.",
     "sun-why": {
       "title": "How were the missing ones found?",
-      "text": "How many the Sun must send, one can work out from its light. For decades, detectors caught only a third of that. But they could see just one of the three kinds of neutrino. Then a tank in a Canadian mine was filled with heavy water. Its hydrogen has an extra neutron in the core, and that one sits loosely. <glow>Any of the three kinds can knock it off</glow>. Suddenly the number was right. None was missing: two thirds had turned into the other kinds."
+      "text": "When hydrogen becomes helium, some protons turn into neutrons, and each time a neutrino flies off. So the Sun’s light tells how many there must be. For decades, detectors caught only a third. But they saw only one kind of three. Then a tank in a Canadian mine was filled with heavy water. Its hydrogen has an extra neutron that sits loosely, and <glow>any of the three kinds can knock it off</glow>. Suddenly the number was right. Two thirds had turned into the other kinds."
     },
     "sun-flux": {
       "number": "60 billion",
@@ -70,7 +70,7 @@
     "change-three": "There are <big>three kinds</big> of neutrino. As they fly, one kind <glow>turns into another</glow> and back again.",
     "change-why": {
       "title": "What has changing to do with weight?",
-      "text": "A neutrino is a mixture of three waves, and its kind depends on how they add up. If all three were equally heavy, they would stay in step, and nothing would ever change. But they are <glow>not equally heavy</glow>. So one gets ahead and another falls behind, like clocks that don’t run quite the same. The mixture shifts, and after a while it is another kind. That can only happen if there is a mass. So whoever sees them change knows that they weigh something."
+      "text": "In the quantum world, every particle is also a wave. A neutrino is even a mixture of three waves, and its kind depends on how they add up. If all three had the same mass, they would stay in step, and nothing would ever change. But their masses <glow>are not the same</glow>. So one gets ahead and another falls behind, like clocks that don’t run quite alike. The mixture shifts, and after a while it is another kind. So change means mass."
     },
     "change-tank": "In 1998 a tank with 50,000 tonnes of water, deep in a Japanese mine, gave it away. From the far side of the Earth came fewer of one kind than from above. The Earth can’t have stopped them: it stops hardly any. So they had changed on the longer way.",
     "ice-cube": {
@@ -82,7 +82,7 @@
       "text": "By waiting, with a lot of ice. Trillions of neutrinos pass, and now and then one does hit the core of an atom. A charged particle flies out, and it is faster than light itself, which is slowed down in ice. Like a boat that overtakes its own waves, it draws <glow>a wake behind it, and that wake is blue light</glow>. One sensor after another flashes, and the order tells where the neutrino came from. Hits are so rare that it takes a whole glacier."
     },
     "ice-deep": "The sensors hang <glow>1,450 to 2,450 metres</glow> deep. Down there it is dark, and the ice is some of the purest on Earth.",
-    "far-bert": "<big>Bert and Ernie</big> are what the team called two neutrinos with a huge energy. In 2013 they were the first sign that some come <glow>from far out in space</glow>.",
+    "far-bert": "<big>Bert and Ernie</big> are what the team called two neutrinos with a huge energy. In 2013 they were the first sign that ones this strong come <glow>from far out in space</glow>.",
     "far-1987": {
       "title": "The star that sent word ahead",
       "text": "In 1987 we saw a star explode just outside our galaxy. Two to three hours before its light, 25 neutrinos arrived within 13 seconds."

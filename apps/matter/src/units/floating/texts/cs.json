@@ -54,7 +54,7 @@
     "pairs-pair": "V mrazu se elektrony <big>spojí do dvojic</big>. Všechny dvojice se pohybují společně a <glow>žádná do ničeho nenarazí</glow>.",
     "pairs-why": {
       "title": "Proč se spárují a k čemu to je?",
-      "text": "Pomůžou atomy. Jsou kladné, a když kolem proběhne elektron, trochu je k sobě stáhne a kladný náboj, který se za ním nahromadí, přitáhne druhý elektron. Takový pár je velký: mezi ty dva by se vešel milion dalších. Všechny páry jsou proto propletené, jako lidé, kteří se drží za ruce přes celý dav. <glow>Žádný nemůže jít jinam než ostatní.</glow> Třesoucí se atom ani chyba v krystalu už nezastaví jen jeden elektron. Musely by roztrhnout pár, a na to jsou v mrazu slabé."
+      "text": "Pomůžou atomy. V kovu jsou kladné, protože část elektronů odevzdaly. Když kolem elektron proběhne, trochu je k sobě stáhne a nahromaděný kladný náboj přitáhne druhý. Takový pár je velký: mezi ty dva by se vešel milion dalších elektronů. Všechny páry jsou proto propletené, jako lidé, kteří se drží za ruce přes celý dav. <glow>Žádný nemůže jít jinam než ostatní.</glow> Třesoucí se atom nebo chyba v krystalu by musely pár roztrhnout, aby ho zastavily, a na to jsou v mrazu slabé."
     },
     "pairs-late": {
       "front": "Pochopili to hned?",
@@ -72,7 +72,7 @@
     "race-ceramic": "75 let to šlo jen v extrémním mrazu. V roce 1986 zkusili Georg Bednorz a Alex Müller <big>keramiku</big> a ta zvládla <glow>asi 30 stupňů</glow> nad absolutní nulou. Další se brzy dostali přes 77.",
     "race-why": {
       "title": "Co na tom překvapilo?",
-      "text": "Teplo páry roztrhne. V kovech se při všem hledání nepodařilo dostat dál než asi 23 stupňů nad absolutní nulu. Bednorz a Müller měli jiný nápad. Hledali materiály, ve kterých elektrony <glow>velmi silně tahají za atomy</glow>, protože z toho páry vznikají. Našli je mezi keramikami. Keramika většinou nevede. Když se do ní ale přidá pár jiných atomů, elektrony v ní běhat můžou. Od 77 stupňů, což je −196 °C, stačí na chlazení levný tekutý dusík. Co tam páry drží, zatím nikdo úplně nevysvětlil."
+      "text": "Teplo páry roztrhne. V kovech se při všem hledání nepodařilo dostat dál než asi 23 stupňů nad absolutní nulu. Bednorz a Müller měli jiný nápad. Hledali materiály, ve kterých elektrony <glow>velmi silně tahají za atomy</glow>, protože z toho páry vznikají. Našli je mezi keramikami. Keramika většinou nevede. Když se do ní ale přidá pár jiných atomů, elektrony v ní běhat můžou. Od 77 stupňů, což je −196 °C, stačí na chlazení levný tekutý dusík. Jestli tam páry drží opravdu atomy, nikdo s jistotou neví."
     },
     "race-room": {
       "title": "A u vás v obýváku?",

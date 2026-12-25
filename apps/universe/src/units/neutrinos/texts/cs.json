@@ -61,7 +61,7 @@
     "sun-core": "Hluboko ve Slunci se spojují jádra atomů. Proto svítí a <big>právě tam vznikají neutrina</big>. Letí rovnou ven.",
     "sun-why": {
       "title": "Jak se ta chybějící našla?",
-      "text": "Kolik jich Slunce musí posílat, se dá spočítat z jeho světla. Detektory desítky let zachycovaly jen třetinu. Uměly ale vidět jen jeden ze tří druhů neutrin. Pak se v kanadském dole naplnila nádrž těžkou vodou. Její vodík má v jádru neutron navíc a ten drží jen volně. <glow>Urazit ho může kterýkoli ze tří druhů</glow>. Najednou počet seděl. Žádné nechybělo: dvě třetiny se změnily v ty ostatní druhy."
+      "text": "Když se vodík mění v helium, stanou se z některých protonů neutrony a pokaždé přitom odletí neutrino. Kolik jich musí být, tedy prozradí sluneční světlo. Detektory desítky let zachycovaly jen třetinu. Uměly ale vidět jen jeden ze tří druhů. Pak se v kanadském dole naplnila nádrž těžkou vodou. Její vodík má navíc neutron, který drží jen volně, a <glow>urazit ho může kterýkoli ze tří druhů</glow>. Najednou počet seděl. Dvě třetiny se změnily v ostatní druhy."
     },
     "sun-flux": {
       "number": "60 miliard",
@@ -70,7 +70,7 @@
     "change-three": "Neutrina jsou <big>tři druhy</big>. Za letu se jeden druh <glow>mění v jiný</glow> a zase zpátky.",
     "change-why": {
       "title": "Co má proměna společného s vahou?",
-      "text": "Neutrino je směs tří vln a jeho druh záleží na tom, jak se ty tři sečtou. Kdyby byly všechny stejně těžké, držely by krok a nic by se nikdy nezměnilo. Jenže <glow>stejně těžké nejsou</glow>. Jedna se proto předbíhá a jiná opožďuje, jako troje hodiny, které nejdou úplně stejně. Směs se cestou posouvá a po chvíli je z ní jiný druh. To jde jen tehdy, když tam nějaká hmotnost je. Kdo vidí, že se mění, ten ví, že něco váží."
+      "text": "V kvantovém světě je každá částice také vlna. Neutrino je dokonce směs tří vln a jeho druh záleží na tom, jak se sečtou. Kdyby měly všechny tři stejnou hmotnost, držely by krok a nic by se nikdy nezměnilo. Jejich hmotnosti ale <glow>stejné nejsou</glow>. Jedna se proto předbíhá a jiná opožďuje, jako hodiny, které nejdou úplně stejně. Směs se posouvá a po chvíli je z ní jiný druh. Kdo se mění, má tedy hmotnost."
     },
     "change-tank": "V roce 1998 to prozradila nádrž s 50 000 tunami vody hluboko v japonském dole. Z druhé strany Země přilétalo jednoho druhu méně než shora. Země je zastavit nemohla, ta nezastaví skoro žádné. Na delší cestě se tedy proměnily.",
     "ice-cube": {
@@ -82,7 +82,7 @@
       "text": "Čekáním a spoustou ledu. Proletí biliony neutrin a čas od času přece jen jedno trefí jádro atomu. Vyletí nabitá částice a je rychlejší než samo světlo, které led zpomaluje. Jako loď, která předhání vlastní vlny, za sebou táhne <glow>brázdu a tou brázdou je modré světlo</glow>. Čidla se rozsvěcují jedno po druhém a z pořadí se pozná, odkud neutrino přiletělo. Zásahy jsou tak vzácné, že je na ně potřeba celý ledovec."
     },
     "ice-deep": "Čidla visí v hloubce <glow>1 450 až 2 450 metrů</glow>. Je tam tma a led patří k nejčistším na Zemi.",
-    "far-bert": "<big>Bert a Ernie.</big> Tak tým pojmenoval dvě neutrina s obrovskou energií. V roce 2013 byla první známkou, že některá letí <glow>z hlubokého vesmíru</glow>.",
+    "far-bert": "<big>Bert a Ernie.</big> Tak tým pojmenoval dvě neutrina s obrovskou energií. V roce 2013 byla první známkou, že tak silná k nám letí <glow>z hlubokého vesmíru</glow>.",
     "far-1987": {
       "title": "Hvězda, která se ohlásila předem",
       "text": "V roce 1987 jsme viděli vybuchnout hvězdu kousek za naší galaxií. Dvě až tři hodiny před jejím světlem dorazilo během 13 sekund 25 neutrin."

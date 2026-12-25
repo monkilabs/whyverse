@@ -51,7 +51,7 @@
     "share-dark": "Asi <big>27 %</big> je temná hmota. A <big>68 %</big> temná energie. „Temná“ znamená jen to, že nevíme, co je zač.",
     "share-why": {
       "title": "Jak se dá zvážit neznámé?",
-      "text": "Nejstarší světlo na nebi má skvrny. Jsou od zvuku, který běžel horkým mladým vesmírem, a tak se dá spočítat, jak byly velké. Jak velké se nám zdají, záleží na tom, jak světlo cestou ohýbá prostor, a prostor ohýbá <glow>všechno, co v něm je</glow>. Skvrny jsou tedy váha na celý vesmír. Co vidíme, je z výsledku 5 procent. Temná hmota, kterou známe podle tahu, dělá 27. Zbytek prostor rozhání: temná energie. Počítá se také, protože prostor ohýbá i energie."
+      "text": "Nejstarší světlo na nebi je záře horkého mladého vesmíru. Zvukové vlny v ní nechaly skvrny. Na běh měly jen určitý čas, a tak se dá velikost skvrn spočítat. Jak velké se nám zdají, záleží na tom, jak jejich světlo ohýbá prostor, a prostor ohýbá <glow>všechno, co v něm je</glow>. Skvrny jsou tedy váha na celý vesmír. Co vidíme, je z výsledku 5 procent. Temná hmota, kterou známe podle tahu, dělá 27. Zbytek je temná energie a ta prostor rozhání."
     },
     "share-us": {
       "number": "5 %",
@@ -74,7 +74,7 @@
     "push-faster": "Prostor se natahuje, a to <big>čím dál rychleji</big>. Jako by na něj něco zevnitř tlačilo.",
     "push-why": {
       "title": "Co prozradily slabé hvězdy?",
-      "text": "Jeden druh hvězd vybuchuje vždycky stejně jasně. Čím slaběji výbuch vypadá, tím déle jeho světlo letělo. Prostor, který roste, světlo natahuje a dělá ho červenějším, barva tedy prozradí, o kolik od té doby narostl. Kdyby gravitace růst brzdila, býval dřív rychlejší a světlo by <glow>potřebovalo míň času</glow>. Bylo ale slabší: trvalo to déle. Růst tedy býval pomalejší a teď zrychluje. V roce 2011 za to byla Nobelova cena. Co ho pohání, neví nikdo."
+      "text": "Jeden druh hvězd vybuchuje vždycky stejně jasně. Podle toho, jak slabě výbuch vypadá, se tedy pozná, jak dlouho jeho světlo letělo. Prostor, který roste, světlo natahuje a dělá ho červenějším, barva tedy prozradí, o kolik od té doby narostl. Všichni čekali, že gravitace růst brzdí. Světlo ale bylo slabší: prostoru to <glow>trvalo déle</glow>, než tolik narostl. Dřív tedy rostl pomaleji než dnes. Něco ho pohání. V roce 2011 za to byla Nobelova cena. Co to je, neví nikdo."
     },
     "push-raisin": "Představte si vánočku v troubě. Rozinky zůstávají na svém místě v těstě. <glow>Roste těsto</glow> a každá rozinka vidí, jak se jí ostatní vzdalují.",
     "doubt-map": "V dubnu 2026 dokončil teleskop DESI <big>největší 3D mapu</big> vesmíru, přes 47 milionů galaxií a kvasarů.",

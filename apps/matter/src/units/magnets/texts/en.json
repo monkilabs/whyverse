@@ -45,7 +45,7 @@
     "spins-tiny": "Every electron is <big>a tiny magnet</big>. In iron, <glow>whole crowds of them agree on one direction</glow>, and their forces add up.",
     "spins-why": {
       "title": "Why do they agree in iron?",
-      "text": "In most atoms, electrons come in pairs, one pointing up and one down, and cancel each other. An iron atom has a few without a partner, so it is a small magnet. Why do neighbours agree? Electrons that point the same way keep more distance and repel each other less. That saves energy. But it has a price: they can’t share a place, so some must move higher. In most metals that costs too much. In iron, free places are near, and <glow>agreeing pays off</glow>."
+      "text": "In most atoms, electrons come in pairs, one up and one down, and cancel out. An iron atom has a few without a partner: a small magnet. Why do neighbours agree? Electrons that point the same way keep apart and repel each other less. That saves energy. But two of the same direction never fit in one place, so some must move higher. In most metals that costs too much. In iron, free places are near, and <glow>agreeing pays off</glow>."
     },
     "spins-hot": {
       "front": "Can you switch a magnet off?",

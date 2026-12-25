@@ -52,7 +52,7 @@
     "energy-blue": "A <blue>blue</blue> photon carries more energy than a <red>red</red> one. The shorter the wave, the harder the hit.",
     "energy-why": {
       "title": "Why does a short wave hit harder?",
-      "text": "Shake a rope lazily, and you get long waves. For short ones you must shake it fast, and that takes more strength. With light it is the same: <glow>the shorter the wave, the faster it swings</glow>, and the larger each portion. Your skin can tell. Under a warm red lamp you can sit for hours without a sunburn. Ultraviolet light swings faster than violet, and each photon can break molecules in the skin. It isn’t the amount that counts, but the single portion."
+      "text": "Shake a rope lazily, and you get long waves. For short ones you must shake it fast, and that takes more strength. With light it is the same, and that is a basic rule of nature: <glow>the shorter the wave, the faster it swings</glow>, and the larger each portion. Your skin can tell. Under a warm red lamp you can sit for hours without a sunburn. Ultraviolet light swings faster than violet, and each photon can break molecules in the skin."
     },
     "energy-family": {
       "1": "Radio: long, lazy waves",

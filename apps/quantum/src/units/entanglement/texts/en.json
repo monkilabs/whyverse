@@ -43,7 +43,7 @@
     "twins-grey": "Imagine two balls that are both <big>grey</big>, until you look at one. It turns white. In the same moment the other one is <big>black</big>.",
     "twins-why": {
       "title": "How do two get linked?",
-      "text": "They have to be made together. When a laser shines into a certain crystal, now and then one photon turns into two. Nature keeps accounts: together, the two must have what the one had. How it is shared out stays open. Light swings in a direction, and a filter as in sunglasses tests it: it gets through, or it doesn’t. Each alone answers by pure chance, because <glow>neither has a direction yet</glow>. But the account must come out right, so the other one fits."
+      "text": "They have to be made together. When a laser shines into a certain crystal, now and then one photon turns into two. Nature keeps accounts: together, the two must have what the one had. Light swings in a direction, and a filter tests it: it gets through, or it doesn’t. Each alone answers by pure chance, because <glow>neither has a direction yet</glow>. But the account must come out right, so the other fits: always the same, or always the opposite, depending on the crystal."
     },
     "twins-word": {
       "front": "What is that called?",
@@ -67,7 +67,7 @@
     "key-how": "Whoever listens in on quantum light <big>changes it</big>. There is no way around that. So listening in never goes unnoticed.",
     "key-why": {
       "title": "Why can’t a spy just read along?",
-      "text": "The key is sent photon by photon. Each is a one or a zero, and there are <glow>two ways to measure it</glow>, with the filter upright or slanted. The wrong way gives a chance answer and changes the photon for good. The receiver has to guess too. Afterwards the two tell each other how they measured, and keep the photons where it was the same. A spy had to guess as well, and changed some of those. A few digits compared, and they notice."
+      "text": "The key is sent photon by photon. Each is a one or a zero, and the sender sets it either <glow>upright or slanted</glow>. Whoever reads it with the wrong filter gets a chance answer and changes the photon. The receiver doesn’t know the setting either and has to guess. Afterwards the two tell each other their settings, and keep the photons where these were the same. A spy had to guess as well, and changed some of those. A few digits compared, and they notice."
     },
     "key-use": {
       "front": "Does anybody use it?",

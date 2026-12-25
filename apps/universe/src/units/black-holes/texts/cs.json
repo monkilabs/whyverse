@@ -61,7 +61,7 @@
     "hole-what": "Černá díra přitahuje tak silně, že neuteče <big>ani světlo</big>.",
     "hole-why": {
       "title": "Co udrží i světlo?",
-      "text": "Gravitace ohýbá prostor a světlo ten ohyb musí sledovat. Je to znát i u Slunce: světlo hvězd, které projde těsně kolem, dorazí trochu ohnuté. Čím víc hmoty na malém místě, tím větší ohyb. Když se jádro těžké hvězdy smáčkne do koule široké jako město, prostor kolem se ohne tak, že <glow>každá cesta ven vede zase dovnitř</glow>. To je černá díra. Světlo nic nedrží. Jen nenajde cestu ven. Většina černých děr vznikla právě takhle, když zemřela těžká hvězda."
+      "text": "Gravitace ohýbá prostor a světlo ten ohyb musí sledovat. Světlo hvězd, které projde těsně kolem Slunce, dorazí trochu ohnuté. Čím víc hmoty na malém místě, tím větší ohyb. Když zemře velmi těžká hvězda, její jádro se zhroutí a nic nemá dost síly, aby ho zastavilo. Nakonec je prostor kolem ohnutý tak, že <glow>každá cesta ven vede zase dovnitř</glow>. To je černá díra. Světlo, které se dostane dovnitř, letí pořád rovně, a přesto cestu ven nenajde."
     },
     "hole-horizon": {
       "front": "Kde začíná?",
@@ -99,7 +99,7 @@
     "photo-when": "V roce 2019 jsme jednu viděli <big>poprvé</big>: M87*, obra 55 milionů světelných let odsud.",
     "photo-why": {
       "title": "Proč je k tomu potřeba celá Země?",
-      "text": "Čím širší dalekohled, tím jemnější podrobnosti. Na tenhle obrázek by musel být široký jako naše planeta. Zrcadlo ale nemusí být celé. Podrobnosti prozradí <glow>nepatrné zpoždění</glow>, s jakým vlna dorazí k jednomu a ke druhému okraji. Dalekohledy na několika kontinentech proto nahrály stejné rádiové vlny, každý s atomovými hodinami. Počítač je po dvojicích porovnal a spočítal, odkud která vlna přišla. Čím víc dvojic, tím míň mezer v obrázku."
+      "text": "Odkud přichází zvuk, slyšíte díky tomu, že k jednomu uchu dorazí o chvilku dřív než ke druhému. Čím dál od sebe uši jsou, tím přesnější to je. Dalekohledy to umí s rádiovými vlnami. Na něco tak malého a dalekého musely být „uši“ na různých kontinentech. Každé nahrálo stejné vlny a měřilo čas atomovými hodinami. Počítač nahrávky po dvojicích porovnal a <glow>nepatrná zpoždění</glow> mu prozradila, ze kterého místa která vlna přišla. Z mnoha dvojic je obrázek."
     },
     "photo-shadow": "Prstenec je horký plyn, který kolem díry krouží a žhne. Tmavá skvrna je její <glow>stín</glow>, asi dvakrát větší než díra sama.",
     "asleep-gaia": "V prosinci 2026 našla mise Gaia najednou <big>23 spících černých děr</big>. Nic do nich nepadá, a tak nic nezáří.",

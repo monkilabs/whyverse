@@ -54,7 +54,7 @@
     "pairs-pair": "In the cold, the electrons <big>pair up</big>. All pairs move together, and <glow>none of them bumps into anything</glow>.",
     "pairs-why": {
       "title": "Why do they pair up, and what for?",
-      "text": "The atoms help. They are positive, so an electron that runs past draws them together, and the extra charge in its wake attracts a second one. Such a pair is large: a million other electrons fit in between. So all pairs are tangled up, like people who hold hands across a crowd. <glow>None can go another way than the rest.</glow> A jiggling atom or a fault can’t stop just one any more. It would have to tear a pair apart, and is too weak."
+      "text": "The atoms help. In a metal they are positive, because they gave electrons away. A passing electron draws them together, and the extra charge attracts a second one. Such a pair is large: a million other electrons fit in between. So all pairs are tangled, like people who hold hands across a crowd. <glow>None can go another way than the rest.</glow> A jiggling atom or a fault would have to tear a pair apart to stop it, and in the cold it is too weak."
     },
     "pairs-late": {
       "front": "Did they understand it right away?",
@@ -72,7 +72,7 @@
     "race-ceramic": "For 75 years it only worked in extreme cold. In 1986 Georg Bednorz and Alex Müller tried <big>a ceramic</big>, and it managed <glow>about 30 degrees</glow> above absolute zero. Others soon got past 77.",
     "race-why": {
       "title": "What was the surprise?",
-      "text": "Warmth breaks the pairs apart. In metals, nobody got beyond about 23 degrees above absolute zero. Bednorz and Müller looked for something else: materials in which electrons <glow>pull at the atoms very strongly</glow>, because that is what makes the pairs. They found them among ceramics. A ceramic usually doesn’t conduct, but with a few other atoms in it, electrons can run. From 77 degrees up, or −196 °C, cheap liquid nitrogen is cold enough. What holds the pairs together there, nobody has fully explained."
+      "text": "Warmth breaks the pairs apart. In metals, nobody got beyond about 23 degrees above absolute zero. Bednorz and Müller looked for something else: materials in which electrons <glow>pull at the atoms very strongly</glow>, because that is what makes the pairs. They found them among ceramics. A ceramic usually doesn’t conduct, but with a few other atoms in it, electrons can run. From 77 degrees up, or −196 °C, cheap liquid nitrogen is cold enough. Whether atoms really hold the pairs together there, nobody knows."
     },
     "race-room": {
       "title": "And in your living room?",

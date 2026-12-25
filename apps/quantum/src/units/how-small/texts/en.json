@@ -62,7 +62,7 @@
     "cloud-not": "You often see electrons drawn like little planets. That’s <big>wrong</big>. An electron is more like a cloud, spread out all around the core.",
     "cloud-why": {
       "title": "Why has it no fixed place?",
-      "text": "Because an electron is also a wave, and a wave isn’t at one point. The chapter on the double slit shows how one knows. The wave says where one will probably find the electron: where it is strong, often, where it is weak, hardly ever. The core holds the wave, as the two ends hold a guitar string. And a wave that is held <glow>has to fit</glow>. So a string can play only certain notes, and an atom can have only certain clouds."
+      "text": "Because an electron is also a wave, as the chapter on the double slit shows, and a wave isn’t at one point. Where the wave is strong, one will often find the electron, where it is weak, hardly ever. Why doesn’t the core pull it all the way in? The less room a wave has, the shorter it gets, and <glow>a short wave means high speed</glow>. So the closer in, the wilder the electron. Where the two balance, that is how large the cloud is."
     },
     "cloud-shapes": "With more energy, the cloud takes on new shapes. Only <glow>certain ones</glow> are allowed.",
     "core-size": {

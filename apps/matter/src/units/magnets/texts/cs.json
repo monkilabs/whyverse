@@ -45,7 +45,7 @@
     "spins-tiny": "Každý elektron je <big>maličký magnet</big>. V železe se jich <glow>celé davy shodnou na jednom směru</glow> a jejich síly se sečtou.",
     "spins-why": {
       "title": "Proč se v železe shodnou?",
-      "text": "Ve většině atomů jsou elektrony ve dvojicích, jeden míří nahoru a druhý dolů, a tak se vyruší. Atom železa má pár elektronů bez partnera, a proto je každý atom malý magnet. Proč se shodnou sousedé? Elektrony, které míří stejně, si drží větší odstup a míň se odpuzují. To šetří energii. Má to ale cenu: nemůžou sdílet jedno místo, a tak některé musí na vyšší. Ve většině kovů to stojí moc. V železe jsou volná místa hned vedle a <glow>shodnout se vyplatí</glow>."
+      "text": "Ve většině atomů jsou elektrony ve dvojicích, jeden míří nahoru a druhý dolů, a tak se vyruší. Atom železa má pár elektronů bez partnera, a proto je každý atom malý magnet. Proč se shodnou sousedé? Elektrony, které míří stejně, si drží větší odstup a míň se odpuzují. To šetří energii. Dva se stejným směrem se ale na jedno místo nevejdou, a tak některé musí výš. Ve většině kovů to stojí moc. V železe jsou volná místa hned vedle a <glow>shodnout se vyplatí</glow>."
     },
     "spins-hot": {
       "front": "Dá se magnet vypnout?",

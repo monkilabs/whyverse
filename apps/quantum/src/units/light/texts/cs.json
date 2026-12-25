@@ -52,7 +52,7 @@
     "energy-blue": "<blue>Modrý</blue> foton nese víc energie než <red>červený</red>. Čím kratší vlna, tím silnější náraz.",
     "energy-why": {
       "title": "Proč krátká vlna udeří víc?",
-      "text": "Když líně pohupujete lanem, vzniknou dlouhé vlny. Na krátké musíte třást rychle a to stojí víc síly. Se světlem je to stejné: <glow>čím kratší vlna, tím rychleji kmitá</glow> a tím větší je každá porce. Kůže to pozná. Pod teplou červenou lampou můžete sedět hodiny a nespálíte se. Ultrafialové světlo kmitá rychleji než fialové a každý foton má dost síly, aby v kůži rozbil molekuly. Nezáleží tedy na tom, kolik světla je, ale jak silná je jednotlivá porce."
+      "text": "Když líně pohupujete lanem, vzniknou dlouhé vlny. Na krátké musíte třást rychle a to stojí víc síly. Se světlem je to stejné a je to jedno ze základních pravidel přírody: <glow>čím kratší vlna, tím rychleji kmitá</glow> a tím větší je každá porce. Kůže to pozná. Pod teplou červenou lampou můžete sedět hodiny a nespálíte se. Ultrafialové světlo kmitá rychleji než fialové a každý foton má dost síly, aby v kůži rozbil molekuly. Nezáleží tedy na tom, kolik světla je, ale jak silná je jednotlivá porce."
     },
     "energy-family": {
       "1": "Rádio: dlouhé líné vlny",
