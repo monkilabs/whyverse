@@ -46,14 +46,16 @@
   .doors > li { display: grid; grid-column: span 3; }
   .door { min-height: clamp(20rem, 56svh, 32rem); }
   .doors .door-words { padding: 2rem var(--end) var(--foot) 2rem; --end: 2rem; --foot: 2rem; }
-  /* Rows of 2, 3, 2 and 2 for nine chapters, and of 2, 2, 2 and 2 for eight. */
+  /* Rows of 2, 3, 2 and 3 for ten chapters, of 2, 3, 2 and 2 for nine, and of 2, 2, 2 and 2 for eight. */
   .doors > :nth-child(1) { grid-column: span 4; }
   .doors > :nth-child(2) { grid-column: span 2; }
   .doors[data-count="9"] > :is(:nth-child(3), :nth-child(4), :nth-child(5), :nth-child(6)) { grid-column: span 2; }
   .doors[data-count="9"] > :nth-child(7) { grid-column: span 4; }
+  .doors[data-count="10"] > :nth-child(n + 3) { grid-column: span 2; }
+  .doors[data-count="10"] > :nth-child(7) { grid-column: span 4; }
   .doors[data-count="8"] > :nth-child(5) { grid-column: span 2; }
   .doors[data-count="8"] > :nth-child(6) { grid-column: span 4; }
   /* What stands at the edge of the page is in line with everything else at that edge. */
-  .doors > :first-child .door-words, .doors[data-count="9"] > :is(:nth-child(3), :nth-child(6), :nth-child(8)) .door-words, .doors[data-count="8"] > :nth-child(odd) .door-words { padding-left: var(--side); }
-  .doors > :nth-child(2) .door-words, .doors[data-count="9"] > :is(:nth-child(5), :nth-child(7), :nth-child(9)) .door-words, .doors[data-count="8"] > :nth-child(even) .door-words { --end: var(--side); }
+  .doors > :first-child .door-words, .doors[data-count="9"] > :is(:nth-child(3), :nth-child(6), :nth-child(8)) .door-words, .doors[data-count="10"] > :is(:nth-child(3), :nth-child(6), :nth-child(8)) .door-words, .doors[data-count="8"] > :nth-child(odd) .door-words { padding-left: var(--side); }
+  .doors > :nth-child(2) .door-words, .doors[data-count="9"] > :is(:nth-child(5), :nth-child(7), :nth-child(9)) .door-words, .doors[data-count="10"] > :is(:nth-child(5), :nth-child(7), :nth-child(10)) .door-words, .doors[data-count="8"] > :nth-child(even) .door-words { --end: var(--side); }
 }
