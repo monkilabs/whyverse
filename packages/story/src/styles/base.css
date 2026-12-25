@@ -45,8 +45,9 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+/* Only once the page stands where its address leads: nobody wants to glide through a whole chapter first (PageBody.tsx). */
 @media (prefers-reduced-motion: no-preference) {
-  html { scroll-behavior: smooth; }
+  html[data-started], html[data-started] .site-scroll { scroll-behavior: smooth; }
 }
 
 body { min-height: 100svh; overflow-x: clip; }
@@ -58,9 +59,6 @@ body { min-height: 100svh; overflow-x: clip; }
 @media screen and (hover: none) and (pointer: coarse) {
   html, body { overflow: hidden; overscroll-behavior: none; }
   .site-scroll { height: 100dvh; overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; scroll-padding-top: var(--head); }
-}
-@media screen and (hover: none) and (pointer: coarse) and (prefers-reduced-motion: no-preference) {
-  .site-scroll { scroll-behavior: smooth; }
 }
 main:focus { outline: none; }
 

@@ -923,6 +923,7 @@ describe('the look', () => {
     afterEach(() => {
       Reflect.deleteProperty(Element.prototype, 'scrollTo');
       window.history.replaceState(null, '', '/');
+      delete document.documentElement.dataset['started'];
     });
     const part = () => document.querySelector('.site-scroll') as HTMLElement;
     const frame = (address: string) => (
@@ -974,6 +975,47 @@ describe('the look', () => {
       window.history.pushState(null, '', '/en/orchard#content');
       page.rerender(frame('/en/orchard'));
       expect(seen).toEqual(['content']);
+    });
+
+    test('whoever goes back at once, before anything has moved, still gets to where they were', () => {
+      installBrowser();
+      onTouchScreen();
+      window.history.replaceState(null, '', '/en');
+      const page = render(frame('/en'));
+      act(() => part().scrollTo({ top: 900 }));
+      // The browser tells about scrolling a little later than it scrolls, so nobody has heard of the new page's top yet.
+      Element.prototype.scrollTo = function (this: Element, to?: ScrollToOptions | number) {
+        this.scrollTop = (to as ScrollToOptions).top ?? 0;
+      } as typeof Element.prototype.scrollTo;
+      window.history.pushState(null, '', '/en/orchard');
+      page.rerender(frame('/en/orchard'));
+      window.history.replaceState(null, '', '/en');
+      fireEvent.popState(window);
+      page.rerender(frame('/en'));
+      expect(part().scrollTop).toBe(900);
+    });
+
+    test('a page whose address names a place opens there, without gliding, unless the visitor has moved on', async () => {
+      installBrowser();
+      const seen: [string, unknown][] = [];
+      Element.prototype.scrollIntoView = function (this: Element, how?: boolean | ScrollIntoViewOptions) {
+        seen.push([this.id, how]);
+      };
+      const ready = jest.spyOn(document, 'readyState', 'get').mockReturnValue('interactive');
+      for (const moves of [false, true]) {
+        delete document.documentElement.dataset['started'];
+        window.history.replaceState(null, '', '/en#content');
+        const page = render(frame('/en'));
+        expect(document.documentElement).not.toHaveAttribute('data-started');
+        if (moves) fireEvent.touchMove(window);
+        fireEvent.load(window);
+        await waitFor(() => expect(document.documentElement).toHaveAttribute('data-started'));
+        page.unmount();
+      }
+      expect(seen).toEqual([['content', { behavior: 'instant' }]]);
+      // Nothing glides before that.
+      expect(styles.match(/[^{}]*\{[^{}]*scroll-behavior: smooth/g)?.every((rule) => rule.includes('[data-started]'))).toBe(true);
+      ready.mockRestore();
     });
 
     test('the page still eases to the start of a stop, follows the visitor and turns its pages', async () => {

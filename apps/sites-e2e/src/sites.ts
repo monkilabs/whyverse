@@ -57,6 +57,17 @@ export const scrolled = (page: Page) =>
     return Math.round(part && getComputedStyle(part).overflowY === 'auto' ? part.scrollTop : scrollY);
   });
 
+/** Waits until the page has come to rest, and says where that is. */
+export async function atRest(page: Page): Promise<number> {
+  let last = -1;
+  await expect.poll(async () => {
+    const before = last;
+    last = await scrolled(page);
+    return last === before;
+  }, { intervals: [150] }).toBe(true);
+  return last;
+}
+
 /** Moves the page at once: to a share of its whole way, or to a place in pixels. */
 export const scrollPage = (page: Page, to: { share: number } | { top: number }) =>
   page.evaluate((place) => {
