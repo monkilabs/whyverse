@@ -54,8 +54,8 @@
     }
   },
   "story": {
-    "lines": 90.92,
-    "statements": 90.04,
+    "lines": 90.94,
+    "statements": 90.05,
     "branches": 84.08,
     "functions": 81.44,
     "uncovered": {
