@@ -42,11 +42,12 @@ for (const { site, chapters } of SITES) {
     });
   }
 
-  test(`HOME-6 ${site} leads to the other site, and back`, async ({ page }) => {
-    const other = SITES.find((one) => one.site !== site)?.site ?? '';
-    await page.goto(`${site}/en/`);
-    await page.getByRole('main').getByRole('link', { name: siteTexts(site, 'en').home['other.title'] ?? siteTexts(other, 'en').site.name, exact: true }).click();
-    await expect(page).toHaveURL(new RegExp(`/${other}/`));
-    await expect(page.getByRole('heading', { level: 1 })).toHaveText(siteTexts(other, 'en').home['title'] ?? '');
+  test(`HOME-6 ${site} leads to every other site`, async ({ page }) => {
+    for (const other of SITES.map((one) => one.site).filter((one) => one !== site)) {
+      await page.goto(`${site}/en/`);
+      await page.getByRole('main').getByRole('link', { name: siteTexts(other, 'en').site.name, exact: true }).click();
+      await expect(page).toHaveURL(new RegExp(`/${other}/en/$`));
+      await expect(page.getByRole('heading', { level: 1 })).toHaveText(siteTexts(other, 'en').home['title'] ?? '');
+    }
   });
 }

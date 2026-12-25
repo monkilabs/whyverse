@@ -164,9 +164,9 @@ describe('quantum.home', () => {
     expect(credits).toHaveTextContent(locale === 'en' ? /drawn by a computer/ : /počítač/);
   });
 
-  test.each(LOCALES)('QHOME-6 leads to Matter and to Universe (%s)', (locale) => {
+  test.each(LOCALES)('QHOME-6 leads to Universe and to Matter (%s)', (locale) => {
     openHome(locale);
-    expect(Object.entries(en.home.other).map(([path, { title }]) => [path, title])).toEqual([['matter', 'Matter'], ['universe', 'Universe']]);
+    expect(Object.entries(en.home.other).map(([path, { title }]) => [path, title])).toEqual([['universe', 'Universe'], ['matter', 'Matter']]);
     for (const [path, { title }] of Object.entries(TEXTS[locale].home.other)) {
       // At the end of the page, and once more in the footer.
       const ways = screen.getAllByRole('link', { name: title });

@@ -220,9 +220,9 @@ for (const { site, chapters } of SITES) {
   });
 }
 
-test('CHAP-12 the page of the last chapter leads to the other site', async ({ page }) => {
-  for (const { site, chapters } of SITES) {
-    const other = SITES.find((one) => one.site !== site)?.site ?? '';
+test('CHAP-12 the page of the last chapter leads to the next site, and that of the last site to the first', async ({ page }) => {
+  for (const [i, { site, chapters }] of SITES.entries()) {
+    const other = SITES[(i + 1) % SITES.length]?.site ?? '';
     await page.goto(`${site}/en/${chapters.at(-1)?.id}/`);
     await page.getByRole('main').getByRole('link', { name: siteTexts(other, 'en').site.name }).click();
     await expect(page).toHaveURL(new RegExp(`/${other}/en/$`));
