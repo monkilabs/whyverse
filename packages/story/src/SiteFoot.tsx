@@ -57,10 +57,7 @@ export function SiteFoot({ ids }: { ids: readonly string[] }) {
         </div>
       </div>
       <div className="foot-row">
-        <ul className="foot-links">
-          <li><a href={`${FAMILY}/#${locale}`}>{t('family')}</a></li>
-          <li><a href={brand.code}>{t('code')}</a></li>
-        </ul>
+        <a href={`${FAMILY}/#${locale}`} className="foot-family">{t('family')}</a>
         <a href={maker.address} className="foot-maker">
           <span>© {maker.since} {maker.name}</span>
           <svg viewBox={maker.box} aria-hidden="true"><path d={maker.logo} /></svg>

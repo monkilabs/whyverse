@@ -1,6 +1,6 @@
 // What only a phone does. These tests run twice: in Chrome's engine, and in the one that every browser on an iPhone uses.
 import { expect, test } from '@playwright/test';
-import { chapterTexts, expectNoSideways, LOCALES, scrolled, scrollPage, SITES, siteTexts, watch } from './sites';
+import { atRest, chapterTexts, expectNoSideways, LOCALES, scrolled, scrollPage, SITES, siteTexts, watch } from './sites';
 
 // Without 3D, as in the other phone tests: there it is a switch of Chrome's.
 test.beforeEach(({ page }) => page.addInitScript(() => Reflect.deleteProperty(window, 'WebGL2RenderingContext')));
@@ -41,18 +41,38 @@ test('CHAP-23 a page begins at its top, an address leads to its place, and going
   await page.goto('universe/en/');
   const stars = page.getByRole('main').getByRole('link', { name: siteTexts('universe', 'en').chapters['stars']?.title ?? '', exact: true });
   await stars.scrollIntoViewIfNeeded();
-  await expect.poll(() => scrolled(page)).toBeGreaterThan(300);
-  const place = await scrolled(page);
-  await stars.click();
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText(chapterTexts('universe', 'stars', 'en').title);
-  expect(await scrolled(page)).toBe(0);
-  await page.goBack();
-  await expect(page.locator('.home-hero')).toBeAttached();
-  await expect.poll(() => scrolled(page)).toBe(place);
+  const place = await atRest(page);
+  expect(place).toBeGreaterThan(300);
+  // The second time without a moment to look around.
+  for (const looks of [true, false]) {
+    await stars.click();
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(chapterTexts('universe', 'stars', 'en').title);
+    if (looks) expect(await scrolled(page)).toBe(0);
+    await page.goBack();
+    await expect(page.locator('.home-hero')).toBeAttached();
+    await expect.poll(() => scrolled(page)).toBe(place);
+  }
+});
 
+test('CHAP-23 an address opens right at its place, without gliding through what comes before', async ({ page }) => {
+  await page.addInitScript(() => {
+    const places = new Set<number>();
+    Object.assign(window, { places });
+    const look = () => {
+      const part = document.querySelector('.site-scroll');
+      if (part) places.add(Math.round(part.scrollTop));
+      requestAnimationFrame(look);
+    };
+    look();
+  });
   await page.goto('universe/en/solar-system/#saturn');
   await expect(page.locator('.voyage')).toHaveAttribute('data-stop', 'saturn');
-  await expect(page.locator('#saturn h2')).toBeInViewport();
+  await atRest(page);
+  // It may move by a line or two when the letters come in, but nobody sees Mercury on the way.
+  const seen = await page.evaluate(() => [...(window as unknown as { places: Set<number> }).places]);
+  expect([seen, seen.length < 8]).toEqual([seen, true]);
+  const gap = await page.evaluate(() => (document.getElementById('saturn')?.getBoundingClientRect().top ?? 0) - (document.querySelector('.rail')?.getBoundingClientRect().bottom ?? 0));
+  expect(Math.abs(gap)).toBeLessThanOrEqual(1);
 });
 
 for (const [site, id] of [['universe', 'black-holes'], ['quantum', 'uncertainty']] as const) {
@@ -95,6 +115,7 @@ for (const [site, id] of [['universe', 'black-holes'], ['quantum', 'uncertainty'
 test('CHAP-9 the button of the picture can be pressed, and the words cover it on their way up', async ({ page }) => {
   await page.goto('universe/en/solar-system/#jupiter');
   await expect(page.locator('.voyage')).toHaveAttribute('data-stop', 'jupiter');
+  await atRest(page);
   const button = page.locator('.toy-press');
   await button.tap();
   await expect(button).toBeDisabled();

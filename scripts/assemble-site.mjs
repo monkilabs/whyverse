@@ -102,7 +102,7 @@ const PAGES = {
 };
 const page = readFileSync(join(from, 'page.html'), 'utf8');
 for (const [name, own] of Object.entries(PAGES)) {
-  const parts = { root: `${base}/`, code: brand.code, title: own.title, meta: own.meta, sign, doors, questions, maker: maker.address, copyright: `© ${maker.since} ${maker.name}`, logo, word };
+  const parts = { root: `${base}/`, title: own.title, meta: own.meta, sign, doors, questions, maker: maker.address, copyright: `© ${maker.since} ${maker.name}`, logo, word };
   const filled = page.replace(/\{\{(t:)?(\w+)\}\}/g, (_all, isText, key) => {
     if (isText) return inAll((language) => words[language][key === 'heading' || key === 'intro' ? own[key] : key]);
     if (!(key in parts)) throw new Error(`site/page.html asks for {{${key}}}, which nobody knows`);
