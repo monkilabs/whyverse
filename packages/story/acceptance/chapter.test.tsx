@@ -9,14 +9,16 @@ import { TextDecoder, TextEncoder } from 'node:util';
 import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import * as fc from 'fast-check';
+import { PathnameContext } from 'next/dist/shared/lib/hooks-client-context.shared-runtime';
 import { installBrowser, messagesOf, renderInFrame, renderPage, withTexts } from '../src/testing';
 import { Chapter, chapter } from '../src';
 import { cardOf } from '../src/card';
 import { checkedOn, factsOf, isNew } from '../src/define';
+import { SiteFrame } from '../src/SiteFrame';
 import enShared from '../src/texts/en.json';
 import csShared from '../src/texts/cs.json';
 import type { GameProps, Piece, Stop, Story, Style } from '../src/types';
-import { stopAt } from '../src/useCurrentStop';
+import { pictureAt, stopAt } from '../src/useCurrentStop';
 import { settleAt } from '../src/useSettle';
 
 // A garden instead of a real chapter, so that no editor's change breaks these tests.
@@ -306,6 +308,60 @@ describe('story.chapter: the journey', () => {
     Object.assign(tops, { gate: 1000, pond: 8000, hill: 12_000, shed: 16_000, game: 20_000 }); // a narrow window: long texts
     fireEvent(window, new Event('resize'));
     await expectAt('gate');
+  });
+
+  describe('CHAP-22 on a phone', () => {
+    // The header takes 100, the picture the next 300, and the window is 700 high.
+    const room = { top: 100, bottom: 400, height: 700 };
+    const sectionsAt = (starts: number[], scrolled: number) => starts.map((start, index) => ({ id: String(index), top: start - scrolled, words: start - scrolled + 300 }));
+
+    test('every stop that leaves room for a picture has its own, wherever the visitor is and however they got there', async () => {
+      // A stop is at least as long as its picture and the words that hide it.
+      const journeys = fc.record({ words: fc.array(fc.integer({ min: 600, max: 3000 }), { minLength: 1, maxLength: 12 }), scrolled: fc.integer({ min: 0, max: 30_000 }) });
+      await fc.assert(
+        fc.property(journeys, ({ words, scrolled }) => {
+          const starts = words.map((_, index) => 100 + words.slice(0, index).reduce((sum, height) => sum + 300 + height, 0));
+          const sections = sectionsAt(starts, scrolled);
+          const shown = pictureAt(sections, room);
+          for (const section of sections) if (section.words > room.top && section.top < room.height) expect(shown?.id).toBe(section.id);
+        }),
+        { numRuns: 2000 },
+      );
+    });
+
+    test('the next picture is there before its stop comes in, but not before the words have hidden the last one', () => {
+      const at = (scrolled: number, starts = [100, 1300]) => pictureAt(sectionsAt(starts, scrolled), room)?.id;
+      expect([0, 299, 490].map((scrolled) => at(scrolled))).toEqual(['0', '0', '0']);
+      expect([500, 800, 1200, 3000].map((scrolled) => at(scrolled))).toEqual(['1', '1', '1', '1']);
+      // Too few words to hide it: it waits until they have.
+      expect([250, 300, 310].map((scrolled) => at(scrolled, [100, 800]))).toEqual(['0', '0', '1']);
+      expect(pictureAt([], room)).toBeUndefined();
+    });
+
+    test('the picture comes in where its stop does, with what can be done with it, while the list still names the stop being read', async () => {
+      const width = window.innerWidth;
+      window.innerWidth = 390;
+      try {
+        const { scrollTo } = openGarden();
+        const way = () => (document.querySelector('.voyage') as HTMLElement).style.getPropertyValue('--from');
+        const picture = (id: (typeof IDS)[number]) => screen.queryByRole('img', { name: LABELS.en.scene.replace('{thing}', en.stops[id].name) });
+        // The window is 768 high. The pond begins at 3000, so it is just below the window here.
+        scrollTo(3000 - 800);
+        await waitFor(() => expect(picture('pond')).toBeInTheDocument());
+        expect(way()).toMatch(/^\d+px$/);
+        expect(marked()).toEqual([en.stops.gate.name]);
+        expect(screen.getByRole('slider', { name: en.stops.pond.toy.label })).toBeInTheDocument();
+        scrollTo(2000);
+        await waitFor(() => expect(picture('gate')).toBeInTheDocument());
+
+        // Whoever reaches a hidden button with the keyboard gets to see it.
+        const went = jest.spyOn(Element.prototype, 'scrollIntoView');
+        act(() => screen.getByRole('button', { name: en.stops.gate.toy.label }).focus());
+        expect(went.mock.contexts).toEqual([region(en.stops.gate.name)]);
+      } finally {
+        window.innerWidth = width;
+      }
+    });
   });
 
   const PAGES = ['introduction', ...IDS, 'game'];
@@ -847,9 +903,108 @@ describe('the look', () => {
     expect(goesTo(enShared.site.family)).toBe('/#en');
     expect(goesTo(enShared.site.code)).toBe('https://github.com/monkilabs/whyverse');
     expect(goesTo('© 2026 MonkiLabs')).toBe('https://monkilabs.dev');
-    // Browsers go to the very top for this name, as long as nothing on the page has it.
+    // The place with this name is where the part that scrolls begins.
     expect(goesTo(enShared.site.top)).toBe('#top');
-    expect(document.getElementById('top')).toBeNull();
+    expect(document.querySelector('.site-scroll')?.firstElementChild).toBe(document.getElementById('top'));
+  });
+
+  describe('CHAP-23 on a touch screen', () => {
+    /** The rule for touch screens, which jsdom can't choose by itself, and a part that remembers how far it is scrolled. */
+    function onTouchScreen() {
+      const [, rule = ''] = /@media screen and \(hover: none\) and \(pointer: coarse\) \{([\s\S]*?)\n\}/.exec(styles) ?? [];
+      expect(rule).toContain('.site-scroll');
+      const style = document.createElement('style');
+      style.textContent = rule;
+      document.head.append(style);
+      Element.prototype.scrollTo = function (this: Element, to?: ScrollToOptions | number) {
+        this.scrollTop = (to as ScrollToOptions).top ?? 0;
+        fireEvent.scroll(this);
+      } as typeof Element.prototype.scrollTo;
+    }
+    afterEach(() => {
+      Reflect.deleteProperty(Element.prototype, 'scrollTo');
+      window.history.replaceState(null, '', '/');
+    });
+    const part = () => document.querySelector('.site-scroll') as HTMLElement;
+    const frame = (address: string) => (
+      <PathnameContext value={address}>
+        {withTexts(<SiteFrame chapters={chapters}><p>{address}</p></SiteFrame>, 'en', messagesOf('en', site, TEXTS.en))}
+      </PathnameContext>
+    );
+
+    test('the page stands still, and everything but the header is in the part that scrolls', () => {
+      onTouchScreen();
+      openDressed();
+      expect(getComputedStyle(document.body).overflow).toBe('hidden');
+      expect(getComputedStyle(part()).overflowY).toBe('auto');
+      expect(part()).toContainElement(screen.getByRole('main'));
+      expect(part()).toContainElement(screen.getByRole('contentinfo'));
+      expect(part()).not.toContainElement(screen.getAllByRole('banner')[0] as HTMLElement);
+    });
+
+    test('a new page begins at its top, and going back leads to where the visitor was', () => {
+      installBrowser();
+      onTouchScreen();
+      window.history.replaceState(null, '', '/en');
+      const page = render(frame('/en'));
+      act(() => part().scrollTo({ top: 1234 }));
+      window.history.pushState(null, '', '/en/orchard');
+      page.rerender(frame('/en/orchard'));
+      expect(part().scrollTop).toBe(0);
+      act(() => part().scrollTo({ top: 300 }));
+
+      window.history.replaceState(null, '', '/en');
+      fireEvent.popState(window);
+      page.rerender(frame('/en'));
+      expect(part().scrollTop).toBe(1234);
+      // The same page once more, but by a link.
+      window.history.pushState(null, '', '/en/orchard');
+      page.rerender(frame('/en/orchard'));
+      expect(part().scrollTop).toBe(0);
+    });
+
+    test('an address with a place in it leads there', () => {
+      installBrowser();
+      onTouchScreen();
+      const seen: string[] = [];
+      Element.prototype.scrollIntoView = function (this: Element) {
+        seen.push(this.id);
+      };
+      window.history.replaceState(null, '', '/en');
+      const page = render(frame('/en'));
+      window.history.pushState(null, '', '/en/orchard#content');
+      page.rerender(frame('/en/orchard'));
+      expect(seen).toEqual(['content']);
+    });
+
+    test('the page still eases to the start of a stop, follows the visitor and turns its pages', async () => {
+      onTouchScreen();
+      const { user } = openDressed();
+      const top = () => part().scrollTop;
+      const tops: Record<string, number> = { gate: 1000, pond: 3000, hill: 5000, shed: 7000, game: 9000 };
+      jest.spyOn(Element.prototype, 'getBoundingClientRect').mockImplementation(function (this: Element) {
+        const y = this === part() ? 0 : (tops[this.closest('section[id]')?.id ?? ''] ?? 0) - top();
+        return { x: 0, y, top: y, left: 0, width: 800, height: 1900, right: 800, bottom: y + 1900, toJSON: () => ({}) };
+      });
+      Object.defineProperty(part(), 'scrollHeight', { configurable: true, value: 12_000 });
+      act(() => part().scrollTo({ top: 2000 }));
+      fireEvent.touchStart(window, { touches: [{ identifier: 1 }] });
+      fireEvent.touchMove(window, { touches: [{ identifier: 1 }] });
+      act(() => part().scrollTo({ top: 2920 }));
+      fireEvent.touchEnd(window, { touches: [] });
+      await waitFor(() => expect(top()).toBe(3000), { timeout: 2000 });
+      await expectAt('pond');
+      act(() => part().scrollTo({ top: 100 }));
+      await user.keyboard('{ArrowLeft}');
+      expect(top()).toBe(0);
+    });
+  });
+
+  test('CHAP-24 the names of the languages are part of the page, whatever the browser calls them', () => {
+    // Safari writes this one with a capital letter, and the page is built with another browser's list.
+    jest.spyOn(Intl.DisplayNames.prototype, 'of').mockReturnValue('Something Else');
+    const { header } = openDressed();
+    expect(within(header).getByRole('link', { name: 'CS čeština' })).toBeInTheDocument();
   });
 
   test('CHAP-20 a page carries its title, its picture and its public addresses', () => {

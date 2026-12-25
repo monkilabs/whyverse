@@ -3,6 +3,7 @@ import { useTranslations } from 'next-intl';
 import { Brand } from './Brand';
 import { ChapterMenu } from './ChapterMenu';
 import { LanguageSwitch } from './LanguageSwitch';
+import { PageBody } from './PageBody';
 import { SiteFoot } from './SiteFoot';
 import { SiteName } from './SiteName';
 import type { ChapterEntry } from './types';
@@ -26,8 +27,10 @@ export function SiteFrame({ chapters, children }: SiteFrameProps) {
         <ChapterMenu ids={ids} />
         <LanguageSwitch />
       </header>
-      <main id="content" tabIndex={-1}>{children}</main>
-      <SiteFoot ids={ids} />
+      <PageBody>
+        <main id="content" tabIndex={-1}>{children}</main>
+        <SiteFoot ids={ids} />
+      </PageBody>
     </>
   );
 }

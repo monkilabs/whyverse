@@ -196,17 +196,17 @@ jobs:
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
         with:
           path: ~/.cache/ms-playwright
-          key: playwright-${{ runner.os }}-${{ runner.arch }}-${{ steps.playwright-version.outputs.version }}
+          key: playwright-chromium-webkit-${{ runner.os }}-${{ runner.arch }}-${{ steps.playwright-version.outputs.version }}
 
       # Browsers only. The E2E job installs the system libraries itself on
       # every run (`install-deps`), because they are not part of the cached
       # directory. The version reaches the command through env, never pasted
       # into the script.
-      - name: Download Chromium into the cache
+      - name: Download the browsers into the cache
         if: steps.playwright-cache.outputs.cache-hit != 'true'
         env:
           PLAYWRIGHT_VERSION: ${{ steps.playwright-version.outputs.version }}
-        run: npx --yes "playwright@${PLAYWRIGHT_VERSION}" install chromium
+        run: npx --yes "playwright@${PLAYWRIGHT_VERSION}" install chromium webkit
 
   # A scheduled run is watched by nobody: GitHub emails only whoever last
   # changed the cron line. So a failed scheduled run posts its link, through

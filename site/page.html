@@ -19,35 +19,37 @@
       <a class="brand" href="{{root}}" data-home aria-label="Whyverse">{{sign}}<span><i>Why</i>verse</span></a>
       <nav aria-label="Language / Jazyk"><a href="#en" lang="en" data-to="en">EN</a> <a href="#cs" lang="cs" data-to="cs">CS</a></nav>
     </header>
-    <main id="content" tabindex="-1">
-      <div class="hero">
-        <div class="hero-words">
-          <h1>{{t:heading}}</h1>
-          <p>{{t:intro}}</p>
+    <div class="scroll">
+      <main id="content" tabindex="-1">
+        <div class="hero">
+          <div class="hero-words">
+            <h1>{{t:heading}}</h1>
+            <p>{{t:intro}}</p>
+          </div>
+          <img class="world" src="{{root}}brand/world.webp" alt="" width="1100" height="1400">
         </div>
-        <img class="world" src="{{root}}brand/world.webp" alt="" width="1100" height="1400">
-      </div>
-      <div class="doors">{{doors}}</div>
-      <section class="questions" aria-labelledby="questions">
-        <h2 id="questions">{{t:questions}}</h2>
-        {{questions}}
-      </section>
-    </main>
-    <footer>
-      <div class="foot-columns">
-        <p class="foot-line">{{t:about}}</p>
-        <ul>
-          <li>{{t:sources}}</li>
-          <li>{{t:drawn}}</li>
-        </ul>
-        <ul>
-          <li>{{t:privacy}}</li>
-          <li>{{t:credits}}</li>
-          <li><a href="{{code}}">{{t:code}}</a></li>
-        </ul>
-      </div>
-      <p class="foot-row"><a class="foot-maker" href="{{maker}}"><span>{{copyright}}</span>{{logo}}</a></p>
-      <svg class="foot-word" viewBox="8 2 389 101" aria-hidden="true"><text x="0" y="78" textLength="401"><tspan font-style="italic">Why</tspan>verse</text></svg>
-    </footer>
+        <div class="doors">{{doors}}</div>
+        <section class="questions" aria-labelledby="questions">
+          <h2 id="questions">{{t:questions}}</h2>
+          {{questions}}
+        </section>
+      </main>
+      <footer>
+        <div class="foot-columns">
+          <p class="foot-line">{{t:about}}</p>
+          <ul>
+            <li>{{t:sources}}</li>
+            <li>{{t:drawn}}</li>
+          </ul>
+          <ul>
+            <li>{{t:privacy}}</li>
+            <li>{{t:credits}}</li>
+            <li><a href="{{code}}">{{t:code}}</a></li>
+          </ul>
+        </div>
+        <p class="foot-row"><a class="foot-maker" href="{{maker}}"><span>{{copyright}}</span>{{logo}}</a></p>
+        <svg class="foot-word" viewBox="8 2 389 101" aria-hidden="true"><text x="0" y="78" textLength="401"><tspan font-style="italic">Why</tspan>verse</text></svg>
+      </footer>
+    </div>
   </body>
 </html>

@@ -20,7 +20,6 @@ export function SiteFoot({ ids }: { ids: readonly string[] }) {
         <div className="foot-about">
           <Brand />
           <p className="foot-line">{t('about')}</p>
-          {/* No element has this name: the browser itself takes it for the top of the page. */}
           <a href="#top" className="foot-top">{t('top')}</a>
         </div>
         <nav aria-labelledby="foot-chapters" className="foot-chapters">

@@ -84,7 +84,7 @@ export function StageView({ scenes, backdrop, stop, moving, awake, controls, onR
       onCreated={({ gl }) => gl.domElement.addEventListener('webglcontextlost', onLost)}
     >
       <Clock running={awake && moving} controls={controls} onDraw={onDraw} />
-      <Pilot def={current} at={places[stop] ?? [0, 0, 0]} stop={stop} controls={controls} />
+      <Pilot def={current} at={places[stop] ?? [0, 0, 0]} stop={stop} awake={awake} controls={controls} />
       <Sky colours={current.sky ?? ['#0a3a45', '#031a22']} controls={controls} />
       <Light at={places[stop] ?? [0, 0, 0]} radius={current.radius} />
       <Finish />
@@ -174,7 +174,7 @@ function Clock({ running, controls, onDraw }: { running: boolean; controls: RefO
 }
 
 /** Flies the camera from stop to stop, and lets it lean a little towards the pointer. */
-function Pilot({ def, at, stop, controls }: { def: SceneDef; at: Vec3; stop: string; controls: RefObject<Controls> }) {
+function Pilot({ def, at, stop, awake, controls }: { def: SceneDef; at: Vec3; stop: string; awake: boolean; controls: RefObject<Controls> }) {
   const size = useThree((state) => state.size);
   const camera = useThree((state) => state.camera);
   const base = useRef(new Vector3());
@@ -182,6 +182,7 @@ function Pilot({ def, at, stop, controls }: { def: SceneDef; at: Vec3; stop: str
   const lean = useRef({ x: 0, y: 0 });
   const flight = useRef<{ fromCamera: Vector3; fromTarget: Vector3; seconds: number; passed: number; arch: number } | null>(null);
   const placed = useRef(false);
+  const lastView = useRef<{ camera: Vector3; target: Vector3 } | null>(null);
   const dust = useRef<ShaderMaterial>(null);
 
   const view = useMemo(() => {
@@ -189,12 +190,18 @@ function Pilot({ def, at, stop, controls }: { def: SceneDef; at: Vec3; stop: str
     return { camera: new Vector3(...eye), target: new Vector3(...to) };
   }, [def, at, size.width, size.height]);
 
+  // A flight that nobody sees the start of would only be in the way.
+  const wasAwake = useRef(awake);
   const lastStop = useRef(stop);
   // Before the next frame, and not some time after it: without motion there is no later one that would show the new place.
   useLayoutEffect(() => {
     const newStop = lastStop.current !== stop;
     lastStop.current = stop;
-    if (!placed.current || !newStop || !controls.current.moving) {
+    const seen = wasAwake.current;
+    wasAwake.current = awake;
+    if (!newStop && placed.current && lastView.current === view) return;
+    lastView.current = view;
+    if (!placed.current || !newStop || !seen || !controls.current.moving) {
       placed.current = true;
       flight.current = null;
       base.current.copy(view.camera);
@@ -209,7 +216,7 @@ function Pilot({ def, at, stop, controls }: { def: SceneDef; at: Vec3; stop: str
       passed: 0,
       arch: Math.min(way * 0.22, 90),
     };
-  }, [stop, view, controls]);
+  }, [stop, view, awake, controls]);
 
   useFrame((_, delta) => {
     const now = flight.current;

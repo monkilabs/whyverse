@@ -35,7 +35,7 @@ const START = 11;
 /** A finger or a mouse that moved less than this has pressed, not dragged. */
 const PRESS_PIXELS = 6;
 
-export function Stage({ load, stop, moving, label, still, dial = 0.5, pokes = 0, onPoke }: StageProps) {
+export function Stage({ load, stop, moving, covered = false, label, still, dial = 0.5, pokes = 0, onPoke }: StageProps) {
   const frame = useRef<HTMLDivElement>(null);
   const controls = useRef<Controls>({ moving, time: START, turned: 0, dragged: 0, pointer: { x: 0, y: 0 }, pokes, poked: UNTOUCHED, dial });
   const draw = useRef<() => void>(() => undefined);
@@ -137,7 +137,7 @@ export function Stage({ load, stop, moving, label, still, dial = 0.5, pokes = 0,
         <KeepStill onError={giveUp}>
           <Suspense fallback={null}>
             <div className="stage-canvas">
-              <Scene stop={stop} moving={moving} awake={awake} controls={controls} onReady={ready} onDraw={takeDraw} onLost={giveUp} />
+              <Scene stop={stop} moving={moving} awake={awake && !covered} controls={controls} onReady={ready} onDraw={takeDraw} onLost={giveUp} />
             </div>
           </Suspense>
         </KeepStill>

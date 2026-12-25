@@ -2,10 +2,13 @@
 
 import { useLocale, useTranslations } from 'next-intl';
 import { Link, usePathname } from './navigation';
-import { routing } from './routing';
+import { type Locale, routing } from './routing';
 
-/** A language's name in that language: whoever needs it can read it. */
-const nameOf = (locale: string) => new Intl.DisplayNames([locale], { type: 'language' }).of(locale) ?? locale;
+/**
+ * A language's name in that language: whoever needs it can read it. Written down and not asked of the browser:
+ * Safari writes "Čeština" where the built page has "čeština", and React then builds the whole page again.
+ */
+const NAMES: Record<Locale, string> = { en: 'English', cs: 'čeština' };
 
 export function LanguageSwitch() {
   const t = useTranslations('site');
@@ -18,7 +21,7 @@ export function LanguageSwitch() {
           const name = (
             <>
               {locale.toUpperCase()}
-              <span className="visually-hidden"> {nameOf(locale)}</span>
+              <span className="visually-hidden"> {NAMES[locale]}</span>
             </>
           );
           return (

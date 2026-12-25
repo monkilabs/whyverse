@@ -53,8 +53,10 @@ export default defineConfig({
   },
   projects: [
     // Without 3D: fast, and what somebody with an old machine gets.
-    { name: 'desktop', testIgnore: '**/scenes.spec.ts', use: { ...devices['Desktop Chrome'], ...BROWSER, launchOptions: { args: ['--disable-3d-apis'] } } },
+    { name: 'desktop', testIgnore: ['**/scenes.spec.ts', '**/phone.spec.ts'], use: { ...devices['Desktop Chrome'], ...BROWSER, launchOptions: { args: ['--disable-3d-apis'] } } },
     { name: 'phone', testIgnore: ['**/scenes.spec.ts', '**/play.spec.ts'], use: { ...devices['Pixel 7'], ...BROWSER, launchOptions: { args: ['--disable-3d-apis'] } } },
+    // Safari's engine, which every browser on an iPhone has.
+    { name: 'iphone', testMatch: '**/phone.spec.ts', use: devices['iPhone 15'] },
     // Every 3D scene once, drawn by the processor: CI has no graphics card.
     {
       name: '3d',

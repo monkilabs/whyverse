@@ -50,9 +50,24 @@ export function watch(page: Page) {
   return { outside, errors };
 }
 
+/** How far the page is scrolled: on a touch screen it is the part below the header that scrolls. */
+export const scrolled = (page: Page) =>
+  page.evaluate(() => {
+    const part = document.querySelector('.site-scroll, .scroll');
+    return Math.round(part && getComputedStyle(part).overflowY === 'auto' ? part.scrollTop : scrollY);
+  });
+
+/** Moves the page at once: to a share of its whole way, or to a place in pixels. */
+export const scrollPage = (page: Page, to: { share: number } | { top: number }) =>
+  page.evaluate((place) => {
+    const part = document.querySelector('.site-scroll, .scroll');
+    const own = part && getComputedStyle(part).overflowY === 'auto' ? part : document.scrollingElement!;
+    own.scrollTo({ top: 'top' in place ? place.top : (own.scrollHeight - own.clientHeight) * place.share, behavior: 'instant' });
+  }, to);
+
 /** Nothing may stick out of the page sideways. */
 export async function expectNoSideways(page: Page) {
-  const [content, window_] = await page.evaluate(() => [document.documentElement.scrollWidth, document.documentElement.clientWidth]);
+  const [content, window_] = await page.evaluate(() => [Math.max(document.documentElement.scrollWidth, document.querySelector('.site-scroll, .scroll')?.scrollWidth ?? 0), document.documentElement.clientWidth]);
   expect(content).toBeLessThanOrEqual(window_ ?? 0);
 }
 

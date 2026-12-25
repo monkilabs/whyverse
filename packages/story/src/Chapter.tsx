@@ -28,9 +28,10 @@ export function Chapter({ site, story, load, Game, next }: ChapterProps) {
   const voyage = useRef<HTMLDivElement>(null);
   const ids = useMemo(() => story.stops.map(({ id }) => id) as [string, ...string[]], [story]);
   const sections = useMemo(() => [...ids, 'game'], [ids]);
-  const current = useCurrentStop(voyage, ids);
+  const { current, picture } = useCurrentStop(voyage, ids);
   useSettle(sections, moving);
-  const stop = story.stops.find(({ id }) => id === current) ?? story.stops[0];
+  // What can be done with the picture belongs to it, not to the words that are leaving.
+  const stop = story.stops.find(({ id }) => id === picture.stop) ?? story.stops[0];
 
   const [dials, setDials] = useState<Record<string, number>>({});
   const dial = dials[stop.id] ?? (stop.toy?.kind === 'dial' ? stop.toy.start : 0.5);
@@ -38,19 +39,23 @@ export function Chapter({ site, story, load, Game, next }: ChapterProps) {
 
   return (
     <article className="chapter">
-      <div className="voyage" ref={voyage} data-stop={current} data-moving={moving}>
-        <div className="voyage-scene">
-          <Stage
-            load={load}
-            stop={current}
-            moving={moving}
-            label={t('scene', { thing: text(`stops.${current}.name`) })}
-            still={`${files.root}/stills/${story.id}/${current}.webp`}
-            dial={dial}
-            pokes={presses}
-            {...(stop.toy?.kind === 'press' && !done && { onPoke: press })}
-          />
-          <Toy key={stop.id} stop={stop} says={pressed ? presses : 0} done={done} onPress={press} dial={dial} onDial={(value) => setDials((all) => ({ ...all, [stop.id]: value }))} />
+      <div className="voyage" ref={voyage} data-stop={current} data-moving={moving} style={picture.from === undefined ? undefined : ({ '--from': `${picture.from}px` } as CSSProperties)}>
+        <div className="voyage-way">
+          {/* Whoever gets to its controls with the keyboard while words hide them comes to see them. */}
+          <div className="voyage-scene" onFocus={() => picture.hidden && document.getElementById(stop.id)?.scrollIntoView()}>
+            <Stage
+              load={load}
+              stop={stop.id}
+              moving={moving}
+              covered={picture.hidden}
+              label={t('scene', { thing: text(`stops.${stop.id}.name`) })}
+              still={`${files.root}/stills/${story.id}/${stop.id}.webp`}
+              dial={dial}
+              pokes={presses}
+              {...(stop.toy?.kind === 'press' && !done && { onPoke: press })}
+            />
+            <Toy key={stop.id} stop={stop} says={pressed ? presses : 0} done={done} onPress={press} dial={dial} onDial={(value) => setDials((all) => ({ ...all, [stop.id]: value }))} />
+          </div>
         </div>
         <nav aria-label={t('stops')} className="rail">
           <ol>

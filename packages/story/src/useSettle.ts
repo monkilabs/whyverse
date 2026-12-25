@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect } from 'react';
+import { onPageScroll, scrolled, scroller, scrollPage } from './pageScroll';
 
 /** How close to a start the page has to come to rest, as a share of the window's height. */
 const NEAR = 0.22;
@@ -22,11 +23,12 @@ export function settleAt(starts: readonly number[], from: number, to: number, re
 /** Where the page has to be scrolled to for each section to stand exactly in its place. */
 function startsOf(ids: readonly string[]): number[] {
   const pixels = (length: string) => parseFloat(length) || 0;
-  const head = pixels(getComputedStyle(document.documentElement).scrollPaddingTop);
-  const end = document.documentElement.scrollHeight - innerHeight;
+  const part = scroller();
+  const head = pixels(getComputedStyle(part ?? document.documentElement).scrollPaddingTop) + (part?.getBoundingClientRect().top ?? 0);
+  const end = part ? part.scrollHeight - part.clientHeight : document.documentElement.scrollHeight - innerHeight;
   return ids.flatMap((id) => {
     const section = document.getElementById(id);
-    return section ? [Math.min(end, section.getBoundingClientRect().top + scrollY - head - pixels(getComputedStyle(section).scrollMarginTop))] : [];
+    return section ? [Math.min(end, section.getBoundingClientRect().top + scrolled() - head - pixels(getComputedStyle(section).scrollMarginTop))] : [];
   });
 }
 
@@ -39,17 +41,18 @@ export function useSettle(ids: readonly string[], moving: boolean): void {
   useEffect(() => {
     if (!moving) return;
     let from: number | null = null;
-    // The browser scrolls at once and tells about the wheel later, so `scrollY` can already be the new place by then.
-    let seen = scrollY;
+    // The browser scrolls at once and tells about the wheel later, so the page can already be at the new place by then.
+    let seen = scrolled();
     let rest = 0;
     let fingers = 0;
     const settle = () => {
       if (from === null || fingers > 0) return;
-      const start = settleAt([0, ...startsOf(ids)], from, scrollY, innerHeight * NEAR);
+      const now = scrolled();
+      const start = settleAt([0, ...startsOf(ids)], from, now, innerHeight * NEAR);
       from = null;
       // Somebody who has zoomed in is looking at something.
-      if (start === undefined || Math.abs(start - scrollY) < 2 || (window.visualViewport?.scale ?? 1) > 1.01) return;
-      scrollTo({ top: start, behavior: 'smooth' });
+      if (start === undefined || Math.abs(start - now) < 2 || (window.visualViewport?.scale ?? 1) > 1.01) return;
+      scrollPage({ top: start, behavior: 'smooth' });
     };
     const later = () => {
       clearTimeout(rest);
@@ -60,7 +63,7 @@ export function useSettle(ids: readonly string[], moving: boolean): void {
       later();
     };
     const onScroll = () => {
-      seen = scrollY;
+      seen = scrolled();
       later();
     };
     const onWheel = (event: WheelEvent) => {
@@ -77,13 +80,13 @@ export function useSettle(ids: readonly string[], moving: boolean): void {
     const touches = ['touchstart', 'touchmove', 'touchend', 'touchcancel'] as const;
     addEventListener('wheel', onWheel, { passive: true });
     addEventListener('keydown', onKey);
-    addEventListener('scroll', onScroll, { passive: true });
+    const stopListening = onPageScroll(onScroll);
     for (const touch of touches) addEventListener(touch, onTouch, { passive: true });
     return () => {
       clearTimeout(rest);
       removeEventListener('wheel', onWheel);
       removeEventListener('keydown', onKey);
-      removeEventListener('scroll', onScroll);
+      stopListening();
       for (const touch of touches) removeEventListener(touch, onTouch);
     };
   }, [ids, moving]);

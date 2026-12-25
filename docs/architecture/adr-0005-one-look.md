@@ -13,6 +13,8 @@ The first version had a colour and a typeface for every mood: four font families
 - **Amber can be pressed.** Nothing else on a page is amber. Links in a text are underlined as well, so that nobody depends on the colour.
 - **The header stays,** with the way home, the chapters and, in a chapter, its stops by name.
 - **The page moves with the visitor.** It scrolls freely, and when they stop close to the start of a section, it eases the rest of the way (since 24 December 2026; before that it never moved by itself). Not the browser's own scroll snapping: that one also pulls back somebody who is leaving a section.
+- **On a phone the words slide over the picture** (since 25 December 2026). Before that, the picture was pinned to the upper half and the words moved only below it, so half of the screen was all there was to scroll. Now each stop brings its picture along, and its words cover it on their way up.
+- **On a touch screen the part below the header scrolls, not the page.** Phone browsers show the page through their address bar. A page that scrolls runs on up there, above a header that is fixed to the top. The price is that the address bar doesn't shrink while somebody scrolls.
 - **Detailed pictures.** Light, surfaces and materials are calculated for each pixel in `packages/stage`. In a scene, a colour is there because the thing has it, or to tell two kinds of things apart.
 - **The voice is an adult's.** `docs/translation-style.md` says how.
 
