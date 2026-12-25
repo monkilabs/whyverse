@@ -56,7 +56,8 @@ export default defineConfig({
     { name: 'desktop', testIgnore: ['**/scenes.spec.ts', '**/phone.spec.ts'], use: { ...devices['Desktop Chrome'], ...BROWSER, launchOptions: { args: ['--disable-3d-apis'] } } },
     { name: 'phone', testIgnore: ['**/scenes.spec.ts', '**/play.spec.ts'], use: { ...devices['Pixel 7'], ...BROWSER, launchOptions: { args: ['--disable-3d-apis'] } } },
     // Safari's engine, which every browser on an iPhone has.
-    { name: 'iphone', testMatch: '**/phone.spec.ts', use: devices['iPhone 15'] },
+    { name: 'iphone', testMatch: ['**/phone.spec.ts', '**/lines.spec.ts'], use: devices['iPhone 15'] },
+    { name: 'safari', testMatch: '**/lines.spec.ts', use: devices['Desktop Safari'] },
     // Every 3D scene once, drawn by the processor: CI has no graphics card.
     {
       name: '3d',

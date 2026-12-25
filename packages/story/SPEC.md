@@ -45,6 +45,7 @@ factsOf(story: Story): Fact[]
 - CHAP-22  Where the window is too narrow for words beside the picture, each stop brings its picture up with it. The picture then stays in the upper half, and the words slide over it, so that they have the whole window below the header to move in. There is one picture for all stops. It changes only while nobody sees it: after the words of a stop have hidden it, and before the next stop comes into the window.
 - CHAP-23  On a touch screen, nothing of a page is ever above its header, where phones show the page through the browser's address bar: the page itself stands still, and what is below the header scrolls. All else works as on any page. A new page begins at its top, an address with a place in it leads there, and going back leads to where the visitor was.
 - CHAP-24  The page looks the same to every browser before and after its scripts start. No word in it depends on what a browser knows, such as the names of languages. Otherwise the browser would throw the page away and build it again.
+- CHAP-25  What stands at an edge stands exactly at it, in every browser. The words and links of a stop begin on one line. On a phone, the signs beside its links (a plus, a minus, an arrow) end on another, and on a wide screen the buttons below the picture are level. The end of the page keeps to the two edges of the page, and its large name goes from one to the other. That name is a shape and the arrows are pictures: browsers stretch a text each in their own way, and phones have arrows of their own.
 
 ## The look
 

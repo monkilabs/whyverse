@@ -4,6 +4,7 @@ import { Brand } from './Brand';
 import brand from './brand.json';
 import { Link } from './navigation';
 import { SiteName } from './SiteName';
+import word from './word.json';
 
 const { maker } = brand;
 
@@ -20,7 +21,7 @@ export function SiteFoot({ ids }: { ids: readonly string[] }) {
         <div className="foot-about">
           <Brand />
           <p className="foot-line">{t('about')}</p>
-          <a href="#top" className="foot-top">{t('top')}</a>
+          <a href="#top" className="foot-top"><span>{t('top')}</span></a>
         </div>
         <nav aria-labelledby="foot-chapters" className="foot-chapters">
           <h2 id="foot-chapters">{t('chapters')}</h2>
@@ -65,10 +66,8 @@ export function SiteFoot({ ids }: { ids: readonly string[] }) {
           <svg viewBox={maker.box} aria-hidden="true"><path d={maker.logo} /></svg>
         </a>
       </div>
-      {/* The name once more, as wide as the page. Where the type is 100 high, it is 401 wide, with a little air on both sides. */}
-      <svg className="foot-word" viewBox="8 2 389 101" aria-hidden="true">
-        <text x="0" y="78" textLength="401"><tspan fontStyle="italic">Why</tspan>verse</text>
-      </svg>
+      {/* The name once more, as wide as the page. A shape, not a text: scripts/make-word.py says why. */}
+      <svg className="foot-word" viewBox={word.box} aria-hidden="true"><path d={word.shape} /></svg>
     </footer>
   );
 }

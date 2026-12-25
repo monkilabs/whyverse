@@ -32,7 +32,7 @@ A journey has a smaller sign, drawn with the same two colours: a sand body and m
 
 ## The wordmark
 
-*Why*verse: Spectral Light, with "Why" in italics, set as text and not as a picture. In sand, never in amber. Wherever it is a link, it is labelled "Whyverse", because some screen readers stop where the italics end.
+*Why*verse: Spectral Light, with "Why" in italics, set as text and not as a picture. Only at the end of a page, where it is as wide as the page, it is a shape: `scripts/make-word.py` draws it in `packages/story/src/word.json`. In sand, never in amber. Wherever it is a link, it is labelled "Whyverse", because some screen readers stop where the italics end.
 
 ## Colours and type
 

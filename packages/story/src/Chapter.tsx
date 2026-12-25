@@ -75,7 +75,7 @@ export function Chapter({ site, story, load, Game, next }: ChapterProps) {
           <h1>{text('title')}</h1>
           <div>
             <p>{text('intro')}</p>
-            <a href={`#${ids[0]}`} className="onward">{t('start')}</a>
+            <a href={`#${ids[0]}`} className="button button-quiet onward">{t('start')}</a>
           </div>
         </header>
 
@@ -152,7 +152,7 @@ function StopView({ stop, current, number, after }: { stop: Stop; current: boole
           {stop.more && <More stop={id} name={name} details={stop.more} current={current} />}
           <Sources of={stop.pieces} />
         </div>
-        <a className="onward" href={`#${after}`}>{after === 'game' ? t('toGame') : text(`stops.${after}.name`)}</a>
+        <a className="button button-quiet onward" href={`#${after}`}>{after === 'game' ? t('toGame') : text(`stops.${after}.name`)}</a>
       </div>
     </section>
   );
