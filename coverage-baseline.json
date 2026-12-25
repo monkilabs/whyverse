@@ -42,26 +42,26 @@
     }
   },
   "stage": {
-    "lines": 97.2,
-    "statements": 96.73,
-    "branches": 88.37,
-    "functions": 91.66,
+    "lines": 99.3,
+    "statements": 99.45,
+    "branches": 95.65,
+    "functions": 95.83,
     "uncovered": {
-      "lines": 4,
-      "statements": 6,
-      "branches": 5,
-      "functions": 4
+      "lines": 1,
+      "statements": 1,
+      "branches": 2,
+      "functions": 2
     }
   },
   "story": {
-    "lines": 89.76,
-    "statements": 88.66,
-    "branches": 81.94,
-    "functions": 80,
+    "lines": 90.92,
+    "statements": 90.04,
+    "branches": 84.08,
+    "functions": 81.44,
     "uncovered": {
       "lines": 52,
-      "statements": 69,
-      "branches": 50,
+      "statements": 68,
+      "branches": 53,
       "functions": 36
     }
   }
