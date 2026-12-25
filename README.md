@@ -6,8 +6,9 @@
 
 | Journey | App | What it is |
 |---|---|---|
-| [Universe](https://whyverse.org/universe/) | `apps/universe` | Nine chapters, from our Sun to the edge of what we can see |
-| [Quantum world](https://whyverse.org/quantum/) | `apps/quantum` | Eight chapters, from an atom to what nobody knows |
+| [Universe](https://whyverse.org/universe/) | `apps/universe` | Ten chapters, from our Sun to the edge of what we can see |
+| [Matter](https://whyverse.org/matter/) | `apps/matter` | Eight chapters, from the floor under you to a cat in a net of atoms |
+| [Quantum world](https://whyverse.org/quantum/) | `apps/quantum` | Nine chapters, from an atom to what nobody knows |
 
 ## Start
 
@@ -17,6 +18,7 @@ You need Node.js 24.9 or later. Older ones run the site, but not its tests.
 npm install
 npx nx serve universe   # http://localhost:4200
 npx nx serve quantum    # http://localhost:4201
+npx nx serve matter     # http://localhost:4202
 ```
 
 There is no database and no key to set up.
@@ -28,15 +30,16 @@ The pre-commit hook scans for secrets with the [Infisical CLI](https://infisical
 ```
 apps/
   universe/       the Universe site: chapters, scenes, texts, minigames
+  matter/         the Matter site
   quantum/        the Quantum world site
-  sites-e2e/      browser tests of both (Playwright)
+  sites-e2e/      browser tests of all of them (Playwright)
 packages/
   story/          turns a chapter's content into a page; home page, languages
   stage/          the 3D: the journey from scene to scene, and its building blocks
   learning/       sourced facts, progress, the frame around a minigame
   ui/             shared interface components
 docs/             what the project is as a whole; docs/README.md is the index
-site/             the entry page that leads to both sites, the 404 page and the icons
+site/             the entry page that leads to all sites, the 404 page and the icons
 scripts/          joining the sites, the brand's pictures, stills of the scenes, planet maps, levels of Slingshot
 ```
 
@@ -67,7 +70,7 @@ After a change to a 3D scene, photograph it again: `node scripts/make-stills.mjs
 
 ## Publish
 
-Every merge to `main` puts both sites on [whyverse.org](https://whyverse.org) and makes a new [version](https://github.com/monkilabs/whyverse/releases) (`.github/workflows/pages.yml`). [docs/runbook.md](docs/runbook.md) says how to undo it.
+Every merge to `main` puts all sites on [whyverse.org](https://whyverse.org) and makes a new [version](https://github.com/monkilabs/whyverse/releases) (`.github/workflows/pages.yml`). [docs/runbook.md](docs/runbook.md) says how to undo it.
 
 ## Licence
 

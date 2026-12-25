@@ -1,0 +1,139 @@
+{
+  "title": "Vypínač v každém čipu",
+  "intro": "Každý telefon, každá banka i každý film z internetu běží na jediné maličké součástce, pořád dokola. Umí jen jedno: otevřít a zavřít.",
+  "stops": {
+    "between": {
+      "name": "Ani kov, ani sklo",
+      "tagline": "Křemík se neumí rozhodnout",
+      "toy": {
+        "label": "Přimíchat jiný atom",
+        "done": "Přinesl o jeden elektron víc a ten se může toulat."
+      }
+    },
+    "gate": {
+      "name": "Kohoutek na elektřinu",
+      "tagline": "A nic se v něm nehýbe",
+      "toy": {
+        "label": "Napětí na hradle",
+        "low": "zavřeno",
+        "middle": "skoro",
+        "high": "otevřeno"
+      }
+    },
+    "chip": {
+      "name": "Město na nehtu",
+      "tagline": "Bydlí tu desítky miliard",
+      "toy": {
+        "label": "Poslat signál",
+        "done": "Proběhl městem rychleji, než se dá sledovat."
+      }
+    },
+    "first": {
+      "name": "Ten úplně první",
+      "tagline": "Ručně vyrobený před Vánocemi 1947",
+      "toy": {
+        "label": "Zašeptat do něj",
+        "done": "Tentýž signál, jen mnohem silnější."
+      }
+    }
+  },
+  "facts": {
+    "between-half": "Kov elektřinu pouští, sklo ne. Křemík je <big>něco mezi tím</big>. Zní to jako slabost, ale znamená to, že <glow>můžeme rozhodovat my</glow>.",
+    "between-bond": {
+      "front": "Co tu vlastně vidíme?",
+      "back": "Krystal křemíku. Každý atom má čtyři elektrony na sdílení, a tak se drží čtyř sousedů."
+    },
+    "between-sand": {
+      "title": "Je ho spousta",
+      "text": "V zemské kůře je jen jeden prvek častější než křemík."
+    },
+    "gate-tap": "Tohle je <big>tranzistor</big>. Malé napětí na hradle rozhoduje, jestli větší proud <glow>poteče, nebo ne</glow>.",
+    "gate-fast": {
+      "number": "Miliardkrát",
+      "text": "za sekundu se v dnešním čipu dokáže otevřít a zavřít."
+    },
+    "gate-count": {
+      "front": "Jak může vypínač počítat?",
+      "back": "Otevřeno je jednička, zavřeno nula. Dejte dva za sebe a proud poteče, jen když jsou otevřené oba. To už je malé rozhodnutí a čip jich dělá miliardy."
+    },
+    "gate-leak": {
+      "title": "Když kohoutek kape",
+      "text": "V nejmenších součástkách čipu proklouzávají elektrony stěnami, které je mají zastavit. To omezuje, jak malé můžou čipy být."
+    },
+    "chip-nail": "Na čipu velkém jako <big>nehet</big> jsou <glow>desítky miliard</glow> tranzistorů.",
+    "chip-atoms": {
+      "number": "15 atomů",
+      "text": "Tak úzké jsou nejmenší části těch nejnovějších. Jsou to asi tři nanometry."
+    },
+    "chip-most": "Ničeho jiného lidé nikdy nevyrobili tolik. Každý rok jich z továren vyjdou biliony.",
+    "chip-phone": {
+      "title": "U vás v kapse",
+      "text": "Čip v telefonu může mít až 30 miliard tranzistorů."
+    },
+    "first-hand": "První tranzistor <big>měřil přes centimetr</big>. Dva zlaté kontakty přitlačené na <glow>kousek germania</glow>.",
+    "first-hundred": {
+      "front": "Co uměl?",
+      "back": "Dovnitř šel slabý signál a ven vyšel asi stokrát silnější."
+    },
+    "first-prize": "John Bardeen, Walter Brattain a William Shockley za něj v roce 1956 dostali Nobelovu cenu.",
+    "first-tubes": {
+      "title": "Co bylo předtím",
+      "text": "Předtím to dělaly žhavené skleněné elektronky. V tranzistoru se nic nežhaví, je proto rychlejší, vydrží déle a stačí mu méně energie."
+    },
+    "game-logic": "Čip nic jiného nedělá: tranzistory jako vypínače, za sebou a vedle sebe."
+  },
+  "game": {
+    "title": "Naučte ho rozhodovat",
+    "intro": "Baterie, žárovka a dva vypínače s tlačítky A a B. Zvolte, jak jsou zapojené a co které tlačítko dělá, aby se žárovka řídila pravidlem.",
+    "check": "Vyzkoušet tlačítka",
+    "controls": {
+      "wiring": "Vypínače jsou",
+      "a": "Tlačítko A",
+      "b": "Tlačítko B"
+    },
+    "options": {
+      "row": "za sebou",
+      "side": "vedle sebe",
+      "closes-a": "A proud pustí",
+      "opens-a": "A proud zastaví",
+      "closes-b": "B proud pustí",
+      "opens-b": "B proud zastaví"
+    },
+    "picture": {
+      "label": "Obvod s baterií, žárovkou a dvěma vypínači",
+      "none": "nic",
+      "a": "A",
+      "b": "B",
+      "ab": "A i B",
+      "pressed": "stisknuto:"
+    },
+    "levels": {
+      "both": {
+        "title": "Obě",
+        "goal": "Žárovka svítí, jen když jsou stisknutá A i B najednou.",
+        "takeaway": "Tohle je A ZÁROVEŇ, anglicky AND. Za sebou, a souhlasit musí obě."
+      },
+      "either": {
+        "title": "Aspoň jedno",
+        "goal": "Žárovka svítí, když je stisknuté A nebo B, nebo obě.",
+        "takeaway": "Tohle je NEBO, anglicky OR. Vedle sebe, a stačí jedno."
+      },
+      "neither": {
+        "title": "Ani jedno",
+        "goal": "Žárovka svítí, jen když nikdo nic nemačká.",
+        "takeaway": "Tohle je ANI, anglicky NOR. Jen z něj samotného by šel postavit celý počítač."
+      },
+      "only": {
+        "title": "A, ale ne B",
+        "goal": "Žárovka svítí, když je stisknuté A, ale ne když je stisknuté i B.",
+        "takeaway": "B má právo veta. Telefon je pár miliard takových rozhodnutí."
+      }
+    },
+    "hints": {
+      "none": "Podívejte se, co se děje, když nikdo nic nemačká.",
+      "a": "Podívejte se, co se děje, když je stisknuté jen A.",
+      "b": "Podívejte se, co se děje, když je stisknuté jen B.",
+      "ab": "Podívejte se, co se děje, když jsou stisknutá obě."
+    }
+  }
+}

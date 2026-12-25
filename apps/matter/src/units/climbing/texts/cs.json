@@ -1,0 +1,127 @@
+{
+  "title": "Kapalina, která uteče",
+  "intro": "Dva stupně nad absolutní nulou ztratí helium i poslední zbytek tření. Vyleze z hrnku, proteče stěnou, která udrží každý plyn, a točí se bez konce.",
+  "stops": {
+    "cup": {
+      "name": "Po stěně nahoru a ven",
+      "tagline": "Hrnek ho neudrží",
+      "toy": {
+        "label": "Chladit helium",
+        "low": "−269 °C",
+        "middle": "−270 °C",
+        "high": "pod −271 °C"
+      }
+    },
+    "leak": {
+      "name": "I tou nejjemnější škvírou",
+      "tagline": "Pro plyn těsné, pro helium otevřené",
+      "toy": {
+        "label": "Chladit helium",
+        "low": "zůstává uvnitř",
+        "middle": "už skoro",
+        "high": "vytéká"
+      }
+    },
+    "whirl": {
+      "name": "Vír, který vydrží",
+      "tagline": "Jednou zamíchat a čekat",
+      "toy": {
+        "label": "Zamíchat",
+        "done": "Pořád se točí. A nepřestane."
+      }
+    },
+    "wave": {
+      "name": "Jediná vlna",
+      "tagline": "Když atomy zapomenou, kdo je kdo",
+      "toy": {
+        "label": "Ubírat teplo",
+        "low": "každý sám",
+        "middle": "dotýkají se",
+        "high": "jeden celek"
+      }
+    }
+  },
+  "facts": {
+    "cup-climb": "Pod −271 °C kapalné helium <big>vyleze z hrnku</big>. Tenká vrstvička leze po stěně nahoru, přes okraj a zvenku dolů, <glow>dokud není hrnek prázdný</glow>.",
+    "cup-water": {
+      "front": "Proč to nedělá čaj?",
+      "back": "Čaj to po stěně taky trochu táhne, na okraji je to vidět. Jenže se tře sám o sebe a uvázne. Tohle helium teče úplně bez tření."
+    },
+    "cup-space": {
+      "title": "Vesmír je moc teplý",
+      "text": "Ať se podíváte kamkoli, vesmír má 2,7 stupně nad absolutní nulou. Helium leze, až když je ještě studenější."
+    },
+    "leak-cracks": "Proteče škvírami, které jsou <big>moc jemné pro jakýkoli plyn</big>. Nádoba, která ještě před chvílí těsnila, <glow>najednou teče</glow>.",
+    "leak-nuisance": "Kolem roku 1930 to byla jen otrava. Fyzik Willem Keesom si všiml, že mu helium z přístroje pořád uniká.",
+    "leak-gap": {
+      "title": "Jak jemná je škvíra?",
+      "text": "Stačí mu mezera široká pár set atomů."
+    },
+    "whirl-turn": "Ve vašem hrnku je vír za minutu pryč. V tomhle heliu se <big>točí dál</big>, protože <glow>tu není nic, co by ho zbrzdilo</glow>.",
+    "whirl-who": "Že tohle helium teče bez tření, zjistili v roce 1937 Pjotr Kapica v Moskvě a John Allen s Donem Misenerem v Cambridgi.",
+    "whirl-zero": {
+      "title": "Jak je husté?",
+      "text": "Med teče ztěžka, voda snadno. Fyzikové tomu říkají viskozita a tohle helium ji má nulovou."
+    },
+    "wave-grow": "I atomy jsou vlny. V teple je každá vlna mnohem menší než mezera k dalšímu atomu. V mrazu <big>rostou, až se překryjí</big>, a pak se <glow>všechny atomy chovají jako jeden</glow>.",
+    "wave-kelvin": {
+      "number": "2,17 stupně",
+      "text": "nad absolutní nulou, tam se to stane s heliem."
+    },
+    "wave-all": {
+      "front": "Dokáže to všechno?",
+      "back": "Ne. Elektrony trvají na vlastním místě, a proto jsou podlahy pevné. Atomy helia patří k tomu druhému druhu: můžou být všechny ve stejném stavu."
+    },
+    "wave-brother": {
+      "title": "Lehčí bratr",
+      "text": "Existuje vzácnější a lehčí helium. To totéž dokáže až při 0,0025 stupně nad absolutní nulou."
+    },
+    "wave-laser": {
+      "title": "Světlo, které chladí",
+      "text": "Lasery se dají atomy zbrzdit tak, že mají jen miliardtiny stupně nad absolutní nulou."
+    },
+    "game-wave": "Čím je atom studenější a lehčí, tím delší má vlnu. Proto se to povedlo zrovna heliu."
+  },
+  "game": {
+    "title": "Až se dotknou",
+    "intro": "Každý kruh je vlna jednoho atomu. Chladem roste. Vlny se mají právě dotknout, ne víc, protože každý kousek mrazu dá práci.",
+    "check": "Dotýkají se?",
+    "controls": {
+      "kelvin": "Nad absolutní nulou",
+      "gap": "Od atomu k atomu"
+    },
+    "values": {
+      "kelvin": "{n, plural, one {# stupeň} few {# stupně} many {# stupně} other {# stupňů}}",
+      "gap": "{n, plural, one {na šířku # atomu} few {na šířku # atomů} many {na šířku # atomu} other {na šířku # atomů}}"
+    },
+    "picture": {
+      "label": "Atomy v řadách, kolem každého kulatá vlna"
+    },
+    "levels": {
+      "cool": {
+        "title": "Helium",
+        "goal": "Chlaďte, až se vlny dotknou.",
+        "takeaway": "V tu chvíli začne helium lézt."
+      },
+      "crowd": {
+        "title": "Srazit je k sobě",
+        "goal": "Chladnější to tu nebude. Ale jde to i jinak.",
+        "takeaway": "Jde to i přiblížením. Kapalinám se to proto povede dřív než plynům."
+      },
+      "heavy": {
+        "title": "Těžký atom",
+        "goal": "Tohle je neon, pětkrát těžší než helium.",
+        "takeaway": "Pětkrát těžší atom chce pětkrát větší chlad. Helium to má snazší."
+      },
+      "both": {
+        "title": "Něco mezi",
+        "goal": "Lithium, o něco těžší než helium. Použijte obojí.",
+        "takeaway": "Větší chlad i menší mezery pomáhají. A nejvíc obojí najednou."
+      }
+    },
+    "hints": {
+      "apart": "Mezi vlnami je ještě místo.",
+      "over": "Překrývají se až moc. Může být tepleji, nebo můžou být atomy dál od sebe."
+    }
+  }
+}

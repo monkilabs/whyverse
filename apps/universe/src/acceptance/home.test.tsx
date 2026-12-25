@@ -169,12 +169,14 @@ describe('universe.home', () => {
     expect(credits).toHaveTextContent(/Solar System Scope.*CC BY 4\.0/);
   });
 
-  test.each(LOCALES)('HOME-6 leads to Quantum world (%s)', (locale) => {
+  test.each(LOCALES)('HOME-6 leads to Matter and to Quantum world (%s)', (locale) => {
     openHome(locale);
-    expect(en.home.other.title).toBe('Quantum world');
-    // At the end of the page, and once more in the footer.
-    const ways = screen.getAllByRole('link', { name: TEXTS[locale].home.other.title });
-    expect(ways.map((link) => link.getAttribute('href'))).toEqual([`/quantum/${locale}/`, `/quantum/${locale}/`]);
+    expect(Object.entries(en.home.other).map(([path, { title }]) => [path, title])).toEqual([['matter', 'Matter'], ['quantum', 'Quantum world']]);
+    for (const [path, { title }] of Object.entries(TEXTS[locale].home.other)) {
+      // At the end of the page, and once more in the footer.
+      const ways = screen.getAllByRole('link', { name: title });
+      expect(ways.map((link) => link.getAttribute('href'))).toEqual([`/${path}/${locale}/`, `/${path}/${locale}/`]);
+    }
   });
 
   test('HOME-7 every text exists in every language of the site', () => {

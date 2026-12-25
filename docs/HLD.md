@@ -14,9 +14,10 @@
 | 4 | Black holes | What happens where gravity wins? | Bend the light |
 | 5 | Galaxies | Where do stars live? | Galaxy sorter |
 | 6 | Gravitational waves | How can space itself shake? | Match the chirp |
-| 7 | What the universe is made of | What is everything, and what is missing? | The dark matter puzzle |
-| 8 | Big Bang and the future | How did it begin, and how may it end? | Cosmic timeline |
-| 9 | How we know | How does light tell us all this? | Read the spectrum |
+| 7 | Neutrinos | What flies through us all the time? | Where did it come from? |
+| 8 | What the universe is made of | What is everything, and what is missing? | The dark matter puzzle |
+| 9 | Big Bang and the future | How did it begin, and how may it end? | Cosmic timeline |
+| 10 | How we know | How does light tell us all this? | Read the spectrum |
 
 **What it promises**
 
@@ -47,13 +48,27 @@ The languages are English and Czech. More will follow, so every layout leaves ro
 | 5 | Never quite sure | Why can't we know everything? | Squeeze it |
 | 6 | Through the wall | How do you pass without a door? | Through the wall |
 | 7 | Linked | How can two things act like one? | Beat the odds |
-| 8 | Quantum machines | What can we build with all this? | Find the door |
+| 8 | Antimatter and the Higgs | Why is there anything at all? | Whose track is it? |
+| 9 | Quantum machines | What can we build with all this? | Find the door |
+
+**Matter** is the third site. It lies between the other two: the things one can hold in one's hand, and why they are as they are.
+
+| # | Chapter | Question it answers | Minigame |
+|---|---|---|---|
+| 1 | Solid ground | What keeps us from falling through the floor? | Take a seat |
+| 2 | Ice, water, steam | Why does ice float? | How much heat? |
+| 3 | Magnets | Why do they pull? | Turn the needle |
+| 4 | The switch in every chip | What is a phone made of, deep down? | Make it decide |
+| 5 | Light from a crystal | How does a crystal light up a room? | Mix the light |
+| 6 | Floating on the cold | Can electricity flow forever? | Who still floats? |
+| 7 | The liquid that climbs out | What happens close to absolute zero? | Until they touch |
+| 8 | One atom thick | What is the thinnest thing there is? | How many pulls? |
 
 The name, the sign and how to use them: [brand.md](brand.md).
 
 ## 2. System overview
 
-- **`apps/universe`** and **`apps/quantum`** are Next.js apps that hold only content: the chapters, their scenes, texts and minigames. Each builds into plain files, two pages per chapter and language: every word is in the page before any script runs, and the 3D loads afterwards.
+- **`apps/universe`**, **`apps/matter`** and **`apps/quantum`** are Next.js apps that hold only content: the chapters, their scenes, texts and minigames. Each builds into plain files, two pages per chapter and language: every word is in the page before any script runs, and the 3D loads afterwards.
 - **`packages/story`** turns a chapter's content into a page: the stops, the pieces of text, the things to press, the home page, the languages, and the frame around the "find the right settings" minigames.
 - **`packages/stage`** draws the 3D: the camera's journey, the sky, and building blocks such as a star, a planet, a swarm of specks or a painted card.
 - **`packages/learning`** holds sourced facts, progress in the browser, and the frame around a minigame.
@@ -76,7 +91,7 @@ None while a visitor uses a site: fonts, textures and scripts come with the site
 
 ## 5. Environments and deployment
 
-There is one environment, whyverse.org. A merge to `main` builds both sites, joins them with the entry page, puts them on GitHub Pages and gives them a version (`pages.yml`). [runbook.md](runbook.md) has the steps.
+There is one environment, whyverse.org. A merge to `main` builds all sites, joins them with the entry page, puts them on GitHub Pages and gives them a version (`pages.yml`). [runbook.md](runbook.md) has the steps.
 
 ## 6. Risks
 

@@ -14,7 +14,7 @@ export interface SheetLook {
   colours: [string, string, string];
   /** What counts as a hill, in the sheet's own units. */
   high?: number;
-  /** Lines of the net across the sheet. */
+  /** Lines of the net across the sheet. 0 for a plain one, such as water. */
   lines?: number;
   spin?: number;
   tilt?: Vec3;
@@ -59,8 +59,8 @@ export function sheet({ size, rise, colours, high = 0.12, lines = 36, spin = 0, 
             light += top * pow(1.0 - abs(dot(n, eye)), 3.0) * 0.35;
             // Thin lines, so that the eye can follow the bend.
             vec2 net = vPlace * lines * 0.5;
-            vec2 near = abs(fract(net - 0.5) - 0.5) / fwidth(net);
-            float line = 1.0 - smoothstep(0.35, 1.25, min(near.x, near.y));
+            vec2 near = abs(fract(net - 0.5) - 0.5) / max(fwidth(net), vec2(1e-6));
+            float line = lines > 0.0 ? 1.0 - smoothstep(0.35, 1.25, min(near.x, near.y)) : 0.0;
             light += (top * 0.55 + 0.05) * line * (0.3 + 0.7 * abs(h));
             light += top * pow(max(h, 0.0), 2.0) * ${glow.toFixed(2)};
             float edge = ${round ? 'smoothstep(1.0, 0.7, length(vPlace))' : 'smoothstep(1.0, 0.92, max(abs(vPlace.x), abs(vPlace.y)))'};

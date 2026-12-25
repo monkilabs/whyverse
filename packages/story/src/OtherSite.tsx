@@ -1,15 +1,18 @@
-import { useLocale, useTranslations } from 'next-intl';
-import { FAMILY } from './addresses';
+import { useTranslations } from 'next-intl';
+import { useOthers } from './useOthers';
 import { WideDoor } from './WideDoor';
 
-/** The way on to the other site, from the home page and from the end of the last chapter. */
-export function OtherSite() {
+/** The way on to another site: from the end of the last chapter to one, and from the home page to all of them. */
+export function OtherSite({ all = false }: { all?: boolean }) {
   const t = useTranslations('home');
-  const locale = useLocale();
-  const at = `${FAMILY}/${t('other.path')}`;
+  const others = useOthers();
   return (
-    <WideDoor over={t('otherSite')} text={t('other.text')} picture={`${at}/stills/home/door.webp`}>
-      <a href={`${at}/${locale}/`}>{t('other.title')}</a>
-    </WideDoor>
+    <div className="other-sites">
+      {(all ? others : others.slice(0, 1)).map(({ path, href, picture, title, text }) => (
+        <WideDoor key={path} over={t('otherSite')} text={text} picture={picture}>
+          <a href={href}>{title}</a>
+        </WideDoor>
+      ))}
+    </div>
   );
 }

@@ -1,10 +1,11 @@
 {
   "skip": "Skip to the content",
   "heading": "Science you can touch",
-  "intro": "Whyverse is for everyone who still asks why. It has two journeys in 3D: one out into the universe, and one down to the smallest things there are.",
+  "intro": "Whyverse is for everyone who still asks why. It has three journeys in 3D: out into the universe, down to the smallest things there are, and into the matter in your hand between them.",
   "lostHeading": "Nothing here but space",
-  "lostIntro": "This page doesn’t exist, but these two journeys do.",
+  "lostIntro": "This page doesn’t exist, but these three journeys do.",
   "universe": "Ten chapters, from our Sun to the edge of what we can see.",
+  "matter": "Eight chapters, from solid ground to a net of atoms.",
   "quantum": "Nine chapters, from the atom to the open questions.",
   "questions": "Or start with a question",
   "about": "Every why leads to the next one.",

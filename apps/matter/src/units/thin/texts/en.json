@@ -1,0 +1,109 @@
+{
+  "title": "One atom thick",
+  "intro": "With every line you draw with a pencil, you may leave behind the thinnest material in the world. Two physicists caught it with sticky tape.",
+  "stops": {
+    "pencil": {
+      "name": "What is in a pencil",
+      "tagline": "Sheets that slide off each other",
+      "toy": {
+        "label": "Pull with sticky tape",
+        "done": "The top sheet came off. It is a single layer of atoms."
+      }
+    },
+    "net": {
+      "name": "A net of atoms",
+      "tagline": "Thin and tough",
+      "toy": {
+        "label": "Lie down in it",
+        "low": "empty",
+        "middle": "a small cat",
+        "high": "a large cat"
+      }
+    },
+    "clear": {
+      "name": "Clear, and yet tight",
+      "tagline": "Light gets through, and nothing else",
+      "toy": {
+        "label": "Throw helium at it",
+        "done": "Everything bounced off. Only the light went on."
+      }
+    }
+  },
+  "facts": {
+    "pencil-tape": "The lead in a pencil is graphite: <big>sheet upon sheet</big> of carbon atoms that hardly hold together. In 2004 two physicists pulled them apart <glow>with sticky tape</glow>, until only one was left.",
+    "pencil-million": {
+      "number": "3 million",
+      "text": "of these sheets make one millimetre of graphite."
+    },
+    "pencil-write": "Whenever you write with a pencil, thin flakes stay on the paper. A few of them may be only one atom thick.",
+    "pencil-play": {
+      "title": "A prize for playing",
+      "text": "Andre Geim and Konstantin Novoselov received the Nobel Prize in 2010. The academy praised them for being playful."
+    },
+    "pencil-star": {
+      "title": "From the kitchen of the stars",
+      "text": "The carbon in a pencil, in wood and in our bodies was once made in stars, out of helium."
+    },
+    "net-steel": "This sheet is called graphene. It looks like <big>chicken wire</big> made of atoms, and it is <glow>a hundred times stronger than steel</glow>.",
+    "net-cat": {
+      "front": "Could a cat sleep on it?",
+      "back": "Yes. A hammock of one square metre would hold a cat of four kilograms. The hammock itself would weigh as much as one of its whiskers."
+    },
+    "net-three": {
+      "title": "Three neighbours each",
+      "text": "Every atom in the net holds on to three others. That is how the honeycomb comes about."
+    },
+    "clear-see": "You can <big>see right through it</big>. It holds back only two percent of the light, and still it <glow>conducts electricity</glow>.",
+    "clear-tight": {
+      "front": "What else gets through?",
+      "back": "Nothing. Not even helium, which has the smallest atoms of all."
+    },
+    "clear-screen": "Something clear that carries a current is just what touch screens and solar cells need.",
+    "clear-thin": {
+      "title": "How thin is thin?",
+      "text": "One sheet is 0.34 nanometres thick. A nanometre is a millionth of a millimetre."
+    },
+    "game-pulls": "It took ten to twenty pulls in the real laboratory too. Each one makes the flakes thinner."
+  },
+  "game": {
+    "title": "How many pulls?",
+    "intro": "Stick tape on both sides of the stack and pull: it splits in half. Then take one half and go on. How few pulls does it take to get to a single sheet?",
+    "check": "Pull",
+    "controls": {
+      "pulls": "Pulls"
+    },
+    "values": {
+      "pulls": "{n}"
+    },
+    "picture": {
+      "label": "A stack of sheets between two strips of tape",
+      "sheets": "{n, plural, one {# sheet} other {# sheets}}"
+    },
+    "levels": {
+      "flake": {
+        "title": "A tiny flake",
+        "goal": "Eight sheets on top of each other.",
+        "takeaway": "Eight, four, two, one."
+      },
+      "speck": {
+        "title": "A speck",
+        "goal": "This one has 500 sheets. Take a guess first.",
+        "takeaway": "Only nine. Halving is faster than one thinks."
+      },
+      "line": {
+        "title": "Thinner than a hair",
+        "goal": "Now 20,000 sheets.",
+        "takeaway": "Forty times as many sheets, and only six more pulls."
+      },
+      "lead": {
+        "title": "A whole millimetre",
+        "goal": "Three million sheets.",
+        "takeaway": "From something you can hold to a single layer of atoms in 22 pulls."
+      }
+    },
+    "hints": {
+      "more": "There is more than one sheet left. Keep pulling.",
+      "less": "You had a single sheet earlier than that."
+    }
+  }
+}

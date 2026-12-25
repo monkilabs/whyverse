@@ -1,0 +1,16 @@
+/* Turn the needle: it swings before it comes to rest. */
+.needle { transform-box: view-box; animation: swing 1.1s cubic-bezier(0.3, 0.9, 0.4, 1); }
+@keyframes swing { from { opacity: 0; } 30% { opacity: 1; } }
+
+/* Who still floats: whoever gets too warm comes down. */
+.magnet { transition: transform 0.7s cubic-bezier(0.5, 0, 0.8, 0.6); }
+
+/* How many pulls: the tape follows the stack as it gets thinner. */
+.tape { transition: transform 0.6s cubic-bezier(0.3, 0, 0.2, 1); }
+
+.lab-picture .lab-label { paint-order: stroke; stroke: var(--ink); stroke-width: 6px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .needle { animation: none; }
+  .magnet, .tape { transition: none; }
+}

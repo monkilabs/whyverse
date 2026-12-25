@@ -1,0 +1,139 @@
+{
+  "title": "The switch in every chip",
+  "intro": "Every phone, every bank and every film you stream runs on one tiny part, over and over again. It can do only one thing: open and close.",
+  "stops": {
+    "between": {
+      "name": "Neither metal nor glass",
+      "tagline": "Silicon can’t make up its mind",
+      "toy": {
+        "label": "Slip in another atom",
+        "done": "It brought one electron too many, and that one can walk around."
+      }
+    },
+    "gate": {
+      "name": "A tap for electricity",
+      "tagline": "With no moving parts",
+      "toy": {
+        "label": "Voltage at the gate",
+        "low": "closed",
+        "middle": "almost",
+        "high": "open"
+      }
+    },
+    "chip": {
+      "name": "A city on a fingernail",
+      "tagline": "Tens of billions live here",
+      "toy": {
+        "label": "Send a signal",
+        "done": "It ran through the city faster than you could look."
+      }
+    },
+    "first": {
+      "name": "The very first one",
+      "tagline": "Made by hand, before Christmas 1947",
+      "toy": {
+        "label": "Whisper into it",
+        "done": "The same signal, only much stronger."
+      }
+    }
+  },
+  "facts": {
+    "between-half": "Metal lets electricity through, glass doesn’t. Silicon is <big>somewhere in between</big>. That sounds weak, but it means that <glow>we can decide</glow>.",
+    "between-bond": {
+      "front": "What do we see here?",
+      "back": "A crystal of silicon. Each atom has four electrons to share, and so it holds on to four neighbours."
+    },
+    "between-sand": {
+      "title": "There is plenty of it",
+      "text": "In the Earth’s crust, only one element is more common than silicon."
+    },
+    "gate-tap": "This is <big>a transistor</big>. A small voltage at the gate decides whether a larger current <glow>flows or not</glow>.",
+    "gate-fast": {
+      "number": "Billions of times",
+      "text": "a second it can open and close in a modern chip."
+    },
+    "gate-count": {
+      "front": "How does a switch do sums?",
+      "back": "Open is a one, closed is a zero. Put two in a row, and current flows only when both are open. That is already a small decision, and a chip makes billions of them."
+    },
+    "gate-leak": {
+      "title": "When the tap drips",
+      "text": "In the smallest parts of a chip, electrons slip through walls that should stop them. That limits how small chips can get."
+    },
+    "chip-nail": "On a chip the size of a <big>fingernail</big> there are <glow>tens of billions</glow> of transistors.",
+    "chip-atoms": {
+      "number": "15 atoms",
+      "text": "That is how narrow the smallest parts of the newest ones are: about three nanometres."
+    },
+    "chip-most": "People have never made so many of anything. Trillions come out of the factories every year.",
+    "chip-phone": {
+      "title": "In your pocket",
+      "text": "The chip of a phone can have up to 30 billion transistors."
+    },
+    "first-hand": "The first transistor was <big>more than a centimetre tall</big>: two gold contacts pressed onto <glow>a piece of germanium</glow>.",
+    "first-hundred": {
+      "front": "What could it do?",
+      "back": "A faint signal went in, and it came out about a hundred times stronger."
+    },
+    "first-prize": "John Bardeen, Walter Brattain and William Shockley received the Nobel Prize for it in 1956.",
+    "first-tubes": {
+      "title": "What came before",
+      "text": "Before, glowing glass tubes did this work. Transistors have nothing that has to glow, so they are faster, last longer and need less power."
+    },
+    "game-logic": "A chip does nothing else: transistors as switches, one behind the other and side by side."
+  },
+  "game": {
+    "title": "Make it decide",
+    "intro": "A battery, a lamp and two switches with buttons A and B. Choose how they are wired and what each button does, so that the lamp follows the rule.",
+    "check": "Try all buttons",
+    "controls": {
+      "wiring": "The switches are",
+      "a": "Button A",
+      "b": "Button B"
+    },
+    "options": {
+      "row": "one behind the other",
+      "side": "side by side",
+      "closes-a": "A lets current through",
+      "opens-a": "A stops the current",
+      "closes-b": "B lets current through",
+      "opens-b": "B stops the current"
+    },
+    "picture": {
+      "label": "A circuit with a battery, a lamp and two switches",
+      "none": "nothing",
+      "a": "A",
+      "b": "B",
+      "ab": "A and B",
+      "pressed": "pressed:"
+    },
+    "levels": {
+      "both": {
+        "title": "Both",
+        "goal": "The lamp is on only while A and B are pressed together.",
+        "takeaway": "This is an AND. One behind the other, and both have to agree."
+      },
+      "either": {
+        "title": "At least one",
+        "goal": "The lamp is on when A or B is pressed, or both.",
+        "takeaway": "This is an OR. Side by side, and one is enough."
+      },
+      "neither": {
+        "title": "Neither",
+        "goal": "The lamp is on only while nobody presses anything.",
+        "takeaway": "This is a NOR. From this one alone, you could build a whole computer."
+      },
+      "only": {
+        "title": "A but not B",
+        "goal": "The lamp is on when A is pressed, but not when B is pressed too.",
+        "takeaway": "B has a veto. A phone is a few billion decisions like this one."
+      }
+    },
+    "hints": {
+      "none": "Look at what happens when nobody presses anything.",
+      "a": "Look at what happens when only A is pressed.",
+      "b": "Look at what happens when only B is pressed.",
+      "ab": "Look at what happens when both are pressed."
+    }
+  }
+}

@@ -7,7 +7,7 @@ for (const locale of ['en', 'cs'] as const) {
   test.describe(`entry (${locale})`, () => {
     test.use({ locale });
 
-    test('speaks the visitor’s language and leads to both sites in it', async ({ page }) => {
+    test('speaks the visitor’s language and leads to every site in it', async ({ page }) => {
       const { outside, errors } = watch(page);
       await page.goto('');
       await expect(page.locator('html')).toHaveAttribute('lang', locale);
@@ -23,7 +23,7 @@ for (const locale of ['en', 'cs'] as const) {
       expect(errors).toEqual([]);
     });
 
-    test('an address that leads nowhere says so and offers both sites', async ({ page }) => {
+    test('an address that leads nowhere says so and offers the sites', async ({ page }) => {
       const response = await page.goto('universe/en/no-such-chapter/');
       expect(response?.status()).toBe(404);
       await expect(page.locator('html')).toHaveAttribute('lang', locale);

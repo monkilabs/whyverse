@@ -1,0 +1,136 @@
+{
+  "title": "Světlo z krystalu",
+  "intro": "Lampa nad vámi, foťák v kapse a kabel pod oceánem mají něco společného. V každém z nich říká světlu, co má dělat, krystal nebo skleněné vlákno.",
+  "stops": {
+    "led": {
+      "name": "Rovnou na světlo",
+      "tagline": "Co se děje uvnitř LED",
+      "toy": {
+        "label": "Rozsvítit",
+        "done": "Každý elektron, který spadl, vyslal jeden záblesk."
+      }
+    },
+    "white": {
+      "name": "Chybějící modrá",
+      "tagline": "Bez ní není bílá",
+      "toy": {
+        "label": "Přidat modrou",
+        "low": "jen červená a zelená",
+        "middle": "trochu",
+        "high": "bílá"
+      }
+    },
+    "eye": {
+      "name": "A teď obráceně",
+      "tagline": "Jak vidí foťák",
+      "toy": {
+        "label": "Pustit dovnitř světlo",
+        "low": "okamžik",
+        "middle": "déle",
+        "high": "dost dlouho"
+      }
+    },
+    "fibre": {
+      "name": "Světlo za roh",
+      "tagline": "Vaše zpráva je záblesk ve skleněném vlákně",
+      "toy": {
+        "label": "Poslat záblesk",
+        "done": "Prošel každou zatáčkou a skoro nic neztratil."
+      }
+    }
+  },
+  "facts": {
+    "led-direct": "V LED se elektřina mění <big>rovnou na světlo</big>. Elektron spadne na volné místo v krystalu a <glow>energie odletí jako záblesk</glow>.",
+    "led-hours": {
+      "number": "100 000 hodin",
+      "text": "dokáže LED svítit. Stará žárovka vydržela asi 1 000."
+    },
+    "led-bulb": "Za stejnou elektřinu dají ty nejlepší LED skoro dvacetkrát víc světla než žárovka.",
+    "led-tube": {
+      "title": "Co bylo mezi nimi",
+      "text": "Zářivka svítí asi 10 000 hodin. To je desetkrát déle než žárovka a desetina toho, co LED."
+    },
+    "white-three": "Červená, zelená a modrá dají dohromady <big>bílou</big>. Teprve když někdo vyrobil jasnou modrou LED, mohly být z krystalů i <glow>lampy u nás doma</glow>.",
+    "white-quarter": {
+      "front": "Proč na tom tolik záleží?",
+      "back": "V roce 2014 padla na svícení asi čtvrtina veškeré elektřiny na světě. Co lampa ušetří tady, ušetří všude."
+    },
+    "white-prize": {
+      "title": "Tři vynálezci",
+      "text": "Jasnou modrou LED vyrobili Isamu Akasaki, Hiroši Amano a Šúdži Nakamura. V roce 2014 za ni dostali Nobelovu cenu."
+    },
+    "eye-back": "Funguje to i <big>obráceně</big>. Světlo dopadne na krystal a vyrazí z něj elektrony. Foťák je bod po bodu <glow>spočítá</glow> a má obrázek.",
+    "eye-ccd": "První takové elektronické oko se jmenovalo CCD. Willard Boyle a George Smith za něj v roce 2009 dostali Nobelovu cenu.",
+    "eye-solar": {
+      "title": "I na střeše",
+      "text": "Solární panel dělá totéž. Každá dost silná porce světla rozhýbe elektron a z toho je proud."
+    },
+    "fibre-length": {
+      "number": "1 miliarda km",
+      "text": "skleněných vláken leželo po světě už v roce 2009. To je 25 000krát kolem Země. A každou hodinu přibyly tisíce kilometrů."
+    },
+    "fibre-inside": {
+      "front": "Proč světlo neuteče?",
+      "back": "Když narazí na stěnu skla pod plochým úhlem, chová se stěna jako zrcadlo. Světlo tak zůstane uvnitř i v zatáčce."
+    },
+    "fibre-first": {
+      "title": "První kilometr",
+      "text": "První dost čiré skleněné vlákno dlouhé kilometr vzniklo v roce 1971."
+    },
+    "fibre-single": {
+      "title": "Když záleží na každém fotonu",
+      "text": "Jeden jediný foton se v takovém vlákně ztratí asi po 100 kilometrech. Kvantové zprávy proto cestují i přes družice."
+    },
+    "game-mix": "Každý bod na obrazovce to dělá se třemi maličkými lampami: červenou, zelenou a modrou."
+  },
+  "game": {
+    "title": "Namíchejte světlo",
+    "intro": "Vlevo je světlo, které chcete. Vpravo mícháte vlastní ze tří lamp. Světlo se sčítá: čím víc ho je, tím je jasnější.",
+    "check": "Porovnat",
+    "controls": {
+      "red": "Červená",
+      "green": "Zelená",
+      "blue": "Modrá"
+    },
+    "values": {
+      "red": "{n}",
+      "green": "{n}",
+      "blue": "{n}"
+    },
+    "picture": {
+      "label": "Dva půlkruhy světla: vlevo barva, kterou chcete, vpravo vaše směs",
+      "wanted": "cíl",
+      "yours": "vaše"
+    },
+    "levels": {
+      "white": {
+        "title": "Bílá",
+        "goal": "Červená a zelená už svítí. Co chybí?",
+        "takeaway": "Chyběla modrá. S LED měli dlouho stejný problém."
+      },
+      "yellow": {
+        "title": "Žlutá",
+        "goal": "Žlutá lampa tu není. Potřebujete dvě jiné.",
+        "takeaway": "Červené a zelené světlo dá žlutou. U barev na papíře by vyšla hnědá."
+      },
+      "violet": {
+        "title": "Fialová",
+        "goal": "Něco mezi červenou a modrou.",
+        "takeaway": "Bez zelené zfialoví."
+      },
+      "candle": {
+        "title": "Světlo svíčky",
+        "goal": "Teplé a měkké. Všechny tři lampy, ale každá jinak.",
+        "takeaway": "V tom je rozdíl mezi studeným a teplým světlem: o něco míň modré."
+      }
+    },
+    "hints": {
+      "red-more": "Ještě ne. Chce to víc červené.",
+      "red-less": "Ještě ne. Chce to míň červené.",
+      "green-more": "Ještě ne. Chce to víc zelené.",
+      "green-less": "Ještě ne. Chce to míň zelené.",
+      "blue-more": "Ještě ne. Chce to víc modré.",
+      "blue-less": "Ještě ne. Chce to míň modré."
+    }
+  }
+}

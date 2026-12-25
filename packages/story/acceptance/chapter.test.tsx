@@ -14,6 +14,7 @@ import { installBrowser, messagesOf, renderInFrame, renderPage, withTexts } from
 import { Chapter, chapter } from '../src';
 import { cardOf } from '../src/card';
 import { checkedOn, factsOf, isNew } from '../src/define';
+import { OtherSite } from '../src/OtherSite';
 import { SiteFrame } from '../src/SiteFrame';
 import enShared from '../src/texts/en.json';
 import csShared from '../src/texts/cs.json';
@@ -767,6 +768,19 @@ describe('story.chapter: things to do', () => {
     expect(screen.getByText(LABELS.en.drawn)).toBeVisible();
   });
 
+  test.each(LOCALES)('CHAP-12 the last chapter leads to the site to go on to, and the home page to all of them (%s)', (locale) => {
+    installBrowser();
+    const other = { sea: { title: 'The sea', text: 'is wetter.' }, sky: { title: 'The sky', text: 'is higher.' } };
+    const texts = messagesOf(locale, { home: { otherSite: 'Another walk', other } }, TEXTS[locale]);
+    const ways = () => screen.getAllByRole('link').map((link) => [link.textContent, link.getAttribute('href')]);
+    const { unmount } = renderPage(<OtherSite />, locale, texts);
+    expect(ways()).toEqual([['The sea', `/sea/${locale}/`]]);
+    expect(screen.getByText('is wetter.')).toBeVisible();
+    unmount();
+    renderPage(<OtherSite all />, locale, texts);
+    expect(ways()).toEqual([['The sea', `/sea/${locale}/`], ['The sky', `/sky/${locale}/`]]);
+  });
+
   test('CHAP-13 a dial at one stop does not move the dial of another', async () => {
     const { visit } = openGarden();
     const dialAt = async (id: 'pond' | 'hill') => {
@@ -818,7 +832,7 @@ describe('the look', () => {
   const chapters = Object.keys(names).map((id) => ({ id }));
   const site = {
     site: { name: 'Garden site', description: 'Three walks outside.' },
-    home: { credits: 'Drawn by the gardener.', other: { path: 'sea', title: 'The sea', text: 'is wetter.' } },
+    home: { credits: 'Drawn by the gardener.', other: { sea: { title: 'The sea', text: 'is wetter.' }, sky: { title: 'The sky', text: 'is higher.' } } },
     chapters: names,
   };
 
@@ -898,7 +912,8 @@ describe('the look', () => {
     for (const words of [enShared.site.about, site.site.description, enShared.site.sources, enShared.home.privacy, site.home.credits]) expect(within(footer).getByText(words)).toBeVisible();
     const goesTo = (name: string) => within(footer).getByRole('link', { name }).getAttribute('href');
     for (const { id } of chapters) expect(goesTo(names[id as keyof typeof names].title)).toBe(`/en/${id}`);
-    expect(goesTo(site.home.other.title)).toBe('/sea/en/');
+    expect(goesTo(site.home.other.sea.title)).toBe('/sea/en/');
+    expect(goesTo(site.home.other.sky.title)).toBe('/sky/en/');
     expect(goesTo('Whyverse')).toBe('/#en');
     expect(goesTo(enShared.site.family)).toBe('/#en');
     expect(goesTo('© 2026 MonkiLabs')).toBe('https://monkilabs.dev');

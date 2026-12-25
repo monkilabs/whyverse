@@ -10,9 +10,14 @@
     "cover": "Spirální galaxie, nakreslil počítač",
     "credits": "Hvězdy na obloze jsou tam, kde doopravdy jsou. Mapy hvězd a planet: Solar System Scope, CC BY 4.0.",
     "other": {
-      "path": "quantum",
-      "title": "Kvantový svět",
-      "text": "Opačným směrem: do těch nejmenších věcí, jaké existují."
+      "matter": {
+        "title": "Hmota",
+        "text": "Z čeho jsou věci, které držíte v ruce."
+      },
+      "quantum": {
+        "title": "Kvantový svět",
+        "text": "Do těch nejmenších věcí, jaké existují."
+      }
     }
   },
   "notFound": {

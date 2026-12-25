@@ -18,5 +18,5 @@ A visitor sees what the site is about, picks a chapter, and finds back to where 
 - QHOME-3  A chapter whose minigame the visitor has played shows how many stars they have, out of how many. The levels that the page counts are the levels that the minigame has.
 - QHOME-4  When there is progress, the visitor can clear it. The page asks once more before it does.
 - QHOME-5  The page says that nothing about the visitor is sent anywhere, and who made the pictures.
-- QHOME-6  The page leads to Universe.
+- QHOME-6  The page leads to Matter and to Universe.
 - QHOME-7  Every text exists in every language of the site.

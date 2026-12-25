@@ -1,0 +1,61 @@
+{
+  "site": {
+    "name": "Matter",
+    "description": "Eight chapters about the things you can hold in your hand, from ice to a computer chip. In 3D, each with a small game."
+  },
+  "home": {
+    "title": "Matter, or what things are made of",
+    "intro": "The floor holds you, ice floats, a magnet pulls. Look closely enough at the most ordinary things, and each of them turns out to be strange.",
+    "start": "Start with the floor",
+    "cover": "A crystal that turns into its atoms, drawn by a computer",
+    "credits": "All pictures are drawn by a computer. Atoms are too small to be seen like this, so their colours and shapes are our choice.",
+    "other": {
+      "quantum": {
+        "title": "Quantum world",
+        "text": "Into the smallest things there are."
+      },
+      "universe": {
+        "title": "Universe",
+        "text": "From our Sun to the edge of what we can see."
+      }
+    }
+  },
+  "notFound": {
+    "title": "Nothing solid here",
+    "text": "This page doesn’t exist."
+  },
+  "chapters": {
+    "solid": {
+      "title": "Solid ground",
+      "question": "What keeps us from falling through the floor?"
+    },
+    "water": {
+      "title": "Ice, water, steam",
+      "question": "Why does ice float?"
+    },
+    "magnets": {
+      "title": "Magnets",
+      "question": "Why do they pull?"
+    },
+    "switch": {
+      "title": "The switch in every chip",
+      "question": "What is a phone made of, deep down?"
+    },
+    "light": {
+      "title": "Light from a crystal",
+      "question": "How does a crystal light up a room?"
+    },
+    "floating": {
+      "title": "Floating on the cold",
+      "question": "Can electricity flow forever?"
+    },
+    "climbing": {
+      "title": "The liquid that climbs out",
+      "question": "What happens close to absolute zero?"
+    },
+    "thin": {
+      "title": "One atom thick",
+      "question": "What is the thinnest thing there is?"
+    }
+  }
+}

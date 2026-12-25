@@ -13,7 +13,7 @@ Read by the `testing-workflow` and `browser-testing` skills.
 
 ## Browser checks
 
-Dev server: `npx nx serve universe` (4200) or `npx nx serve quantum` (4201). What goes online: `npm run build:site && npm run start:site`.
+Dev server: `npx nx serve universe` (4200), `quantum` (4201) or `matter` (4202). What goes online: `npm run build:site && npm run start:site`.
 
 Breakpoints (apps/universe/tailwind.config.js): sm 640px · md 768px · lg 1024px · xl 1280px · 2xl 1536px
 
