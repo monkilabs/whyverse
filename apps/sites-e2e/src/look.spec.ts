@@ -53,10 +53,16 @@ for (const { name, site, path } of PAGES) {
       expect(misleading).toEqual([]);
     });
 
-    test('CHAP-16 a link in the words is underlined', async ({ page }) => {
+    test('CHAP-16 a link in the words is underlined, or has a sign in a ring beside it', async ({ page }) => {
       await page.goto(path);
       const bare = await page.locator('main p a, main .sources summary, main .question-front, main .pin-name').evaluateAll((all) =>
-        all.filter((element) => !getComputedStyle(element).textDecorationLine.includes('underline') && !element.classList.contains('button')).map((element) => element.textContent),
+        all
+          .filter((element) => {
+            const ring = getComputedStyle(element, '::after');
+            const signed = ring.borderTopWidth !== '0px' && ring.borderTopStyle === 'solid' && ring.backgroundImage !== 'none';
+            return !signed && !getComputedStyle(element).textDecorationLine.includes('underline') && !element.classList.contains('button');
+          })
+          .map((element) => element.textContent),
       );
       expect(bare).toEqual([]);
     });

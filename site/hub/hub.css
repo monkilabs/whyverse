@@ -32,7 +32,7 @@ header { position: fixed; z-index: 22; inset: 0 0 auto; display: flex; align-ite
 header::after { content: ""; position: absolute; inset: 100% 0 auto; height: 1.25rem; background: linear-gradient(to bottom, var(--ink), transparent); pointer-events: none; }
 .brand { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 2.75rem; color: var(--sand); font: 300 1.625rem/1 Spectral, Georgia, serif; letter-spacing: -0.025em; white-space: nowrap; text-decoration: none; }
 .brand:hover { color: var(--text); }
-.sign { flex: none; width: 2.375rem; height: 2.375rem; margin-inline: -0.35rem; overflow: visible; }
+.sign { flex: none; width: 2.375rem; height: 2.375rem; margin-inline: -0.5rem -0.35rem; overflow: visible; }
 .sign-night { fill: #0b3a45; }
 .sign-day { fill: var(--sand); transform-origin: 32px 24.5px; }
 .sign-moon { fill: var(--mint); }
@@ -55,10 +55,11 @@ nav a[aria-current] { background: var(--line); color: var(--text); }
 .words { position: relative; z-index: 2; display: grid; grid-template-columns: 1fr auto; gap: 0.5rem 1.5rem; align-items: end; padding: 2rem var(--side) 2.25rem; }
 .words > * { grid-column: 1; }
 .words p { max-width: 28rem; }
-.words::after { content: "→"; grid-column: 2; grid-row: 1 / span 2; display: grid; place-items: center; width: 3.25rem; height: 3.25rem; border: 1px solid var(--amber); border-radius: 50%; color: var(--amber); font-size: 1.375rem; line-height: 1; }
+/* A picture, because our letters have no arrow. It points down, as on the sites, and is turned. */
+.words::after { content: ""; grid-column: 2; grid-row: 1 / span 2; width: 3.25rem; height: 3.25rem; border: 1px solid var(--amber); border-radius: 50%; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ee9b00' stroke-width='1.7'%3E%3Cpath d='M12 4v16M5.5 13.5 12 20l6.5-6.5'/%3E%3C/svg%3E") center / 1.5rem no-repeat; rotate: -90deg; }
 .door h2 { font-size: clamp(2.25rem, 4.5vw, 4rem); text-decoration: underline 1px var(--amber); text-underline-offset: 0.14em; }
 .door:hover h2 { text-decoration-thickness: 2px; }
-.door:hover .words::after { background: var(--amber); color: var(--ink); }
+.door:hover .words::after { background-color: var(--amber); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23001219' stroke-width='1.7'%3E%3Cpath d='M12 4v16M5.5 13.5 12 20l6.5-6.5'/%3E%3C/svg%3E"); }
 .door:focus-visible { outline-offset: -4px; }
 
 /* Every chapter by the question it answers. */
@@ -71,17 +72,16 @@ nav a[aria-current] { background: var(--line); color: var(--text); }
 .questions a:hover { color: var(--text); }
 
 footer { overflow: clip; padding-block: clamp(3rem, 6vw, 5rem) clamp(0.75rem, 2vw, 1.5rem); background: var(--raised); color: var(--muted); }
-.foot-columns { display: grid; gap: 2rem clamp(2rem, 4vw, 4.5rem); padding-inline: var(--side); }
+.foot-columns { display: grid; gap: 0.9rem clamp(2rem, 4vw, 4.5rem); padding-inline: var(--side); }
 .foot-columns ul { display: grid; align-content: start; gap: 0.9rem; font-size: 0.9375rem; line-height: 1.5; }
-.foot-line { max-width: 22rem; font: 300 1.5rem/1.35 Spectral, Georgia, serif; color: var(--text); }
-.foot-columns a { color: var(--sand); text-decoration-color: var(--amber); }
-.foot-row { display: flex; margin: 2.5rem var(--side) 0; padding-top: 0.75rem; border-top: 1px solid var(--line); }
-.foot-maker { display: inline-flex; align-items: center; gap: 1rem; color: var(--sand); text-decoration: none; }
+.foot-line { max-width: 22rem; margin-bottom: 1rem; font: 300 1.5rem/1.35 Spectral, Georgia, serif; color: var(--text); }
+.foot-row a { color: var(--sand); text-decoration-color: var(--amber); }
+.foot-row { display: grid; justify-items: start; gap: 1.25rem; margin: 2.75rem var(--side) 0; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.foot-maker { display: flex; align-items: center; justify-content: space-between; gap: 1rem; justify-self: stretch; text-decoration: none; }
 .foot-maker span { text-decoration: underline 1px var(--amber); text-underline-offset: 0.22em; }
 .foot-maker:hover span { text-decoration-thickness: 2px; }
 .foot-maker svg { width: 4.75rem; height: auto; fill: currentColor; }
-.foot-word { display: block; width: calc(100% - 2 * var(--side)); height: auto; margin: clamp(2rem, 4vw, 3rem) var(--side) 0; overflow: visible; pointer-events: none; }
-.foot-word text { font: 200 100px Spectral, Georgia, serif; fill: var(--line); }
+.foot-word { display: block; width: calc(100% - 2 * var(--side)); height: auto; margin: clamp(2rem, 4vw, 3rem) var(--side) 0; fill: var(--line); }
 
 @media (min-width: 760px) {
   .doors { grid-template-columns: 1fr 1fr; }
@@ -90,7 +90,9 @@ footer { overflow: clip; padding-block: clamp(3rem, 6vw, 5rem) clamp(0.75rem, 2v
   .questions h2, .foot-line { grid-column: 1 / -1; }
 }
 @media (min-width: 900px) {
-  .foot-row { justify-content: flex-end; }
+  .foot-columns { align-items: first baseline; row-gap: 2rem; }
+  .foot-row { display: flex; align-items: center; justify-content: space-between; padding-top: 1rem; }
+  .foot-line { margin-bottom: 0; }
   .hero { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: center; padding-block: var(--head) 1.5rem; min-height: min(100svh, 56rem); }
   .hero-words { gap: 1.75rem; padding-bottom: 3rem; }
   .hero h1 { font-size: clamp(4.5rem, 8.6vw, 8.5rem); }

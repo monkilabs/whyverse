@@ -1007,6 +1007,16 @@ describe('the look', () => {
     expect(within(header).getByRole('link', { name: 'CS čeština' })).toBeInTheDocument();
   });
 
+  test('CHAP-25 the large name is a shape and no arrow is a letter, so no browser can set them in its own way', () => {
+    openDressed();
+    const name = document.querySelector('.foot-word');
+    expect(name?.querySelector('text')).toBeNull();
+    expect(name?.querySelector('path')).toHaveAttribute('d');
+    expect(name).toHaveAttribute('aria-hidden', 'true');
+    expect(document.body.textContent).not.toMatch(/[←-⇿]/u);
+    expect(styles.match(/content: "[^"]*[←-⇿]/gu)).toBeNull();
+  });
+
   test('CHAP-20 a page carries its title, its picture and its public addresses', () => {
     const card = cardOf({ site: 'garden', locale: 'cs', path: 'orchard/', title: 'Sad · Zahrada', description: 'Co roste v sadu?', picture: '/garden/stills/orchard/cover.webp' });
     expect(card.title).toBe('Sad · Zahrada · Whyverse');

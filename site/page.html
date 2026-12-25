@@ -5,7 +5,7 @@
     <title>{{title}}</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#001219">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
     {{meta}}
     <link rel="icon" href="{{root}}icon.svg" type="image/svg+xml">
     <link rel="icon" href="{{root}}icon-48.png" type="image/png" sizes="48x48">
@@ -44,11 +44,10 @@
           <ul>
             <li>{{t:privacy}}</li>
             <li>{{t:credits}}</li>
-            <li><a href="{{code}}">{{t:code}}</a></li>
           </ul>
         </div>
-        <p class="foot-row"><a class="foot-maker" href="{{maker}}"><span>{{copyright}}</span>{{logo}}</a></p>
-        <svg class="foot-word" viewBox="8 2 389 101" aria-hidden="true"><text x="0" y="78" textLength="401"><tspan font-style="italic">Why</tspan>verse</text></svg>
+        <p class="foot-row"><a href="{{code}}">{{t:code}}</a> <a class="foot-maker" href="{{maker}}"><span>{{copyright}}</span>{{logo}}</a></p>
+        {{word}}
       </footer>
     </div>
   </body>

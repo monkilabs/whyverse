@@ -27,6 +27,10 @@
   --head: 3.75rem;
   --bar: 2.5rem;
   --calm: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  /* An arrow down, and all others are this one turned. A picture, because our letters have none, and every phone puts one of its own there. */
+  --arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ee9b00' stroke-width='1.7'%3E%3Cpath d='M12 4v16M5.5 13.5 12 20l6.5-6.5'/%3E%3C/svg%3E");
+  --arrow-ink: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23001219' stroke-width='1.7'%3E%3Cpath d='M12 4v16M5.5 13.5 12 20l6.5-6.5'/%3E%3C/svg%3E");
 }
 
 html {
@@ -36,7 +40,8 @@ html {
   font-size: 1.0625rem;
   line-height: 1.55;
   /* An address inside a page leads to below the header. What else is in the way, a place adds itself. */
-  scroll-padding-top: var(--head);
+  /* This is --head. In rem, Safari would count with 16 pixels here, and every stop would rest a little too high. */
+  scroll-padding-top: 3.75em;
   -webkit-text-size-adjust: 100%;
 }
 

@@ -26,7 +26,8 @@
 .brand, .site-name { display: inline-flex; flex: none; align-items: center; min-height: 2.75rem; color: var(--sand); font-family: var(--serif); font-weight: 300; line-height: 1; letter-spacing: -0.025em; white-space: nowrap; text-decoration: none; }
 .brand:hover, .site-name:hover { color: var(--text); }
 .brand { gap: 0.45rem; font-size: 1.625rem; }
-.sign { flex: none; width: 2.375rem; height: 2.375rem; margin-inline: -0.35rem; overflow: visible; }
+/* The drawing begins at 13.5 of 64: the rest is air, and must not push it away from the edge of the page. */
+.sign { --size: 2.375rem; flex: none; width: var(--size); height: var(--size); margin-inline: calc(var(--size) * -0.211) -0.35rem; overflow: visible; }
 .sign-night { fill: #0b3a45; }
 .sign-day { fill: var(--sand); transform-origin: 32px 24.5px; }
 .sign-moon { fill: var(--mint); }
