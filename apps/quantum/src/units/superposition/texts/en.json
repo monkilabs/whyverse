@@ -30,7 +30,7 @@
     }
   },
   "facts": {
-    "coin-both": "As long as a coin spins, it is <big>neither heads nor tails</big>. Quantum things are like that, only for real: both at once.",
+    "coin-both": "A spinning coin seems to show <big>heads and tails at once</big>. With a coin that is only a trick of the eye. Quantum things really are both.",
     "coin-why": {
       "title": "How do we know that it was both?",
       "text": "Take the electron from the double slit. Its heads and tails are the left opening and the right one. Whoever checks there finds it at one of the two, as if it had been there all along. But if nobody checks, stripes appear on the screen, and <glow>stripes need both</glow>: a half of the wave from the left and a half from the right that cancel each other. Something that had gone only left could never make them. So until somebody checked, both were there."
@@ -42,12 +42,12 @@
     "mix-ripples": "Drop two stones into a pond. The ripples run through each other, and the water does <big>both at once</big>. That is superposition.",
     "mix-why": {
       "title": "What does one see of a mixture?",
-      "text": "Never the mixture itself. A look always gives one of the two. But the mixture decides <glow>how often</glow> each one comes up. If it is half and half, it is like tossing a coin. If it is nine parts this and one part that, then out of ten looks, nine find “this”. So one prepares the same thing many times, looks each time and counts. Quantum physics can’t say what the next look will bring. But it predicts the count very exactly."
+      "text": "Never the mixture itself. A look always gives one of the two. The mixture only decides <glow>how often</glow> each one comes up. Half and half is like tossing a coin. With nine parts this and one part that, nine looks out of ten find “this”. So one prepares the same thing many times, looks and counts. Quantum physics predicts the count very exactly, but not the next look. Why a look always brings only one of the two, scientists still argue about."
     },
     "cat-story": "Erwin Schrödinger thought up a cat in a box that would be in <big>two states at once</big>. He wanted to show how absurd that sounds.",
     "cat-why": {
       "title": "Why is there no cat like that?",
-      "text": "A mixture lasts only as long as <glow>nothing in the surroundings finds out</glow>. A cat is warm, it breathes, light falls on it. At every moment, something carries away the news whether it is asleep or awake. That is the same as looking, and so the mixture is gone at once. With an electric circuit it works: tiny, close to absolute zero, and shielded from everything. Then a whole current can be in two states at once."
+      "text": "The box also holds an atom that may fall apart at any time. Until somebody looks, it is in both states. If it falls apart, that wakes the cat. So the cat would have to be both too, asleep and awake. But a mixture lasts only as long as <glow>nothing around it finds out</glow>. A cat is warm, breathes, and light falls on it. All that carries the news away, as a look would. A tiny, very cold circuit can do it."
     },
     "cat-real": {
       "front": "Do such cats exist?",

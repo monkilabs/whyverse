@@ -51,7 +51,7 @@
     "pocket-where": "Lasers, lamps, chips: all of them work only because electrons jump in <big>exact steps</big>.",
     "pocket-why": {
       "title": "What do jumping electrons do in a chip?",
-      "text": "In an atom, electrons stand on exact steps. In a crystal of countless atoms, no two electrons may share one. So every step <glow>splits into countless ones</glow>, so close together that they form a floor. Between the floors is a gap. In a metal, the top floor is half empty, and electrons can run. In silicon the lower floor is full and the upper one empty: nothing moves. A small voltage brings electrons up, and it conducts. Billions of such switches are a chip."
+      "text": "In an atom, electrons stand on exact steps. In a crystal of countless atoms, no two may share one, so every step splits into countless ones, so close that they form a floor. Between floors is a gap. To run, an electron needs free places. In a metal, the top floor has some. In silicon the lower floor is <glow>full, like a car park</glow>, the upper one empty: nothing moves. A small voltage lifts electrons, and it conducts. A chip has billions of such switches."
     },
     "pocket-lamp": {
       "front": "How does a fluorescent lamp shine?",
@@ -73,7 +73,7 @@
     "qubit-what": "An ordinary bit is <big>0 or 1</big>. A qubit can be <big>0 and 1</big> at once, until somebody looks.",
     "qubit-why": {
       "title": "What use are many answers, if a look gives only one?",
-      "text": "Take four doors with a prize behind one. The qubits try all four at once, as a mixture of four waves. The test turns the wave of the right door upside down: crest becomes trough. Nobody can see that yet. So one lets the four waves meet in such a way that whatever they have in common cancels out. <glow>Only the odd one is left</glow>: the answer. Nobody had to know it beforehand. Such tricks are known only for a few kinds of problems."
+      "text": "You have a key that fits one of four doors. You try door after door. Qubits try all four at once, as a mixture of four waves. Where the key fits, the wave is <glow>turned upside down</glow>: crest becomes trough. Nobody can see that yet. But then the waves meet, and whatever they have in common cancels out. Only the odd one is left: the answer. Nobody had to know the door, only how to try a key. Few such tricks are known."
     },
     "qubit-shy": {
       "title": "Easily disturbed",
@@ -88,7 +88,7 @@
     "open-gravity": "Quantum physics explains the smallest things, gravity the largest. <big>They don’t fit together.</big> How they do, nobody knows.",
     "open-why": {
       "title": "Where exactly do they not fit?",
-      "text": "For Einstein, gravity is bent space. Nothing pulls at a ball you throw. It flies straight on, but the Earth has bent the space and time around it. This space is <glow>smooth</glow>, like a sheet. In quantum physics nothing is smooth: everything trembles, the more so the smaller it is. If space does too, it is like foam at the very bottom. Whoever tries to calculate that gets infinity: the theory breaks down. One would need it for the inside of a black hole."
+      "text": "Two people walk straight north from the equator, side by side. Still they meet at the pole, because the ground is bent. That is how Einstein explains gravity: things go straight on, but space and time are bent. This space is <glow>smooth</glow>, like a sheet. In quantum physics nothing is smooth. Everything trembles, the more so the smaller it is. Add that up for space, smaller and smaller without end, and you get infinity. So at least one theory must be wrong somewhere."
     },
     "open-look": {
       "front": "And what does “looking” really mean?",

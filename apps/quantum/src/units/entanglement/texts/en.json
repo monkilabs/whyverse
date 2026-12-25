@@ -43,7 +43,7 @@
     "twins-grey": "Imagine two balls that are both <big>grey</big>, until you look at one. It turns white. In the same moment the other one is <big>black</big>.",
     "twins-why": {
       "title": "How do two get linked?",
-      "text": "They have to be made together. When a laser shines into a certain crystal, now and then one photon turns into two. Light swings in some direction, and one can test that with a filter, as in sunglasses: it gets through, or it doesn’t. When the two are made, <glow>neither has a direction yet</glow>. Only one thing is settled: that their answers will fit. So each one alone answers by pure chance, like a tossed coin. But compare the two, and they fit every time."
+      "text": "They have to be made together. When a laser shines into a certain crystal, now and then one photon turns into two. Nature keeps accounts: together, the two must have what the one had. How it is shared out stays open. Light swings in a direction, and a filter as in sunglasses tests it: it gets through, or it doesn’t. Each alone answers by pure chance, because <glow>neither has a direction yet</glow>. But the account must come out right, so the other one fits."
     },
     "twins-word": {
       "front": "What is that called?",
@@ -52,7 +52,7 @@
     "secret-idea": "Maybe the two agreed beforehand, like twins with a <big>secret note</big>? That sounds sensible. But it’s wrong.",
     "secret-why": {
       "title": "How does the test work?",
-      "text": "Each twin is tested with a filter, turned to one of three angles. At the same angle, they always agree. A secret note would need an answer for all three angles, such as yes, yes, no. But with two answers for three angles, two of them <glow>are always the same</glow>. So at different angles, the twins would have to agree at least one time in three. Real photons agree only one time in four. No note can do that. The answers weren’t there beforehand."
+      "text": "Each twin is tested with a filter, turned to one of three angles. At the same angle, both get through or neither does. A secret note would need an answer for all three angles, such as yes, yes, no. But with two answers for three angles, two of them <glow>are always the same</glow>. So at different angles, the twins would have to agree at least one time in three. Real photons agree only one time in four. No note can do that."
     },
     "secret-nobel": "Alain Aspect, John Clauser and Anton Zeilinger did the test, again and again. For that they got the <glow>Nobel Prize in 2022</glow>.",
     "far-any": "Distance doesn’t matter. One could be here and the other on the <big>other side of the galaxy</big>.",

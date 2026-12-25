@@ -45,7 +45,7 @@
     "empty-share": "More than <big>99.9999999 percent</big> of an atom is <glow>empty space</glow>. The floor is made of atoms, and so are you.",
     "empty-why": {
       "title": "How can emptiness be firm?",
-      "text": "Think of a fan. At rest it is mostly gaps. When it spins, you can’t put a finger through. An electron is like that, only more so: it fills its whole cloud <glow>at the same time</glow>. When your foot comes down, the clouds of its atoms meet those of the floor first. The cores sit far away in the middle and don’t matter here. So it is electron against electron, and the same charge repels."
+      "text": "Think of a fan. At rest it is mostly gaps. When it spins, you can’t put a finger through. An electron goes further: it isn’t a dot that runs around, it is <glow>spread over its whole cloud</glow> at the same time. When your foot comes down, its clouds meet those of the floor, and the same charge repels. That is half of the answer. The other half is stronger still: a rule that no electron can break. The next two stops are about it."
     },
     "push-hover": "Your hand on the table <big>never quite touches it</big>. It hovers a tiny bit above, held up by <glow>electrons that push back</glow>.",
     "push-why": {
@@ -55,7 +55,7 @@
     "seats-rule": "Two electrons can <big>never share a place</big>. When the lowest seats are taken, the next one has to <glow>sit farther up</glow>.",
     "seats-why": {
       "title": "Why aren’t atoms just dots?",
-      "text": "The core of an atom pulls every electron towards it. The best places are right beside it, but there is room for <glow>only two</glow>. The next ones have to settle farther out, and that is what gives an atom its size. Without the rule, all electrons would crowd in at the core, and everything would shrink to almost nothing. Why there is such a rule? That is simply how electrons are. Nobody has ever caught two that broke it."
+      "text": "The core of an atom pulls every electron towards it. The best places are right beside it, and there are <glow>only two of them</glow>. The next ones have to settle farther out, and that is what gives an atom its size. Without the rule, all electrons would crowd in at the core, and everything would shrink to almost nothing. Why there is such a rule? That is simply how electrons are. Nobody has ever caught two that broke it."
     },
     "seats-name": "Physicists call it the Pauli exclusion principle. It is the reason why matter doesn’t bunch up.",
     "star-dwarf": "A star that has burnt out falls in on itself, <big>until the rule stops it</big>. Its electrons find no free place any more, and <glow>a white dwarf</glow> remains.",

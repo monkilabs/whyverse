@@ -34,7 +34,7 @@ export const STORY: Story = {
       toy: { kind: 'dial', start: 0.3 },
       pieces: [
         piece('change-three', S.fermilab, 'shout', 'left'),
-        piece('change-why', S.timeDilation, 'why', 'right'),
+        piece('change-why', S.nobel15, 'why', 'right'),
         piece('change-tank', S.nobel15, 'aside', 'right'),
       ],
       more: MORE.change,

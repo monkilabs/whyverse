@@ -42,20 +42,19 @@
     }
   },
   "facts": {
-    "zero-none": "Některé kovy stačí dost zchladit a elektřina jimi teče <big>bez odporu</big>. Ne s malým. <glow>S žádným.</glow>",
+    "zero-none": "Některé kovy stačí dost zchladit a elektřina jimi teče <big>bez odporu</big>. Ne s malým. <glow>S žádným.</glow> Říká se jim pak supravodiče.",
     "zero-why": {
       "title": "Co je to vlastně odpor?",
       "text": "Elektrony, které běží drátem, <glow>do něčeho narážejí</glow>: do atomů, které se teplem třesou, a do chyb v krystalu. Při každém nárazu ztratí energii a drát se zahřeje. V mrazu se atomy třesou míň, a tak odpor klesá. Při −273 °C, na absolutní nule, už to chladnější být nemůže, jenže chyby by zůstaly. Nikdo proto nečekal, že odpor zmizí. A přece v některých kovech spadne rázem na nulu. Elektrony tam už neběží po jednom. Proč, to řekne příští zastávka."
     },
     "zero-years": {
       "number": "100 000 let",
-      "text": "by proud v takovém prstenci vydržel přinejmenším, a to bez baterie. Při jednom pokusu tekl rok a neztratil nic, co by se dalo změřit."
+      "text": "by proud v prstenci z takového kovu kroužil přinejmenším, a to bez baterie. Při jednom pokusu tekl rok a neztratil nic, co by se dalo změřit."
     },
-    "zero-mercury": "Objevil to v roce 1911 Heike Kamerlingh Onnes ve rtuti, kterou ochladil na −269 °C.",
     "pairs-pair": "V mrazu se elektrony <big>spojí do dvojic</big>. Všechny dvojice se pohybují společně a <glow>žádná do ničeho nenarazí</glow>.",
     "pairs-why": {
       "title": "Proč se spárují a k čemu to je?",
-      "text": "Pomůžou atomy. Přišly o elektrony, takže jsou kladné. Když kolem proběhne elektron, trochu je k sobě stáhne a kladný náboj, který se za ním nahromadí, přitáhne druhý elektron. Takový pár je velký. Mezi ty dva by se vešel milion dalších, a tak se <glow>všechny páry překrývají</glow> a můžou se hýbat jen společně. Náraz by musel zastavit všechny, nebo nějaký pár roztrhnout. Na to v mrazu žádný třesoucí se atom nemá sílu. Nic je tedy nezpomalí."
+      "text": "Pomůžou atomy. Jsou kladné, a když kolem proběhne elektron, trochu je k sobě stáhne a kladný náboj, který se za ním nahromadí, přitáhne druhý elektron. Takový pár je velký: mezi ty dva by se vešel milion dalších. Všechny páry jsou proto propletené, jako lidé, kteří se drží za ruce přes celý dav. <glow>Žádný nemůže jít jinam než ostatní.</glow> Třesoucí se atom ani chyba v krystalu už nezastaví jen jeden elektron. Musely by roztrhnout pár, a na to jsou v mrazu slabé."
     },
     "pairs-late": {
       "front": "Pochopili to hned?",
@@ -78,6 +77,10 @@
     "race-room": {
       "title": "A u vás v obýváku?",
       "text": "Supravodič pro pokojovou teplotu by změnil svět. Někteří už tvrdili, že ho mají, a museli to vzít zpátky."
+    },
+    "zero-mercury": {
+      "title": "Objev ve rtuti",
+      "text": "Heike Kamerlingh Onnes na to přišel v roce 1911 u rtuti, kterou ochladil na −269 °C."
     },
     "pairs-computers": {
       "title": "Umějí i počítat",

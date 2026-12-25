@@ -48,7 +48,7 @@
     }
   },
   "facts": {
-    "milky-stars": "Our galaxy has <big>100 to 400 billion</big> stars. Nobody has counted them all. The Gaia mission has measured about <glow>2 billion</glow>.",
+    "milky-stars": "Our galaxy has <big>100 to 400 billion</big> stars. Nobody has counted them all. The Gaia mission has measured <glow>more than 2 billion</glow>.",
     "milky-why": {
       "title": "How do we know its shape from inside?",
       "text": "On a dark night, the Milky Way is a bright band across the sky. That is how <glow>a flat disk looks to somebody who sits in it</glow>. To find our place, Harlow Shapley measured in 1917 how far away the large balls of stars are that surround our galaxy. They didn’t gather around us, but around a point far away. That is the centre, and we are a long way from it."
@@ -89,7 +89,7 @@
     "dots-what": "The Webb telescope keeps finding small, bright, <big>very red</big> dots in the young universe. There are many of them, and they fit into no drawer.",
     "dots-why": {
       "title": "What doesn’t fit?",
-      "text": "If their light came from stars, each dot would need as many as a grown-up galaxy, in a tiny space and <glow>far too soon</glow> after the beginning. If it came from hot gas around a black hole, there should be X-rays too, and hardly any arrive. One idea would solve both: a black hole wrapped in a thick ball of gas. The gas would swallow the X-rays and glow red itself, like a giant star. Whether that is right, nobody knows yet."
+      "text": "If their light came from stars, each dot would need as many as a grown-up galaxy, in a tiny space and <glow>far too soon</glow> after the beginning. Or is it a black hole? Gas that falls towards one gets so hot that it sends out X-rays, and hardly any arrive. One idea would solve both: a black hole wrapped in a thick ball of gas. It would swallow the X-rays and glow red itself, like a giant star. Whether that is right, nobody knows yet."
     },
     "dots-ideas": {
       "1": "Growing black holes wrapped in gas?",

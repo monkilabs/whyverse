@@ -53,7 +53,7 @@
       "tagline": "Černé díry, kterých si nikdo nevšiml",
       "toy": {
         "label": "Vyhledat ji",
-        "done": "Tady je: ohýbá světlo za sebou. Bez společníka by ji nic jiného neprozradilo."
+        "done": "Zblízka by bylo vidět, jak ohýbá světlo za sebou. Ze Země ji prozradí jen společník."
       }
     }
   },
@@ -61,7 +61,7 @@
     "hole-what": "Černá díra přitahuje tak silně, že neuteče <big>ani světlo</big>.",
     "hole-why": {
       "title": "Co udrží i světlo?",
-      "text": "Aby raketa opustila Zemi, potřebuje 11 kilometrů za sekundu. Kdybyste Zemi zmáčkli do menší koule, byl by povrch blíž k celé její hmotě. Tam táhne víc a musíte být rychlejší. Jednou už je i světlo moc pomalé. Světlo nic neváží, jenže gravitace nejen táhne, ona <glow>ohýbá sám prostor</glow> a světlo ten ohyb musí sledovat. V černé díře se každá cesta stáčí dovnitř. Většinou jde o jádra těžkých hvězd, která se zhroutila."
+      "text": "Gravitace ohýbá prostor a světlo ten ohyb musí sledovat. Je to znát i u Slunce: světlo hvězd, které projde těsně kolem, dorazí trochu ohnuté. Čím víc hmoty na malém místě, tím větší ohyb. Když se jádro těžké hvězdy smáčkne do koule široké jako město, prostor kolem se ohne tak, že <glow>každá cesta ven vede zase dovnitř</glow>. To je černá díra. Světlo nic nedrží. Jen nenajde cestu ven. Většina černých děr vznikla právě takhle, když zemřela těžká hvězda."
     },
     "hole-horizon": {
       "front": "Kde začíná?",
@@ -84,7 +84,7 @@
     "calm-suck": "Černé díry nic <big>nevysávají</big>. Potíže má jen to, co se dostane příliš blízko.",
     "calm-why": {
       "title": "A kdyby se jí stalo naše Slunce?",
-      "text": "Země by ji obíhala <glow>úplně stejně</glow>. Jak silně nás něco přitahuje, záleží jen na hmotnosti a na vzdálenosti, ne na tom, do jak malého prostoru je to zmáčknuté. Slunce by mělo stejnou hmotnost a bylo by stejně daleko. Nic by nás tedy dovnitř netáhlo. Jen by byla velká tma a zima. Nebezpečná je černá díra jen úplně zblízka, tam, kde by obyčejná hvězda už dávno měla povrch."
+      "text": "Země by ji obíhala <glow>úplně stejně</glow>. Jak silně nás něco přitahuje, záleží jen na hmotnosti a na vzdálenosti, ne na tom, do jak malého prostoru je to zmáčknuté. Slunce by mělo stejnou hmotnost a bylo by stejně daleko. Nic by nás tedy dovnitř netáhlo. Jen by byla velká tma a zima. Nebezpečná je černá díra jen úplně zblízka. U obyčejné hvězdy by tam už dávno byl její povrch."
     },
     "heart-stars": "Astronomové celé roky sledovali, jak uprostřed naší galaxie hvězdy krouží kolem <big>něčeho tmavého</big>.",
     "heart-why": {
@@ -101,7 +101,7 @@
       "title": "Proč je k tomu potřeba celá Země?",
       "text": "Čím širší dalekohled, tím jemnější podrobnosti. Na tenhle obrázek by musel být široký jako naše planeta. Zrcadlo ale nemusí být celé. Podrobnosti prozradí <glow>nepatrné zpoždění</glow>, s jakým vlna dorazí k jednomu a ke druhému okraji. Dalekohledy na několika kontinentech proto nahrály stejné rádiové vlny, každý s atomovými hodinami. Počítač je po dvojicích porovnal a spočítal, odkud která vlna přišla. Čím víc dvojic, tím míň mezer v obrázku."
     },
-    "photo-shadow": "Tmavá skvrna je její <glow>stín</glow>. Je asi dvakrát větší než díra sama.",
+    "photo-shadow": "Prstenec je horký plyn, který kolem díry krouží a žhne. Tmavá skvrna je její <glow>stín</glow>, asi dvakrát větší než díra sama.",
     "asleep-gaia": "V prosinci 2026 našla mise Gaia najednou <big>23 spících černých děr</big>. Nic do nich nepadá, a tak nic nezáří.",
     "asleep-why": {
       "title": "Jak se ve tmě hledá něco černého?",

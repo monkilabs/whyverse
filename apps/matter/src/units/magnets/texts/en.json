@@ -45,7 +45,7 @@
     "spins-tiny": "Every electron is <big>a tiny magnet</big>. In iron, <glow>whole crowds of them agree on one direction</glow>, and their forces add up.",
     "spins-why": {
       "title": "Why do they agree in iron?",
-      "text": "In most atoms, electrons come in pairs, one pointing up and one down, and they cancel each other. An iron atom has <glow>a few without a partner</glow>, and so each atom is a small magnet. And why do neighbours agree? By a law of nature, two electrons that point the same way can’t be in the same place. So they keep more distance, and push each other away less. That saves energy. In most metals, other things weigh more. In iron, this wins."
+      "text": "In most atoms, electrons come in pairs, one pointing up and one down, and cancel each other. An iron atom has a few without a partner, so it is a small magnet. Why do neighbours agree? Electrons that point the same way keep more distance and repel each other less. That saves energy. But it has a price: they can’t share a place, so some must move higher. In most metals that costs too much. In iron, free places are near, and <glow>agreeing pays off</glow>."
     },
     "spins-hot": {
       "front": "Can you switch a magnet off?",
@@ -64,7 +64,7 @@
     "earth-compass": "The <big>Earth is a magnet too</big>. The needle of a compass is a small one, and <glow>it turns until it agrees with the large one</glow>.",
     "earth-why": {
       "title": "What makes the Earth a magnet?",
-      "text": "Not a big piece of iron: deep down it is too hot for that. But electricity makes magnets too. Around every current there is a <glow>magnetic field</glow>, a space in which it can turn a compass. And when metal moves through a field, a current starts in it. Around the centre of the Earth, liquid metal is moving. A faint field was enough to start with. It made a current, the current made the field stronger, and so they keep each other going."
+      "text": "Not a big piece of iron: deep down it is too hot. But electricity makes magnets too. Around every current there is a magnetic field, a space in which a compass turns. And when metal moves through a field, a current starts in it. Deep in the Earth is liquid metal, and heat stirs it like soup on a stove. A faint field was enough to start with. It made a current, the current made the field stronger, and <glow>the heat keeps it going</glow>."
     },
     "earth-current": {
       "front": "What do magnets have to do with electricity?",

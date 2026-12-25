@@ -46,10 +46,10 @@
       "text": "Any place that would cost it more energy than it has, such as a thin layer that doesn’t conduct. A ball turns back there. But an electron is also a wave, and a wave doesn’t stop dead at an edge. It reaches a little way <glow>into the wall</glow> and fades out. If the wall is thin, it hasn’t quite faded on the other side. Where there is a bit of wave, there is a chance to find the electron. No hole is needed."
     },
     "wall-you": "A person would have to try for <glow>far longer than the universe is old</glow>.",
-    "sun-cold": "Inside the Sun it is actually <big>too cold</big>. Its atomic cores push each other away and are too slow to touch.",
+    "sun-cold": "At 15 million degrees, the inside of the Sun is actually <big>too cold</big>. Its atomic cores push each other away and are too slow to touch.",
     "sun-why": {
       "title": "How do they get together after all?",
-      "text": "Two protons repel each other: both are positive. That push is the wall, and they are too slow to get over it. But they are waves too, and now and then two <glow>tunnel through the last bit</glow>. Then they touch, and the strong force holds them together. A single proton waits billions of years for that. But the Sun has so many that every second, 600 million tonnes of hydrogen become helium. And because it is so rare for each, the Sun lasts so long."
+      "text": "Two protons repel each other: both are positive. That push is the wall, and they are too slow to get over it. But they are waves too, and now and then two <glow>tunnel through the last bit</glow>. Then the strong force holds them together. The result weighs a little less, and what is missing has become sunshine. A single proton waits billions of years for that. But the Sun has so many that every second, 600 million tonnes of hydrogen become helium."
     },
     "needle-how": "Electrons jump across the gap between the needle and the surface. The closer they are, the <big>more</big> jump. So the needle feels every single atom.",
     "needle-why": {
@@ -63,7 +63,7 @@
     "hand-circuit": "John Clarke, Michel Devoret and John Martinis built an electric circuit <big>as big as a chip in your hand</big>. All of it together went through a wall.",
     "hand-why": {
       "title": "What went through which wall?",
-      "text": "In a superconductor, billions of electrons move as one, like a single large particle. In this circuit it was trapped, like a ball in a bowl. While it sat inside, there was no voltage. When it got out, a voltage appeared. Now, warmth can shake a ball out over the rim. So the three cooled the circuit almost to absolute zero, until nothing shook any more. It <glow>still got out</glow>. So it hadn’t gone over the rim but through it, all those electrons together."
+      "text": "In a superconductor, billions of electrons move as one, like a single large particle. This one had two states: caught, without any voltage, or free, with a voltage one could measure. Between them stood a wall, not of stone but of energy: to get free, it needed <glow>more energy than it had</glow>. Warmth can lend some. So the three cooled the circuit almost to absolute zero, until there was none to borrow. Still the voltage appeared. All those electrons together had gone through the wall."
     },
     "hand-use": {
       "front": "Why does that matter?",

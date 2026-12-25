@@ -83,15 +83,11 @@
     "higgs-field": "All of space is filled with <big>a field</big>. Electrons and quarks feel it, and <glow>that is what gives them mass</glow>.",
     "higgs-why": {
       "title": "What does mass have to do with a field?",
-      "text": "A field fills empty space. You know one from the magnet: it turns a compass needle without touching it. The Higgs field is <glow>everywhere, and it can’t be switched off</glow>. Light doesn’t feel it, so it can only race along at top speed. An electron does feel it. It can be slow, can stand still, and needs a push to get going. That is just what we call mass. Hit the field hard enough, and it ripples. That ripple is the particle that CERN found."
+      "text": "A field fills empty space. You know one from the magnet: it turns a compass needle without touching it. The Higgs field is everywhere. Light doesn’t feel it and races on. An electron feels it and gets <glow>turned round again and again</glow>, zig and zag. So it never reaches full speed and can even stay in one place. The more strongly a particle feels it, the harder it is to move: that is its mass. Hit the field hard, and it ripples: the Higgs particle."
     },
     "higgs-without": {
       "front": "What if it weren’t there?",
       "back": "Electrons would weigh nothing and fly off at the speed of light. No atom would hold together."
-    },
-    "higgs-2012": {
-      "number": "48 years",
-      "text": "passed between the idea and the proof. On 4 July 2012, CERN announced a new particle, the Higgs boson. It is a ripple in that field."
     },
     "twin-banana": {
       "title": "Antimatter in the fruit bowl",
@@ -112,6 +108,10 @@
     "trap-atom": {
       "title": "An atom, the other way round",
       "text": "Antihydrogen is a positron around an antiproton. It is the simplest atom of antimatter."
+    },
+    "higgs-2012": {
+      "title": "48 years",
+      "text": "That is how long it took from the idea to the proof. On 4 July 2012, CERN announced the new particle, the Higgs boson."
     },
     "higgs-part": {
       "title": "Not all of your weight",

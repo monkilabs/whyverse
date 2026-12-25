@@ -66,7 +66,7 @@
     },
     "crowd-why": {
       "title": "Proč to trvalo tak dlouho?",
-      "text": "Planeta nesvítí a hned vedle ní je hvězda, která ano. Michel Mayor a Didier Queloz se proto dívali na hvězdu. Planeta za ni tahá, a tak se hvězda <glow>trochu kolébá</glow>, k nám a zase od nás. Když se světlo blíží, jeho vlny se natlačí k sobě a vypadají o chlup modřejší. Když se vzdaluje, natáhnou se a vypadají červenější. V roce 1995 tuhle stopu našli. V roce 2019 za to dostali Nobelovu cenu."
+      "text": "Planeta nesvítí a hned vedle ní je hvězda, která ano. Michel Mayor a Didier Queloz se proto dívali na hvězdu. Planeta za ni tahá, a tak se hvězda <glow>trochu kolébá</glow>, k nám a zase od nás. Když se světlo blíží, jeho vlny se natlačí k sobě a je o chlup modřejší. Když se vzdaluje, natáhnou se a je červenější. V roce 1995 tuhle stopu našli. V roce 2019 za to dostali Nobelovu cenu."
     },
     "crowd-gaia": "V prosinci 2026 přidala mise Gaia přes <big>8 300 kandidátů</big>. Teď je potřeba každého z nich ověřit.",
     "shadow-how": "Když planeta přejde před svou hvězdou, hvězda <big>o malinko potemní</big>. Znovu a znovu, jako hodiny.",
@@ -78,7 +78,7 @@
     "seven-rocky": "Sedm kamenných planet, všechny zhruba <big>velké jako Země</big>, kolem jedné malé rudé hvězdy.",
     "seven-why": {
       "title": "Tak blízko, a nespálené?",
-      "text": "Jejich hvězda je červený trpaslík: malý, chladný a slabý. Svítí mnohem míň než naše Slunce, je tedy jako <glow>malý táborák</glow>. Kdo se chce ohřát, musí si sednout blízko. Pásu kolem hvězdy, kde by voda mohla zůstat tekutá, se říká obyvatelná zóna. U Slunce leží tam, kde je Země. U slabé hvězdy leží mnohem blíž."
+      "text": "Jejich hvězda je rudý trpaslík: malý, chladný a slabý. Svítí mnohem míň než naše Slunce, je tedy jako <glow>malý táborák</glow>. Kdo se chce ohřát, musí si sednout blízko. Pásu kolem hvězdy, kde by voda mohla zůstat tekutá, se říká obyvatelná zóna. U Slunce leží tam, kde je Země. U slabé hvězdy leží mnohem blíž."
     },
     "seven-zone": {
       "front": "Může tam být voda?",

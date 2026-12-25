@@ -62,7 +62,7 @@
     "wave-grow": "I atomy jsou vlny. V teple je každá vlna mnohem menší než mezera k dalšímu atomu. V mrazu <big>rostou, až se překryjí</big>, a pak se <glow>všechny atomy chovají jako jeden</glow>.",
     "wave-why": {
       "title": "Jak se z tolika stane jedno?",
-      "text": "Atom není v jednom přesném bodě. Je trochu rozprostřený, jako vlna: kde je silná, tam ho nejspíš najdeme. Čím pomalejší atom, tím delší vlna, a chlad znamená pomalost. Nakonec jsou vlny delší než mezery mezi atomy. <glow>Slijí se do sebe</glow>, jako se vlnky na rybníku spojí v jednu velkou. Pak je jen jedna vlna pro všechny, a co dělá ona, dělá každý atom. Proto se žádný nedá zastavit sám."
+      "text": "Atom není v jednom přesném bodě. Je rozprostřený jako vlna: kde je silná, tam ho nejspíš najdeme. Čím pomalejší atom, tím delší vlna. To je zákon přírody a chlad znamená pomalost. Nakonec jsou vlny delší než mezery a slévají se. Elektrony by to nedovolily, každý trvá na svém místě. Atomy helia jsou jiného druhu a můžou se <glow>všechny spojit do jedné vlny</glow>. Co dělá ona, dělá každý atom. Proto se žádný nedá zastavit sám."
     },
     "wave-kelvin": {
       "number": "2,17 stupně",

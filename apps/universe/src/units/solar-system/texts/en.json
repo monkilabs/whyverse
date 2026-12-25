@@ -56,7 +56,7 @@
       "tagline": "Lord of the moons",
       "toy": {
         "label": "Take the rings apart",
-        "done": "Ice and rock: some pieces are as fine as dust, some as large as a house."
+        "done": "Ice and rock: some pieces are as fine as dust, some as large as a mountain."
       }
     },
     "uranus": {
@@ -114,7 +114,7 @@
     },
     "venus-why": {
       "title": "How can air trap heat?",
-      "text": "Sunlight comes in through the air and warms the ground. The warm ground gives the heat back, but as heat light, which our eyes can’t see. Carbon dioxide <glow>lets sunlight in and holds heat light back</glow>. Our own air has a little of it, and that keeps us from freezing. Venus has almost a million times as much."
+      "text": "Sunlight comes in through the air and warms the ground. The warm ground gives the heat back, but as heat light, which our eyes can’t see. Carbon dioxide <glow>lets sunlight in and holds heat light back</glow>. Our own air has a little of it, and that keeps us from freezing. Venus has more than a hundred thousand times as much."
     },
     "venus-day": {
       "front": "What takes longer here: one turn, or one year?",

@@ -43,7 +43,7 @@
     "twins-grey": "Představte si dvě kuličky. Obě jsou <big>šedé</big>, dokud se na jednu nepodíváte. Zbělá. A ve stejnou chvíli je druhá <big>černá</big>.",
     "twins-why": {
       "title": "Jak se dvě částice propojí?",
-      "text": "Musí vzniknout spolu. Když laser svítí do určitého krystalu, občas se jeden foton změní ve dva. Světlo kmitá nějakým směrem a ten se dá zkusit filtrem jako ve slunečních brýlích: projde, nebo neprojde. Když ty dva vzniknou, <glow>žádný z nich ještě směr nemá</glow>. Jisté je jen jedno: že jejich odpovědi budou k sobě sedět. Každý sám proto odpoví čirou náhodou, jako hozená mince. Když je ale porovnáme, sedí k sobě pokaždé."
+      "text": "Musí vzniknout spolu. Když laser svítí do určitého krystalu, občas se jeden foton změní ve dva. Příroda si vede účty: dohromady musí mít to, co měl ten jeden. Jak se o to podělí, zůstává otevřené. Světlo kmitá nějakým směrem a filtr jako ve slunečních brýlích to vyzkouší: projde, nebo neprojde. Každý sám odpoví čirou náhodou, protože <glow>žádný ještě směr nemá</glow>. Účet ale musí vyjít. Jakmile tedy jeden odpoví, druhý k němu sedí."
     },
     "twins-word": {
       "front": "Jak se tomu říká?",
@@ -52,7 +52,7 @@
     "secret-idea": "Že by se předem domluvily, jako dvojčata s <big>tajným lístkem</big>? Zní to rozumně. Ale není to tak.",
     "secret-why": {
       "title": "Jak ten test funguje?",
-      "text": "Každé dvojče se zkouší filtrem natočeným do jednoho ze tří úhlů. Při stejném úhlu se vždycky shodnou. Tajný lístek by musel mít odpověď na všechny tři úhly, třeba ano, ano, ne. Když jsou ale na tři úhly jen dvě možné odpovědi, <glow>dvě jsou vždycky stejné</glow>. Při různých úhlech by se tedy dvojčata musela shodnout aspoň jednou ze tří. Skutečné fotony se shodnou jen jednou ze čtyř. To žádný lístek nedokáže. Odpovědi předem neexistovaly."
+      "text": "Každé dvojče se zkouší filtrem natočeným do jednoho ze tří úhlů. Při stejném úhlu projdou oba, nebo žádný. Tajný lístek by musel mít odpověď na všechny tři úhly, třeba ano, ano, ne. Když jsou ale na tři úhly jen dvě možné odpovědi, <glow>dvě jsou vždycky stejné</glow>. Při různých úhlech by se tedy dvojčata musela shodnout aspoň jednou ze tří. Skutečné fotony se shodnou jen jednou ze čtyř. To žádný lístek nedokáže."
     },
     "secret-nobel": "Alain Aspect, John Clauser a Anton Zeilinger tu zkoušku udělali, znovu a znovu. Dostali za to <glow>Nobelovu cenu 2022</glow>.",
     "far-any": "Na vzdálenosti nezáleží. Jedna může být tady a druhá na <big>opačném konci galaxie</big>.",
@@ -67,7 +67,7 @@
     "key-how": "Kdo odposlouchává kvantové světlo, ten ho <big>změní</big>. Jinak to nejde. Odposlech se tak vždycky prozradí.",
     "key-why": {
       "title": "Proč špion prostě nečte s nimi?",
-      "text": "Klíč se posílá po fotonech. Každý je jednička, nebo nula a <glow>změřit se dá dvěma způsoby</glow>, filtrem vzpřímeným, nebo šikmým. Při tom nesprávném vyjde náhoda a foton je navždy změněný. I příjemce musí způsob hádat. Potom si ti dva řeknou jen to, jak měřili, a nechají si fotony, u kterých to měli stejně. Špion musel hádat také a některé z nich změnil. Stačí porovnat pár číslic a poznají to."
+      "text": "Klíč se posílá po fotonech. Každý je jednička, nebo nula a <glow>změřit se dá dvěma způsoby</glow>, s filtrem rovně, nebo šikmo. Při tom nesprávném vyjde náhoda a foton je navždy změněný. I příjemce musí způsob hádat. Potom si ti dva řeknou jen to, jak měřili, a nechají si fotony, u kterých to měli stejně. Špion musel hádat také a některé z nich změnil. Stačí porovnat pár číslic a poznají to."
     },
     "key-use": {
       "front": "Používá to někdo?",

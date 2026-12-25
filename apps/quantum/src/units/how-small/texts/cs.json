@@ -62,7 +62,7 @@
     "cloud-not": "Elektrony se často kreslí jako malé planety. To je <big>špatně</big>. Elektron je spíš mrak, rozprostřený kolem celého jádra.",
     "cloud-why": {
       "title": "Proč nemá pevné místo?",
-      "text": "Protože elektron je také vlna a vlna není v jednom bodě. Jak se to ví, ukazuje kapitola o dvojštěrbině. Vlní se šance, že tam elektron najdeme. Kde je vlna silná, tam nejspíš je, kde je slabá, tam skoro nikdy. Přitažlivost jádra vlnu drží, a tak se musí <glow>vejít</glow>, jako vlna na kytarové struně. Struna nezahraje libovolný tón a atom nemůže mít libovolný oblak."
+      "text": "Protože elektron je také vlna a vlna není v jednom bodě. Jak se to ví, ukazuje kapitola o dvojštěrbině. Vlna říká, kde elektron nejspíš najdeme: kde je silná, tam často, kde je slabá, tam skoro nikdy. Jádro vlnu přitahuje a drží, jako oba konce drží strunu na kytaře. A vlna, kterou něco drží, <glow>se musí vejít</glow>. Struna proto zahraje jen určité tóny a atom může mít jen určité oblaky."
     },
     "cloud-shapes": "S větší energií dostává mrak nové tvary. Povolené jsou jen <glow>některé</glow>.",
     "core-size": {
@@ -74,10 +74,10 @@
       "title": "Co ho drží pohromadě?",
       "text": "Protony jsou všechny kladné a stejné náboje se odpuzují. Jádro by se tedy mělo rozletět. Mezi protony a neutrony ale působí ještě druhá síla, asi stokrát silnější: <glow>silná síla</glow>. Funguje, jen když se skoro dotýkají. Neutrony pomáhají, protože lepí, a nikoho neodpuzují. Když je jádro moc velké, dosah lepidla nestačí. Pak se rozpadne: je radioaktivní."
     },
-    "quarks-three": "V každém protonu jsou <big>tři kvarky</big>. Drží je silná síla jako gumička.",
+    "quarks-three": "V každém protonu jsou <big>tři kvarky</big>. Drží je silná síla jako gumička. Ven z ní pronikne jen zbytek a ten drží celé jádro.",
     "quarks-why": {
       "title": "Jak může energie něco vážit?",
-      "text": "Einstein zjistil, že hmotnost a energie jsou <glow>dvě podoby téhož</glow>. Natažené hodinky jsou těžší než ty, které doběhly, jen tak málo, že se to nedá změřit. V protonu je to znát: kvarky se řítí sem a tam a lepidlo mezi nimi je napnuté. Ta energie je skoro celá jeho váha. Vysvětluje i to, proč kvark není nikdy sám. Kdo ho odtahuje, dodává energii, až jí je dost na dva nové."
+      "text": "Hmotnost a energie jsou <glow>dvě podoby téhož</glow>. Dá se to zvážit: když se ve Slunci spojí jádra, je výsledek lehčí přesně o energii, která odletí jako světlo. Co energii přijme, to tedy ztěžkne. V protonu je jí hodně: kvarky se řítí sem a tam a lepidlo mezi nimi je napnuté. Ta energie je skoro celá jeho váha. Vysvětluje i to, proč kvark není nikdy sám. Kdo ho odtahuje, dodává energii, až jí je dost na dva nové."
     },
     "quarks-mass": {
       "front": "Vážíme tolik kvůli kvarkům?",

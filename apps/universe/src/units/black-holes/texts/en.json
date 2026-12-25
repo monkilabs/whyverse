@@ -53,7 +53,7 @@
       "tagline": "Black holes that nobody noticed",
       "toy": {
         "label": "Look for it",
-        "done": "There it is: it bends the light behind it. Without a companion, nothing else would give it away."
+        "done": "Up close, one could see it bend the light behind it. From the Earth, only its companion gives it away."
       }
     }
   },
@@ -61,7 +61,7 @@
     "hole-what": "A black hole pulls so hard that <big>not even light</big> gets away.",
     "hole-why": {
       "title": "What can hold on to light?",
-      "text": "To leave Earth for good, a rocket needs 11 kilometres a second. Squeeze the whole Earth into a smaller ball, and its surface is closer to all of its mass. There it pulls harder, and you must be faster. In the end even light is too slow. Light has no weight, but gravity does more than pull: it <glow>bends space itself</glow>, and light has to follow. In a black hole every path bends inwards. Most are fallen-in cores of heavy stars."
+      "text": "Gravity bends space, and light has to follow the bend. Starlight that passes close by the Sun arrives a little bent. The more mass there is in a small space, the stronger the bend. Squeeze the core of a heavy star into a ball as wide as a city, and space around it is bent so much that <glow>every way out leads back in</glow>. That is a black hole. Nothing holds the light. It finds no way out. Most began when a heavy star died."
     },
     "hole-horizon": {
       "front": "Where does it begin?",
@@ -84,7 +84,7 @@
     "calm-suck": "Black holes <big>don’t suck</big> things in. Only what comes very close gets into trouble.",
     "calm-why": {
       "title": "And if our Sun turned into one?",
-      "text": "Then the Earth would go on around it <glow>just as before</glow>. How hard something pulls at us depends only on its mass and on how far away it is, not on how small it has been squeezed. The Sun would have the same mass and be just as far away. So nothing would pull us in. It would only get very dark and very cold. A black hole is dangerous only up close, where an ordinary star would have its surface long before."
+      "text": "Then the Earth would go on around it <glow>just as before</glow>. How hard something pulls at us depends only on its mass and on how far away it is, not on how small it has been squeezed. The Sun would have the same mass and be just as far away. So nothing would pull us in. It would only get very dark and very cold. A black hole is dangerous only up close. At an ordinary star, you would have hit the surface long before."
     },
     "heart-stars": "For years, astronomers watched stars race around <big>something dark</big> in the middle of our galaxy.",
     "heart-why": {
@@ -101,7 +101,7 @@
       "title": "Why does it take the whole Earth?",
       "text": "The wider a telescope, the finer the detail. For this one, it would have to be as wide as our planet. But a mirror needn’t be whole. What gives the detail is <glow>the tiny delay</glow> between a wave’s arrival at one edge and at the other. So telescopes on several continents recorded the same radio waves, each with an atomic clock. A computer compared them in pairs and worked out where each wave had come from. The more pairs, the fewer gaps in the picture."
     },
-    "photo-shadow": "The dark spot is its <glow>shadow</glow>. It is about twice as big as the hole itself.",
+    "photo-shadow": "The ring is hot gas that circles the hole and glows. The dark spot is the hole’s <glow>shadow</glow>, about twice as big as the hole itself.",
     "asleep-gaia": "In December 2026, the Gaia mission found <big>23 sleeping black holes</big> at once. Nothing falls into them, so nothing glows.",
     "asleep-why": {
       "title": "How does one find something black in the dark?",

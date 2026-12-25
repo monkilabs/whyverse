@@ -15,6 +15,5 @@ export const S = {
   ngc: source('IceCube and NGC 1068, 2025', 'https://arxiv.org/html/2510.17523v1'),
   sn1987: source('Ehrlich: Neutrinos of the supernova SN 1987A', 'https://arxiv.org/pdf/2204.12017'),
   solarInterior: source('OpenStax Astronomy: The Solar Interior: Observations', 'https://openstax.org/books/astronomy-2e/pages/16-4-the-solar-interior-observations'),
-  timeDilation: source('OpenStax University Physics: Time Dilation', 'https://openstax.org/books/university-physics-volume-3/pages/5-3-time-dilation'),
   supernovaObservations: source('OpenStax Astronomy: Supernova Observations', 'https://openstax.org/books/astronomy-2e/pages/23-3-supernova-observations'),
 } as const;

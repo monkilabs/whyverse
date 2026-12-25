@@ -15,7 +15,6 @@ export const STORY: Story = {
         piece('zero-none', S.chem, 'shout', 'left'),
         piece('zero-why', S.resistivityResistance, 'why', 'right'),
         piece('zero-years', S.dense, 'number', 'right'),
-        piece('zero-mercury', S.chem, 'aside', 'right'),
       ],
       more: MORE.zero,
     },

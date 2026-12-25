@@ -66,7 +66,7 @@
     },
     "ladder-why": {
       "title": "Proč tam vůbec stupně jsou?",
-      "text": "Elektron je vlna a kolem jádra se musí potkat se svým začátkem. Vejde se jedna celá vlna, nebo dvě, nebo tři. Se dvěma a půl by vrchol padl do dolíku a vlna by se sama zrušila. Existují tedy jen určité stupně. Když elektron <glow>spadne z jednoho na jiný</glow>, rozdíl odletí jako jeden foton a velikost té porce je jeho barva. Každý prvek má jiný počet protonů, které elektrony přitahují. Každý má proto vlastní stupně a vlastní barvy."
+      "text": "Elektron je vlna a kolem jádra se musí potkat se svým začátkem. Vejde se jedna celá vlna, nebo dvě, nebo tři. Se dvěma a půl by vrchol padl do dolíku a vlna by se sama zrušila. Existují tedy jen určité stupně. Když elektron <glow>spadne z jednoho na jiný</glow>, jeho náboj se rozkmitá a z kmitajícího náboje je světlo. Rozdíl odletí jako jeden foton a jeho velikost je jeho barva. Každý prvek má jiný počet protonů, které přitahují, a proto má každý své barvy."
     },
     "ladder-colour": "Každý prvek má vlastní žebřík, a tak i <glow>vlastní barvy</glow>. Podle nich víme, z čeho jsou hvězdy.",
     "laser-how": "V laseru potká foton atom plný energie. Atom pustí svoje světlo taky a najednou jsou <big>dva úplně stejné fotony</big>.",

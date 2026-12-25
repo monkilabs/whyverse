@@ -83,15 +83,11 @@
     "higgs-field": "Celý prostor vyplňuje <big>pole</big>. Elektrony a kvarky ho cítí a <glow>právě to jim dává hmotnost</glow>.",
     "higgs-why": {
       "title": "Co má hmotnost společného s polem?",
-      "text": "Pole je něco, co je i v prázdném prostoru. Jedno znáte z magnetu: otočí střelkou kompasu, aniž by se jí dotklo. Higgsovo pole je <glow>všude a nejde vypnout</glow>. Světlo ho necítí, a proto může jen letět nejvyšší rychlostí. Elektron ho cítí. Může být pomalý, může stát a musí se do něj strčit, aby se rozjel. Přesně tomu říkáme hmotnost. Když se do pole udeří dost silně, zavlní se. To zavlnění je částice, kterou našli v CERNu."
+      "text": "Pole vyplňuje prázdný prostor. Jedno znáte z magnetu: otočí střelku kompasu, aniž by se jí dotklo. Higgsovo pole je všude. Světlo ho necítí a letí rovnou dál. Elektron ho cítí a pole ho <glow>znovu a znovu otáčí</glow>, cik a cak. Plnou rychlostí proto nikdy neuletí a může i zůstat na místě. Čím silněji částice pole cítí, tím hůř se s ní hýbe. To je její hmotnost. Když se do pole udeří dost silně, zavlní se: to je Higgsova částice."
     },
     "higgs-without": {
       "front": "Co kdyby nebylo?",
       "back": "Elektrony by nic nevážily a letěly by rychlostí světla. Žádný atom by nedržel pohromadě."
-    },
-    "higgs-2012": {
-      "number": "48 let",
-      "text": "uplynulo od nápadu k důkazu. 4. července 2012 oznámil CERN novou částici, Higgsův boson. Je to vlnka v onom poli."
     },
     "twin-banana": {
       "title": "Antihmota v míse s ovocem",
@@ -112,6 +108,10 @@
     "trap-atom": {
       "title": "Atom naruby",
       "text": "Antivodík je pozitron kolem antiprotonu. Je to nejjednodušší atom antihmoty."
+    },
+    "higgs-2012": {
+      "title": "48 let",
+      "text": "Tak dlouho trvalo od nápadu k důkazu. 4. července 2012 oznámil CERN novou částici, Higgsův boson."
     },
     "higgs-part": {
       "title": "Ne celá vaše váha",

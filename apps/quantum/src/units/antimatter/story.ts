@@ -54,9 +54,8 @@ export const STORY: Story = {
       toy: { kind: 'dial', start: 1 },
       pieces: [
         piece('higgs-field', S.higgs, 'shout', 'left'),
-        piece('higgs-why', S.nobel13, 'why', 'right'),
+        piece('higgs-why', S.zigzag, 'why', 'right'),
         piece('higgs-without', S.boson, 'question', 'right'),
-        piece('higgs-2012', S.boson, 'number', 'right'),
       ],
       more: MORE.higgs,
     },

@@ -24,7 +24,6 @@ export const STORY: Story = {
       pieces: [
         piece('gate-tap', S.yahoo, 'shout', 'right'),
         piece('gate-why', S.sim, 'why', 'left'),
-        piece('gate-fast', S.limits, 'number', 'left'),
         piece('gate-count', S.sim, 'question', 'left'),
       ],
       more: MORE.gate,

@@ -48,7 +48,7 @@
     }
   },
   "facts": {
-    "milky-stars": "Naše galaxie má <big>100 až 400 miliard</big> hvězd. Všechny ještě nikdo nespočítal. Mise Gaia jich změřila asi <glow>2 miliardy</glow>.",
+    "milky-stars": "Naše galaxie má <big>100 až 400 miliard</big> hvězd. Všechny ještě nikdo nespočítal. Mise Gaia jich změřila <glow>přes 2 miliardy</glow>.",
     "milky-why": {
       "title": "Jak známe její tvar, když jsme uvnitř?",
       "text": "Za tmavé noci je Mléčná dráha jasný pás přes celé nebe. Takhle vypadá <glow>plochý disk pro toho, kdo sedí v něm</glow>. Naše místo našel v roce 1917 Harlow Shapley. Změřil, jak daleko jsou velké koule hvězd, které galaxii obklopují. Neshlukovaly se kolem nás, ale kolem bodu daleko odsud. Tam je střed a my jsme od něj daleko."
@@ -71,7 +71,7 @@
     "meet-chance": "Srazí se naše galaxie s Andromedou? Dřív jsme říkali, že ano. Teď to vypadá na <big>hod mincí</big>, někdy v příštích 10 miliardách let.",
     "meet-why": {
       "title": "Proč už si nikdo není jistý?",
-      "text": "Andromeda, naše velká sousedka, se k nám blíží. To je jisté. Jestli nás ale zasáhne, záleží na tom, jak rychle se pohybuje <glow>i do strany</glow>, a to se na takovou dálku měří velmi těžko. Novější měření navíc počítají s tahem dvou menších sousedů. Jeden nás tlačí k sobě, druhý nás uhýbá z cesty. V polovině všech výpočtů se mineme."
+      "text": "Andromeda, naše velká sousedka, se k nám blíží. To je jisté. Jestli nás ale zasáhne, záleží na tom, jak rychle se pohybuje <glow>i do strany</glow>, a to se na takovou dálku měří velmi těžko. Novější měření navíc počítají s tahem dvou menších sousedů. Jeden nás tlačí k sobě, druhý nás strká z cesty. V polovině všech výpočtů se mineme."
     },
     "meet-after": {
       "front": "Co by zbylo?",
@@ -89,7 +89,7 @@
     "dots-what": "Webbův teleskop nachází v mladém vesmíru malé, jasné a <big>hodně rudé</big> tečky. Je jich spousta a do žádné škatulky se nevejdou.",
     "dots-why": {
       "title": "Co na nich nesedí?",
-      "text": "Kdyby jejich světlo bylo z hvězd, musela by jich každá tečka mít tolik co dospělá galaxie, na malém místě a <glow>příliš brzy</glow> po začátku. Kdyby bylo z horkého plynu kolem černé díry, mělo by k nám letět i rentgenové záření, a skoro žádné nepřichází. Obojí by vyřešil jeden nápad: černá díra zabalená v husté kouli plynu. Ten by rentgenové záření pohltil a sám by žhnul rudě jako obří hvězda. Jestli to tak je, zatím neví nikdo."
+      "text": "Kdyby jejich světlo bylo z hvězd, musela by jich každá tečka mít tolik co dospělá galaxie, na malém místě a <glow>příliš brzy</glow> po začátku. Nebo je to černá díra? Plyn, který do ní padá, je tak horký, že vysílá rentgenové záření, a z teček skoro žádné nepřichází. Obojí by vyřešil jeden nápad: černá díra zabalená v husté kouli plynu. Ten by rentgenové záření pohltil a sám by žhnul rudě jako obří hvězda. Jestli to tak je, zatím neví nikdo."
     },
     "dots-ideas": {
       "1": "Rostoucí černé díry zahalené plynem?",

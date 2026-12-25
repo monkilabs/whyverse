@@ -42,20 +42,19 @@
     }
   },
   "facts": {
-    "zero-none": "Make some metals cold enough, and electricity flows through them with <big>no resistance</big>. Not little. <glow>None at all.</glow>",
+    "zero-none": "Make some metals cold enough, and electricity flows through them with <big>no resistance</big>. Not little. <glow>None at all.</glow> Then they are called superconductors.",
     "zero-why": {
       "title": "What is resistance, anyway?",
       "text": "Electrons that run through a wire <glow>bump into things</glow>: into atoms that jiggle with heat, and into faults in the crystal. Every bump costs energy, and the wire gets warm. In the cold the atoms jiggle less, so resistance falls. But the faults stay, even at absolute zero, −273 °C, where nothing can get colder. So nobody expected it to vanish. Yet in some metals it drops to zero, all at once. There, electrons no longer run one by one. The next stop tells why."
     },
     "zero-years": {
       "number": "100,000 years",
-      "text": "is the least that a current in such a ring would last, without any battery. In one test it flowed for a year and lost nothing that could be measured."
+      "text": "is the least that a current would go round in a ring of such metal, without any battery. In one test it flowed for a year and lost nothing that could be measured."
     },
-    "zero-mercury": "Heike Kamerlingh Onnes discovered it in 1911, in mercury that he had cooled to −269 °C.",
     "pairs-pair": "In the cold, the electrons <big>pair up</big>. All pairs move together, and <glow>none of them bumps into anything</glow>.",
     "pairs-why": {
       "title": "Why do they pair up, and what for?",
-      "text": "The atoms help. They have lost electrons, so they are positive. An electron that runs past draws them closer together, and the extra positive charge in its wake attracts a second one. Such a pair is large: a million other electrons fit between the two. So <glow>all the pairs overlap</glow> and can only move together. A bump would have to stop all of them, or break a pair apart. In the cold, no jiggling atom is strong enough for that. So nothing slows them down."
+      "text": "The atoms help. They are positive, so an electron that runs past draws them together, and the extra charge in its wake attracts a second one. Such a pair is large: a million other electrons fit in between. So all pairs are tangled up, like people who hold hands across a crowd. <glow>None can go another way than the rest.</glow> A jiggling atom or a fault can’t stop just one any more. It would have to tear a pair apart, and is too weak."
     },
     "pairs-late": {
       "front": "Did they understand it right away?",
@@ -78,6 +77,10 @@
     "race-room": {
       "title": "And in your living room?",
       "text": "A superconductor for room temperature would change the world. Some have already claimed to have one, and had to take it back."
+    },
+    "zero-mercury": {
+      "title": "Found in mercury",
+      "text": "Heike Kamerlingh Onnes discovered it in 1911, in mercury that he had cooled to −269 °C."
     },
     "pairs-computers": {
       "title": "They can calculate too",

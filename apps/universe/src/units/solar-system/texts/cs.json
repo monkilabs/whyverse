@@ -56,7 +56,7 @@
       "tagline": "Pán měsíců",
       "toy": {
         "label": "Rozebrat prstence",
-        "done": "Led a kamení: něco jemné jako prach, něco velké jako dům."
+        "done": "Led a kamení: některé kousky jsou jemné jako prach, jiné velké jako hora."
       }
     },
     "uranus": {
@@ -114,7 +114,7 @@
     },
     "venus-why": {
       "title": "Jak může vzduch držet teplo?",
-      "text": "Sluneční světlo projde vzduchem a ohřeje zem. Teplá zem teplo vrací, jenže jako tepelné světlo, které oči nevidí. Oxid uhličitý <glow>pustí sluneční světlo dovnitř, ale tepelné ven ne</glow>. V našem vzduchu je ho trochu a díky němu nezmrzneme. Venuše ho má skoro milionkrát víc."
+      "text": "Sluneční světlo projde vzduchem a ohřeje zem. Teplá zem teplo vrací, jenže jako tepelné světlo, které oči nevidí. Oxid uhličitý <glow>pustí sluneční světlo dovnitř, ale tepelné ven ne</glow>. V našem vzduchu je ho trochu a díky němu nezmrzneme. Venuše ho má víc než stotisíckrát tolik."
     },
     "venus-day": {
       "front": "Co tu trvá déle: jedna otočka, nebo jeden rok?",

@@ -52,10 +52,6 @@
       "title": "Jak se otevře, když se nic nehýbe?",
       "text": "Mezi vstupem a výstupem leží proužek křemíku, kde skoro žádné volné elektrony nejsou, a proud tedy neprojde. Nad proužkem je hradlo, oddělené tenkou vrstvou, která nevede. Kladné napětí na hradle <glow>přitáhne do proužku elektrony</glow> a ten najednou vede. Když napětí zmizí, zmizí i ony. Nehýbe se nic než elektrony. Proto to může být tak rychlé a tak malé."
     },
-    "gate-fast": {
-      "number": "Miliardkrát",
-      "text": "za sekundu se v dnešním čipu dokáže otevřít a zavřít."
-    },
     "gate-count": {
       "front": "Jak může vypínač počítat?",
       "back": "Otevřeno je jednička, zavřeno nula. Dejte dva za sebe a proud poteče, jen když jsou otevřené oba. To už je malé rozhodnutí a čip jich dělá miliardy."
@@ -72,7 +68,7 @@
     "first-hand": "První tranzistor <big>měřil přes centimetr</big>. Dva zlaté kontakty přitlačené na <glow>kousek germania</glow>.",
     "first-why": {
       "title": "Jak může signál zesílit?",
-      "text": "Sám od sebe nezesílí. Slabý signál jen <glow>otáčí kohoutkem</glow> a za ním je baterie, jejíž silný proud opakuje každý pohyb. Dřív na to byly potřeba skleněné elektronky, velké, horké a žravé. Nápad byl udělat to uvnitř krystalu. Přitlačily se na něj dva zlaté hroty, skoro u sebe. Malý proud prvním hrotem změní krystal kolem něj. Tím rozhodne, kolik proudu projde hned vedle, druhým hrotem. Tak se z šeptání stane hlas v reproduktoru."
+      "text": "Sám od sebe nezesílí. Slabý signál otáčí kohoutkem a za ním je baterie, jejíž silný proud opakuje každý pohyb. Nápad byl postavit ten kohoutek uvnitř krystalu. Zlatý hrot, který se na něj přitlačí, nepustí skoro žádný proud. Druhý hrot, skoro vedle, ale umí z krystalu vytáhnout elektrony. <glow>Zůstanou po nich prázdná místa</glow>, dojdou k prvnímu hrotu a tam pak proud teče. Trochu víc signálu znamená mnohem víc prázdných míst. Tak se z šeptání stane hlas v reproduktoru."
     },
     "first-hundred": {
       "front": "Co uměl?",
@@ -82,6 +78,10 @@
     "between-sand": {
       "title": "Je ho spousta",
       "text": "V zemské kůře je jen jeden prvek častější než křemík."
+    },
+    "gate-fast": {
+      "title": "Jak je to rychlé?",
+      "text": "V moderním čipu se tranzistor otevře a zavře miliardkrát za sekundu."
     },
     "chip-most": {
       "title": "Víc než čehokoli jiného",

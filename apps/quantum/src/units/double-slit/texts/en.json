@@ -41,7 +41,7 @@
     "waves-meet": "Where two waves are both high, it gets <big>twice as high</big>. Where one is high and the other low, there is <glow>nothing</glow>.",
     "waves-why": {
       "title": "Does light do that too?",
-      "text": "Yes. Send light of one colour through two narrow slits, and you don’t get two bright lines on the wall. You get <glow>many stripes, bright and dark</glow>. Where a stripe is dark, light falls from both slits, and still there is none, because crest meets trough. Two balls can’t cancel each other, only waves can. So the stripes are a proof: whatever makes them is a wave. This is called interference. Keep it in mind for what comes next."
+      "text": "Yes. Send light of one colour through two narrow slits, and you get many stripes, bright and dark. Two ways lead to each spot, one from each slit, and mostly one is a little longer. If crest still meets crest there, it is bright. If crest meets trough, it is dark, although light comes from both. Two balls can’t cancel each other, only waves can. So <glow>stripes prove a wave</glow>. This is called interference. Keep it in mind for what comes next."
     },
     "waves-wait": "But light also comes in portions: photons. How can both be true?",
     "single-story": "In 1989, a team in Japan fired electrons <big>one at a time</big>. Each made one tiny dot. After thousands of dots there were stripes.",
@@ -51,9 +51,9 @@
     },
     "single-why": {
       "title": "What is waving, if only a dot lands?",
-      "text": "The <glow>chance</glow> of finding the electron. Its wave goes through both openings, and behind them it meets itself, as water waves do. Where the two halves add up, the electron is likely to land. Where they cancel out, it never lands. Each electron makes only one dot, and nobody can say beforehand where. But the dots of thousands draw the wave. So an electron is not a tiny ball: it travels as a wave and arrives as a dot."
+      "text": "The electron’s wave goes through both openings, and behind them its two halves meet, like waves on water. Where crest meets crest, the wave is strong, and there the electron will probably land. Where crest meets trough, there is no wave, and there it never lands. So the wave tells <glow>the chances</glow>. Each electron makes only one dot, and nobody can say beforehand where. But the dots of thousands draw the wave. How a wide wave turns into one single dot, scientists still argue about."
     },
-    "peek-gone": "As soon as we find out <big>which way</big> each particle takes, the stripes disappear. Two plain heaps are left.",
+    "peek-gone": "As soon as anything gives away <big>which way</big> each particle takes, the stripes disappear. Two plain heaps are left.",
     "peek-why": {
       "title": "Why does a touch wipe out the stripes?",
       "text": "To cancel, the left and the right half of the wave must match, crest for trough. To see which way the electron took, one shines light on it. On the left, the light bounces off one way, on the right another. Now there are two different cases: “electron left, light here” and “electron right, light there”. <glow>They no longer match</glow>, so they can’t cancel. Nobody has to look: it is enough that the light carries the answer. A molecule of air does the same."
@@ -61,7 +61,7 @@
     "large-record": "In January 2026, a team in Vienna sent lumps of metal through, each with <big>more than 7,000 atoms</big>. They made waves too.",
     "large-why": {
       "title": "Why don’t we see it with a ball?",
-      "text": "Everything that moves has a wave, but the heavier it is, the shorter the wave. A ball’s is so short that its stripes would be too fine to see. The lumps from Vienna are just light enough. No slit is fine enough for them, so the team used <glow>gratings made of laser light</glow>. And nothing may touch a lump, or it would betray the way. So the air was pumped out, the lumps were very cold, and the whole table floated on air."
+      "text": "Everything that moves has a wave, but the heavier it is, the shorter the wave. A ball’s is so short that its stripes would be too fine to see. The lumps from Vienna are just light enough. No slit is fine enough, so the team used <glow>stripes of laser light</glow>: the bright ones knock lumps out, the dark ones let them pass. And nothing may touch a lump, or it would betray the way. So there was no air, and they were very cold."
     },
     "waves-ligo": {
       "title": "Stripes that show space trembling",

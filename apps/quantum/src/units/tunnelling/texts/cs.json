@@ -46,10 +46,10 @@
       "text": "Každé místo, které by ho stálo víc energie, než má, třeba tenká vrstva, která nevede. Kulička se tam obrátí. Elektron je ale i vlna a vlna se na hraně nezastaví naráz. Sahá kousek <glow>do zdi</glow> a slábne. Když je zeď tenká, na druhé straně ještě úplně nezmizela. A kde je kousek vlny, tam je šance elektron najít. Žádnou díru nepotřebuje."
     },
     "wall-you": "Člověk by to musel zkoušet <glow>mnohem déle, než je vesmír starý</glow>.",
-    "sun-cold": "Uvnitř Slunce je vlastně <big>moc zima</big>. Jádra atomů se odpuzují a jsou moc pomalá, aby se dotkla.",
+    "sun-cold": "S 15 miliony stupňů je uvnitř Slunce vlastně <big>moc zima</big>. Jádra atomů se odpuzují a jsou moc pomalá, aby se dotkla.",
     "sun-why": {
       "title": "Jak se přece jen spojí?",
-      "text": "Dva protony se odpuzují, protože jsou oba kladné. To je ta zeď a na to, aby ji přelezly, jsou moc pomalé. Jsou ale také vlny a občas se dva z nich posledním kouskem <glow>protunelují</glow>. Pak se dotknou a silná síla je udrží pohromadě. Jeden proton na to čeká miliardy let. Slunce jich má ale tolik, že se každou sekundu změní v helium 600 milionů tun vodíku. A protože je to pro každý z nich tak vzácné, vydrží Slunce tak dlouho."
+      "text": "Dva protony se odpuzují, protože jsou oba kladné. To je ta zeď a na to, aby ji přelezly, jsou moc pomalé. Jsou ale také vlny a občas se dva z nich posledním kouskem <glow>protunelují</glow>. Pak je silná síla udrží pohromadě. Výsledek váží o něco míň a z toho, co chybí, je sluneční světlo. Jeden proton na to čeká miliardy let. Slunce jich má ale tolik, že se každou sekundu změní v helium 600 milionů tun vodíku."
     },
     "needle-how": "Elektrony přeskakují mezeru mezi jehlou a povrchem. Čím je menší, tím <big>víc</big> jich projde. Jehla tak rozezná každý atom.",
     "needle-why": {
@@ -63,7 +63,7 @@
     "hand-circuit": "John Clarke, Michel Devoret a John Martinis postavili elektrický obvod <big>velký jako čip do dlaně</big>. Skrz zeď prošel celý najednou.",
     "hand-why": {
       "title": "Co prošlo jakou zdí?",
-      "text": "V supravodiči se miliardy elektronů pohybují jako jeden celek, jako jediná velká částice. V tomhle obvodu byla uvězněná, jako je kulička uvězněná v misce. Dokud seděla uvnitř, nebylo tam žádné napětí. Když se dostala ven, napětí se objevilo. Teplo ovšem umí kuličku z misky vytřást přes okraj. Ti tři proto obvod ochladili skoro na absolutní nulu, až se nic netřáslo. A <glow>stejně se dostala ven</glow>. Přes okraj to být nemohlo, musela tedy projít skrz, všechny ty elektrony najednou."
+      "text": "V supravodiči se miliardy elektronů pohybují jako jeden celek, jako jediná velká částice. Tahle měla dva stavy: chycená, bez jakéhokoli napětí, nebo volná, a pak se dalo napětí změřit. Mezi nimi stála zeď, ne z kamene, ale z energie: aby se uvolnila, potřebovala <glow>víc energie, než měla</glow>. Trochu může půjčit teplo. Ti tři proto obvod ochladili skoro na absolutní nulu, až nebylo co si půjčit. Napětí se stejně objevilo. Všechny ty elektrony najednou prošly zdí."
     },
     "hand-use": {
       "front": "Proč je to důležité?",

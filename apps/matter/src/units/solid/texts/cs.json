@@ -45,7 +45,7 @@
     "empty-share": "Víc než <big>99,9999999 procenta</big> atomu je <glow>prázdno</glow>. Z atomů je podlaha a z atomů jste i vy.",
     "empty-why": {
       "title": "Jak může být prázdno pevné?",
-      "text": "Představte si větrák. Když stojí, jsou v něm hlavně mezery. Když se točí, prst jím neprostrčíte. Elektron je takový ještě víc: vyplní celý svůj oblak <glow>najednou</glow>. Když došlápnete, potkají se oblaky atomů ve vaší noze nejdřív s oblaky podlahy. Jádra sedí daleko uprostřed a tady nehrají roli. Je to tedy elektron proti elektronu a stejné náboje se odpuzují."
+      "text": "Představte si větrák. Když stojí, jsou v něm hlavně mezery. Když se točí, prst jím neprostrčíte. Elektron jde ještě dál: není to tečka, která běhá dokola, je <glow>rozprostřený po celém svém oblaku</glow> najednou. Když došlápnete, potkají se oblaky vaší nohy s oblaky podlahy a stejné náboje se odpuzují. To je půlka odpovědi. Druhá půlka je ještě silnější. Je to pravidlo, které žádný elektron neporuší, a vyprávějí o něm další dvě zastávky."
     },
     "push-hover": "Ruka na stole se ho <big>nikdy úplně nedotkne</big>. Vznáší se kousíček nad ním a drží ji <glow>elektrony, které tlačí zpátky</glow>.",
     "push-why": {
@@ -55,7 +55,7 @@
     "seats-rule": "Dva elektrony nikdy <big>nemůžou být na stejném místě</big>. Když jsou nejnižší místa obsazená, musí si další <glow>sednout výš</glow>.",
     "seats-why": {
       "title": "Proč nejsou atomy jen tečky?",
-      "text": "Jádro atomu přitahuje každý elektron k sobě. Nejlepší místa jsou hned vedle něj, ale vejdou se tam <glow>jen dva</glow>. Další si musí najít místo dál od jádra a právě tím má atom svou velikost. Bez toho pravidla by se všechny elektrony nacpaly k jádru a všechno by se smrsklo skoro na nic. Proč takové pravidlo je? Elektrony takové prostě jsou. Nikdo nikdy nepřistihl dva, které by ho porušily."
+      "text": "Jádro atomu přitahuje každý elektron k sobě. Nejlepší místa jsou hned vedle něj a jsou tam <glow>jen dvě</glow>. Další si musí najít místo dál od jádra a právě tím má atom svou velikost. Bez toho pravidla by se všechny elektrony nacpaly k jádru a všechno by se smrsklo skoro na nic. Proč takové pravidlo je? Elektrony takové prostě jsou. Nikdo nikdy nepřistihl dva, které by ho porušily."
     },
     "seats-name": "Fyzikové mu říkají Pauliho vylučovací princip. Díky němu se hmota neshlukne na jednu hromádku.",
     "star-dwarf": "Vyhaslá hvězda se hroutí do sebe, <big>dokud ji nezastaví pravidlo</big>. Elektrony už nemají kam a zůstane <glow>bílý trpaslík</glow>.",

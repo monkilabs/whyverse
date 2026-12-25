@@ -9,5 +9,5 @@ export const MORE = {
   meet: [detail('meet-gram', S.symmetry)],
   left: [detail('left-galaxy', S.dolgov)],
   trap: [detail('trap-ride', S.cnn, { found: '2026-03-24' }), detail('trap-atom', S.daily)],
-  higgs: [detail('higgs-part', S.learn)],
+  higgs: [detail('higgs-2012', S.boson), detail('higgs-part', S.learn)],
 } satisfies Record<string, readonly Detail[]>;

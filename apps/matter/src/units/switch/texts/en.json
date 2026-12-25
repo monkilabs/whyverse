@@ -52,10 +52,6 @@
       "title": "How does it open without moving?",
       "text": "Between the way in and the way out lies a strip of silicon that has hardly any free electrons, so no current can pass. Above the strip sits the gate, kept apart by a thin layer that doesn’t conduct. A positive voltage on the gate <glow>pulls electrons into the strip</glow>, and now it conducts. Take the voltage away, and they are gone. Nothing moves but electrons. That is why it can be so fast and so small."
     },
-    "gate-fast": {
-      "number": "Billions of times",
-      "text": "a second it can open and close in a modern chip."
-    },
     "gate-count": {
       "front": "How does a switch do sums?",
       "back": "Open is a one, closed is a zero. Put two in a row, and current flows only when both are open. That is already a small decision, and a chip makes billions of them."
@@ -72,7 +68,7 @@
     "first-hand": "The first transistor was <big>more than a centimetre tall</big>: two gold contacts pressed onto <glow>a piece of germanium</glow>.",
     "first-why": {
       "title": "How can a signal get stronger?",
-      "text": "It doesn’t grow by itself. The weak signal only <glow>turns a tap</glow>, and behind the tap is a battery whose strong current copies every move. Before, that took large, hot glass tubes. The idea was to do it inside a crystal. Two gold contacts were pressed onto it, almost touching. A small current through the first changes the crystal around it. That decides how much current gets through the second. So a whisper becomes a voice in a loudspeaker."
+      "text": "It doesn’t grow by itself. The weak signal turns a tap, and behind it is a battery whose strong current copies every move. The idea was to build that tap inside a crystal. A gold tip pressed onto it lets hardly any current through. A second tip, almost touching the first, can pull electrons out of the crystal. That <glow>leaves empty places</glow>, they reach the first tip, and there current can flow. A little more signal, many more empty places: a whisper becomes a voice."
     },
     "first-hundred": {
       "front": "What could it do?",
@@ -82,6 +78,10 @@
     "between-sand": {
       "title": "There is plenty of it",
       "text": "In the Earth’s crust, only one element is more common than silicon."
+    },
+    "gate-fast": {
+      "title": "How fast is it?",
+      "text": "In a modern chip, a transistor can open and close billions of times a second."
     },
     "chip-most": {
       "title": "More than anything else",

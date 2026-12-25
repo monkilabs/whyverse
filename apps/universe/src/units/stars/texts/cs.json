@@ -70,7 +70,7 @@
     "colours-rule": "Chladné hvězdy žhnou <red>rudě</red>. Horké svítí <blue>modře</blue>.",
     "colours-why": {
       "title": "Proč je modrá teplejší než červená?",
-      "text": "Ve všem teplém se částice třesou a z toho vzniká světlo. Čím větší teplo, tím divočeji se třesou a tím <glow>kratší vlny</glow> vysílají. Červené světlo má vlny dlouhé, modré krátké. Je to vidět na železné tyči v ohni: nejdřív žhne červeně, pak žlutě, pak bíle. Hvězda může být ještě mnohem teplejší. Pak svítí hlavně modře."
+      "text": "Atomy jsou plné elektrických nábojů. Když se třesou, vysílají světlo, jako prst, který se třese ve vodě, vysílá vlnky. Čím větší teplo, tím rychleji se třesou a tím <glow>kratší jsou vlny</glow>. Červené světlo má vlny dlouhé, modré krátké. Je to vidět na železné tyči v ohni: nejdřív žhne červeně, pak žlutě, pak bíle. Hvězda může být ještě mnohem teplejší. Pak svítí hlavně modře."
     },
     "colours-mass": {
       "front": "Proč je některá hvězda tak horká?",
@@ -86,8 +86,8 @@
       "text": "Hvězda musí vyrobit právě tolik tepla, aby unesla vlastní váhu. Těžká toho nese hodně, její jádro proto musí být velmi horké a vodík se v něm spojuje zběsilým tempem. Malá hvězda váží málo. Stačí jí <glow>mírný žár</glow>. Paliva má míň, ale bere si ho tak pomalu, že vydrží mnohem déle."
     },
     "dwarf-share": {
-      "number": "73 %",
-      "text": "hvězd v naší galaxii jsou rudí trpaslíci. Většina hvězd, které nikdy neuvidíte, je právě taková."
+      "number": "73 %",
+      "text": "hvězd v naší galaxii jsou rudí trpaslíci. Jen svítí tak slabě, že si jich nevšimneme."
     },
     "giant-sun": "Asi za <big>5 miliard let</big> dojde Slunci v jádru vodík. Pak se rozepne v obra.",
     "giant-why": {

@@ -62,7 +62,7 @@
     "cloud-not": "You often see electrons drawn like little planets. That’s <big>wrong</big>. An electron is more like a cloud, spread out all around the core.",
     "cloud-why": {
       "title": "Why has it no fixed place?",
-      "text": "Because an electron is also a wave, and a wave isn’t at one point. The chapter on the double slit shows how one knows. What waves is the chance of finding the electron: where the wave is strong, it probably is, where it is weak, hardly ever. The pull of the core holds the wave in, so it has to <glow>fit</glow>, like the wave on a guitar string. A string can’t play just any note, and an atom can’t have just any cloud."
+      "text": "Because an electron is also a wave, and a wave isn’t at one point. The chapter on the double slit shows how one knows. The wave says where one will probably find the electron: where it is strong, often, where it is weak, hardly ever. The core holds the wave, as the two ends hold a guitar string. And a wave that is held <glow>has to fit</glow>. So a string can play only certain notes, and an atom can have only certain clouds."
     },
     "cloud-shapes": "With more energy, the cloud takes on new shapes. Only <glow>certain ones</glow> are allowed.",
     "core-size": {
@@ -74,10 +74,10 @@
       "title": "What holds it together?",
       "text": "Protons are all positive, and the same charge repels. So the core should fly apart. But there is a second force between protons and neutrons, about a hundred times stronger: the <glow>strong force</glow>. It only works when they all but touch. Neutrons help, because they add to the glue without repelling anybody. If a core gets too large, the reach of the glue is too short. Then it falls apart: it is radioactive."
     },
-    "quarks-three": "Each proton holds <big>three quarks</big>. The strong force ties them together, like a rubber band.",
+    "quarks-three": "Each proton holds <big>three quarks</big>. The strong force ties them together, like a rubber band. Only a trace of it reaches outside, and that holds the whole core.",
     "quarks-why": {
       "title": "How can energy weigh something?",
-      "text": "Einstein found that mass and energy are <glow>two forms of the same thing</glow>. A wound-up watch is heavier than one that has run down, only far too little to measure. In a proton it is a lot: the quarks race about, and the glue between them is stretched tight. That energy is nearly all of its weight. It also explains why no quark is ever alone. Whoever pulls one away puts in energy, until it is enough for two new ones."
+      "text": "Mass and energy are <glow>two forms of the same thing</glow>. One can weigh it: when cores join in the Sun, the result is lighter by exactly the energy that shines away. So whatever takes in energy gets heavier. In a proton it is a lot: the quarks race about, and the glue between them is stretched tight. That energy is nearly all of its weight. And no quark is ever alone: pulling one away puts in energy, until it is enough for two new ones."
     },
     "quarks-mass": {
       "front": "Are quarks what makes us heavy?",

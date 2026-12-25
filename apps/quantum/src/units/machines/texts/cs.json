@@ -51,7 +51,7 @@
     "pocket-where": "Lasery, lampy, čipy: všechny fungují jen díky tomu, že elektrony skáčou v <big>přesných krocích</big>.",
     "pocket-why": {
       "title": "K čemu jsou skoky elektronů v čipu?",
-      "text": "V jediném atomu stojí elektrony na přesných stupních. V krystalu sedí vedle sebe nespočet atomů a žádné dva elektrony stupeň sdílet nesmí. Každý stupeň se proto <glow>rozštěpí na nespočet dalších</glow>, tak blízko u sebe, že je z nich patro. Mezi patry je mezera. V kovu je horní patro napůl prázdné a elektrony můžou běhat. V křemíku je dolní plné a horní prázdné: nic se nehne. Malé napětí dostane elektrony nahoru a křemík vede. Miliardy takových vypínačů jsou čip."
+      "text": "V atomu stojí elektrony na přesných stupních. V krystalu z nespočtu atomů nesmí žádné dva stupeň sdílet, a tak se každý rozštěpí na nespočet dalších, tak blízko u sebe, že je z nich patro. Mezi patry je mezera. Aby elektron mohl běžet, potřebuje volná místa. V kovu jich horní patro pár má. V křemíku je dolní <glow>plné jako parkoviště</glow> a horní prázdné: nic se nehne. Malé napětí dostane elektrony nahoru a křemík vede. Miliardy takových vypínačů jsou čip."
     },
     "pocket-lamp": {
       "front": "Jak svítí zářivka?",
@@ -73,7 +73,7 @@
     "qubit-what": "Obyčejný bit je <big>0 nebo 1</big>. Qubit může být <big>0 i 1</big> naráz, dokud se někdo nepodívá.",
     "qubit-why": {
       "title": "K čemu je mnoho odpovědí, když pohled dá jen jednu?",
-      "text": "Vezměte čtvery dveře a za jedněmi výhru. Qubity zkusí všechny čtvery najednou, jako směs čtyř vln. Zkouška převrátí vlnu správných dveří vzhůru nohama: z vrcholu je dolík. Vidět to zatím není. Čtyři vlny se proto nechají potkat tak, aby se všechno, co mají společné, zrušilo. <glow>Zbude jen ta, která se liší</glow>, a to je odpověď. Nikdo ji nemusel znát předem. Takové triky známe jen pro několik druhů úloh."
+      "text": "Máte klíč a čtvery dveře a on pasuje jen do jedněch. Zkoušeli byste je jedny po druhých. Qubity zkusí všechny čtvery najednou, jako směs čtyř vln. Kde klíč pasuje, tam se vlna <glow>převrátí vzhůru nohama</glow>: z vrcholu je dolík. Vidět to zatím není. Pak se ale vlny potkají a všechno, co mají společné, se zruší. Zbude jen ta, která se liší: odpověď. Nikdo ty dveře nemusel znát, jen umět zkusit klíč. Takové triky známe jen pro několik druhů úloh."
     },
     "qubit-shy": {
       "title": "Snadno je něco vyruší",
@@ -88,7 +88,7 @@
     "open-gravity": "Kvantová fyzika vysvětluje to nejmenší, gravitace to největší. <big>Nejdou dohromady.</big> Jak by mohly, nikdo neví.",
     "open-why": {
       "title": "Kde přesně to nesedí?",
-      "text": "Podle Einsteina je gravitace ohnutý prostor. Hozený míč nic netáhne dolů. Letí rovně, jen Země ohnula prostor a čas, kterými letí. Tenhle ohnutý prostor je <glow>hladký</glow> jako plachta. V kvantové fyzice není hladké nic: při bližším pohledu se všechno chvěje, a čím je to menší, tím víc. Jestli to dělá i prostor, byl by úplně dole jako pěna. Kdo se to pokusí spočítat, dostane nekonečno, a to znamená, že teorie selhala. Přitom by byla potřeba na vnitřek černé díry."
+      "text": "Dva lidé jdou od rovníku na sever, vedle sebe a úplně rovně. Na pólu se přesto potkají, protože zem je ohnutá. Tak Einstein vysvětluje gravitaci: věci letí rovně, ale prostor a čas jsou ohnuté. Tenhle prostor je <glow>hladký</glow> jako plachta. V kvantové fyzice není hladké nic. Všechno se chvěje, a čím je to menší, tím víc. Když se to pro prostor sečte, menší a menší bez konce, vyjde nekonečno. Aspoň jedna z obou teorií se tedy někde musí mýlit."
     },
     "open-look": {
       "front": "A co vlastně znamená „podívat se“?",

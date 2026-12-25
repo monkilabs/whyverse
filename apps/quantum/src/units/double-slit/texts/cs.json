@@ -41,7 +41,7 @@
     "waves-meet": "Kde jsou obě vlny nahoře, je to <big>dvakrát výš</big>. Kde je jedna nahoře a druhá dole, není <glow>nic</glow>.",
     "waves-why": {
       "title": "Umí to i světlo?",
-      "text": "Ano. Pusťte světlo jedné barvy dvěma úzkými štěrbinami a na stěně nebudou dva jasné proužky. Bude jich <glow>mnoho, světlých i tmavých</glow>. Do tmavého proužku dopadá světlo z obou štěrbin, a přesto tam žádné není, protože se vrchol potkal s dolíkem. Dvě kuličky se zrušit nemůžou, jen vlny. Proužky jsou tedy důkaz: co je dělá, je vlna. Říká se tomu interference. Za chvíli se to bude hodit."
+      "text": "Ano. Pusťte světlo jedné barvy dvěma úzkými štěrbinami a na stěně nebudou dva jasné proužky. Bude jich mnoho, světlých i tmavých. Ke každému místu vedou dvě cesty, z každé štěrbiny jedna, a většinou je jedna o kousek delší. Když se tam i tak potká vrchol s vrcholem, je světlo. Když vrchol s dolíkem, je tma, i když světlo přichází z obou. Dvě kuličky se zrušit nemůžou, jen vlny. <glow>Proužky jsou tedy důkaz vlny.</glow> Říká se tomu interference. Za chvíli se to bude hodit."
     },
     "waves-wait": "Jenže světlo chodí i po porcích, po fotonech. Jak může platit obojí?",
     "single-story": "V roce 1989 střílel tým v Japonsku elektrony <big>jeden po druhém</big>. Každý udělal jednu tečku. Po tisících teček z toho byly pruhy.",
@@ -51,9 +51,9 @@
     },
     "single-why": {
       "title": "Co se vlní, když přistane jen tečka?",
-      "text": "<glow>Šance</glow>, že tam elektron najdeme. Jeho vlna projde oběma otvory a za nimi se potká sama se sebou, jako vlny na vodě. Kde se obě půlky sečtou, tam elektron nejspíš přistane. Kde se zruší, tam nikdy. Každý elektron udělá jen jednu tečku a nikdo předem neřekne kde. Tečky tisíců ale tu vlnu nakreslí. Elektron tedy není malá kulička: cestuje jako vlna a přistane jako tečka."
+      "text": "Vlna elektronu projde oběma otvory a za nimi se její půlky potkají, jako vlny na vodě. Kde se sejde vrchol s vrcholem, je vlna silná a tam elektron nejspíš přistane. Kde vrchol s dolíkem, tam vlna není a elektron tam nepřistane nikdy. Vlna tedy říká, <glow>jaké jsou šance</glow>. Každý elektron udělá jen jednu tečku a nikdo předem neřekne kde. Tečky tisíců ale tu vlnu nakreslí. Jak se ze široké vlny stane jediná tečka, o tom se vědci pořád přou."
     },
-    "peek-gone": "Jakmile zjistíme, <big>kudy</big> která částice letí, pruhy zmizí. Zbudou dvě obyčejné hromádky.",
+    "peek-gone": "Jakmile cokoli prozradí, <big>kudy</big> která částice letí, proužky zmizí. Zbudou dvě obyčejné hromádky.",
     "peek-why": {
       "title": "Proč dotek proužky smaže?",
       "text": "Aby se zrušily, musí k sobě levá a pravá půlka vlny pasovat, vrchol na dolík. Abychom viděli, kudy elektron jde, posvítíme na něj. Když je vlevo, světlo se odrazí jedním směrem, když vpravo, jiným. Teď jsou to tedy dva různé případy: „elektron vlevo, světlo tady“ a „elektron vpravo, světlo tam“. <glow>Už k sobě nepasují</glow>, a proto se nemůžou zrušit. Nikdo se na to světlo dívat nemusí. Stačí, že nese odpověď. Molekula vzduchu udělá totéž."
@@ -61,7 +61,7 @@
     "large-record": "V lednu 2026 poslal tým ve Vídni skrz mřížky hrudky kovu, každou <big>z víc než 7 000 atomů</big>. I ony se chovaly jako vlny.",
     "large-why": {
       "title": "Proč to u míče nevidíme?",
-      "text": "Vlnu má všechno, co se pohybuje, ale čím je to těžší, tím je vlna kratší. U míče je tak krátká, že by jeho proužky byly příliš jemné, než aby se daly rozeznat. Hrudky z Vídně jsou tak akorát lehké. Žádná štěrbina pro ně není dost jemná, a tak tým použil <glow>mřížky z laserového světla</glow>. A hrudky se cestou nesmí nic dotknout, jinak by se prozradilo, kudy šla. Vzduch se proto odčerpal, hrudky byly velmi studené a celý stůl se vznášel na vzduchovém polštáři."
+      "text": "Vlnu má všechno, co se pohybuje, ale čím je to těžší, tím je vlna kratší. U míče je tak krátká, že by jeho proužky byly příliš jemné, než aby se daly rozeznat. Hrudky z Vídně jsou tak akorát lehké. Žádná štěrbina pro ně není dost jemná, a tak tým použil <glow>proužky laserového světla</glow>: světlé hrudky vyřadí, tmavé je pustí. A hrudky se nesmí nic dotknout, jinak by se prozradilo, kudy šla. Vzduch se proto odčerpal a hrudky byly velmi studené."
     },
     "waves-ligo": {
       "title": "Pruhy, které prozradí chvění prostoru",

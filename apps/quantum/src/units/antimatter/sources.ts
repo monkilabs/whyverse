@@ -18,5 +18,5 @@ export const S = {
   learn: source('Learn How To Science: The Higgs boson', 'https://www.learnhowtoscience.com/particle-physics-explained/higgs-boson.php'),
   particleConservation: source('OpenStax University Physics: Particle Conservation Laws', 'https://openstax.org/books/university-physics-volume-3/pages/11-2-particle-conservation-laws'),
   motionCharged: source('OpenStax University Physics: Motion of a Charged Particle in a Magnetic Field', 'https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field'),
-  nobel13: source('Nobel Prize 2013: The Higgs particle, explained', 'https://www.nobelprize.org/prizes/physics/2013/popular-information/'),
+  zigzag: source('Wikipedia: Zitterbewegung, the zigzag picture', 'https://en.wikipedia.org/wiki/Zitterbewegung'),
 } as const;

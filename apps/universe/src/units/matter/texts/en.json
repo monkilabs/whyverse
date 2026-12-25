@@ -51,7 +51,7 @@
     "share-dark": "About <big>27%</big> is dark matter. And <big>68%</big> is dark energy. “Dark” only means that we don’t know what it is.",
     "share-why": {
       "title": "How can one weigh the unknown?",
-      "text": "The oldest light in the sky has spots. How large they were, one can calculate. How large they look depends on how space bends their light, and space is bent by <glow>everything that is in it</glow>. So the spots are scales for the whole universe. What we can see is 5 percent. Dark matter, which we know by its pull, makes 27. The rest drives space apart: dark energy. It counts too, because energy and mass are two forms of the same thing."
+      "text": "The oldest light in the sky has spots. They come from sound in the hot young universe, so one can calculate how large they were. How large they look depends on how space bends their light, and space is bent by <glow>everything that is in it</glow>. So the spots are scales for the whole universe. What we can see is 5 percent. Dark matter, which we know by its pull, makes 27. The rest is dark energy, which drives space apart and bends it too."
     },
     "share-us": {
       "number": "5%",
@@ -60,7 +60,7 @@
     "dark-rubin": "In the 1970s, <big>Vera Rubin</big> saw that stars at the edge of galaxies are far too fast. They should fly off. Something we can’t see holds them.",
     "dark-why": {
       "title": "Why can’t we see it?",
-      "text": "To be seen, something has to do something with light: shine, throw it back or at least cast a shadow. Dark matter does none of that. Light passes <glow>straight through</glow>, and so do we. The one thing it does is pull. Its pull holds the fast stars, and it bends the light of what is behind it. So we know where it is and how much there is. What it is made of, nobody knows. No detector has caught a particle of it so far."
+      "text": "To be seen, something has to do something with light: shine, throw it back or at least cast a shadow. Dark matter does none of that. Light <glow>goes right through it</glow>, and so do we. The one thing it does is pull. Its pull holds the fast stars, and it bends the way of the light a little. So we know where it is and how much there is. What it is made of, nobody knows. No detector has caught any of it so far."
     },
     "dark-six": {
       "number": "5 : 1",
@@ -69,12 +69,12 @@
     "web-shape": "Galaxies hang in a huge <big>web</big>: long threads, bright knots, and empty bubbles in between.",
     "web-why": {
       "title": "How do threads come about?",
-      "text": "The young universe was almost even, but in some places there was a tiny bit more dark matter. More mass pulls harder, so it <glow>drew in what was around it</glow>. Such a cloud is never quite round. It falls together first where it is thinnest, and becomes a wall. The wall shrinks to a thread, and the thread runs into a knot. Today much is still on the way, streaming along the threads. Ordinary gas fell in later, and there the stars lit up."
+      "text": "The young universe was almost even, but in some places there was a tiny bit more dark matter. More mass pulls harder, so it <glow>drew in what was around it</glow>. Such a cloud is never round. Where it is narrow, matter has the shortest way to fall, so it falls flat first: a wall. The wall shrinks to a thread, and the thread runs into a knot. Much still streams along the threads. Ordinary gas fell in later and lit up as stars."
     },
     "push-faster": "Space is stretching, and it stretches <big>faster and faster</big>. As if something pushed from inside.",
     "push-why": {
       "title": "What did dim stars give away?",
-      "text": "One kind of star always explodes with the same brightness. The dimmer it looks, the longer its light was on the way. Its colour tells how much space has grown since: say, by half. If gravity slowed the growth down, it used to be faster, and that half <glow>took less time</glow>. But the light was dimmer: it had taken longer. So the growth used to be slower, and is speeding up. That brought the Nobel Prize in 2011. Why it does so, nobody knows."
+      "text": "One kind of star always explodes with the same brightness. The dimmer it looks, the longer its light was on the way. Growing space stretches light and makes it redder, so the colour tells how much space has grown since. If gravity slowed the growth, it used to be faster, and the light would have <glow>needed less time</glow>. But it was dimmer: it had taken longer. So the growth is speeding up. That brought the Nobel Prize in 2011. What drives it, nobody knows."
     },
     "push-raisin": "Think of raisin bread in the oven. The raisins stay where they are in the dough. <glow>The dough grows</glow>, and each raisin sees all the others drift away.",
     "doubt-map": "In April 2026, the DESI telescope finished the <big>largest 3D map</big> of the universe, with more than 47 million galaxies and quasars.",

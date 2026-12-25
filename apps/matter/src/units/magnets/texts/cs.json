@@ -45,7 +45,7 @@
     "spins-tiny": "Každý elektron je <big>maličký magnet</big>. V železe se jich <glow>celé davy shodnou na jednom směru</glow> a jejich síly se sečtou.",
     "spins-why": {
       "title": "Proč se v železe shodnou?",
-      "text": "Ve většině atomů jsou elektrony ve dvojicích, jeden míří nahoru a druhý dolů, a tak se vyruší. Atom železa má <glow>pár elektronů bez partnera</glow>, a proto je každý atom malý magnet. A proč se shodnou sousedé? Podle zákona přírody nemůžou být dva elektrony, které míří stejně, na stejném místě. Drží si proto větší odstup a míň se odpuzují. To šetří energii. Ve většině kovů mají navrch jiné vlivy. V železe vyhraje tenhle."
+      "text": "Ve většině atomů jsou elektrony ve dvojicích, jeden míří nahoru a druhý dolů, a tak se vyruší. Atom železa má pár elektronů bez partnera, a proto je každý atom malý magnet. Proč se shodnou sousedé? Elektrony, které míří stejně, si drží větší odstup a míň se odpuzují. To šetří energii. Má to ale cenu: nemůžou sdílet jedno místo, a tak některé musí na vyšší. Ve většině kovů to stojí moc. V železe jsou volná místa hned vedle a <glow>shodnout se vyplatí</glow>."
     },
     "spins-hot": {
       "front": "Dá se magnet vypnout?",
@@ -64,7 +64,7 @@
     "earth-compass": "<big>I Země je magnet.</big> Střelka kompasu je malý magnet a <glow>otočí se tak, aby s tím velkým souhlasila</glow>.",
     "earth-why": {
       "title": "Co dělá ze Země magnet?",
-      "text": "Velký kus magnetického železa ne: hluboko dole je na to moc horko. Magnet se ale dá udělat ještě jinak, elektřinou. Kolem každého proudu je <glow>magnetické pole</glow>, prostor, ve kterém umí otočit kompasem. A když se kov pohybuje polem, rozběhne se v něm proud. Kolem středu Země se pohybuje tekutý kov. Na začátek stačilo slabé pole. Vyrobilo proud, proud pole zesílil a od té doby se navzájem udržují."
+      "text": "Velký kus magnetického železa ne: hluboko dole je na to moc horko. Magnet ale umí udělat i elektřina. Kolem každého proudu je magnetické pole, prostor, ve kterém se otočí střelka kompasu. A když se kov pohybuje polem, rozběhne se v něm proud. Kolem středu Země je tekutý kov a teplo ho míchá jako polévku na plotně. Na začátek stačilo slabé pole. Vyrobilo proud, proud pole zesílil a <glow>teplo to celé udržuje v chodu</glow>."
     },
     "earth-current": {
       "front": "Co mají magnety společného s elektřinou?",

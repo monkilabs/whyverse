@@ -70,7 +70,7 @@
     "colours-rule": "Cool stars glow <red>red</red>. Hot ones shine <blue>blue</blue>.",
     "colours-why": {
       "title": "Why is blue hotter than red?",
-      "text": "In everything warm, the particles jiggle, and that makes light. The hotter it is, the wilder they jiggle, and the <glow>shorter the waves</glow> they send out. Red light has long waves, blue light short ones. You can see it in an iron rod in the fire: first it glows red, then yellow, then white. A star can get much hotter than that. Then most of its light is blue."
+      "text": "Atoms are full of electric charges. When they jiggle, they send out light, as a finger that jiggles in water sends out ripples. The hotter it is, the faster they jiggle, and the <glow>shorter the waves</glow>. Red light has long waves, blue light short ones. You can see it in an iron rod in the fire: first it glows red, then yellow, then white. A star can get much hotter than that. Then most of its light is blue."
     },
     "colours-mass": {
       "front": "What makes a star hot?",
@@ -87,7 +87,7 @@
     },
     "dwarf-share": {
       "number": "73%",
-      "text": "of the stars in our galaxy are red dwarfs. Most stars you will never see are like this one."
+      "text": "of the stars in our galaxy are red dwarfs. They are just too dim for us to notice."
     },
     "giant-sun": "In about <big>5 billion years</big>, our Sun will run out of hydrogen in its core. Then it will swell into a giant.",
     "giant-why": {
