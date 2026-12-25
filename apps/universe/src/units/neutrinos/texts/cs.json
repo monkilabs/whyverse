@@ -1,0 +1,184 @@
+{
+  "title": "Neutrina",
+  "intro": "Neustále námi prolétají ty nejplašší částice, jaké známe. V krychlovém kilometru ledu jich pár chytáme a díváme se, odkud přiletěly.",
+  "stops": {
+    "through": {
+      "name": "Přímo skrz vás",
+      "tagline": "Nic je nezastaví, ani celá Země",
+      "toy": {
+        "label": "Počkat na zásah",
+        "done": "Jediné z davu, který nemá konce. Všechna ostatní letěla dál."
+      }
+    },
+    "sun": {
+      "name": "Ze srdce Slunce",
+      "tagline": "Ukážou nám, co světlo nedokáže",
+      "toy": {
+        "label": "Podívat se dovnitř",
+        "low": "povrch",
+        "middle": "napůl cesty",
+        "high": "jádro"
+      }
+    },
+    "change": {
+      "name": "Cestou se promění",
+      "tagline": "Jeden druh vyrazí, jiný dorazí",
+      "toy": {
+        "label": "Letět dál",
+        "low": "právě vzniklo",
+        "middle": "na cestě",
+        "high": "daleko"
+      }
+    },
+    "ice": {
+      "name": "Dalekohled z ledu",
+      "tagline": "Dívá se na oblohu zpod jižního pólu",
+      "toy": {
+        "label": "Poslat neutrino",
+        "done": "Čidla se rozsvítila jedno po druhém. Z toho poznáme směr."
+      }
+    },
+    "far": {
+      "name": "Zprávy z dálky",
+      "tagline": "Některá letí z jiných galaxií",
+      "toy": {
+        "label": "Nechat vzplanout",
+        "done": "Světlo i neutrina už k nám letí."
+      }
+    }
+  },
+  "facts": {
+    "through-count": "<big>Desítky bilionů</big> neutrin ze Slunce prolétnou vaším tělem <glow>každou sekundu</glow>. Neucítíte ani jediné.",
+    "through-lead": {
+      "front": "Jak silná stěna z olova by je zastavila?",
+      "back": "Vyplňte olovem celou cestu k nejbližší hvězdě, celé světelné roky. Asi polovina slunečních neutrin by přesto prolétla."
+    },
+    "through-most": "Ze všech částic, které něco váží, je ve vesmíru nejvíc právě neutrin.",
+    "through-own": {
+      "title": "Pár jich vysíláte i vy",
+      "text": "Trocha draslíku ve vašem těle se neustále rozpadá. Vznikne při tom asi 5 000 neutrin za sekundu."
+    },
+    "through-pauli": {
+      "title": "Příliš plaché, než aby se našlo",
+      "text": "Wolfgang Pauli ho vymyslel na papíře a byl si jistý, že ho nikdo nikdy nezachytí. V roce 1956 se to povedlo dvěma fyzikům vedle jaderného reaktoru."
+    },
+    "sun-core": "Hluboko ve Slunci se spojují jádra atomů. Proto svítí a <big>právě tam vznikají neutrina</big>. Letí rovnou ven.",
+    "sun-flux": {
+      "number": "60 miliard",
+      "text": "jich každou sekundu projde každým čtverečním centimetrem u nás. Detektor dva kilometry pod Kanadou jich zachytil asi tři denně."
+    },
+    "sun-missing": {
+      "front": "Až dvě třetiny neutrin, která se ze Slunce čekala, chyběly. Kde byla?",
+      "back": "Dorazila. Cestou se ale proměnila v jiný druh a ten detektory neviděly."
+    },
+    "sun-proof": {
+      "title": "Pohled do motoru",
+      "text": "Světlo ukazuje jen povrch Slunce. Až první zachycená neutrina dokázala, že se uvnitř opravdu spojují atomy."
+    },
+    "sun-night": {
+      "title": "V noci přilétají zdola",
+      "text": "Celá Země pro ně není překážka. Prší na nás tedy ve dne i v noci, jen z opačné strany."
+    },
+    "change-three": "Neutrina jsou <big>tři druhy</big>. Za letu se jeden druh <glow>mění v jiný</glow> a zase zpátky.",
+    "change-mass": {
+      "title": "Takže přece něco váží",
+      "text": "Takhle se může měnit jen částice, která má hmotnost. Kolik neutrino váží, se zatím nikomu nepodařilo změřit."
+    },
+    "change-tank": "V roce 1998 to prozradila nádrž s 50 000 tunami vody hluboko v japonském dole. Z druhé strany Země přilétalo jednoho druhu méně než shora.",
+    "change-stars": {
+      "title": "Lehká, ale je jich moc",
+      "text": "Všechna neutrina dohromady váží zhruba tolik co všechny hvězdy, které vidíme."
+    },
+    "change-tau": {
+      "title": "Poslední ze tří",
+      "text": "Třetí druh se chytá nejhůř. První kousky se podařilo zachytit v roce 2000 ve Fermilabu ve Spojených státech."
+    },
+    "ice-cube": {
+      "number": "5 160",
+      "text": "světelných čidel visí na 86 kabelech v ledu pod jižním pólem. Dohromady hlídají celý krychlový kilometr."
+    },
+    "ice-blue": {
+      "front": "Jak uvidět něco, co prolétne vším?",
+      "back": "Čas od času přece jen jedno trefí atom v ledu. Co odtamtud vyletí, nechá za sebou modrou stopu světla a tu čidla zachytí."
+    },
+    "ice-deep": "Čidla visí v hloubce <glow>1 450 až 2 450 metrů</glow>. Je tam tma a led patří k nejčistším na Zemi.",
+    "ice-day": {
+      "title": "Většina je odvedle",
+      "text": "Denně zaznamená asi 275 neutrin, která vznikla ve vzduchu nad námi. Těch pár z velké dálky se mezi nimi musí hledat."
+    },
+    "ice-new": {
+      "title": "Nové oči v ledu",
+      "text": "Začátkem roku 2026 v ledu na dně detektoru zamrzlo přes 600 novějších čidel."
+    },
+    "far-bert": "<big>Bert a Ernie.</big> Tak tým pojmenoval dvě neutrina s obrovskou energií. V roce 2013 byla první známkou, že některá letí <glow>z hlubokého vesmíru</glow>.",
+    "far-galaxy": {
+      "front": "Kdo je posílá?",
+      "back": "Jedním z podezřelých je galaxie NGC 1068. V jejím středu se krmí černá díra a zdá se, že odtamtud přiletělo asi 80 neutrin. Důkazy jsou silné, ale ne konečné."
+    },
+    "far-1987": {
+      "title": "Hvězda, která se ohlásila předem",
+      "text": "V roce 1987 jsme viděli vybuchnout hvězdu kousek za naší galaxií. Dvě až tři hodiny před jejím světlem dorazilo během 13 sekund 25 neutrin."
+    },
+    "far-prize": "V říjnu 2026 dostal Francis Halzen za tento dalekohled a za to, co našel, Nobelovu cenu za fyziku.",
+    "far-early": {
+      "title": "Jak můžou předběhnout světlo?",
+      "text": "Neletí rychleji. Světlo se dostane ven, až když výbuch dorazí k povrchu hvězdy. Neutrina odletí hned."
+    },
+    "far-milky": {
+      "title": "Naše galaxie beze světla",
+      "text": "Mezi neutriny v ledu se ukázal i pás Mléčné dráhy. Byl to obraz naší galaxie pořízený úplně beze světla."
+    },
+    "game-way": "IceCube dělá totéž. Kdy které čidlo uvidělo světlo a kolik ho bylo, prozradí, odkud neutrino přiletělo."
+  },
+  "game": {
+    "title": "Odkud přiletělo?",
+    "intro": "Vidíte řez ledem. Velké světlé body uviděly světlo první, malé tmavé poslední. Natočte šipku tak, jak neutrino letělo.",
+    "check": "Je to ten směr?",
+    "controls": {
+      "from": "Přiletělo ze směru"
+    },
+    "values": {
+      "from": "{n}°"
+    },
+    "picture": {
+      "label": "Řez ledem s čidly. První záblesk byl {first}, poslední {last}.",
+      "sides": {
+        "n": "nahoře",
+        "ne": "vpravo nahoře",
+        "e": "vpravo",
+        "se": "vpravo dole",
+        "s": "dole",
+        "sw": "vlevo dole",
+        "w": "vlevo",
+        "nw": "vlevo nahoře"
+      }
+    },
+    "levels": {
+      "clear": {
+        "title": "Jasná stopa",
+        "goal": "Body leží v řadě. Nasměrujte šipku podél nich, od prvního k poslednímu.",
+        "takeaway": "Tohle neutrino přiletělo z oblohy nad jižním pólem."
+      },
+      "below": {
+        "title": "Skrz Zemi",
+        "goal": "Nová stopa, úplně jinudy. Který konec byl první?",
+        "takeaway": "Zdola. Právě prolétlo celou Zemí."
+      },
+      "noise": {
+        "title": "Falešné poplachy",
+        "goal": "Některá čidla blikají jen tak. Najděte ta, která patří k sobě.",
+        "takeaway": "I skutečné detektory musí odlišit stopu od náhody."
+      },
+      "faint": {
+        "title": "Skoro žádné světlo",
+        "goal": "Něco uvidělo jen pár čidel. Musí to stačit.",
+        "takeaway": "Pár záblesků, a už víte, kam namířit ostatní dalekohledy."
+      }
+    },
+    "hints": {
+      "back": "Správná čára, opačný směr. Velké světlé body byly první, přiletělo tedy od nich.",
+      "right": "Ještě ne. Otočte šipku po směru hodinových ručiček.",
+      "left": "Ještě ne. Otočte šipku proti směru hodinových ručiček."
+    }
+  }
+}

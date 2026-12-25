@@ -12,9 +12,12 @@ const S = {
   ligo: source('LIGO: The detectors', 'https://ligo.org/science-summaries/GW150914Detector/'),
   star: source('NASA Webb: Light and matter', 'https://science.nasa.gov/mission/webb/science-overview/science-explainers/spectroscopy-101-light-and-matter/'),
   helium: source('NASA: Helios, helium', 'https://science.nasa.gov/image-article/apod-2001-january-20-helios-helium/'),
+  tweezers: source('Nobel Prize in Physics 2018', 'https://www.nobelprize.org/prizes/physics/2018/popular-information/'),
+  atto: source('Nobel Prize in Physics 2023', 'https://www.nobelprize.org/prizes/physics/2023/popular-information/'),
 } as const;
 const { detail: on23 } = checkedOn('2026-12-23');
 const { detail: on24 } = checkedOn('2026-12-24');
+const { detail: on25 } = checkedOn('2026-12-25');
 
 export const MORE = {
   drops: [
@@ -33,5 +36,7 @@ export const MORE = {
     on24('laser-colour', S.every),
     on24('laser-cold', S.cold),
     on23('laser-ligo', S.ligo),
+    on25('laser-tweezers', S.tweezers),
+    on25('laser-flash', S.atto),
   ],
 } satisfies Record<string, readonly Detail[]>;

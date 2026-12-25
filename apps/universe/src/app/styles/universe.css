@@ -26,3 +26,7 @@
 .detector { position: relative; }
 .detector svg { display: block; width: 100%; height: auto; }
 .detector .button { position: absolute; left: 0.9rem; bottom: 0.9rem; }
+
+/* Where did it come from: the flashes, in the order in which the sensors saw them. */
+.flash { animation: flash 3.6s ease-out infinite backwards; transform-box: fill-box; transform-origin: center; }
+@keyframes flash { from { transform: scale(0.35); opacity: 0.2; } 7% { transform: scale(1.5); opacity: 1; } 35%, to { transform: scale(1); } }

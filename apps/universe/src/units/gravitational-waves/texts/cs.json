@@ -115,6 +115,10 @@
     "catch-faster": {
       "title": "Čím dál rychleji",
       "text": "První tři hledání dala dohromady 90 vln. Čtvrté samo jich přineslo přes 200."
+    },
+    "pair-hint": {
+      "title": "První náznak",
+      "text": "V roce 1974 našli dva astronomové dvojici mrtvých hvězd, které krouží kolem sebe. S každým oběhem jsou si asi o tři milimetry blíž, protože jim vlny odnášejí energii. V roce 1993 za to dostali Nobelovu cenu."
     }
   },
   "game": {

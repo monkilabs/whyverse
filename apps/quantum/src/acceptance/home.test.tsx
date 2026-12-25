@@ -28,6 +28,7 @@ const JOURNEY: [keyof typeof en.chapters, RegExp][] = [
   ['uncertainty', /never quite sure/i],
   ['tunnelling', /through the wall/i],
   ['entanglement', /linked/i],
+  ['antimatter', /antimatter and the higgs/i],
   ['machines', /quantum machines/i],
 ];
 

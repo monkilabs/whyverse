@@ -1,0 +1,170 @@
+{
+  "title": "Antimatter and the Higgs",
+  "intro": "Every particle has a twin that destroys it. And there is a field that keeps electrons from flying away at the speed of light. Without the two, nothing here would exist.",
+  "stops": {
+    "twin": {
+      "name": "The mirror twin",
+      "tagline": "The same particle, with the opposite charge",
+      "toy": {
+        "label": "Make a pair",
+        "done": "One bends to the left, the other to the right."
+      }
+    },
+    "meet": {
+      "name": "When they meet",
+      "tagline": "Two particles go in, light comes out",
+      "toy": {
+        "label": "Let them meet",
+        "done": "Both are gone. Two flashes fly apart in opposite directions."
+      }
+    },
+    "left": {
+      "name": "Why is there anything left?",
+      "tagline": "We are the remainder",
+      "toy": {
+        "label": "Let them all meet",
+        "done": "Pair after pair turned into light. One had no partner."
+      }
+    },
+    "trap": {
+      "name": "Antimatter in a bottle",
+      "tagline": "It must never touch the wall",
+      "toy": {
+        "label": "Switch off the magnets",
+        "done": "It falls, just like everything else."
+      }
+    },
+    "higgs": {
+      "name": "The field that gives mass",
+      "tagline": "Atoms hold together because of it",
+      "toy": {
+        "label": "Set the field",
+        "low": "switched off",
+        "middle": "weaker",
+        "high": "as it is"
+      }
+    }
+  },
+  "facts": {
+    "twin-1932": "In 1932 Carl Anderson saw the track of an electron that <big>bent the wrong way</big>. It was its twin, the <glow>positron</glow>, the first antimatter anybody had seen.",
+    "twin-same": {
+      "front": "How do you tell the twins apart?",
+      "back": "By their charge. The electron is negative, the positron positive. They weigh exactly the same."
+    },
+    "twin-all": "It isn’t only the electron. For each new particle that physicists have found, they have found the twin as well.",
+    "twin-dirac": {
+      "title": "First on paper",
+      "text": "In 1928 Paul Dirac wrote an equation for the electron. It had one solution too many. Four years later it turned up for real."
+    },
+    "twin-banana": {
+      "title": "Antimatter in the fruit bowl",
+      "text": "A banana gives off a positron about every 75 minutes. It comes from potassium, and you have some of that in you too."
+    },
+    "meet-light": "When a particle meets its twin, <big>both vanish</big>. What stays is <glow>pure energy</glow>.",
+    "meet-pet": {
+      "front": "Is that good for anything?",
+      "back": "In hospitals, every day. For a PET scan, a weak source in the body sends out positrons. Each meets an electron, and two flashes show where."
+    },
+    "meet-back": "It also works backwards. A flash of light with enough energy can turn into a pair.",
+    "meet-gram": {
+      "title": "How much of it we have made",
+      "text": "All the antiprotons ever made at CERN come to about a billionth of a gram."
+    },
+    "left-pairs": "Matter and antimatter always appear <big>in pairs</big>. So after the Big Bang everything should have cancelled out, and <glow>only light</glow> should be left.",
+    "left-billion": {
+      "number": "1 in a billion",
+      "text": "For about every billion particles of antimatter, there was one extra particle of matter. All the stars, and you, are made of those."
+    },
+    "left-why": {
+      "title": "Why was there one more?",
+      "text": "Nobody knows. It is one of the largest open questions in physics."
+    },
+    "left-galaxy": {
+      "title": "Is there an antigalaxy?",
+      "text": "Where galaxies meet, matter and antimatter would destroy each other, and we would see the glow. Nobody has found one so far."
+    },
+    "trap-fall": {
+      "front": "Does antimatter fall up or down?",
+      "back": "Down. In 2023 a team at CERN let atoms of antihydrogen go and watched where they went."
+    },
+    "trap-truck": "In March 2026, <big>92 antiprotons</big> took a ride <glow>on a truck</glow>. They floated in a magnetic trap, and nobody had ever moved antimatter by road before.",
+    "trap-empty": "Magnets hold it in the middle of an empty space. If it touched the wall, it would be gone.",
+    "trap-ride": {
+      "title": "An 800-kilogram suitcase",
+      "text": "The trap for those 92 particles is as tall as a person. The truck did up to 47 kilometres an hour."
+    },
+    "trap-atom": {
+      "title": "An atom, the other way round",
+      "text": "Antihydrogen is a positron around an antiproton. It is the simplest atom of antimatter."
+    },
+    "higgs-field": "All of space is filled with <big>a field</big>. Electrons and quarks feel it, and <glow>that is what gives them mass</glow>.",
+    "higgs-without": {
+      "front": "What if it weren’t there?",
+      "back": "Electrons would weigh nothing and fly off at the speed of light. No atom would hold together."
+    },
+    "higgs-2012": {
+      "number": "48 years",
+      "text": "passed between the idea and the proof. On 4 July 2012, CERN announced a new particle, the Higgs boson. It is a ripple in that field."
+    },
+    "higgs-part": {
+      "title": "Not all of your weight",
+      "text": "The field accounts for only one or two percent of the mass of ordinary things. The rest is the energy that holds the quarks together."
+    },
+    "higgs-weak": {
+      "title": "Why some are heavy",
+      "text": "The more strongly a particle feels the field, the heavier it is. The electron hardly feels it. Light doesn’t feel it at all."
+    },
+    "game-bend": "In a magnetic field a positron bends the other way. That is how the first one was recognised in 1932."
+  },
+  "game": {
+    "title": "Whose track is it?",
+    "intro": "Something flew through a chamber full of mist, with a magnet around it, and left a row of drops. Lay your own track over it, the dashed line.",
+    "check": "Compare",
+    "controls": {
+      "kind": "Particle",
+      "way": "It came",
+      "speed": "Speed"
+    },
+    "options": {
+      "electron": "electron",
+      "positron": "positron",
+      "up": "from below",
+      "down": "from above"
+    },
+    "values": {
+      "speed": "{n}"
+    },
+    "picture": {
+      "label": "A chamber with a row of drops, and your own dashed track",
+      "plate": "lead"
+    },
+    "levels": {
+      "speed": {
+        "title": "An electron",
+        "goal": "This is an electron. How fast was it?",
+        "takeaway": "The faster it is, the less the magnet can bend it."
+      },
+      "twin": {
+        "title": "Something odd",
+        "goal": "Also from below, and yet different. Who was it?",
+        "takeaway": "A positron. Everything as with an electron, only to the other side."
+      },
+      "plate": {
+        "title": "The lead plate",
+        "goal": "A plate slows the particle down, and slow ones bend more. What was it, and where did it come from?",
+        "takeaway": "An electron from above would fit the bend as well. Only the plate gives the positron away."
+      },
+      "last": {
+        "title": "Without help",
+        "goal": "Particle, direction and speed: find all three.",
+        "takeaway": "That is how antimatter was found: a bend, a plate, and somebody who looked closely."
+      }
+    },
+    "hints": {
+      "side": "Your track bends to the other side.",
+      "plate": "The bend fits, the halves don’t. Behind the plate the particle is slower, so its track bends more there.",
+      "slow": "Your track bends too much. Go faster.",
+      "fast": "Your track is too straight. Go slower."
+    }
+  }
+}

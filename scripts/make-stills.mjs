@@ -15,11 +15,11 @@ import { serve } from './serve-static.mjs';
 const COVERS = {
   universe: {
     'solar-system': ['saturn'], galaxies: ['milky'], stars: ['cradle'], 'black-holes': ['hole', 0.5], exoplanets: ['crowd'],
-    'gravitational-waves': ['pair', 0.7], matter: ['web', 1], 'big-bang': ['glow', 1], 'how-we-know': ['mirror', 1],
+    'gravitational-waves': ['pair', 0.7], neutrinos: ['ice'], matter: ['web', 1], 'big-bang': ['glow', 1], 'how-we-know': ['mirror', 1],
   },
   quantum: {
     'how-small': ['core'], light: ['ladder'], 'double-slit': ['single'], superposition: ['coin'],
-    uncertainty: ['jail', 0.3], tunnelling: ['needle', 0.9], entanglement: ['secret', 0.3], machines: ['computer'],
+    uncertainty: ['jail', 0.3], tunnelling: ['needle', 0.9], entanglement: ['secret', 0.3], antimatter: ['trap'], machines: ['computer'],
   },
 };
 

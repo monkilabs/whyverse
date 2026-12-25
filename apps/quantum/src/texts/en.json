@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Quantum world",
-    "description": "Eight chapters about the smallest things there are, from atoms to quantum computers. In 3D, each with a small game."
+    "description": "Nine chapters about the smallest things there are, from atoms to quantum computers. In 3D, each with a small game."
   },
   "home": {
     "title": "The quantum world, down to the smallest thing",
@@ -47,6 +47,10 @@
     "entanglement": {
       "title": "Linked",
       "question": "How can two things act like one?"
+    },
+    "antimatter": {
+      "title": "Antimatter and the Higgs",
+      "question": "Why is there anything at all?"
     },
     "machines": {
       "title": "Quantum machines",

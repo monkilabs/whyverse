@@ -16,7 +16,7 @@ export interface Texts {
 }
 
 /** A fixed day, so that a test doesn't start to fail by itself when a fact gets old. */
-const TODAY = '2026-12-24';
+const TODAY = '2026-12-31';
 
 /** The parts of a text by style, as `types.ts` tells. A style that isn't here has one text. */
 const PARTS: Partial<Record<Style, readonly string[]>> = {

@@ -13,7 +13,7 @@ A visitor sees what the site is about, picks a chapter, and finds back to where 
 
 ## Requirements
 
-- HOME-1  The page shows all chapters in the order of the journey: solar system, types of stars, exoplanets, black holes, galaxies, gravitational waves, what the universe is made of, Big Bang, how we know. Each has its title, a question and a link, over a picture from the chapter.
+- HOME-1  The page shows all chapters in the order of the journey: solar system, types of stars, exoplanets, black holes, galaxies, gravitational waves, neutrinos, what the universe is made of, Big Bang, how we know. Each has its title, a question and a link, over a picture from the chapter.
 - HOME-2  The large button leads to the first chapter.
 - HOME-3  A chapter whose minigame the visitor has played shows how many stars they have, out of how many. The levels that the page counts are the levels that the minigame has.
 - HOME-4  When there is progress, the visitor can clear it. The page asks once more before it does.

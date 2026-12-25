@@ -41,6 +41,6 @@
   .foot-columns { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 @media (min-width: 1280px) {
-  .foot-columns { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.75fr) minmax(0, 1fr) minmax(0, 1.2fr); }
+  .foot-columns { grid-template-columns: minmax(0, 1.1fr) auto minmax(0, 1fr) minmax(0, 1.2fr); }
   .site-foot .foot-chapters ol { grid-template-columns: repeat(2, auto); grid-auto-flow: column; grid-template-rows: repeat(5, auto); justify-content: start; column-gap: 1.75rem; white-space: nowrap; }
 }

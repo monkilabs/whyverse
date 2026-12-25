@@ -1,11 +1,11 @@
 {
   "site": {
     "name": "Vesmír",
-    "description": "Devět kapitol o vesmíru, od našeho Slunce až na okraj toho, co vidíme. Ve 3D, v každé malá hra."
+    "description": "Deset kapitol o vesmíru, od našeho Slunce až na okraj toho, co vidíme. Ve 3D, v každé malá hra."
   },
   "home": {
     "title": "Vesmír, odsud až na konec",
-    "intro": "Začněte u našeho Slunce a cestujte, dokud neskončí světlo. Devět kapitol ve 3D, v každé něco, co se dá uvést do pohybu, malá hra a nejnovější objevy.",
+    "intro": "Začněte u našeho Slunce a cestujte, dokud neskončí světlo. Deset kapitol ve 3D, v každé něco, co se dá uvést do pohybu, malá hra a nejnovější objevy.",
     "start": "Začít sluneční soustavou",
     "cover": "Spirální galaxie, nakreslil počítač",
     "credits": "Hvězdy na obloze jsou tam, kde doopravdy jsou. Mapy hvězd a planet: Solar System Scope, CC BY 4.0.",
@@ -43,6 +43,10 @@
     "gravitational-waves": {
       "title": "Gravitační vlny",
       "question": "Jak se může chvět samotný prostor?"
+    },
+    "neutrinos": {
+      "title": "Neutrina",
+      "question": "Co námi neustále prolétá?"
     },
     "matter": {
       "title": "Z čeho je vesmír",

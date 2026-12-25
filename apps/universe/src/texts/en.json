@@ -1,11 +1,11 @@
 {
   "site": {
     "name": "Universe",
-    "description": "Nine chapters about space, from our Sun to the edge of what we can see. In 3D, each with a small game."
+    "description": "Ten chapters about space, from our Sun to the edge of what we can see. In 3D, each with a small game."
   },
   "home": {
     "title": "The universe, from here outwards",
-    "intro": "Start at our Sun and travel until the light runs out. Nine chapters in 3D, each with something to set in motion, a small game, and the newest findings.",
+    "intro": "Start at our Sun and travel until the light runs out. Ten chapters in 3D, each with something to set in motion, a small game, and the newest findings.",
     "start": "Start with the solar system",
     "cover": "A spiral galaxy, drawn by a computer",
     "credits": "The stars in the sky are where the real ones are. Star and planet maps: Solar System Scope, CC BY 4.0.",
@@ -43,6 +43,10 @@
     "gravitational-waves": {
       "title": "Gravitational waves",
       "question": "How can space itself shake?"
+    },
+    "neutrinos": {
+      "title": "Neutrinos",
+      "question": "What flies through us all the time?"
     },
     "matter": {
       "title": "What the universe is made of",

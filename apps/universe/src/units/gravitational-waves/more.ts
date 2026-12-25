@@ -11,9 +11,11 @@ const S = {
   beyond: source('NASA: Beyond Einstein', 'https://assets.science.nasa.gov/content/dam/science/astro/programs/physics-of-the-cosmos/documents/brochures-factsheets/heritage/Beyond-Einstein.pdf'),
   theory: source('LIGO: The heaviest merger to date', 'https://www.ligo.caltech.edu/news/ligo20250715'),
   catalog: source('LIGO: The first catalogue', 'https://ligo.org/science-summaries/o2catalog/'),
+  pulsar: source('NASA: The pulsar that won a Nobel prize', 'https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/online_edition/1993/nobel.html'),
 } as const;
 const { detail: on23 } = checkedOn('2026-12-23');
 const { detail: on24 } = checkedOn('2026-12-24');
+const { detail: on25 } = checkedOn('2026-12-25');
 
 export const MORE = {
   ripple: [
@@ -21,6 +23,7 @@ export const MORE = {
     on24('ripple-race', S.paper),
   ],
   pair: [
+    on25('pair-hint', S.pulsar),
     on24('pair-heaviest', S.heavy),
     on24('pair-lost', S.heavy),
     on24('pair-riddle', S.theory, { open: true }),

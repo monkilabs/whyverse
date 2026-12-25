@@ -27,6 +27,7 @@ const JOURNEY: [keyof typeof en.chapters, RegExp][] = [
   ['black-holes', /black holes/i],
   ['galaxies', /galaxies/i],
   ['gravitational-waves', /gravitational waves/i],
+  ['neutrinos', /neutrinos/i],
   ['matter', /what the universe is made of/i],
   ['big-bang', /big bang/i],
   ['how-we-know', /how we know/i],

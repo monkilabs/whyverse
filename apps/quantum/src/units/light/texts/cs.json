@@ -99,6 +99,14 @@
     "laser-ligo": {
       "title": "Pravítko na vesmír",
       "text": "Detektory LIGO porovnávají dva laserové paprsky, každý dlouhý čtyři kilometry. Poznají tak, že se chvěje sám prostor."
+    },
+    "laser-tweezers": {
+      "title": "Pinzeta ze světla",
+      "text": "Zaostřený laserový paprsek udrží drobné věci: částice, atomy, dokonce i části živých buněk. Arthur Ashkin za to v roce 2018 dostal Nobelovu cenu."
+    },
+    "laser-flash": {
+      "title": "Nejkratší záblesky na světě",
+      "text": "Měří se v attosekundách a jsou tak krátké, že zachytí i elektron v pohybu. Do jedné sekundy se vejde tolik attosekund, kolik sekund uplynulo od velkého třesku."
     }
   },
   "game": {

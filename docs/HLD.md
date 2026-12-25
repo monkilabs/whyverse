@@ -4,7 +4,7 @@
 
 **Whyverse** ([whyverse.org](https://whyverse.org)) is a family of interactive websites about science, for everyone who still asks why. The sites, which a visitor knows as journeys, share their building blocks, so each new one is mostly new content.
 
-**Universe** is the first one. It is for curious adults who don't work in science, and it speaks to them as adults. A child of ten or twelve can follow it too, because it takes nothing for granted, not because it is made for children. In nine chapters it shows what is out there and how we know. The scenes are 3D and move, every chapter ends in a minigame, and the newest discoveries are in.
+**Universe** is the first one. It is for curious adults who don't work in science, and it speaks to them as adults. A child of ten or twelve can follow it too, because it takes nothing for granted, not because it is made for children. In ten chapters it shows what is out there and how we know. The scenes are 3D and move, every chapter ends in a minigame, and the newest discoveries are in.
 
 | # | Chapter | Question it answers | Minigame |
 |---|---|---|---|
