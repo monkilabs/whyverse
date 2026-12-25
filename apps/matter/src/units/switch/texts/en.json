@@ -68,7 +68,7 @@
     "first-hand": "The first transistor was <big>more than a centimetre tall</big>: two gold contacts pressed onto <glow>a piece of germanium</glow>.",
     "first-why": {
       "title": "How can a signal get stronger?",
-      "text": "It doesn’t grow by itself. The weak signal turns a tap, and a battery’s strong current copies every move. The idea was to build that tap inside a crystal. A gold tip pressed onto it lets hardly any current through. A second one, almost touching it, pulls electrons out of the crystal. That <glow>leaves empty places</glow>. Neighbours move up, so the empty places wander over to the first tip, and there current flows. A little more signal, much more current: a whisper becomes a voice."
+      "text": "Not by itself. It only opens a tap, and a battery pushes the strong current through. Here, the tap is a crystal. One gold tip has the battery behind it, but hardly any current passes. The signal goes to a second tip right beside it and pulls electrons out of the crystal. That <glow>leaves empty places</glow>. Neighbours move up, so the empty places wander to the first tip: a current too. The signal pushes each one gently, the battery hard: a whisper becomes a voice."
     },
     "first-hundred": {
       "front": "What could it do?",

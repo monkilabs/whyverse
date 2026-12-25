@@ -68,7 +68,7 @@
     "first-hand": "První tranzistor <big>měřil přes centimetr</big>. Dva zlaté kontakty přitlačené na <glow>kousek germania</glow>.",
     "first-why": {
       "title": "Jak může signál zesílit?",
-      "text": "Sám od sebe nezesílí. Slabý signál otáčí kohoutkem a silný proud z baterie opakuje každý pohyb. Nápad byl postavit ten kohoutek uvnitř krystalu. Zlatý hrot, který se na něj přitlačí, nepustí skoro žádný proud. Druhý, skoro vedle, z krystalu vytahuje elektrony. <glow>Zůstanou po nich prázdná místa</glow>. Sousedé se do nich posunou, a tak prázdná místa doputují k prvnímu hrotu a tam pak proud teče. Trochu víc signálu, mnohem víc proudu: z šeptání je hlas."
+      "text": "Sám od sebe ne. Slabý signál jen otevře kohoutek a silný proud jím protlačí baterie. Tady je tím kohoutkem krystal. Za jedním zlatým hrotem je baterie, ale skoro žádný proud neprojde. Signál jde do druhého hrotu hned vedle a vytahuje z krystalu elektrony. <glow>Zůstanou po nich prázdná místa</glow>. Sousedé se do nich posunou, a tak prázdná místa doputují k prvnímu hrotu, a i to je proud. Signál strčí do každého jemně, baterie silně: z šeptání je hlas."
     },
     "first-hundred": {
       "front": "Co uměl?",

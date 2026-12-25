@@ -61,7 +61,7 @@
     "sun-core": "Deep in the Sun, nuclei of atoms join. That is why it shines, and <big>that is where neutrinos are born</big>. They fly straight out.",
     "sun-why": {
       "title": "How were the missing ones found?",
-      "text": "When hydrogen becomes helium, some protons turn into neutrons, and each time a neutrino flies off. So the Sun’s light tells how many there must be. For decades, detectors caught only a third. But they saw only one kind of three. Then a tank in a Canadian mine was filled with heavy water. Its hydrogen has an extra neutron that sits loosely, and <glow>any of the three kinds can knock it off</glow>. Suddenly the number was right. Two thirds had turned into the other kinds."
+      "text": "When hydrogen becomes helium, some protons turn into neutrons, and neutrinos fly off. The Sun’s light tells how many. For decades, detectors caught only a third. The Sun makes one of the three kinds, and they could see only that one. Then came a tank of heavy water in a Canadian mine. Its hydrogen has an extra neutron that sits loosely, and <glow>any kind can knock it off</glow>. Suddenly the number was right. On the way, two thirds had become the other kinds."
     },
     "sun-flux": {
       "number": "60 billion",

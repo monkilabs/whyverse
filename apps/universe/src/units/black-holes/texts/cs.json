@@ -61,7 +61,7 @@
     "hole-what": "Černá díra přitahuje tak silně, že neuteče <big>ani světlo</big>.",
     "hole-why": {
       "title": "Co udrží i světlo?",
-      "text": "Gravitace ohýbá prostor a světlo ten ohyb musí sledovat. Světlo hvězd, které projde těsně kolem Slunce, dorazí trochu ohnuté. Čím víc hmoty na malém místě, tím větší ohyb. Když zemře velmi těžká hvězda, její jádro se zhroutí a nic nemá dost síly, aby ho zastavilo. Nakonec je prostor kolem ohnutý tak, že <glow>každá cesta ven vede zase dovnitř</glow>. To je černá díra. Světlo, které se dostane dovnitř, letí pořád rovně, a přesto cestu ven nenajde."
+      "text": "Gravitace ohýbá prostor a světlo ten ohyb musí sledovat. Světlo hvězd, které projde těsně kolem Slunce, dorazí trochu ohnuté. Čím blíž se světlo dostane k velké hmotě, tím větší ohyb. Když zemře velmi těžká hvězda, její jádro se zhroutí a nic nemá dost síly, aby ho zastavilo. Nakonec je prostor kolem ohnutý tak, že <glow>každá cesta ven vede zase dovnitř</glow>. To je černá díra. Světlo uvnitř letí tak rovně, jak mu prostor dovolí, a přesto cestu ven nenajde."
     },
     "hole-horizon": {
       "front": "Kde začíná?",

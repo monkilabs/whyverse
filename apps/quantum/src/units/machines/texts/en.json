@@ -73,7 +73,7 @@
     "qubit-what": "An ordinary bit is <big>0 or 1</big>. A qubit can be <big>0 and 1</big> at once, until somebody looks.",
     "qubit-why": {
       "title": "What use are many answers, if a look gives only one?",
-      "text": "You have a key that fits one of four doors. You try door after door. Qubits try all four at once, as a mixture of four waves. Where the key fits, the wave is <glow>turned upside down</glow>: crest becomes trough. Nobody can see that yet. Then the waves are sent along ways built so that equal ones cancel. Only the odd one is left: the answer. Nobody had to know the door, only how to try a key. Few such tricks are known."
+      "text": "A key fits one of four doors. Qubits try all four at once, as a mixture of four waves. Where the key fits, the wave is <glow>turned upside down</glow>: crest becomes trough. Nobody can see that yet. Then the four are mixed so that they cancel at every wrong door and add up at the right one. That works only because one wave was different. So a look finds the right door. Few such tricks are known."
     },
     "qubit-shy": {
       "title": "Easily disturbed",

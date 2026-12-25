@@ -67,7 +67,7 @@
     "key-how": "Kdo odposlouchává kvantové světlo, ten ho <big>změní</big>. Jinak to nejde. Odposlech se tak vždycky prozradí.",
     "key-why": {
       "title": "Proč špion prostě nečte s nimi?",
-      "text": "Klíč se posílá po fotonech. Každý je jednička, nebo nula a odesílatel ho nastaví <glow>buď rovně, nebo šikmo</glow>. Kdo ho čte nesprávným filtrem, dostane náhodnou odpověď a foton změní. Ani příjemce nastavení nezná a musí hádat. Potom si ti dva svá nastavení řeknou a nechají si fotony, u kterých byla stejná. Špion musel hádat také a některé z nich změnil. Stačí porovnat pár číslic a poznají to."
+      "text": "Klíč se posílá po fotonech. Každý nese jedničku, nebo nulu, a to v jednom ze dvou nastavení: <glow>rovně, nebo šikmo</glow>. Kdo ho čte nesprávným filtrem, dostane náhodnou odpověď a foton změní. Ani příjemce nastavení nezná a musí hádat. Potom si ti dva svá nastavení řeknou a nechají si fotony, u kterých byla stejná. Špion musel hádat také a některé z nich změnil. Stačí porovnat pár číslic a poznají to."
     },
     "key-use": {
       "front": "Používá to někdo?",

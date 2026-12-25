@@ -67,7 +67,7 @@
     "key-how": "Whoever listens in on quantum light <big>changes it</big>. There is no way around that. So listening in never goes unnoticed.",
     "key-why": {
       "title": "Why can’t a spy just read along?",
-      "text": "The key is sent photon by photon. Each is a one or a zero, and the sender sets it either <glow>upright or slanted</glow>. Whoever reads it with the wrong filter gets a chance answer and changes the photon. The receiver doesn’t know the setting either and has to guess. Afterwards the two tell each other their settings, and keep the photons where these were the same. A spy had to guess as well, and changed some of those. A few digits compared, and they notice."
+      "text": "The key is sent photon by photon. Each carries a one or a zero, in one of two settings: <glow>upright or slanted</glow>. Whoever reads it with the wrong filter gets a chance answer and changes the photon. The receiver doesn’t know the setting either and has to guess. Afterwards the two tell each other their settings, and keep the photons where these were the same. A spy had to guess as well, and changed some of those. A few digits compared, and they notice."
     },
     "key-use": {
       "front": "Does anybody use it?",

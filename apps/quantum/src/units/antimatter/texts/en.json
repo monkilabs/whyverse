@@ -83,7 +83,7 @@
     "higgs-field": "All of space is filled with <big>a field</big>. Electrons and quarks feel it, and <glow>that is what gives them mass</glow>.",
     "higgs-why": {
       "title": "What does mass have to do with a field?",
-      "text": "A field fills empty space. You know one from the magnet: it turns a compass needle without touching it. The Higgs field is everywhere. Light doesn’t feel it and races on. An electron feels it and gets <glow>turned round again and again</glow>, zig and zag. So it never reaches full speed and can even stay in one place. The more strongly a particle feels it, the harder it is to move: that is its mass. Hit the field hard, and it ripples: the Higgs particle."
+      "text": "A field fills empty space, like the one round a magnet. The Higgs field is everywhere. Light doesn’t feel it. An electron does and is <glow>turned round again and again</glow>, zig and zag. To send it one way, one has to push against all that turning: that is its mass. Why it feels the field just this strongly, nobody knows. Most of your own weight is something else, the energy inside your protons. Hit the field hard, and it ripples: the Higgs particle."
     },
     "higgs-without": {
       "front": "What if it weren’t there?",

@@ -63,7 +63,7 @@
     "hand-circuit": "John Clarke, Michel Devoret and John Martinis built an electric circuit <big>as big as a chip in your hand</big>. All of it together went through a wall.",
     "hand-why": {
       "title": "What went through which wall?",
-      "text": "In a superconductor, billions of electrons move as one, like a single large particle. This circuit had a <glow>thin layer that doesn’t conduct</glow> in it. While the particle was caught, current flowed without any voltage. To get free, it needed more energy than it had: that was the wall. Once free, there was a voltage. Warmth can lend energy, so the three cooled the circuit almost to absolute zero, until none was left. Still the voltage appeared. All those electrons together had gone through."
+      "text": "In a superconductor, billions of electrons move as one. Think of them as <glow>one ball in a hollow</glow>. While it lies there, current flows without any voltage. Once it is out, one can measure a voltage. But the ball has too little energy to get over the rim: that is the wall. Warmth could kick it over. So the three cooled the circuit almost to absolute zero. Still the voltage appeared. The ball had gone through the rim, billions of electrons at once."
     },
     "hand-use": {
       "front": "Why does that matter?",
