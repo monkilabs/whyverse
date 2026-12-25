@@ -54,15 +54,27 @@
     }
   },
   "story": {
-    "lines": 91.23,
-    "statements": 90.38,
-    "branches": 84.27,
-    "functions": 82,
+    "lines": 92.02,
+    "statements": 91.07,
+    "branches": 84.7,
+    "functions": 82.84,
     "uncovered": {
-      "lines": 52,
-      "statements": 68,
-      "branches": 53,
-      "functions": 36
+      "lines": 48,
+      "statements": 64,
+      "branches": 52,
+      "functions": 35
+    }
+  },
+  "matter": {
+    "lines": 94.14,
+    "statements": 89.18,
+    "branches": 93.15,
+    "functions": 57.72,
+    "uncovered": {
+      "lines": 22,
+      "statements": 49,
+      "branches": 10,
+      "functions": 52
     }
   }
 }
