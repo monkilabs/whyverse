@@ -57,7 +57,7 @@ The languages are English and Czech. More will follow, so every layout leaves ro
 |---|---|---|---|
 | 1 | Solid ground | What keeps us from falling through the floor? | Take a seat |
 | 2 | Ice, water, steam | Why does ice float? | How much heat? |
-| 3 | Magnets | Why do they pull? | Turn the needle |
+| 3 | Magnets | Why do magnets pull? | Turn the needle |
 | 4 | The switch in every chip | What is a phone made of, deep down? | Make it decide |
 | 5 | Light from a crystal | How does a crystal light up a room? | Mix the light |
 | 6 | Floating on the cold | Can electricity flow forever? | Who still floats? |
