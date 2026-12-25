@@ -73,7 +73,8 @@ test('FLOAT-7 who falls stays secret until the check', async () => {
 test('FLOAT-7 how much each of them stands comes with the solution', async () => {
   show();
   const play = await openLevel(en.game, 'one');
-  const niobium = () => screen.queryAllByText('9.2').length;
+  // Nowhere on the page, not even in the fact below the game.
+  const niobium = () => screen.queryAllByText(/9\.2/).length;
   expect(await play.verdict()).not.toBe('won');
   expect(niobium()).toBe(0);
   play.set('kelvin', 4);
