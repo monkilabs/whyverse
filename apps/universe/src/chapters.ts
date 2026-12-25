@@ -8,6 +8,7 @@ export const CHAPTERS: readonly [ChapterEntry, ...ChapterEntry[]] = [
   { id: 'black-holes', cover: 'hole', levels: ['nudge', 'corner', 'back', 'edge'] },
   { id: 'galaxies', cover: 'shapes', levels: ['whirl', 'egg', 'bar', 'mess', 'edge'] },
   { id: 'gravitational-waves', cover: 'pair', levels: ['first', 'light', 'quiet', 'noise'] },
+  { id: 'neutrinos', cover: 'ice', levels: ['clear', 'below', 'noise', 'faint'] },
   { id: 'matter', cover: 'share', levels: ['naive', 'flat', 'dwarf', 'bright'] },
   { id: 'big-bang', cover: 'glow', levels: ['nuclei', 'clear', 'stars', 'home'] },
   { id: 'how-we-know', cover: 'lines', levels: ['common', 'sun', 'galaxy', 'both'] },

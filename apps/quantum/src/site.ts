@@ -13,6 +13,7 @@ export const routes = routesOf({
     uncertainty: dynamic(() => import('./units/uncertainty/src')),
     tunnelling: dynamic(() => import('./units/tunnelling/src')),
     entanglement: dynamic(() => import('./units/entanglement/src')),
+    antimatter: dynamic(() => import('./units/antimatter/src')),
     machines: dynamic(() => import('./units/machines/src')),
   },
   texts: {
@@ -23,6 +24,7 @@ export const routes = routesOf({
     uncertainty: (locale) => import(`./units/uncertainty/texts/${locale}.json`),
     tunnelling: (locale) => import(`./units/tunnelling/texts/${locale}.json`),
     entanglement: (locale) => import(`./units/entanglement/texts/${locale}.json`),
+    antimatter: (locale) => import(`./units/antimatter/texts/${locale}.json`),
     machines: (locale) => import(`./units/machines/texts/${locale}.json`),
   },
 });

@@ -9,5 +9,6 @@ export const CHAPTERS: readonly [ChapterEntry, ...ChapterEntry[]] = [
   { id: 'uncertainty', cover: 'trade', levels: ['narrow', 'steady', 'both', 'heavy'] },
   { id: 'tunnelling', cover: 'wall', levels: ['half', 'energy', 'rare'] },
   { id: 'entanglement', cover: 'far', levels: ['beat', 'top', 'light'] },
+  { id: 'antimatter', cover: 'trap', levels: ['speed', 'twin', 'plate', 'last'] },
   { id: 'machines', cover: 'computer', levels: ['four', 'sixteen', 'sixty'] },
 ];

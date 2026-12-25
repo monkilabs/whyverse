@@ -1,0 +1,184 @@
+{
+  "title": "Neutrinos",
+  "intro": "The most shy particles we know fly through us all the time. In a cubic kilometre of ice, we catch a few of them and look where they came from.",
+  "stops": {
+    "through": {
+      "name": "Right through you",
+      "tagline": "Nothing stops them, not even the Earth",
+      "toy": {
+        "label": "Wait for a hit",
+        "done": "One in a crowd that has no end. All the others flew on."
+      }
+    },
+    "sun": {
+      "name": "From the heart of the Sun",
+      "tagline": "They show us what light can’t",
+      "toy": {
+        "label": "Look inside",
+        "low": "surface",
+        "middle": "halfway",
+        "high": "core"
+      }
+    },
+    "change": {
+      "name": "Changed on the way",
+      "tagline": "One kind sets out, another arrives",
+      "toy": {
+        "label": "Fly farther",
+        "low": "just born",
+        "middle": "on the way",
+        "high": "far away"
+      }
+    },
+    "ice": {
+      "name": "A telescope made of ice",
+      "tagline": "It looks at the sky from under the South Pole",
+      "toy": {
+        "label": "Send a neutrino",
+        "done": "The sensors lit up one after the other. That tells us its direction."
+      }
+    },
+    "far": {
+      "name": "Messages from afar",
+      "tagline": "Some come from other galaxies",
+      "toy": {
+        "label": "Let it flare up",
+        "done": "Light and neutrinos are on their way to us."
+      }
+    }
+  },
+  "facts": {
+    "through-count": "<big>Tens of trillions</big> of neutrinos from the Sun fly through your body <glow>every second</glow>. You don’t feel a single one.",
+    "through-lead": {
+      "front": "How thick a wall of lead would stop them?",
+      "back": "Fill the way to the nearest star with solid lead, light-years of it. About half of the Sun’s neutrinos would still get through."
+    },
+    "through-most": "Of all particles that weigh something, there are more neutrinos in the universe than anything else.",
+    "through-own": {
+      "title": "You send some out yourself",
+      "text": "A little of the potassium in your body falls apart all the time. That makes about 5,000 neutrinos a second."
+    },
+    "through-pauli": {
+      "title": "Too shy to be found",
+      "text": "Wolfgang Pauli thought it up on paper and was sure that nobody would ever detect it. In 1956 two physicists did, beside a nuclear reactor."
+    },
+    "sun-core": "Deep in the Sun, nuclei of atoms join. That is why it shines, and <big>that is where neutrinos are born</big>. They fly straight out.",
+    "sun-flux": {
+      "number": "60 billion",
+      "text": "of them cross every square centimetre here each second. A detector two kilometres under Canada caught about three a day."
+    },
+    "sun-missing": {
+      "front": "Up to two thirds of the neutrinos expected from the Sun were missing. Where were they?",
+      "back": "They did arrive. On the way they had turned into another kind, and the detectors couldn’t see that one."
+    },
+    "sun-proof": {
+      "title": "A look at the engine",
+      "text": "Light shows only the surface of the Sun. The first neutrinos caught from it proved that atoms really join inside."
+    },
+    "sun-night": {
+      "title": "At night they come from below",
+      "text": "The whole Earth is no obstacle for them. So they rain on us day and night, only from the other side."
+    },
+    "change-three": "There are <big>three kinds</big> of neutrino. As they fly, one kind <glow>turns into another</glow> and back again.",
+    "change-mass": {
+      "title": "So they do weigh something",
+      "text": "Only a particle with mass can change like this. How much a neutrino weighs, nobody has managed to measure."
+    },
+    "change-tank": "In 1998 a tank with 50,000 tonnes of water, deep in a Japanese mine, gave it away. From the far side of the Earth came fewer of one kind than from above.",
+    "change-stars": {
+      "title": "Light, but so many",
+      "text": "All neutrinos together weigh roughly as much as all the stars we can see."
+    },
+    "change-tau": {
+      "title": "The last of the three",
+      "text": "The third kind is the hardest to catch. The first few were seen in the year 2000, at Fermilab in the United States."
+    },
+    "ice-cube": {
+      "number": "5,160",
+      "text": "light sensors hang on 86 cables in the ice under the South Pole. Together they watch over a whole cubic kilometre of it."
+    },
+    "ice-blue": {
+      "front": "How can you see something that flies through everything?",
+      "back": "Now and then one does hit an atom in the ice. What flies out of there leaves a trail of blue light, and the sensors catch it."
+    },
+    "ice-deep": "The sensors hang <glow>1,450 to 2,450 metres</glow> deep. Down there it is dark, and the ice is some of the purest on Earth.",
+    "ice-day": {
+      "title": "Most of them are from next door",
+      "text": "It records about 275 neutrinos a day that were made in the air above us. The few from far away have to be found among them."
+    },
+    "ice-new": {
+      "title": "New eyes in the ice",
+      "text": "In early 2026, more than 600 newer sensors were frozen in at the bottom of the detector."
+    },
+    "far-bert": "<big>Bert and Ernie</big> are what the team called two neutrinos with a huge energy. In 2013 they were the first sign that some come <glow>from far out in space</glow>.",
+    "far-galaxy": {
+      "front": "Who sends them?",
+      "back": "One suspect is the galaxy NGC 1068. A black hole is feeding in its middle, and about 80 neutrinos seem to come from there. The evidence is strong, but not final."
+    },
+    "far-1987": {
+      "title": "The star that sent word ahead",
+      "text": "In 1987 we saw a star explode just outside our galaxy. Two to three hours before its light, 25 neutrinos arrived within 13 seconds."
+    },
+    "far-prize": "In October 2026, Francis Halzen received the Nobel Prize in Physics for this telescope and what it found.",
+    "far-early": {
+      "title": "How can they beat light?",
+      "text": "They don’t fly faster. Light gets out only when the blast reaches the surface of the star. Neutrinos leave at once."
+    },
+    "far-milky": {
+      "title": "Our own galaxy, without light",
+      "text": "Among the neutrinos in the ice, the band of the Milky Way shows up too. It was a picture of our galaxy made without any light."
+    },
+    "game-way": "IceCube does the same. When each sensor saw the light, and how much of it, tells where the neutrino came from."
+  },
+  "game": {
+    "title": "Where did it come from?",
+    "intro": "You see a slice through the ice. Large bright dots saw the light first, small dark ones last. Turn the arrow the way the neutrino flew.",
+    "check": "Is that the way?",
+    "controls": {
+      "from": "It came from"
+    },
+    "values": {
+      "from": "{n}°"
+    },
+    "picture": {
+      "label": "A slice through the ice with sensors. The first flash was {first}, the last one {last}.",
+      "sides": {
+        "n": "at the top",
+        "ne": "at the upper right",
+        "e": "on the right",
+        "se": "at the lower right",
+        "s": "at the bottom",
+        "sw": "at the lower left",
+        "w": "on the left",
+        "nw": "at the upper left"
+      }
+    },
+    "levels": {
+      "clear": {
+        "title": "A clear trail",
+        "goal": "The dots lie in a row. Point the arrow along them, from first to last.",
+        "takeaway": "That was a neutrino from the sky above the South Pole."
+      },
+      "below": {
+        "title": "Through the Earth",
+        "goal": "A new trail, somewhere quite different. Which end was first?",
+        "takeaway": "From below. It had just flown through the whole Earth."
+      },
+      "noise": {
+        "title": "False alarms",
+        "goal": "Some sensors flash for no reason. Find the ones that belong together.",
+        "takeaway": "Real detectors have to tell a trail from chance as well."
+      },
+      "faint": {
+        "title": "Hardly any light",
+        "goal": "Only a few sensors saw something. It has to be enough.",
+        "takeaway": "A few flashes, and you know where to point the other telescopes."
+      }
+    },
+    "hints": {
+      "back": "Right line, wrong way. The large bright dots were first, so it came from there.",
+      "right": "Not quite. Turn the arrow clockwise.",
+      "left": "Not quite. Turn the arrow anticlockwise."
+    }
+  }
+}

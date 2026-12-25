@@ -18,13 +18,16 @@ const S = {
   oceans: source('NASA: Ocean worlds', 'https://science.nasa.gov/solar-system/ocean-worlds/'),
   neighbors: source('NASA: Life in our solar system?', 'https://science.nasa.gov/universe/exoplanets/life-in-our-solar-system-meet-the-neighbors/'),
   lightYear: source('NASA: What is a light-year?', 'https://science.nasa.gov/exoplanets/what-is-a-light-year/'),
+  first: source('NASA: The Nobel prize for the first one', 'https://science.nasa.gov/universe/exoplanets/nobel-winners-changed-our-understanding-with-exoplanet-discovery/'),
 } as const;
 const { detail: on22 } = checkedOn('2026-12-22');
 const { detail: on23 } = checkedOn('2026-12-23');
 const { detail: on24 } = checkedOn('2026-12-24');
+const { detail: on25 } = checkedOn('2026-12-25');
 
 export const MORE = {
   crowd: [
+    on25('crowd-first', S.first),
     on24('crowd-glass', S.blue),
     on24('crowd-lava', S.strange),
     on24('crowd-suns', S.strange),

@@ -1,0 +1,170 @@
+{
+  "title": "Antihmota a Higgs",
+  "intro": "Každá částice má dvojče, které ji zničí. A existuje pole, díky kterému elektrony neuletí rychlostí světla. Bez obojího by tu nic nebylo.",
+  "stops": {
+    "twin": {
+      "name": "Zrcadlové dvojče",
+      "tagline": "Stejná částice s opačným nábojem",
+      "toy": {
+        "label": "Vytvořit dvojici",
+        "done": "Jedna zatáčí doleva, druhá doprava."
+      }
+    },
+    "meet": {
+      "name": "Když se potkají",
+      "tagline": "Dovnitř dvě částice, ven světlo",
+      "toy": {
+        "label": "Nechat je potkat",
+        "done": "Obě jsou pryč. Dva záblesky letí na opačné strany."
+      }
+    },
+    "left": {
+      "name": "Proč vůbec něco zbylo?",
+      "tagline": "Jsme to, co zbylo",
+      "toy": {
+        "label": "Nechat potkat všechny",
+        "done": "Dvojice za dvojicí se změnila ve světlo. Jedna neměla s kým."
+      }
+    },
+    "trap": {
+      "name": "Antihmota v láhvi",
+      "tagline": "Nikdy se nesmí dotknout stěny",
+      "toy": {
+        "label": "Vypnout magnety",
+        "done": "Padá, stejně jako všechno ostatní."
+      }
+    },
+    "higgs": {
+      "name": "Pole, které dává hmotnost",
+      "tagline": "Díky němu drží atomy pohromadě",
+      "toy": {
+        "label": "Nastavit pole",
+        "low": "vypnuté",
+        "middle": "slabší",
+        "high": "jaké je"
+      }
+    }
+  },
+  "facts": {
+    "twin-1932": "V roce 1932 uviděl Carl Anderson stopu elektronu, která <big>zatáčela na špatnou stranu</big>. Bylo to jeho dvojče, <glow>pozitron</glow>, první antihmota, kterou kdo spatřil.",
+    "twin-same": {
+      "front": "Jak dvojčata poznat od sebe?",
+      "back": "Podle náboje. Elektron ho má záporný, pozitron kladný. Váží úplně stejně."
+    },
+    "twin-all": "Netýká se to jen elektronu. Ke každé nové částici, kterou fyzikové našli, našli i její dvojče.",
+    "twin-dirac": {
+      "title": "Nejdřív na papíře",
+      "text": "V roce 1928 napsal Paul Dirac rovnici pro elektron. Vyšlo jí o jedno řešení víc. O čtyři roky později se našlo doopravdy."
+    },
+    "twin-banana": {
+      "title": "Antihmota v míse s ovocem",
+      "text": "Banán vyšle pozitron asi každých 75 minut. Pochází z draslíku a ten máte v těle i vy."
+    },
+    "meet-light": "Když částice potká své dvojče, <big>obě zmizí</big>. Zůstane po nich <glow>čistá energie</glow>.",
+    "meet-pet": {
+      "front": "Je to k něčemu dobré?",
+      "back": "V nemocnicích, a to každý den. Při vyšetření PET vysílá slabý zdroj v těle pozitrony. Každý potká elektron a dva záblesky ukážou, kde to bylo."
+    },
+    "meet-back": "Funguje to i obráceně. Záblesk světla s dostatečnou energií se může změnit ve dvojici.",
+    "meet-gram": {
+      "title": "Kolik jsme jí vyrobili",
+      "text": "Všechny antiprotony, které kdy vznikly v CERNu, dají dohromady asi miliardtinu gramu."
+    },
+    "left-pairs": "Hmota a antihmota vznikají vždycky <big>ve dvojicích</big>. Po velkém třesku se tedy mělo všechno navzájem zničit a zbýt mělo <glow>jen světlo</glow>.",
+    "left-billion": {
+      "number": "1 z miliardy",
+      "text": "Na každou zhruba miliardu částic antihmoty připadla jedna částice hmoty navíc. Z nich jsou všechny hvězdy i vy."
+    },
+    "left-why": {
+      "title": "Proč byla o jednu víc?",
+      "text": "To nikdo neví. Je to jedna z největších otevřených otázek fyziky."
+    },
+    "left-galaxy": {
+      "title": "Existuje antigalaxie?",
+      "text": "Kde se galaxie potkávají, tam by se hmota s antihmotou ničila a my bychom viděli záři. Zatím ji nikdo nenašel."
+    },
+    "trap-fall": {
+      "front": "Padá antihmota nahoru, nebo dolů?",
+      "back": "Dolů. V roce 2023 pustil tým v CERNu atomy antivodíku a sledoval, kam zamíří."
+    },
+    "trap-truck": "V březnu 2026 se <big>92 antiprotonů</big> svezlo <glow>v nákladním autě</glow>. Vznášely se v magnetické pasti. Nikdo předtím antihmotu po silnici nevezl.",
+    "trap-empty": "Drží ji magnety uprostřed prázdného prostoru. Kdyby se dotkla stěny, byla by pryč.",
+    "trap-ride": {
+      "title": "Osmisetkilový kufr",
+      "text": "Past na těch 92 částic je vysoká jako člověk. Auto jelo nejvýš 47 kilometrů za hodinu."
+    },
+    "trap-atom": {
+      "title": "Atom naruby",
+      "text": "Antivodík je pozitron kolem antiprotonu. Je to nejjednodušší atom antihmoty."
+    },
+    "higgs-field": "Celý prostor vyplňuje <big>pole</big>. Elektrony a kvarky ho cítí a <glow>právě to jim dává hmotnost</glow>.",
+    "higgs-without": {
+      "front": "Co kdyby nebylo?",
+      "back": "Elektrony by nic nevážily a letěly by rychlostí světla. Žádný atom by nedržel pohromadě."
+    },
+    "higgs-2012": {
+      "number": "48 let",
+      "text": "uplynulo od nápadu k důkazu. 4. července 2012 oznámil CERN novou částici, Higgsův boson. Je to vlnka v onom poli."
+    },
+    "higgs-part": {
+      "title": "Ne celá vaše váha",
+      "text": "Na poli stojí jen jedno až dvě procenta hmotnosti běžných věcí. Zbytek je energie, která drží kvarky pohromadě."
+    },
+    "higgs-weak": {
+      "title": "Proč jsou některé těžké",
+      "text": "Čím silněji částice pole cítí, tím je těžší. Elektron ho skoro necítí. Světlo ho necítí vůbec."
+    },
+    "game-bend": "V magnetickém poli zatáčí pozitron opačně. Podle toho se v roce 1932 poznal ten první."
+  },
+  "game": {
+    "title": "Čí je to stopa?",
+    "intro": "Něco prolétlo komorou plnou mlhy, kolem které je magnet, a nechalo za sebou řadu kapek. Položte přes ni vlastní stopu, tu čárkovanou.",
+    "check": "Porovnat",
+    "controls": {
+      "kind": "Částice",
+      "way": "Přiletěla",
+      "speed": "Rychlost"
+    },
+    "options": {
+      "electron": "elektron",
+      "positron": "pozitron",
+      "up": "zdola",
+      "down": "shora"
+    },
+    "values": {
+      "speed": "{n}"
+    },
+    "picture": {
+      "label": "Komora s řadou kapek a vaše čárkovaná stopa",
+      "plate": "olovo"
+    },
+    "levels": {
+      "speed": {
+        "title": "Elektron",
+        "goal": "Tohle je elektron. Jak rychle letěl?",
+        "takeaway": "Čím je rychlejší, tím méně ho magnet zatočí."
+      },
+      "twin": {
+        "title": "Něco divného",
+        "goal": "Taky zdola, a přece jinak. Kdo to byl?",
+        "takeaway": "Pozitron. Všechno jako u elektronu, jen na druhou stranu."
+      },
+      "plate": {
+        "title": "Olověná deska",
+        "goal": "Deska částici zpomalí a pomalé zatáčejí víc. Co to bylo a odkud?",
+        "takeaway": "Do oblouku by se vešel i elektron shora. Pozitron prozradí až deska."
+      },
+      "last": {
+        "title": "Bez nápovědy",
+        "goal": "Částice, směr i rychlost: najděte všechno.",
+        "takeaway": "Tak se našla antihmota: oblouk, deska a někdo, kdo se díval pozorně."
+      }
+    },
+    "hints": {
+      "side": "Vaše stopa zatáčí na druhou stranu.",
+      "plate": "Oblouk sedí, poloviny ne. Za deskou je částice pomalejší, a tak tam její stopa zatáčí víc.",
+      "slow": "Vaše stopa zatáčí moc. Přidejte rychlost.",
+      "fast": "Vaše stopa je moc rovná. Uberte rychlost."
+    }
+  }
+}

@@ -115,6 +115,10 @@
     "catch-faster": {
       "title": "Faster and faster",
       "text": "The first three searches together brought 90 waves. The fourth alone brought more than 200."
+    },
+    "pair-hint": {
+      "title": "The first hint",
+      "text": "In 1974 two astronomers found two dead stars circling each other. With each round they come about three millimetres closer, because the waves carry their energy away. That won the Nobel Prize in 1993."
     }
   },
   "game": {

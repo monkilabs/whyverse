@@ -99,6 +99,14 @@
     "laser-ligo": {
       "title": "A ruler for space",
       "text": "The LIGO detectors compare two laser beams, each four kilometres long. So they feel when space itself shakes."
+    },
+    "laser-tweezers": {
+      "title": "Tweezers made of light",
+      "text": "A focused laser beam can hold tiny things: particles, atoms, even parts of living cells. Arthur Ashkin won the Nobel Prize for it in 2018."
+    },
+    "laser-flash": {
+      "title": "The shortest flashes there are",
+      "text": "They are measured in attoseconds, so short that they catch an electron as it moves. There are as many attoseconds in one second as there have been seconds since the Big Bang."
     }
   },
   "game": {
