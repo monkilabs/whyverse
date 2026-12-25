@@ -31,23 +31,32 @@
   },
   "facts": {
     "coin-both": "Dokud se mince točí, není <big>ani panna, ani orel</big>. S kvantovými věcmi je to podobné, jen doopravdy: jsou obojí naráz.",
+    "coin-why": {
+      "title": "Jak víme, že to bylo obojí?",
+      "text": "Vezměte elektron z dvojštěrbiny. Jeho panna a orel jsou levý a pravý otvor. Kdo to tam zkontroluje, najde ho u jednoho z nich, jako by tam byl celou dobu. Když to ale nikdo nekontroluje, objeví se na stínítku proužky a <glow>na proužky je potřeba obojí</glow>: půlka vlny zleva a půlka zprava, které se navzájem ruší. Něco, co šlo jen vlevo, by je nikdy neudělalo. Dokud to tedy nikdo nezkontroloval, bylo tam obojí."
+    },
     "coin-look": {
       "front": "Co se stane, když se podívám?",
       "back": "Musí se <big>rozhodnout</big>. Dostanete jednu odpověď a kterou, to předem neví ani příroda."
     },
-    "coin-word": "Vědci tomu říkají <glow>superpozice</glow>.",
     "mix-ripples": "Hoďte do rybníka dva kameny. Vlnky projdou jedna druhou a voda dělá <big>obojí naráz</big>. To je superpozice.",
-    "mix-share": {
-      "title": "Jakákoli směs",
-      "text": "Nemusí to být půl na půl. Může to být třeba <glow>devět dílů tohle a jeden díl tamto</glow>. Při pohledu se pak skoro vždycky objeví „tohle“."
+    "mix-why": {
+      "title": "Co je ze směsi vidět?",
+      "text": "Směs sama nikdy. Pohled dá vždycky jedno z obojího. Směs ale rozhoduje o tom, <glow>jak často</glow> které padne. Půl na půl je to jako házet mincí. Když je to devět dílů tohle a jeden díl tamto, najde devět pohledů z deseti „tohle“. Stejná věc se proto připraví mnohokrát, pokaždé se do ní nahlédne a počítá se. Kvantová fyzika neřekne, co ukáže další pohled. Ten počet ale předpoví velmi přesně."
     },
     "cat-story": "Erwin Schrödinger si vymyslel kočku v krabici, která by byla ve <big>dvou stavech naráz</big>. Chtěl ukázat, jak absurdně to zní.",
+    "cat-why": {
+      "title": "Proč taková kočka není?",
+      "text": "Směs vydrží jen tak dlouho, dokud se to <glow>okolí nedozví</glow>. Kočka je teplá, dýchá, dopadá na ni světlo. V každé chvíli něco odnese zprávu, jestli spí, nebo je vzhůru. To je totéž jako pohled a směs je hned pryč. S elektrickým obvodem to jde: je malý, skoro na absolutní nule a od všeho odstíněný. Pak může být celý proud ve dvou stavech najednou."
+    },
     "cat-real": {
       "front": "Existují takové kočky?",
-      "back": "Ne. Všechno velké a teplé se <big>hned prozradí</big>. Malé „kočky“ z elektrického proudu ale existují. V roce 2025 za ně byla Nobelova cena."
+      "back": "Ne. Existují ale malé „kočky“ z elektrického proudu. Za pokusy, které k nim vedly, byla v roce 2025 Nobelova cena."
     },
-    "cat-truth": "V jeho verzi byla kočka zároveň živá i mrtvá. <glow>Tady je vzhůru, nebo spí.</glow>",
-    "turn-real": "Přesně tohle dělají kvantové počítače: kousek po kousku otáčejí minci, která je obojí naráz, a podívají se až úplně na konci.",
+    "coin-word": {
+      "title": "Jak se tomu říká",
+      "text": "Vědci tomu říkají <glow>superpozice</glow>."
+    },
     "coin-clock": {
       "title": "Je v každých atomových hodinách",
       "text": "Atomy jsou v nich ve dvou stavech naráz. Díky tomu kmitají a hodiny jejich kmity počítají."
@@ -64,6 +73,10 @@
       "title": "K čemu to je",
       "text": "S takovými směsmi počítají kvantové počítače. Jejich bity mohou být nula i jedna zároveň, dokud je někdo nezměří."
     },
+    "cat-truth": {
+      "title": "Jak to napsal doopravdy",
+      "text": "V jeho verzi byla kočka zároveň živá i mrtvá. <glow>Tady je vzhůru, nebo spí.</glow>"
+    },
     "cat-fat": {
       "title": "Tlustá kočka",
       "text": "V roce 2023 byl ve dvou stavech naráz krystal o hmotnosti 16 mikrogramů. Byla to do té doby nejtěžší „kočka“. Skoro je vidět pouhým okem."
@@ -71,7 +84,8 @@
     "cat-word": {
       "title": "Stejný člověk, stejný rok",
       "text": "Schrödingerova kočka je z roku 1935. Ve stejném roce dal jméno ještě jedné podivnosti: provázání."
-    }
+    },
+    "turn-real": "Přesně tohle dělají kvantové počítače: kousek po kousku otáčejí minci, která je obojí naráz, a podívají se až úplně na konci."
   },
   "game": {
     "title": "Otáčení mince",

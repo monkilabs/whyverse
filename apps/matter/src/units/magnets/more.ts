@@ -13,6 +13,7 @@ const { detail: on25 } = checkedOn('2026-12-25');
 
 export const MORE = {
   spins: [
+    on25('spins-copper', S.ember),
     on25('spins-others', S.simply),
   ],
   half: [

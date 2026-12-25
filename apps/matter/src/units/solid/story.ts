@@ -13,8 +13,7 @@ export const STORY: Story = {
       toy: { kind: 'dial', start: 0.0 },
       pieces: [
         piece('empty-share', S.solid, 'shout', 'left'),
-        piece('empty-feel', S.solid, 'question', 'right'),
-        piece('empty-dust', S.dust, 'aside', 'right'),
+        piece('empty-why', S.street, 'why', 'right'),
       ],
       more: MORE.empty,
     },
@@ -22,8 +21,8 @@ export const STORY: Story = {
       id: 'push',
       toy: { kind: 'dial', start: 0.3 },
       pieces: [
-        piece('push-hover', S.solid, 'shout', 'left'),
-        piece('push-harder', S.solid, 'question', 'right'),
+        piece('push-hover', S.solid, 'shout', 'right'),
+        piece('push-why', S.street, 'why', 'left'),
       ],
       more: MORE.push,
     },
@@ -32,7 +31,7 @@ export const STORY: Story = {
       toy: { kind: 'press', lasts: 1.2, again: true },
       pieces: [
         piece('seats-rule', S.street, 'shout', 'left'),
-        piece('seats-size', S.street, 'question', 'right'),
+        piece('seats-why', S.street, 'why', 'right'),
         piece('seats-name', S.nasa, 'aside', 'right'),
       ],
       more: MORE.seats,
@@ -41,8 +40,9 @@ export const STORY: Story = {
       id: 'star',
       toy: { kind: 'dial', start: 0.15 },
       pieces: [
-        piece('star-dwarf', S.nasa, 'shout', 'left'),
-        piece('star-you', S.nasa, 'aside', 'right'),
+        piece('star-dwarf', S.nasa, 'shout', 'right'),
+        piece('star-why', S.deathLow, 'why', 'left'),
+        piece('star-you', S.nasa, 'aside', 'left'),
       ],
       more: MORE.star,
     },

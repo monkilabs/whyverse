@@ -11,6 +11,7 @@ import userEvent from '@testing-library/user-event';
 import * as fc from 'fast-check';
 import { PathnameContext } from 'next/dist/shared/lib/hooks-client-context.shared-runtime';
 import { installBrowser, messagesOf, renderInFrame, renderPage, withTexts } from '../src/testing';
+import { checkChapter } from '../src/testing/chapter';
 import { Chapter, chapter } from '../src';
 import { cardOf } from '../src/card';
 import { checkedOn, factsOf, isNew } from '../src/define';
@@ -43,6 +44,7 @@ const story: Story = {
         december.piece('gate-who', leaves, 'question', 'left'),
         november.piece('gate-hinge', water, 'pin', 'right', { spot: [0.2, -0.3] }),
         december.piece('gate-how', leaves, 'steps', 'right'),
+        december.piece('gate-why', leaves, 'why', 'right'),
       ],
     },
     {
@@ -75,6 +77,7 @@ const en = {
     'gate-who': { front: 'Who built it?', back: 'A <glow>blacksmith</glow> from the village.' },
     'gate-hinge': { front: 'Hinge', back: 'It has never seen oil.' },
     'gate-how': { 1: 'Lift the latch.', 2: 'Push.', 3: 'Close it behind you.' },
+    'gate-why': { title: 'Why does it squeak?', text: 'Iron rubs on iron, because <glow>the oil is gone</glow>.' },
     'pond-deep': { number: '40 cm', text: 'deep at its deepest.' },
     'pond-note': 'Ducks come by in spring.',
     'pond-frog': 'Croak, says the frog.',
@@ -102,6 +105,7 @@ const cs: typeof en = {
     'gate-who': { front: 'Kdo ji postavil?', back: '<glow>Kovář</glow> z vesnice.' },
     'gate-hinge': { front: 'Pant', back: 'Olej nikdy neviděl.' },
     'gate-how': { 1: 'Zvedni kličku.', 2: 'Zatlač.', 3: 'Zavři za sebou.' },
+    'gate-why': { title: 'Proč vrže?', text: 'Železo se tře o železo, protože <glow>olej je pryč</glow>.' },
     'pond-deep': { number: '40 cm', text: 'v nejhlubším místě.' },
     'pond-note': 'Na jaře sem létají kachny.',
     'pond-frog': 'Kvák, říká žába.',
@@ -209,7 +213,7 @@ describe('story.chapter: the journey', () => {
     openGarden(locale);
     const { title, intro, stops, game } = TEXTS[locale];
     expect(screen.getAllByRole('heading').map((heading) => heading.textContent)).toEqual([
-      title, ...IDS.map((id) => stops[id].name), game.title,
+      title, stops.gate.name, TEXTS[locale].facts['gate-why'].title, stops.pond.name, stops.hill.name, stops.shed.name, game.title,
     ]);
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(title);
     expect(screen.getByText(intro)).toBeVisible();
@@ -484,6 +488,7 @@ describe('story.chapter: the facts', () => {
   const styles: [Style, keyof typeof en.facts][] = [
     ['plain', 'gate-old'], ['shout', 'gate-loud'], ['note', 'pond-note'], ['aside', 'pond-frog'], ['arc', 'pond-round'],
     ['number', 'pond-deep'], ['question', 'gate-who'], ['pin', 'gate-hinge'], ['warn', 'pond-ice'], ['steps', 'gate-how'],
+    ['why', 'gate-why'],
   ];
   /** Whether the visitor can read this once they have opened what there is to open, but for the sources. */
   const canRead = async (text: string) => {
@@ -569,6 +574,38 @@ describe('story.chapter: the facts', () => {
     expect(screen.queryAllByText(LABELS.en.new)).toHaveLength(marks);
     expect(onRecoverableError).not.toHaveBeenCalled();
     expect(told).not.toHaveBeenCalled();
+  });
+});
+
+describe('story.chapter: the explanation of a stop', () => {
+  test.each(LOCALES)('CHAP-26 stands in the open, under a heading of its own (%s)', (locale) => {
+    openGarden(locale);
+    const { title, text } = TEXTS[locale].facts['gate-why'];
+    const gate = within(region(TEXTS[locale].stops.gate.name));
+    expect(gate.getByRole('heading', { level: 3, name: title })).toBeVisible();
+    const explained = gate.getByText((_, element) => element?.tagName === 'P' && element.textContent === plain(text));
+    expect(explained).toBeVisible();
+    expect(explained.closest('details, dialog, button')).toBeNull();
+  });
+
+  /** A story whose one stop has these explanations, each with so many words. */
+  const explained = (...words: number[]) => {
+    const pieces = words.map((_, index) => december.piece(`gate-${index}`, leaves, 'why', 'left'));
+    const facts = {
+      'real-garden': 'Bees.',
+      ...Object.fromEntries(words.map((count, index) => [`gate-${index}`, { title: 'Why?', text: Array.from({ length: count }, () => 'so').join(' ') }])),
+    };
+    const texts = { title: 'Garden', intro: 'Come in.', stops: { gate: { name: 'Gate', tagline: 'Old' } }, facts };
+    return checkChapter({ ...story, stops: [{ ...look, id: 'gate', pieces }] }, { en: texts, cs: texts });
+  };
+  test('CHAP-26 each stop has exactly one', () => {
+    expect(explained(20)).toEqual([]);
+    expect(explained()).toEqual(['stop gate has 0 explanations']);
+    expect(explained(20, 20)).toEqual(['stop gate has 2 explanations']);
+  });
+  test('CHAP-26 it has at most 85 words, in every language', () => {
+    expect(explained(85)).toEqual([]);
+    expect(explained(86)).toEqual(['en', 'cs'].map((language) => `${language}: the explanation gate-0 has 86 words, more than 85`));
   });
 });
 

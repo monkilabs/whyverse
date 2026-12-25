@@ -33,6 +33,26 @@ to them as an adult, in words that a child of twelve can follow too.
 * **Numbers are rounded to what a reader can picture,** with the unit written
   out in running text. Units are metric in every language.
 
+## How a stop explains
+
+A stop is there so that its reader understands something, not so that they are
+amazed. After it, somebody who last had physics in high school can tell a friend
+how the thing works and why it is so.
+
+* **Every stop answers the "but why?" of its own headline,** in one explanation
+  in the open (the style `why`): at most 85 words, about half a minute.
+* **Begin with what the reader knows and go one step at a time.** Each sentence
+  follows from the one before it. A step left out is where they lose the thread.
+* **When something was hard, say what was hard, what the idea was that solved it,
+  and what we have from it.** A Nobel Prize without that is only a date.
+* **A comparison says which part stands for what.** "Like a skater who pulls in
+  her arms" explains why something spins faster. "Like a dance" explains nothing.
+* **Records, dates and names that explain nothing go behind the button,** as more
+  facts.
+* **Let the curious reader read it cold** before you publish: the agent
+  `curious-reader`, with nothing but what `node scripts/chapter-text.mjs <site>
+  <chapter> <locale>` prints. What it can't explain back, the text didn't explain.
+
 ## Details
 
 * **The register follows into the whole sentence:** verbs, imperatives,
@@ -64,5 +84,6 @@ to them as an adult, in words that a child of twelve can follow too.
 ## Checks
 
 The tests of every chapter fail when a language lacks a text that another has,
-or when a text is empty or has the wrong shape for its style. Nothing checks
-the register: read every translation aloud.
+or when a text is empty or has the wrong shape for its style, and when a stop has
+no explanation or one of more than 85 words. Nothing checks whether it explains,
+or the register: let the curious reader read it, and read every translation aloud.

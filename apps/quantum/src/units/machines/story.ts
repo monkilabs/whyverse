@@ -11,8 +11,11 @@ const S = {
   physics: source('CERN: Physics', 'https://home.cern/science/physics/'),
   quantum: source('Caltech: Quantum physics', 'https://scienceexchange.caltech.edu/topics/quantum-science-explained/quantum-physics'),
   grover: source('Lov Grover: A fast quantum algorithm for search', 'https://arxiv.org/abs/quant-ph/9605043'),
+  bandTheory: source('OpenStax University Physics: Band Theory of Solids', 'https://openstax.org/books/university-physics-volume-3/pages/9-5-band-theory-of-solids'),
+  googleErrors: source('Google Research: Quantum error correction', 'https://research.google/blog/demonstrating-the-fundamentals-of-quantum-error-correction/'),
 } as const;
 const { fact, piece } = checkedOn('2026-12-23');
+const { piece: on25 } = checkedOn('2026-12-25');
 
 export const STORY: Story = {
   id: 'machines',
@@ -21,8 +24,8 @@ export const STORY: Story = {
       id: 'pocket', toy: { kind: 'press', lasts: 9 },
       pieces: [
         piece('pocket-where', S.tech, 'shout', 'left'),
+        on25('pocket-why', S.bandTheory, 'why', 'right'),
         piece('pocket-lamp', S.tech, 'question', 'right'),
-        piece('pocket-aside', S.tech, 'aside', 'right'),
       ],
       more: MORE.pocket,
     },
@@ -30,6 +33,7 @@ export const STORY: Story = {
       id: 'clock', toy: { kind: 'press', lasts: 1, again: true },
       pieces: [
         piece('clock-second', S.second, 'shout', 'right'),
+        piece('clock-why', S.clocks, 'why', 'left'),
         piece('clock-exact', S.clocks, 'number', 'left'),
         piece('clock-use', S.clocks, 'question', 'left'),
       ],
@@ -39,7 +43,7 @@ export const STORY: Story = {
       id: 'qubit', toy: { kind: 'dial', start: 0.4 },
       pieces: [
         piece('qubit-what', S.computing, 'shout', 'left'),
-        piece('qubit-many', S.computing, 'question', 'right'),
+        piece('qubit-why', S.grover, 'why', 'right'),
         piece('qubit-shy', S.computing, 'warn', 'right'),
       ],
       more: MORE.qubit,
@@ -48,7 +52,7 @@ export const STORY: Story = {
       id: 'computer', toy: { kind: 'press', lasts: 8 },
       pieces: [
         piece('computer-2026', S.ibm, 'shout', 'right', { found: '2026-07-30', open: true }),
-        piece('computer-errors', S.ibm, 'question', 'left'),
+        on25('computer-why', S.googleErrors, 'why', 'left'),
         piece('computer-not', S.computing, 'plain', 'left'),
       ],
       more: MORE.computer,
@@ -57,8 +61,8 @@ export const STORY: Story = {
       id: 'open', toy: { kind: 'dial', start: 0.1 },
       pieces: [
         piece('open-gravity', S.physics, 'shout', 'left', { open: true }),
+        piece('open-why', S.physics, 'why', 'right', { open: true }),
         piece('open-look', S.quantum, 'question', 'right', { open: true }),
-        piece('open-aside', S.physics, 'aside', 'right'),
       ],
       more: MORE.open,
     },

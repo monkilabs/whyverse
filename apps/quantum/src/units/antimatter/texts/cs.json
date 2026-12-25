@@ -46,58 +46,45 @@
     }
   },
   "facts": {
-    "twin-1932": "V roce 1932 uviděl Carl Anderson stopu elektronu, která <big>zatáčela na špatnou stranu</big>. Bylo to jeho dvojče, <glow>pozitron</glow>, první antihmota, kterou kdo spatřil.",
-    "twin-same": {
-      "front": "Jak dvojčata poznat od sebe?",
-      "back": "Podle náboje. Elektron ho má záporný, pozitron kladný. Váží úplně stejně."
+    "twin-1932": "V roce 1932 uviděl Carl Anderson stopu elektronu, která zatáčela <big>na opačnou stranu</big>. Byl to jeho dvojník pozitron: stejná hmotnost, opačný náboj. Byla to první antihmota, kterou kdo viděl.",
+    "twin-why": {
+      "title": "Co dráhu ohýbá?",
+      "text": "Magnet. Nabité částice za letu odtlačuje do strany, záporné na jednu a kladné na druhou. Stopy elektronů Anderson dobře znal. Tahle částice byla stejně lehká, ale <glow>zatáčela obráceně</glow>. Musela tedy být kladná. Paul Dirac něco takového čekal. Jeho rovnice pro elektron měla dvě řešení, jako má druhá odmocnina: jedno plus, jedno minus. To druhé vzal vážně a ukázalo se, že existuje."
     },
     "twin-all": "Netýká se to jen elektronu. Ke každé nové částici, kterou fyzikové našli, našli i její dvojče.",
-    "twin-dirac": {
-      "title": "Nejdřív na papíře",
-      "text": "V roce 1928 napsal Paul Dirac rovnici pro elektron. Vyšlo jí o jedno řešení víc. O čtyři roky později se našlo doopravdy."
-    },
-    "twin-banana": {
-      "title": "Antihmota v míse s ovocem",
-      "text": "Banán vyšle pozitron asi každých 75 minut. Pochází z draslíku a ten máte v těle i vy."
-    },
     "meet-light": "Když částice potká své dvojče, <big>obě zmizí</big>. Zůstane po nich <glow>čistá energie</glow>.",
+    "meet-why": {
+      "title": "Jak se hmota může změnit ve světlo?",
+      "text": "Hmotnost je velmi stlačená energie. Většinou se uvolnit nemůže, protože si příroda vede účty a některé položky se nesmí ztratit. Jednou je elektrický náboj. Další je počet částic z každé rodiny: elektron se počítá jako plus jedna, pozitron jako minus jedna. Elektron a proton se vyruší jen nábojem, a tak zůstanou. Elektron a pozitron se <glow>vyruší ve všem</glow>. Zachovat se musí jen energie. Celá jejich hmotnost se proto změní ve světlo."
+    },
     "meet-pet": {
       "front": "Je to k něčemu dobré?",
       "back": "V nemocnicích, a to každý den. Při vyšetření PET vysílá slabý zdroj v těle pozitrony. Každý potká elektron a dva záblesky ukážou, kde to bylo."
     },
     "meet-back": "Funguje to i obráceně. Záblesk světla s dostatečnou energií se může změnit ve dvojici.",
-    "meet-gram": {
-      "title": "Kolik jsme jí vyrobili",
-      "text": "Všechny antiprotony, které kdy vznikly v CERNu, dají dohromady asi miliardtinu gramu."
-    },
     "left-pairs": "Hmota a antihmota vznikají vždycky <big>ve dvojicích</big>. Po velkém třesku se tedy mělo všechno navzájem zničit a zbýt mělo <glow>jen světlo</glow>.",
+    "left-why": {
+      "title": "Proč byla jedna navíc?",
+      "text": "Neví se. Kdyby si dvojníci byli <glow>dokonale rovni</glow>, našel by se partner pro každého a vesmír by byl plný světla a ničeho jiného. Někde tedy musí být malý rozdíl. Fyzici opravdu nějaké našli: pár vzácných částic se rozpadá trochu jinak než jejich antičástice. Na vysvětlení všech hvězd je to ale zdaleka málo. Proto hmotu a antihmotu pořád porovnávají, pokaždé o něco přesněji."
+    },
     "left-billion": {
       "number": "1 z miliardy",
       "text": "Na každou zhruba miliardu částic antihmoty připadla jedna částice hmoty navíc. Z nich jsou všechny hvězdy i vy."
     },
-    "left-why": {
-      "title": "Proč byla o jednu víc?",
-      "text": "To nikdo neví. Je to jedna z největších otevřených otázek fyziky."
-    },
-    "left-galaxy": {
-      "title": "Existuje antigalaxie?",
-      "text": "Kde se galaxie potkávají, tam by se hmota s antihmotou ničila a my bychom viděli záři. Zatím ji nikdo nenašel."
+    "trap-truck": "V březnu 2026 se <big>92 antiprotonů</big> svezlo <glow>v nákladním autě</glow>. Vznášely se v magnetické pasti. Nikdo předtím antihmotu po silnici nevezl.",
+    "trap-why": {
+      "title": "Jak ji může udržet magnet?",
+      "text": "Antiproton má náboj a magnetické pole všechno nabité nutí <glow>chodit v kruhu</glow>. Do stran se tedy nedostane. Na obou koncích jsou kovové desky pod napětím, které ho odstrčí zpátky. Mezi nimi nesmí být žádný vzduch, protože každý atom by byl jeho konec. Jsou k tomu potřeba silné magnety, velký mráz a stálý proud. Teď se to vejde na náklaďák, a antihmotu tak jde měřit tam, kde je klid."
     },
     "trap-fall": {
       "front": "Padá antihmota nahoru, nebo dolů?",
       "back": "Dolů. V roce 2023 pustil tým v CERNu atomy antivodíku a sledoval, kam zamíří."
     },
-    "trap-truck": "V březnu 2026 se <big>92 antiprotonů</big> svezlo <glow>v nákladním autě</glow>. Vznášely se v magnetické pasti. Nikdo předtím antihmotu po silnici nevezl.",
-    "trap-empty": "Drží ji magnety uprostřed prázdného prostoru. Kdyby se dotkla stěny, byla by pryč.",
-    "trap-ride": {
-      "title": "Osmisetkilový kufr",
-      "text": "Past na těch 92 částic je vysoká jako člověk. Auto jelo nejvýš 47 kilometrů za hodinu."
-    },
-    "trap-atom": {
-      "title": "Atom naruby",
-      "text": "Antivodík je pozitron kolem antiprotonu. Je to nejjednodušší atom antihmoty."
-    },
     "higgs-field": "Celý prostor vyplňuje <big>pole</big>. Elektrony a kvarky ho cítí a <glow>právě to jim dává hmotnost</glow>.",
+    "higgs-why": {
+      "title": "Co má hmotnost společného s polem?",
+      "text": "Pole je něco, co je i v prázdném prostoru. Jedno znáte z magnetu: otočí střelkou kompasu, aniž by se jí dotklo. Higgsovo pole je <glow>všude a nejde vypnout</glow>. Světlo ho necítí, a proto může jen letět nejvyšší rychlostí. Elektron ho cítí. Může být pomalý, může stát a musí se do něj strčit, aby se rozjel. Přesně tomu říkáme hmotnost. Když se do pole udeří dost silně, zavlní se. To zavlnění je částice, kterou našli v CERNu."
+    },
     "higgs-without": {
       "front": "Co kdyby nebylo?",
       "back": "Elektrony by nic nevážily a letěly by rychlostí světla. Žádný atom by nedržel pohromadě."
@@ -106,13 +93,29 @@
       "number": "48 let",
       "text": "uplynulo od nápadu k důkazu. 4. července 2012 oznámil CERN novou částici, Higgsův boson. Je to vlnka v onom poli."
     },
+    "twin-banana": {
+      "title": "Antihmota v míse s ovocem",
+      "text": "Banán vyšle pozitron asi každých 75 minut. Pochází z draslíku a ten máte v těle i vy."
+    },
+    "meet-gram": {
+      "title": "Kolik jsme jí vyrobili",
+      "text": "Všechny antiprotony, které kdy vznikly v CERNu, dají dohromady asi miliardtinu gramu."
+    },
+    "left-galaxy": {
+      "title": "Existuje antigalaxie?",
+      "text": "Kde se galaxie potkávají, tam by se hmota s antihmotou ničila a my bychom viděli záři. Zatím ji nikdo nenašel."
+    },
+    "trap-ride": {
+      "title": "Osmisetkilový kufr",
+      "text": "Past na těch 92 částic je vysoká jako člověk. Auto jelo nejvýš 47 kilometrů za hodinu."
+    },
+    "trap-atom": {
+      "title": "Atom naruby",
+      "text": "Antivodík je pozitron kolem antiprotonu. Je to nejjednodušší atom antihmoty."
+    },
     "higgs-part": {
       "title": "Ne celá vaše váha",
       "text": "Na poli stojí jen jedno až dvě procenta hmotnosti běžných věcí. Zbytek je energie, která drží kvarky pohromadě."
-    },
-    "higgs-weak": {
-      "title": "Proč jsou některé těžké",
-      "text": "Čím silněji částice pole cítí, tím je těžší. Elektron ho skoro necítí. Světlo ho necítí vůbec."
     },
     "game-bend": "V magnetickém poli zatáčí pozitron opačně. Podle toho se v roce 1932 poznal ten první."
   },

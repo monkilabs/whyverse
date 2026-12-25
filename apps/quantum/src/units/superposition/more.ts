@@ -10,12 +10,15 @@ const S = {
   cat: source('ETH Zurich: Fat quantum cats', 'https://ethz.ch/en/news-and-events/eth-news/news/2023/04/fat-quantum-cats.html'),
   bell: source('Physics World: A quantum renaissance', 'https://physicsworld.com/a/a-quantum-renaissance/'),
   qc: source('Caltech: Quantum computers', 'https://scienceexchange.caltech.edu/topics/quantum-science-explained/quantum-computing-computers'),
+  quantum: source('Caltech: Quantum physics', 'https://scienceexchange.caltech.edu/topics/quantum-science-explained/quantum-physics'),
+  nobel25: source('Nobel Prize in Physics 2025', 'https://www.nobelprize.org/prizes/physics/2025/popular-information/'),
 } as const;
 const { detail: on23 } = checkedOn('2026-12-23');
 const { detail: on24 } = checkedOn('2026-12-24');
 
 export const MORE = {
   coin: [
+    on23('coin-word', S.quantum),
     on24('coin-clock', S.nist),
     on23('coin-no-secret', S.nobel),
   ],
@@ -24,6 +27,7 @@ export const MORE = {
     on23('mix-qubit', S.qc),
   ],
   cat: [
+    on23('cat-truth', S.nobel25),
     on24('cat-fat', S.cat),
     on24('cat-word', S.bell),
   ],

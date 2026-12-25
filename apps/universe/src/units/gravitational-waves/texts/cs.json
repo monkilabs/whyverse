@@ -41,37 +41,35 @@
   },
   "facts": {
     "ripple-what": "Když se hýbou těžké věci, vlní se <big>sám prostor</big>. Vlny uhánějí pryč rychlostí světla.",
-    "ripple-einstein": {
-      "front": "Koho to napadlo?",
-      "back": "<big>Alberta Einsteina</big>, asi sto let předtím, než je někdo změřil."
+    "ripple-why": {
+      "title": "Co se může třást, když je prostor prázdný?",
+      "text": "Prostor sám. Bereme ho jako prázdné jeviště, ale Einstein pochopil, že <glow>má tvar a ten se může měnit</glow>. Je to i vidět: když světlo hvězdy projde těsně kolem Slunce, dorazí ohnuté, ačkoli světlo nic neváží a nic se ho nedotklo. Letí pořád rovně, jen prostor je tam ohnutý. Ohýbá ho všechno těžké. Když se to pohne, musí se pohnout i ohyb a to chvíli trvá. Šíří se tedy jako vlna, a kudy projde, vzdálenosti se trochu natáhnou a zkrátí."
     },
     "ripple-you": "Vlna vás nepatrně natáhne a nepatrně stlačí. <glow>Vůbec to nepoznáte.</glow>",
     "pair-first": "První vlna, kterou jsme chytili, přišla od dvou černých děr. Každá byla asi <big>30krát</big> těžší než Slunce.",
+    "pair-why": {
+      "title": "Ztrácejí energii, a přesto zrychlují?",
+      "text": "Ano. Vlny odnášejí energii, a tak si ty dvě neudrží odstup a <glow>klesají k sobě</glow>. Čím jsou blíž, tím víc se přitahují a tím rychleji musí kroužit, aby do sebe hned nespadly. Tím vznikají ještě silnější vlny a klesají ještě rychleji. V posledním zlomku vteřiny kolem sebe letí jako o závod a pak už je jen jedna."
+    },
     "pair-when": {
       "number": "1,3 miliardy",
       "text": "let je to, co se srazily. Vlna celou tu dobu letěla a dorazila k nám v <glow>září 2015</glow>."
     },
-    "pair-steps": {
-      "1": "Krouží kolem sebe.",
-      "2": "Vlny odnášejí energii, a tak jsou si blíž a zrychlují.",
-      "3": "Srazí se. Zbude jedna černá díra."
+    "ligo-tiny": "Pozná, když se rameno změní o méně než <big>desetitisícinu</big> šířky protonu. Proton je jádro nejmenšího atomu.",
+    "ligo-why": {
+      "title": "Jak může světlo změřit tak málo?",
+      "text": "Laserový paprsek se rozdělí a pošle do obou ramen. Zrcadla ho vrátí a tam, kde se půlky potkají, padne vrchol jedné vlny do dolíku druhé: <glow>světlo zruší světlo</glow> a zůstane tma. Když se jedno rameno o chlup prodlouží, úplně už se nezruší a objeví se záblesk. Čím silnější paprsek, tím menší rozdíl je vidět. Těžké je udržet zrcadla v klidu. Visí na tenkých vláknech v trubkách bez vzduchu, kam chvění země skoro nedojde."
     },
     "ligo-arms": {
       "number": "4 km",
       "text": "měří každé rameno LIGO. V obou běhá tam a zpátky laser a porovnává je."
     },
-    "ligo-tiny": "Pozná, když se rameno změní o méně než <big>desetitisícinu</big> šířky protonu. Proton je jádro nejmenšího atomu.",
     "ligo-aside": "Zachvěje jím i projíždějící náklaďák. Proto jsou <glow>taková místa dvě</glow>, daleko od sebe: opravdová vlna zachvěje oběma.",
     "catch-count": "Do května 2026 zachytily detektory <big>390</big> vln. V roce 2015 byla jedna.",
-    "catch-new": {
-      "front": "Proč je jich teď tolik?",
-      "back": "Detektory jsou <big>mnohem citlivější</big>. Zachytí i srážky, které jsou dál a tišší."
+    "catch-why": {
+      "title": "Co prozradí všechny ty další?",
+      "text": "První vlna dokázala, že existují. Ty další <glow>vyprávějí, co tam venku je</glow>. Vlna kmitá stejně rychle, jak kolem sebe ty dvě krouží. Lehké jsou malé. Než se dotknou, dostanou se velmi blízko a jsou velmi rychlé, jejich vlna tedy končí vysokým tónem. Těžké jsou velké a dotknou se dřív, jejich vlna končí hluboko. Tak se pozná, jak byly těžké. Většinu z nich by žádný dalekohled neviděl, protože nesvítí."
     },
-    "catch-sense": {
-      "title": "Nový smysl",
-      "text": "Dřív jsme se na vesmír mohli jenom <glow>dívat</glow>. Teď ho můžeme i <glow>poslouchat</glow>, i to, co nesvítí."
-    },
-    "chirp-real": "Vědci porovnávají skutečné vlny s tisíci předem spočítaných, úplně jako v téhle hře. Nejlepší shoda prozradí, jak těžké díry byly.",
     "ripple-tiny": {
       "title": "Méně než atom",
       "text": "Vlna změní vzdálenost Země a Měsíce o méně, než je šířka atomu."
@@ -79,6 +77,10 @@
     "ripple-race": {
       "title": "Závod přes 130 milionů let",
       "text": "V roce 2017 se srazily dvě neutronové hvězdy. Vlna a záblesk světla dorazily jen 1,7 vteřiny po sobě. Jsou tedy stejně rychlé."
+    },
+    "pair-hint": {
+      "title": "První náznak",
+      "text": "V roce 1974 našli dva astronomové dvojici mrtvých hvězd, které krouží kolem sebe. S každým oběhem jsou si asi o tři milimetry blíž, protože jim vlny odnášejí energii. V roce 1993 za to dostali Nobelovu cenu."
     },
     "pair-heaviest": {
       "title": "Zatím nejtěžší dvojice",
@@ -116,10 +118,7 @@
       "title": "Čím dál rychleji",
       "text": "První tři hledání dala dohromady 90 vln. Čtvrté samo jich přineslo přes 200."
     },
-    "pair-hint": {
-      "title": "První náznak",
-      "text": "V roce 1974 našli dva astronomové dvojici mrtvých hvězd, které krouží kolem sebe. S každým oběhem jsou si asi o tři milimetry blíž, protože jim vlny odnášejí energii. V roce 1993 za to dostali Nobelovu cenu."
-    }
+    "chirp-real": "Vědci porovnávají skutečné vlny s tisíci předem spočítaných, úplně jako v téhle hře. Nejlepší shoda prozradí, jak těžké díry byly."
   },
   "game": {
     "title": "Shodná vlna",

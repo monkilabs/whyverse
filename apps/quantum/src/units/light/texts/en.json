@@ -41,12 +41,19 @@
   },
   "facts": {
     "drops-what": "Light is not a smooth stream. It comes in tiny portions: <big>photons</big>. Smaller than one photon, there is no light.",
+    "drops-why": {
+      "title": "How does one know?",
+      "text": "Light can knock electrons out of a metal. If it were a smooth stream, any light should manage that: one would only have to wait, or take a brighter lamp. But red light never does it, however bright. Faint blue light does it <glow>at once</glow>. In 1905 Albert Einstein saw what that means. Light comes in portions, and each electron is hit by one. A red portion is too small, a blue one is enough. That brought him his Nobel Prize."
+    },
     "drops-dim": {
       "front": "What happens when you dim a lamp?",
       "back": "The photons don’t get weaker. There are just <big>fewer</big> of them. Like rain that turns into a drizzle."
     },
-    "drops-both": "A photon travels like a wave and lands like a particle. It is <glow>both, or neither</glow>.",
     "energy-blue": "A <blue>blue</blue> photon carries more energy than a <red>red</red> one. The shorter the wave, the harder the hit.",
+    "energy-why": {
+      "title": "Why does a short wave hit harder?",
+      "text": "Shake a rope lazily, and you get long waves. For short ones you must shake it fast, and that takes more strength. With light it is the same: <glow>the shorter the wave, the faster it swings</glow>, and the larger each portion. Your skin can tell. Under a warm red lamp you can sit for hours without a sunburn. Ultraviolet light swings faster than violet, and each photon can break molecules in the skin. It isn’t the amount that counts, but the single portion."
+    },
     "energy-family": {
       "1": "Radio: long, lazy waves",
       "2": "Light: the small part we can see",
@@ -57,13 +64,20 @@
       "front": "Which photon lifts it up?",
       "back": "Only the one with <big>exactly the right</big> energy. Too little, and it flies past. A little too much, and it flies past as well."
     },
+    "ladder-why": {
+      "title": "Why are there steps at all?",
+      "text": "The electron is a wave, and around the core it has to meet its own tail. One full wave fits, or two, or three. With two and a half, crest would fall on trough, and the wave would cancel itself. So there are only certain steps. When the electron <glow>drops from one to another</glow>, the difference leaves as one photon, and its size is its colour. Each element has another number of protons that pull. So each has its own steps, and its own colours."
+    },
     "ladder-colour": "Every element has its own ladder, so every element has <glow>its own colours</glow>. That’s how we know what stars are made of.",
     "laser-how": "In a laser, a photon meets an atom full of energy. The atom lets go of its light too, and suddenly there are <big>two identical photons</big>.",
-    "laser-many": {
-      "front": "And then?",
-      "back": "Two make four, four make eight, and so on. Mirrors send them back and forth until a <big>thin, strong beam</big> comes out."
+    "laser-why": {
+      "title": "Why does the atom let go?",
+      "text": "First a lamp or a current lifts the electrons of most atoms to a higher step. Each would drop back sooner or later. A photon of exactly the right energy sets it off early: its wave shakes the atom, and the atom <glow>adds its light to that wave</glow>. So the new photon has the same colour, direction and beat. Mirrors send them back and forth. Two become four, four become eight, and through one mirror a part gets out: the beam."
     },
-    "step-real": "These are the real steps of hydrogen. The jump from 3 to 2 gives the red light of glowing clouds in space.",
+    "drops-both": {
+      "title": "Wave or particle?",
+      "text": "A photon travels like a wave and lands like a particle. It is <glow>both, or neither</glow>."
+    },
     "drops-word": {
       "title": "Where the word comes from",
       "text": "“Quantum” is Latin and means “how much”. A quantum is the smallest portion there is of something."
@@ -107,7 +121,8 @@
     "laser-flash": {
       "title": "The shortest flashes there are",
       "text": "They are measured in attoseconds, so short that they catch an electron as it moves. There are as many attoseconds in one second as there have been seconds since the Big Bang."
-    }
+    },
+    "step-real": "These are the real steps of hydrogen. The jump from 3 to 2 gives the red light of glowing clouds in space."
   },
   "game": {
     "title": "Hit the step",

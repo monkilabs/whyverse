@@ -13,6 +13,7 @@ const { detail: on25 } = checkedOn('2026-12-25');
 
 export const MORE = {
   pencil: [
+    on25('pencil-write', S.odinity),
     on25('pencil-play', S.mail),
     on23('pencil-star', ALSO.giants),
   ],

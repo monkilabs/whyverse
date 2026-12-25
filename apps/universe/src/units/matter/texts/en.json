@@ -48,38 +48,44 @@
     }
   },
   "facts": {
+    "share-dark": "About <big>27%</big> is dark matter. And <big>68%</big> is dark energy. “Dark” only means that we don’t know what it is.",
+    "share-why": {
+      "title": "How can one weigh the unknown?",
+      "text": "The oldest light in the sky has spots. How large they were, one can calculate. How large they look depends on how space bends their light, and space is bent by <glow>everything that is in it</glow>. So the spots are scales for the whole universe. What we can see is 5 percent. Dark matter, which we know by its pull, makes 27. The rest drives space apart: dark energy. It counts too, because energy and mass are two forms of the same thing."
+    },
     "share-us": {
       "number": "5%",
       "text": "is ordinary matter: stars, planets, air, and we ourselves."
     },
-    "share-dark": "About <big>27%</big> is dark matter. And <big>68%</big> is dark energy. “Dark” only means that we don’t know what it is.",
-    "share-aside": "So <glow>95%</glow> of everything is named after what we don’t understand.",
     "dark-rubin": "In the 1970s, <big>Vera Rubin</big> saw that stars at the edge of galaxies are far too fast. They should fly off. Something we can’t see holds them.",
-    "dark-what": {
-      "front": "Why can’t we see it?",
-      "back": "It doesn’t shine, it doesn’t throw light back, and it doesn’t even cast a shadow. Light passes <big>straight through</big>. We only notice its pull."
+    "dark-why": {
+      "title": "Why can’t we see it?",
+      "text": "To be seen, something has to do something with light: shine, throw it back or at least cast a shadow. Dark matter does none of that. Light passes <glow>straight through</glow>, and so do we. The one thing it does is pull. Its pull holds the fast stars, and it bends the light of what is behind it. So we know where it is and how much there is. What it is made of, nobody knows. No detector has caught a particle of it so far."
     },
     "dark-six": {
-      "number": "6 : 1",
-      "text": "For every kilo of ordinary matter there are about six kilos of dark matter."
+      "number": "5 : 1",
+      "text": "For every kilo of ordinary matter there are more than five kilos of dark matter."
     },
     "web-shape": "Galaxies hang in a huge <big>web</big>: long threads, bright knots, and empty bubbles in between.",
-    "web-who": {
-      "front": "Who spun it?",
-      "back": "Gravity, over <big>billions of years</big>. Dark matter gathered first, and ordinary gas fell in after it. That is where galaxies lit up."
+    "web-why": {
+      "title": "How do threads come about?",
+      "text": "The young universe was almost even, but in some places there was a tiny bit more dark matter. More mass pulls harder, so it <glow>drew in what was around it</glow>. Such a cloud is never quite round. It falls together first where it is thinnest, and becomes a wall. The wall shrinks to a thread, and the thread runs into a knot. Today much is still on the way, streaming along the threads. Ordinary gas fell in later, and there the stars lit up."
     },
     "push-faster": "Space is stretching, and it stretches <big>faster and faster</big>. As if something pushed from inside.",
-    "push-nobel": {
-      "front": "How do we know?",
-      "back": "From exploding stars. Faraway ones were <big>dimmer than expected</big>, so they had to be farther away. In 2011 that brought a Nobel Prize."
+    "push-why": {
+      "title": "What did dim stars give away?",
+      "text": "One kind of star always explodes with the same brightness. The dimmer it looks, the longer its light was on the way. Its colour tells how much space has grown since: say, by half. If gravity slowed the growth down, it used to be faster, and that half <glow>took less time</glow>. But the light was dimmer: it had taken longer. So the growth used to be slower, and is speeding up. That brought the Nobel Prize in 2011. Why it does so, nobody knows."
     },
     "push-raisin": "Think of raisin bread in the oven. The raisins stay where they are in the dough. <glow>The dough grows</glow>, and each raisin sees all the others drift away.",
     "doubt-map": "In April 2026, the DESI telescope finished the <big>largest 3D map</big> of the universe, with more than 47 million galaxies and quasars.",
+    "doubt-why": {
+      "title": "How can a map show that?",
+      "text": "The map holds a ruler. The young universe was full of hot, dense gas, and sound ran through it, as through air. Then the gas thinned out, and <glow>the sound stopped everywhere at once</glow>. Every wave had come equally far and left a little more matter at its edge. There, more galaxies formed: rings, all of one size, that have grown with space since. Near ones show their size now, far ones long ago. Lately the growth seems to be driven a little less."
+    },
     "doubt-weak": {
       "title": "A hint, not a proof",
       "text": "The map hints that dark energy may be <glow>getting weaker</glow>. If it is, our picture of the future has to change."
     },
-    "puzzle-real": "Vera Rubin did just what this game does: she compared the measured speeds with the stars she could see. They didn’t fit.",
     "share-first": {
       "title": "The oldest ingredients",
       "text": "Of the ordinary matter, nearly all is hydrogen and helium from the first minutes of the universe."
@@ -131,7 +137,8 @@
     "doubt-goes-on": {
       "title": "The map is finished, the work is not",
       "text": "DESI has reached its goal and goes on measuring. The hint has to become a proof, or disappear."
-    }
+    },
+    "puzzle-real": "Vera Rubin did just what this game does: she compared the measured speeds with the stars she could see. They didn’t fit."
   },
   "game": {
     "title": "The dark matter puzzle",

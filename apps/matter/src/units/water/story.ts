@@ -13,8 +13,8 @@ export const STORY: Story = {
       toy: { kind: 'press', lasts: 6 },
       pieces: [
         piece('ice-grows', S.iapws, 'shout', 'left'),
+        piece('ice-why', S.thermalExpansion, 'why', 'right'),
         piece('ice-berg', S.npr, 'number', 'right'),
-        piece('ice-lake', S.weird, 'question', 'right'),
       ],
       more: MORE.ice,
     },
@@ -22,8 +22,9 @@ export const STORY: Story = {
       id: 'melt',
       toy: { kind: 'dial', start: 0.0 },
       pieces: [
-        piece('melt-arms', S.calc, 'shout', 'left'),
-        piece('melt-stays', S.calc, 'question', 'right'),
+        piece('melt-arms', S.calc, 'shout', 'right'),
+        piece('melt-why', S.iapws, 'why', 'left'),
+        piece('melt-stays', S.calc, 'question', 'left'),
       ],
       more: MORE.melt,
     },
@@ -32,6 +33,7 @@ export const STORY: Story = {
       toy: { kind: 'press', lasts: 8 },
       pieces: [
         piece('boil-five', S.calc, 'number', 'left'),
+        piece('boil-why', S.phaseChanges, 'why', 'right'),
         piece('boil-sweat', S.guide, 'question', 'right'),
       ],
       more: MORE.boil,
@@ -40,8 +42,9 @@ export const STORY: Story = {
       id: 'kinds',
       toy: { kind: 'dial', start: 0.0 },
       pieces: [
-        piece('kinds-many', S.never, 'shout', 'left'),
-        piece('kinds-planet', S.never, 'question', 'right', { open: true }),
+        piece('kinds-many', S.never, 'shout', 'right'),
+        piece('kinds-why', S.phaseChanges, 'why', 'left'),
+        piece('kinds-planet', S.never, 'question', 'left', { open: true }),
       ],
       more: MORE.kinds,
     },

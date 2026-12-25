@@ -53,12 +53,16 @@
       "tagline": "Černé díry, kterých si nikdo nevšiml",
       "toy": {
         "label": "Vyhledat ji",
-        "done": "Prozradí ji jen světlo, které ohýbá."
+        "done": "Tady je: ohýbá světlo za sebou. Bez společníka by ji nic jiného neprozradilo."
       }
     }
   },
   "facts": {
     "hole-what": "Černá díra přitahuje tak silně, že neuteče <big>ani světlo</big>.",
+    "hole-why": {
+      "title": "Co udrží i světlo?",
+      "text": "Aby raketa opustila Zemi, potřebuje 11 kilometrů za sekundu. Kdybyste Zemi zmáčkli do menší koule, byl by povrch blíž k celé její hmotě. Tam táhne víc a musíte být rychlejší. Jednou už je i světlo moc pomalé. Světlo nic neváží, jenže gravitace nejen táhne, ona <glow>ohýbá sám prostor</glow> a světlo ten ohyb musí sledovat. V černé díře se každá cesta stáčí dovnitř. Většinou jde o jádra těžkých hvězd, která se zhroutila."
+    },
     "hole-horizon": {
       "front": "Kde začíná?",
       "back": "Na <big>horizontu událostí</big>. Jeho překročení byste vůbec nepocítili. Cesta zpátky by ale už nevedla."
@@ -67,46 +71,45 @@
       "front": "Žhavý disk",
       "back": "Plyn na cestě dovnitř. Tře se a září. Ta část <glow>nad</glow> dírou je ve skutečnosti za ní: díra ohne její světlo přes vršek."
     },
-    "hole-size": {
-      "title": "Malé i obrovské",
-      "text": "Některé černé díry váží jako pár <glow>hvězd</glow>. Jiné jako <glow>miliardy</glow> hvězd."
+    "fall-how": "Blízko díry by vás gravitace táhla za <big>nohy</big> mnohem víc než za <big>hlavu</big>. Natáhla by vás do délky.",
+    "fall-jets": "Dovnitř nespadne všechno. Část plynu hranici nikdy nepřekročí: odletí ve <glow>dvou výtryscích</glow> skoro rychlostí světla.",
+    "fall-why": {
+      "title": "Proč nohy víc než hlavu?",
+      "text": "Čím blíž něco je, tím víc gravitace táhne. Na Zemi máte nohy k zemi blíž než hlavu, ale proti velikosti planety to není nic. Černá díra je na svou váhu maličká. V její blízkosti udělá <glow>jediný metr obrovský rozdíl</glow>. Nohy hlavě utíkají a tělo už nic neudrží pohromadě."
     },
     "fall-word": {
       "front": "Má to nějaké jméno?",
       "back": "Má a astronomové ho používají zcela vážně: <big>špagetifikace</big>."
     },
-    "fall-how": "Blízko díry by vás gravitace táhla za <big>nohy</big> mnohem víc než za <big>hlavu</big>. Natáhla by vás do délky.",
-    "fall-aside": "V dostatečné vzdálenosti se nic z toho neděje.",
-    "fall-jets": "Nespadne tam všechno. Část plynu vystřelí pryč ve dvou výtryscích, <glow>skoro tak rychle jako světlo</glow>.",
-    "calm-sun": {
-      "front": "A kdyby se jí stalo naše Slunce?",
-      "back": "Země by ji obíhala <big>úplně stejně</big>. Stejná hmota, stejný tah. Jen by byla velká tma a zima."
-    },
     "calm-suck": "Černé díry nic <big>nevysávají</big>. Potíže má jen to, co se dostane příliš blízko.",
+    "calm-why": {
+      "title": "A kdyby se jí stalo naše Slunce?",
+      "text": "Země by ji obíhala <glow>úplně stejně</glow>. Jak silně nás něco přitahuje, záleží jen na hmotnosti a na vzdálenosti, ne na tom, do jak malého prostoru je to zmáčknuté. Slunce by mělo stejnou hmotnost a bylo by stejně daleko. Nic by nás tedy dovnitř netáhlo. Jen by byla velká tma a zima. Nebezpečná je černá díra jen úplně zblízka, tam, kde by obyčejná hvězda už dávno měla povrch."
+    },
+    "heart-stars": "Astronomové celé roky sledovali, jak uprostřed naší galaxie hvězdy krouží kolem <big>něčeho tmavého</big>.",
+    "heart-why": {
+      "title": "Jak může rychlost prozradit váhu?",
+      "text": "Čím víc něco táhne, tím rychleji kolem toho musíte kroužit, abyste nespadli dovnitř. Z <glow>rychlosti hvězdy a velikosti její dráhy</glow> se tedy dá spočítat, co obíhá. Tady jsou to přes 4 miliony Sluncí v prostoru menším než dráha Merkuru. Tolik hvězd by se tam nevešlo a svítily by. Zbývá jedině černá díra."
+    },
     "heart-mass": {
       "number": "4,3 milionu",
       "text": "Sluncí. Tolik váží černá díra uprostřed Mléčné dráhy."
     },
-    "heart-stars": {
-      "front": "Jak jsme ji našli?",
-      "back": "Sledovali jsme, jak hvězdy krouží kolem <big>něčeho tmavého</big>. Z jejich rychlosti jsme spočítali, jak je to těžké."
-    },
     "heart-far": "Je <big>26 000 světelných let</big> daleko. Nás nijak neohrožuje.",
     "photo-when": "V roce 2019 jsme jednu viděli <big>poprvé</big>: M87*, obra 55 milionů světelných let odsud.",
-    "photo-how": {
-      "front": "Který dalekohled to dokáže?",
-      "back": "Sám žádný. Dalekohledy <big>po celém světě</big> se dívaly zároveň a fungovaly jako jeden velký jako Země."
+    "photo-why": {
+      "title": "Proč je k tomu potřeba celá Země?",
+      "text": "Čím širší dalekohled, tím jemnější podrobnosti. Na tenhle obrázek by musel být široký jako naše planeta. Zrcadlo ale nemusí být celé. Podrobnosti prozradí <glow>nepatrné zpoždění</glow>, s jakým vlna dorazí k jednomu a ke druhému okraji. Dalekohledy na několika kontinentech proto nahrály stejné rádiové vlny, každý s atomovými hodinami. Počítač je po dvojicích porovnal a spočítal, odkud která vlna přišla. Čím víc dvojic, tím míň mezer v obrázku."
     },
     "photo-shadow": "Tmavá skvrna je její <glow>stín</glow>. Je asi dvakrát větší než díra sama.",
     "asleep-gaia": "V prosinci 2026 našla mise Gaia najednou <big>23 spících černých děr</big>. Nic do nich nepadá, a tak nic nezáří.",
-    "asleep-how": {
-      "front": "Jak najít něco černého ve tmě?",
-      "back": "Podle průvodce. Prozradí ji hvězda, která <big>krouží kolem ničeho</big>."
+    "asleep-why": {
+      "title": "Jak se ve tmě hledá něco černého?",
+      "text": "Podle společníka. Družice Gaia znovu a znovu měří, kde hvězdy jsou. Některé <glow>opisují smyčku</glow>, jako by s někým tančily, jenže nikdo tam není vidět. Ze smyčky se dá spočítat, jak těžký je partner. Když váží jako mnoho Sluncí, a přitom nesvítí, musí to být černá díra."
     },
-    "bend-real": "Černé díry světlo opravdu ohýbají. Proto je kolem M87* prstenec při pohledu z kterékoli strany.",
-    "hole-made": {
-      "title": "Kde se berou",
-      "text": "Když umře hvězda víc než 20krát hmotnější než Slunce, její jádro se zhroutí samo do sebe. Nic už to nezastaví."
+    "hole-size": {
+      "title": "Malé i obří",
+      "text": "Některé černé díry váží jako pár <glow>hvězd</glow>. Jiné jako <glow>miliardy</glow> hvězd."
     },
     "hole-quasars": {
       "title": "Kvasary: nejjasnější tma",
@@ -167,7 +170,8 @@
     "asleep-wake": {
       "title": "Opak kvasaru",
       "text": "Černá díra září, jen dokud do ní něco padá. Když jí dojde potrava, zhasne."
-    }
+    },
+    "bend-real": "Černé díry světlo opravdu ohýbají. Proto je kolem M87* prstenec při pohledu z kterékoli strany."
   },
   "game": {
     "title": "Ohyb světla",

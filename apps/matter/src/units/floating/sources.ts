@@ -8,4 +8,8 @@ export const S = {
   ucf: source('University Physics: Superconductors', 'https://pressbooks.online.ucf.edu/osuniversityphysics2/chapter/superconductors/'),
   ebsco: source('EBSCO: Superconductors', 'https://www.ebsco.com/research-starters/physics/superconductors/'),
   room: source('Room-temperature superconductivity', 'https://arxiv.org/pdf/cond-mat/0606187'),
+  resistivityResistance: source('OpenStax University Physics: Resistivity and Resistance', 'https://openstax.org/books/university-physics-volume-2/pages/9-3-resistivity-and-resistance'),
+  doeSuper: source('US Department of Energy: Superconductivity', 'https://www.energy.gov/science/doe-explainssuperconductivity'),
+  superconductivity: source('OpenStax University Physics: Superconductivity', 'https://openstax.org/books/university-physics-volume-3/pages/9-8-superconductivity'),
+  nobel87: source('Nobel Prize 1987: Superconductivity in ceramics', 'https://www.nobelprize.org/prizes/physics/1987/press-release/'),
 } as const;

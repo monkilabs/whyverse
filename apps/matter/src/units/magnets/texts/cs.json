@@ -42,38 +42,49 @@
     }
   },
   "facts": {
-    "spins-tiny": "Každý elektron je <big>maličký magnet</big>. V železe se <glow>všechny shodnou na jednom směru</glow> a jejich síly se sečtou.",
+    "spins-tiny": "Každý elektron je <big>maličký magnet</big>. V železe se jich <glow>celé davy shodnou na jednom směru</glow> a jejich síly se sečtou.",
+    "spins-why": {
+      "title": "Proč se v železe shodnou?",
+      "text": "Ve většině atomů jsou elektrony ve dvojicích, jeden míří nahoru a druhý dolů, a tak se vyruší. Atom železa má <glow>pár elektronů bez partnera</glow>, a proto je každý atom malý magnet. A proč se shodnou sousedé? Podle zákona přírody nemůžou být dva elektrony, které míří stejně, na stejném místě. Drží si proto větší odstup a míň se odpuzují. To šetří energii. Ve většině kovů mají navrch jiné vlivy. V železe vyhraje tenhle."
+    },
     "spins-hot": {
       "front": "Dá se magnet vypnout?",
       "back": "Ano, teplem. Při 770 °C se v železe všechno třese tak, že se elektrony přestanou shodovat. A je po magnetismu."
     },
-    "spins-copper": "V mědi jsou elektrony ve dvojicích a každá dvojice se navzájem vyruší. Měď proto magnet nezajímá.",
+    "half-whole": "Když magnet rozříznete, nedostanete severní a jižní pól. Dostanete <big>dva celé magnety</big>.",
+    "half-why": {
+      "title": "Kde se vzaly nové póly?",
+      "text": "Byly tam celou dobu. Magnet se neskládá ze severní a jižní půlky. Skládá se z <glow>nespočtu malých magnetů</glow>, které míří stejným směrem: z elektronů. Uprostřed sedí sever každého u jihu dalšího, takže není nic vidět. Jen na koncích jedna strana zbude. Kdekoli ho rozříznete, vyrobíte dva nové konce. A sever i jih má dokonce i jediný elektron."
+    },
+    "patches-grow": "Železo je plné malých oblastí a každá míří jinam. Vedle silného magnetu ty, které s ním souhlasí, <big>rostou</big>, až je <glow>z hřebíku taky magnet</glow>.",
+    "patches-why": {
+      "title": "Proč není magnet každé železo?",
+      "text": "Sousedé se shodnou. Kdyby se ale shodl celý hřebík, měl by kolem sebe silné pole a to také stojí energii. Železo se proto <glow>rozdělí na oblasti</glow>, které míří všemi směry, a zvenku se vyruší. Silný magnet rovnováhu nakloní: atomy na hranicích se otočí a přidají se k oblastem, které s ním souhlasí. Hřebík teď táhne. Když magnet oddálíte, hranice sklouznou zpátky. V magnetu na lednici uvíznou."
+    },
+    "earth-compass": "<big>I Země je magnet.</big> Střelka kompasu je malý magnet a <glow>otočí se tak, aby s tím velkým souhlasila</glow>.",
+    "earth-why": {
+      "title": "Co dělá ze Země magnet?",
+      "text": "Velký kus magnetického železa ne: hluboko dole je na to moc horko. Magnet se ale dá udělat ještě jinak, elektřinou. Kolem každého proudu je <glow>magnetické pole</glow>, prostor, ve kterém umí otočit kompasem. A když se kov pohybuje polem, rozběhne se v něm proud. Kolem středu Země se pohybuje tekutý kov. Na začátek stačilo slabé pole. Vyrobilo proud, proud pole zesílil a od té doby se navzájem udržují."
+    },
+    "earth-current": {
+      "front": "Co mají magnety společného s elektřinou?",
+      "back": "Jsou to dvě strany jedné věci. Proud vytvoří magnet a magnet v pohybu vytvoří proud."
+    },
+    "spins-copper": {
+      "title": "A co měď?",
+      "text": "V mědi jsou elektrony ve dvojicích a každá dvojice se navzájem vyruší. Měď proto magnet nezajímá."
+    },
     "spins-others": {
       "title": "Každý kov má svou hranici",
       "text": "Nikl přestane být magnetický při 358 °C, kobalt až při 1 115 °C."
-    },
-    "half-whole": "Když magnet rozříznete, nedostanete severní a jižní pól. Dostanete <big>dva celé magnety</big>.",
-    "half-alone": {
-      "front": "Existuje severní pól sám o sobě?",
-      "back": "Ať jsou kousky jakkoli malé, vždycky mají oba póly. Až po jediný elektron, i ten má sever a jih."
     },
     "half-metals": {
       "title": "Vzácné nadání",
       "text": "Železo, nikl a kobalt to umějí. Většina ostatních kovů si magnetu nevšimne."
     },
-    "patches-grow": "Železo je plné malých oblastí a každá míří jinam. Vedle silného magnetu ty, které s ním souhlasí, <big>rostou</big>, až je <glow>z hřebíku taky magnet</glow>.",
-    "patches-stay": {
-      "front": "Proč magnet na ledničce vydrží?",
-      "back": "V některých materiálech se oblasti po odchodu silného magnetu už nevrátí. Řád v nich zůstane."
-    },
     "patches-forge": {
       "title": "Jde to i jinak",
       "text": "Zahřejte železo nad 770 °C a nechte ho chladnout vedle silného magnetu. Elektrony se při chladnutí srovnají podle něj."
-    },
-    "earth-compass": "<big>I Země je magnet.</big> Střelka kompasu je malý magnet a <glow>otočí se tak, aby s tím velkým souhlasila</glow>.",
-    "earth-current": {
-      "front": "Co mají magnety společného s elektřinou?",
-      "back": "Jsou to dvě strany jedné věci. Proud vytvoří magnet a magnet v pohybu vytvoří proud."
     },
     "earth-magnetars": {
       "title": "Nejsilnější magnety vůbec",

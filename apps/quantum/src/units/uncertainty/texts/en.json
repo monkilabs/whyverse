@@ -35,25 +35,24 @@
   },
   "facts": {
     "trade-rule": "The better one knows <big>where</big> something is, the less one can know <big>how fast</big> it moves. And the other way round.",
-    "trade-who": {
-      "front": "Who found that out?",
-      "back": "<big>Werner Heisenberg</big>, in 1927. It is called the uncertainty principle."
+    "trade-why": {
+      "title": "Why can’t it have both?",
+      "text": "Because it is a wave. How fast it moves is written in the length of the wave. To read a length, one needs <glow>many crests in a row</glow>, and then the wave is long and is everywhere at once. To be in one place, it must be a short burst, and in a short burst there is no clear length to read. It is the same with sound: a long tone has a clear pitch, a bang has none."
     },
     "trade-aside": "It is not a gap in our knowledge. An electron <glow>simply doesn’t have</glow> an exact place and an exact speed at the same time.",
     "photo-idea": "A quick photo shows sharply <big>where</big> a ball is, but not where it’s going. A slow one shows <big>the way</big>, but not the place. It’s a little like that.",
-    "photo-but": {
-      "title": "Where the comparison ends",
-      "text": "With a ball, a better camera is enough. With an electron, <glow>no camera helps</glow>. Nature itself is blurred there."
+    "photo-why": {
+      "title": "Is it just a bad camera?",
+      "text": "Here the comparison ends. A ball does have an exact place and an exact speed, and a better camera shows both. With an electron <glow>no camera helps</glow>, because there is nothing sharp to photograph. The blur isn’t a fault of the picture. It is what the electron is like."
     },
-    "jail-wild": "Lock an electron into a tiny box and it goes <big>wild</big>. We know so well where it is that its speed can be almost anything.",
-    "jail-atoms": {
-      "front": "What is that good for?",
-      "back": "It keeps the world standing. It is one reason why electrons <big>don’t fall into the core</big>. Without it, atoms would collapse."
+    "jail-wild": "Lock an electron into a tiny box, and it <big>goes wild</big>. The smaller the box, the faster it races about.",
+    "jail-why": {
+      "title": "Why does a small box make it fast?",
+      "text": "The electron’s wave has to fit into the box. The smaller the box, the shorter the wave, and <glow>a short wave means high speed</glow>. So an electron can never sit still in a corner. That is what keeps atoms from collapsing. The core pulls the electron in, but the closer it gets, the tighter the space and the wilder it becomes. At some point the two are in balance. That is why atoms are as large as they are, and why you don’t shrink."
     },
-    "squeeze-real": "The rule holds for everything, for footballs too. Only for them the blur is far smaller than an atom, so nobody has ever noticed it.",
-    "trade-wave": {
-      "title": "It comes from the wave",
-      "text": "A long, even wave has a clear direction but no exact place. A short burst has a place but no clear direction. Particles are both."
+    "trade-who": {
+      "title": "Who found that out?",
+      "text": "<glow>Werner Heisenberg</glow>, in 1927. It is called the uncertainty principle."
     },
     "trade-planck": {
       "title": "The smallest step in nature",
@@ -74,7 +73,8 @@
     "jail-chips": {
       "title": "Trouble in small chips",
       "text": "The parts of computer chips are now so small that electrons no longer stay where engineers want them."
-    }
+    },
+    "squeeze-real": "The rule holds for everything, for footballs too. Only for them the blur is far smaller than an atom, so nobody has ever noticed it."
   },
   "game": {
     "title": "Squeeze it",

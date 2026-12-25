@@ -41,41 +41,58 @@
   },
   "facts": {
     "led-direct": "V LED se elektřina mění <big>rovnou na světlo</big>. Elektron spadne na volné místo v krystalu a <glow>energie odletí jako záblesk</glow>.",
+    "led-why": {
+      "title": "Proč z pádu vznikne světlo?",
+      "text": "LED má dvě vrstvy. V jedné elektrony přebývají, ve druhé jsou prázdná místa. Baterie je tlačí k sobě a elektron spadne do prázdného místa. Tam má míň energie než předtím a zbytek musí někam pryč. Ve většině materiálů se po malých krocích vsákne jako teplo. V těchhle krystalech <glow>žádný mezikrok není</glow>, a tak odletí naráz, jako jedna porce světla. Čím hlubší pád, tím větší porce, a to je barva: malá je červená, velká modrá."
+    },
     "led-hours": {
       "number": "100 000 hodin",
       "text": "dokáže LED svítit. Stará žárovka vydržela asi 1 000."
     },
     "led-bulb": "Za stejnou elektřinu dají ty nejlepší LED skoro dvacetkrát víc světla než žárovka.",
-    "led-tube": {
-      "title": "Co bylo mezi nimi",
-      "text": "Zářivka svítí asi 10 000 hodin. To je desetkrát déle než žárovka a desetina toho, co LED."
-    },
     "white-three": "Červená, zelená a modrá dají dohromady <big>bílou</big>. Teprve když někdo vyrobil jasnou modrou LED, mohly být z krystalů i <glow>lampy u nás doma</glow>.",
+    "white-why": {
+      "title": "Co bylo na modré tak těžké?",
+      "text": "Modré světlo chodí po větších porcích než červené, elektron tedy musí spadnout hlouběji. Krystal na to je nitrid galia. Krystal se pěstuje na jiném, atom po atomu, a kopíruje vzor pod sebou. Pro tenhle <glow>se žádný podklad nehodil</glow>. Rostl křivě a plný chyb a v chybách se energie ztratí jako teplo. Trvalo skoro třicet let, než mezi ně někdo dal tenkou vrstvu, která rozdíl vyrovná. Od roku 1992 modrá jasně svítí a lampám stačí mnohem míň elektřiny. V roce 2014 za to byla Nobelova cena."
+    },
     "white-quarter": {
       "front": "Proč na tom tolik záleží?",
       "back": "V roce 2014 padla na svícení asi čtvrtina veškeré elektřiny na světě. Co lampa ušetří tady, ušetří všude."
     },
-    "white-prize": {
-      "title": "Tři vynálezci",
-      "text": "Jasnou modrou LED vyrobili Isamu Akasaki, Hiroši Amano a Šúdži Nakamura. V roce 2014 za ni dostali Nobelovu cenu."
-    },
     "eye-back": "Funguje to i <big>obráceně</big>. Světlo dopadne na krystal a vyrazí z něj elektrony. Foťák je bod po bodu <glow>spočítá</glow> a má obrázek.",
+    "eye-why": {
+      "title": "Jak je počítá?",
+      "text": "Čip je rozdělený na miliony malých jamek, jednu pro každý bod obrázku. Čím víc světla do jamky dopadne, tím <glow>víc elektronů se v ní nasbírá</glow>. Pak si je jamky předávají jako kbelíky v řadě lidí a na kraji se spočítají. Vyjde z toho řada čísel a tu počítač uloží, pošle a zase z ní udělá obrázek. Film tím přestal být potřeba."
+    },
     "eye-ccd": "První takové elektronické oko se jmenovalo CCD. Willard Boyle a George Smith za něj v roce 2009 dostali Nobelovu cenu.",
-    "eye-solar": {
-      "title": "I na střeše",
-      "text": "Solární panel dělá totéž. Každá dost silná porce světla rozhýbe elektron a z toho je proud."
+    "fibre-inside": "Světlo běží skleněným vláknem, projde každou zatáčkou a <big>nedostane se ven</big>. Kde narazí na stěnu pod malým úhlem, funguje stěna <glow>jako zrcadlo</glow>.",
+    "fibre-why": {
+      "title": "Co na tom bylo těžké?",
+      "text": "Sklo světlo pohlcovalo. Po 20 metrech z něj zbylo jedno procento. V roce 1966 Charles Kao zjistil proč: nemohlo za to sklo samo, ale <glow>nečistoty v něm</glow>. O pár let později vznikla první čistá vlákna. Dnes po celém kilometru zbývá 95 procent světla. Zprávy jsou jednoduché: záblesk je jednička, tma nula, a to miliardkrát za sekundu. Kao za to v roce 2009 dostal Nobelovu cenu."
+    },
+    "led-tube": {
+      "title": "Co bylo mezi nimi",
+      "text": "Zářivka svítí asi 10 000 hodin. To je desetkrát déle než žárovka a desetina toho, co LED."
+    },
+    "white-who": {
+      "title": "Tři lidé, kteří za tím stojí",
+      "text": "Isamu Akasaki a Hiroši Amano našli v roce 1986 tu vrstvu mezi. Šúdži Nakamura k ní o pár let později našel jinou cestu. O cenu se podělili všichni tři."
+    },
+    "white-luck": {
+      "title": "Druhá vrstva chtěla štěstí",
+      "text": "LED potřebuje i vrstvu s prázdnými místy a ta v tomhle krystalu nefungovala. Na konci 80. let si Akasaki a Amano všimli, že krystal pod elektronovým mikroskopem svítí víc. Jeho paprsek vrstvu opravil."
     },
     "fibre-length": {
-      "number": "1 miliarda km",
-      "text": "skleněných vláken leželo po světě už v roce 2009. To je 25 000krát kolem Země. A každou hodinu přibyly tisíce kilometrů."
-    },
-    "fibre-inside": {
-      "front": "Proč světlo neuteče?",
-      "back": "Když narazí na stěnu skla pod plochým úhlem, chová se stěna jako zrcadlo. Světlo tak zůstane uvnitř i v zatáčce."
+      "title": "25 000krát kolem Země",
+      "text": "V roce 2009 leželo po světě miliarda kilometrů skleněného vlákna. Každou hodinu přibývaly tisíce kilometrů."
     },
     "fibre-first": {
       "title": "První kilometr",
       "text": "První dost čiré skleněné vlákno dlouhé kilometr vzniklo v roce 1971."
+    },
+    "eye-solar": {
+      "title": "I na střeše",
+      "text": "Solární panel dělá totéž. Každá dost silná porce světla rozhýbe elektron a z toho je proud."
     },
     "fibre-single": {
       "title": "Když záleží na každém fotonu",

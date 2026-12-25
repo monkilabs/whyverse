@@ -39,15 +39,19 @@
   },
   "facts": {
     "between-half": "Metal lets electricity through, glass doesn’t. Silicon is <big>somewhere in between</big>. That sounds weak, but it means that <glow>we can decide</glow>.",
+    "between-why": {
+      "title": "Why does metal conduct and glass not?",
+      "text": "A current is electrons on the move. In a metal, some electrons belong to no atom and <glow>walk around freely</glow>. In glass, each one is tied up in a bond. In silicon they are tied up too, but only loosely. Now comes the trick: swap a very few of the silicon atoms for arsenic. Arsenic brings five electrons, and only four are needed. The fifth is free. So people decide how well the crystal conducts."
+    },
     "between-bond": {
       "front": "What do we see here?",
       "back": "A crystal of silicon. Each atom has four electrons to share, and so it holds on to four neighbours."
     },
-    "between-sand": {
-      "title": "There is plenty of it",
-      "text": "In the Earth’s crust, only one element is more common than silicon."
-    },
     "gate-tap": "This is <big>a transistor</big>. A small voltage at the gate decides whether a larger current <glow>flows or not</glow>.",
+    "gate-why": {
+      "title": "How does it open without moving?",
+      "text": "Between the way in and the way out lies a strip of silicon that has hardly any free electrons, so no current can pass. Above the strip sits the gate, kept apart by a thin layer that doesn’t conduct. A positive voltage on the gate <glow>pulls electrons into the strip</glow>, and now it conducts. Take the voltage away, and they are gone. Nothing moves but electrons. That is why it can be so fast and so small."
+    },
     "gate-fast": {
       "number": "Billions of times",
       "text": "a second it can open and close in a modern chip."
@@ -56,29 +60,44 @@
       "front": "How does a switch do sums?",
       "back": "Open is a one, closed is a zero. Put two in a row, and current flows only when both are open. That is already a small decision, and a chip makes billions of them."
     },
-    "gate-leak": {
-      "title": "When the tap drips",
-      "text": "In the smallest parts of a chip, electrons slip through walls that should stop them. That limits how small chips can get."
-    },
     "chip-nail": "On a chip the size of a <big>fingernail</big> there are <glow>tens of billions</glow> of transistors.",
+    "chip-why": {
+      "title": "Who builds billions of them?",
+      "text": "Nobody builds them one by one. They are <glow>printed with light</glow>. A silicon disc gets a coat that changes where light falls on it. Then the pattern is projected onto it, much smaller than the original, like a slide show in reverse. Where the light fell, material is etched away or added. Dozens of layers later, billions of transistors are finished at once. That is why each one costs almost nothing."
+    },
     "chip-atoms": {
       "number": "15 atoms",
       "text": "That is how narrow the smallest parts of the newest ones are: about three nanometres."
     },
-    "chip-most": "People have never made so many of anything. Trillions come out of the factories every year.",
-    "chip-phone": {
-      "title": "In your pocket",
-      "text": "The chip of a phone can have up to 30 billion transistors."
-    },
     "first-hand": "The first transistor was <big>more than a centimetre tall</big>: two gold contacts pressed onto <glow>a piece of germanium</glow>.",
+    "first-why": {
+      "title": "How can a signal get stronger?",
+      "text": "It doesn’t grow by itself. The weak signal only <glow>turns a tap</glow>, and behind the tap is a battery whose strong current copies every move. Before, that took large, hot glass tubes. The idea was to do it inside a crystal. Two gold contacts were pressed onto it, almost touching. A small current through the first changes the crystal around it. That decides how much current gets through the second. So a whisper becomes a voice in a loudspeaker."
+    },
     "first-hundred": {
       "front": "What could it do?",
       "back": "A faint signal went in, and it came out about a hundred times stronger."
     },
     "first-prize": "John Bardeen, Walter Brattain and William Shockley received the Nobel Prize for it in 1956.",
+    "between-sand": {
+      "title": "There is plenty of it",
+      "text": "In the Earth’s crust, only one element is more common than silicon."
+    },
+    "chip-most": {
+      "title": "More than anything else",
+      "text": "People have never made so many of anything. Trillions come out of the factories every year."
+    },
+    "chip-phone": {
+      "title": "In your pocket",
+      "text": "The chip of a phone can have up to 30 billion transistors."
+    },
     "first-tubes": {
       "title": "What came before",
       "text": "Before, glowing glass tubes did this work. Transistors have nothing that has to glow, so they are faster, last longer and need less power."
+    },
+    "gate-leak": {
+      "title": "When the tap drips",
+      "text": "In the smallest parts of a chip, electrons slip through walls that should stop them. That limits how small chips can get."
     },
     "game-logic": "A chip does nothing else: transistors as switches, one behind the other and side by side."
   },

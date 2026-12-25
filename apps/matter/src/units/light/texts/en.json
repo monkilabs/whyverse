@@ -41,41 +41,58 @@
   },
   "facts": {
     "led-direct": "In an LED, electricity turns <big>straight into light</big>. An electron drops into an empty place in the crystal, and <glow>the energy flies off as a flash</glow>.",
+    "led-why": {
+      "title": "Why does falling make light?",
+      "text": "An LED has two layers. One has electrons to spare, the other empty places. A battery pushes them together, and electrons drop into the empty places. There they have less energy, and the rest must go somewhere. In most materials it seeps away as heat, in many small steps. In these crystals <glow>there is no step in between</glow>, so it leaves all at once, as one portion of light. The deeper the drop, the larger the portion: small ones are red, large ones blue."
+    },
     "led-hours": {
       "number": "100,000 hours",
       "text": "is how long an LED can shine. An old light bulb managed about 1,000."
     },
     "led-bulb": "For the same electricity, the best LEDs give almost twenty times as much light as a light bulb.",
-    "led-tube": {
-      "title": "What came in between",
-      "text": "A fluorescent lamp shines for about 10,000 hours. That is ten times as long as a light bulb, and a tenth of an LED."
-    },
     "white-three": "Red, green and blue together make <big>white</big>. Only when somebody made a bright blue LED could <glow>the lamps in our homes</glow> be made of crystals too.",
+    "white-why": {
+      "title": "What was so hard about blue?",
+      "text": "Blue light comes in larger portions than red, so electrons must drop deeper. The crystal for that is gallium nitride. A crystal grows on another one and copies the pattern below. For this one <glow>no base fitted</glow>. It grew full of faults, and there the energy is lost as heat. After almost thirty years, somebody put a thin layer in between that evens out the difference. Since 1992, blue shines brightly, and lamps need far less electricity. In 2014 that won the Nobel Prize."
+    },
     "white-quarter": {
       "front": "Why does that matter so much?",
       "back": "In 2014, about a quarter of all electricity in the world went into lighting. Whatever a lamp saves there, it saves everywhere."
     },
-    "white-prize": {
-      "title": "Three inventors",
-      "text": "Isamu Akasaki, Hiroshi Amano and Shuji Nakamura made the bright blue LED, and received the Nobel Prize for it in 2014."
-    },
     "eye-back": "It works <big>backwards</big> too. Light falls on a crystal and knocks electrons loose. The camera <glow>counts them</glow>, dot by dot, and has a picture.",
+    "eye-why": {
+      "title": "How does it count them?",
+      "text": "The chip is divided into millions of tiny wells, one for each dot of the picture. The more light falls on a well, the <glow>more electrons gather in it</glow>. Afterwards they are passed on from well to well, like buckets in a chain, and counted at the edge. The result is a list of numbers, and a computer can keep it, send it and turn it back into a picture. That made film unnecessary."
+    },
     "eye-ccd": "The first electronic eye of this kind was called a CCD. Willard Boyle and George Smith won the Nobel Prize for it in 2009.",
-    "eye-solar": {
-      "title": "On the roof too",
-      "text": "A solar panel does the same. Each portion of light that is strong enough sets an electron moving, and that makes the current."
+    "fibre-inside": "Light runs through a thread of glass, round every bend, and <big>doesn’t get out</big>. Where it meets the wall at a flat angle, the wall works <glow>like a mirror</glow>.",
+    "fibre-why": {
+      "title": "What was so hard about it?",
+      "text": "Glass swallowed the light. After 20 metres, only one percent was left. In 1966 Charles Kao found the reason: it wasn’t the glass itself, but <glow>dirt in the glass</glow>. A few years later, the first pure fibres were drawn. Today 95 percent of the light is still there after a whole kilometre. The messages are simple: a flash is a one, no flash is a zero, billions of times a second. Kao got the Nobel Prize for it in 2009."
+    },
+    "led-tube": {
+      "title": "What came in between",
+      "text": "A fluorescent lamp shines for about 10,000 hours. That is ten times as long as a light bulb, and a tenth of an LED."
+    },
+    "white-who": {
+      "title": "Three people behind it",
+      "text": "Isamu Akasaki and Hiroshi Amano found the layer in between in 1986. Shuji Nakamura found another way to it a few years later. The three shared the prize."
+    },
+    "white-luck": {
+      "title": "The second layer took luck",
+      "text": "An LED needs a layer with empty places too, and in this crystal it wouldn’t work. At the end of the 1980s, Akasaki and Amano noticed that the crystal glowed more brightly under their electron microscope. Its beam had cured the layer."
     },
     "fibre-length": {
-      "number": "1 billion km",
-      "text": "of glass fibre lay around the world in 2009, enough to go round it 25,000 times. Every hour, thousands of kilometres were added."
-    },
-    "fibre-inside": {
-      "front": "Why doesn’t the light get out?",
-      "back": "When it meets the wall of the glass at a flat angle, the wall works like a mirror. So it stays inside, even in a bend."
+      "title": "Round the Earth 25,000 times",
+      "text": "In 2009, a billion kilometres of glass fibre lay around the world. Every hour, thousands of kilometres were added."
     },
     "fibre-first": {
       "title": "The first kilometre",
       "text": "The first glass fibre that was a kilometre long and clear enough was made in 1971."
+    },
+    "eye-solar": {
+      "title": "On the roof too",
+      "text": "A solar panel does the same. Each portion of light that is strong enough sets an electron moving, and that makes the current."
     },
     "fibre-single": {
       "title": "When every photon counts",

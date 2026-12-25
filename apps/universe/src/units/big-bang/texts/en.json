@@ -60,6 +60,11 @@
     }
   },
   "facts": {
+    "bang-hot": "At the start, everything was unbelievably <big>hot and dense</big>. There were no stars and no atoms, only energy.",
+    "bang-why": {
+      "title": "How do we know?",
+      "text": "The galaxies drift apart, and the farther away they are, the faster. Now <glow>play that film backwards</glow>: everything comes together. From the speed one can work out when that was. There is a second trace, too. Something so hot must have glowed, and the glow can’t have gone anywhere. In the 1960s, two astronomers found it by accident, faint and cold, coming from every direction in the sky."
+    },
     "bang-age": {
       "number": "13.8",
       "text": "billion years ago, the universe began to grow. It has never stopped."
@@ -68,40 +73,50 @@
       "front": "Where did it happen?",
       "back": "<big>Everywhere.</big> It was no explosion at one place. All places were close together, then space grew between them. It happened right where you are, too."
     },
-    "bang-hot": "At the start, everything was unbelievably <big>hot and dense</big>. There were no stars and no atoms, only energy.",
     "soup-second": "After one second, the universe was a <big>glowing soup</big> of tiny particles. Light could not get through it.",
+    "soup-why": {
+      "title": "Why only the two lightest elements?",
+      "text": "To join, cores have to hit each other hard, and that takes great heat. At first it was even too hot: whatever joined was torn apart again. After about three minutes it was <glow>just right</glow>, and hydrogen joined into helium. But space kept growing, and the soup got cooler and thinner. Minutes later it was all over. Heavier atoms, such as carbon and iron, came much later, out of stars."
+    },
     "soup-minutes": {
       "front": "What formed first?",
       "back": "The cores of the lightest atoms: <big>hydrogen and helium</big>. It took only a few minutes. Every glass of water still holds hydrogen from back then."
     },
     "glow-when": "After about <big>380,000 years</big> it was cool enough for atoms. The fog cleared, and light flew free for the first time.",
+    "glow-why": {
+      "title": "What was the fog?",
+      "text": "Loose electrons. It was still too hot for them to stay with a core, and light <glow>bounces off loose electrons</glow>, like headlights in fog. When it had cooled to about 3,000 degrees, the cores could hold on to them. They became atoms, and atoms let this light pass. Since then space has grown a thousandfold and has stretched the light with it. Once it was a warm glow, and now it is a faint radio hiss."
+    },
     "glow-now": {
       "front": "Where is that light now?",
       "back": "Here. All around us. It has cooled to <big>−270 °C</big>, so our eyes can’t see it. Special telescopes can."
     },
     "glow-spots": "The spots are tiny differences in heat. Later, galaxies grew out of them. So this is the <glow>seed of everything</glow> we see today.",
-    "dawn-dark": {
-      "number": "200 million",
-      "text": "years long, the universe was dark. There was gas, but nothing that shone."
-    },
     "dawn-hebe": "In December 2026, the Webb telescope found signs of what may be <big>some of the very first stars</big>. They shone about 440 million years after the start.",
+    "dawn-why": {
+      "title": "How does one recognise a first star?",
+      "text": "By what is missing. In the beginning there was only hydrogen and helium, so the first stars were made of nothing else. Carbon, iron and the rest came out of stars when they exploded. So every later star has a trace of it. Each element <glow>leaves lines of its own in the light</glow>, like a fingerprint, and one looks for light without those of carbon or iron. Such stars could still be born quite late, in corners that no explosion had reached."
+    },
     "dawn-when": {
       "front": "When did the first one light up?",
       "back": "Maybe after 100 million years, maybe later. Scientists say it openly: <big>we don’t really know</big>."
     },
     "far-mom": "The most distant galaxy we know is called <big>MoM-z14</big>. We see it as it was only 280 million years after the Big Bang.",
-    "far-red": {
-      "front": "Why does it look so red?",
-      "back": "Its light has been on its way for so long that <big>space has stretched</big> it. Blue turns red, and red turns into heat that only telescopes like Webb can see."
+    "far-why": {
+      "title": "Why does it look so red?",
+      "text": "Not because it is red. Its stars were hot and blue. But light is a wave, and while this one was on its way, <glow>space grew</glow> and stretched it. Longer waves look redder. Blue turned into red, and red into heat, which only telescopes like Webb can see. The more a galaxy’s light has been stretched, the longer it has been travelling. So the reddest dots are the oldest pictures, and that is how one finds them."
     },
     "end-stars": "Every star runs out of fuel. The last red dwarfs will go out <big>trillions of years</big> from now. Then it gets dark.",
+    "end-why": {
+      "title": "What decides it?",
+      "text": "A tug-of-war. The gravity of everything there is pulls space together. Something else drives it apart. Nobody knows what it is, so it is simply called <glow>dark energy</glow>. As far as we know, it belongs to space itself: where space grows, there is more of it, while matter only thins out. So at first gravity had the upper hand, and now dark energy is winning. If it stays like that, everything drifts apart forever. If it weakens, gravity may still get its turn."
+    },
     "end-how": {
       "1": "It grows forever and gets cold and empty.",
       "2": "It stops growing one day.",
       "3": "It falls back together."
     },
     "end-aside": "Most scientists expect number <glow>one</glow>. But dark energy could still change that.",
-    "timeline-real": "If the whole story of the universe were one year long, the first people would appear late in the evening on 31 December.",
     "bang-heat": {
       "title": "10 billion degrees",
       "text": "That is how hot it was after one second. The centre of the Sun is about 700 times cooler."
@@ -118,10 +133,6 @@
       "title": "In threes",
       "text": "In the first second, quarks joined in groups of three. That made the protons and neutrons that everything consists of today."
     },
-    "soup-five": {
-      "title": "Done in five minutes",
-      "text": "By then, most of the helium that exists today was already there. After that the soup was too thin and too cool to cook more."
-    },
     "soup-traces": {
       "title": "A pinch of lithium",
       "text": "Besides hydrogen and helium there were only traces of lithium and beryllium. All the rest came later."
@@ -134,17 +145,9 @@
       "title": "The same everywhere",
       "text": "Wherever one looks, it is 2.7 degrees above the coldest cold there is."
     },
-    "glow-red": {
-      "title": "It used to be as bright as a lamp",
-      "text": "When it set out, the universe was about 2,700 °C hot and glowed. Since then, space has stretched that light into waves a millimetre long."
-    },
     "glow-map": {
       "title": "A map of the young universe",
       "text": "The Planck satellite measured this light all over the sky. It is the most exact baby picture that anyone has."
-    },
-    "dawn-pure": {
-      "title": "Stars of only two things",
-      "text": "The first ones had nothing but hydrogen and helium. Iron, oxygen or carbon did not exist yet."
     },
     "dawn-giants": {
       "title": "Giants came early",
@@ -173,7 +176,8 @@
     "end-dwarfs": {
       "title": "The last ones are still young",
       "text": "A red dwarf can shine for trillions of years. Not a single one has burnt out so far."
-    }
+    },
+    "timeline-real": "If the whole story of the universe were one year long, the first people would appear late in the evening on 31 December."
   },
   "game": {
     "title": "Cosmic timeline",

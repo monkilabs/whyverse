@@ -43,27 +43,27 @@
   },
   "facts": {
     "cup-climb": "Pod −271 °C kapalné helium <big>vyleze z hrnku</big>. Tenká vrstvička leze po stěně nahoru, přes okraj a zvenku dolů, <glow>dokud není hrnek prázdný</glow>.",
-    "cup-water": {
-      "front": "Proč to nedělá čaj?",
-      "back": "Čaj to po stěně taky trochu táhne, na okraji je to vidět. Jenže se tře sám o sebe a uvázne. Tohle helium teče úplně bez tření."
-    },
-    "cup-space": {
-      "title": "Vesmír je moc teplý",
-      "text": "Ať se podíváte kamkoli, vesmír má 2,7 stupně nad absolutní nulou. Helium leze, až když je ještě studenější."
+    "cup-why": {
+      "title": "Proč to nedělá čaj?",
+      "text": "V malém ano. Stěna přitahuje každou kapalinu a na okraji hrnku je vidět, jak čaj kousek vyleze. Jeho molekuly se ale <glow>třou o sebe</glow>, a tak tenká vrstva hned uvázne. Takhle studené helium teče úplně bez tření. Vrstvu nic nezdrží a leze dál, až se dostane přes okraj. Odtud stéká po vnější straně a táhne za sebou další."
     },
     "leak-cracks": "Proteče škvírami, které jsou <big>moc jemné pro jakýkoli plyn</big>. Nádoba, která ještě před chvílí těsnila, <glow>najednou teče</glow>.",
+    "leak-why": {
+      "title": "Jak kapalina projde, kde plyn ne?",
+      "text": "V plynu létají atomy nahodile a skoro žádný úzkou puklinou neprojde. Obyčejná kapalina se tře o stěny: jedna molekula se zpomalí a zpomalí další. V tomhle heliu to nejde. Jeho atomy sdílejí jeden společný stav, jako by byly <glow>jediná věc</glow>. Stěna nemůže zpomalit jeden z nich. Buď všechny, nebo žádný, a na všechny je slabá. Jak se k tomu společnému stavu dostaly, řekne poslední zastávka."
+    },
     "leak-nuisance": "Kolem roku 1930 to byla jen otrava. Fyzik Willem Keesom si všiml, že mu helium z přístroje pořád uniká.",
-    "leak-gap": {
-      "title": "Jak jemná je škvíra?",
-      "text": "Stačí mu mezera široká pár set atomů."
-    },
     "whirl-turn": "Ve vašem hrnku je vír za minutu pryč. V tomhle heliu se <big>točí dál</big>, protože <glow>tu není nic, co by ho zbrzdilo</glow>.",
-    "whirl-who": "Že tohle helium teče bez tření, zjistili v roce 1937 Pjotr Kapica v Moskvě a John Allen s Donem Misenerem v Cambridgi.",
-    "whirl-zero": {
-      "title": "Jak je husté?",
-      "text": "Med teče ztěžka, voda snadno. Fyzikové tomu říkají viskozita a tohle helium ji má nulovou."
+    "whirl-why": {
+      "title": "Proč ho nic nezpomalí?",
+      "text": "V čaji se vnější vrstvy třou o hrnek a vnitřní o vnější. Kousek po kousku se otáčení mění v teplo. Tady zase platí <glow>všechny, nebo žádný</glow>: jeden atom nemůže vypadnout a svůj kousek pohybu odevzdat. Aby náraz do stěny vír zpomalil, musel by změnit stav všech atomů najednou, a na to je příliš slabý. Vír se proto točí dál, dokud helium zůstane studené."
     },
+    "whirl-who": "Že tohle helium teče bez tření, zjistili v roce 1937 Pjotr Kapica v Moskvě a John Allen s Donem Misenerem v Cambridgi.",
     "wave-grow": "I atomy jsou vlny. V teple je každá vlna mnohem menší než mezera k dalšímu atomu. V mrazu <big>rostou, až se překryjí</big>, a pak se <glow>všechny atomy chovají jako jeden</glow>.",
+    "wave-why": {
+      "title": "Jak se z tolika stane jedno?",
+      "text": "Atom není v jednom přesném bodě. Je trochu rozprostřený, jako vlna: kde je silná, tam ho nejspíš najdeme. Čím pomalejší atom, tím delší vlna, a chlad znamená pomalost. Nakonec jsou vlny delší než mezery mezi atomy. <glow>Slijí se do sebe</glow>, jako se vlnky na rybníku spojí v jednu velkou. Pak je jen jedna vlna pro všechny, a co dělá ona, dělá každý atom. Proto se žádný nedá zastavit sám."
+    },
     "wave-kelvin": {
       "number": "2,17 stupně",
       "text": "nad absolutní nulou, tam se to stane s heliem."
@@ -72,9 +72,21 @@
       "front": "Dokáže to všechno?",
       "back": "Ne. Elektrony trvají na vlastním místě, a proto jsou podlahy pevné. Atomy helia patří k tomu druhému druhu: můžou být všechny ve stejném stavu."
     },
+    "leak-gap": {
+      "title": "Jak jemná je škvíra?",
+      "text": "Stačí mu mezera široká pár set atomů."
+    },
+    "whirl-zero": {
+      "title": "Jak je husté?",
+      "text": "Med teče ztěžka, voda snadno. Fyzikové tomu říkají viskozita a tohle helium ji má nulovou."
+    },
     "wave-brother": {
       "title": "Lehčí bratr",
       "text": "Existuje vzácnější a lehčí helium. To totéž dokáže až při 0,0025 stupně nad absolutní nulou."
+    },
+    "cup-space": {
+      "title": "Vesmír je moc teplý",
+      "text": "Ať se podíváte kamkoli, vesmír má 2,7 stupně nad absolutní nulou. Helium leze, až když je ještě studenější."
     },
     "wave-laser": {
       "title": "Světlo, které chladí",

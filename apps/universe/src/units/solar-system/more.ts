@@ -18,7 +18,6 @@ const S = {
   mars: source('NASA: Mars facts', 'https://science.nasa.gov/mars/facts/'),
   marsOrbiter: source('NASA: Mars at a glance (press kit)', 'https://science.nasa.gov/wp-content/uploads/2024/03/44745_mro-arrival.pdf'),
   io: source('NASA: Io facts', 'https://science.nasa.gov/jupiter/jupiter-moons/io/facts/'),
-  voyagerSheet: source('NASA: What the Voyagers found', 'https://science.nasa.gov/mission/voyager/fact-sheet/'),
   jupiterMoons: source('NASA: Jupiter’s moons', 'https://science.nasa.gov/jupiter/jupiter-moons/'),
   moonFacts: source('NASA: Facts about moons', 'https://science.nasa.gov/solar-system/moons/facts/'),
   neighbors: source('NASA: Life in our solar system?', 'https://science.nasa.gov/universe/exoplanets/life-in-our-solar-system-meet-the-neighbors/'),
@@ -26,7 +25,6 @@ const S = {
   rings: source('NASA: Saturn’s rings, seen by Cassini', 'https://science.nasa.gov/mission/cassini/science/rings/'),
   ringMap: source('NASA: The structure of Saturn’s rings', 'https://science.nasa.gov/resource/saturns-rings-2/'),
   cassini: source('NASA: Questions about Cassini', 'https://science.nasa.gov/mission/cassini/faq/'),
-  uranus: source('NASA: Uranus facts', 'https://science.nasa.gov/uranus/facts/'),
   uranusVisit: source('NASA: Exploring Uranus', 'https://science.nasa.gov/uranus/exploration/'),
   miranda: source('NASA: Miranda', 'https://science.nasa.gov/uranus/moons/miranda/'),
   uranusRings: source('NASA: Ringed planet Uranus', 'https://science.nasa.gov/image-article/apod-2003-january-15-ringed-planet-uranus/'),
@@ -37,6 +35,10 @@ const S = {
   sizes: source('NASA: Planet sizes and locations', 'https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/'),
   tour: source('NASA/JPL: The grand tour', 'https://voyager.jpl.nasa.gov/downloads/posters/pdf/grand_tour.pdf'),
   methane: source('arXiv: Methane on comet 3I/ATLAS', 'https://arxiv.org/abs/2607.00202'),
+  ucar: source('UCAR Center for Science Education: The Sun', 'https://scied.ucar.edu/sun'),
+  moons: source('NASA Space Place: How many moons?', 'https://spaceplace.nasa.gov/how-many-moons/en/'),
+  jupiterFacts: source('NASA: Jupiter facts', 'https://science.nasa.gov/jupiter/facts/'),
+  hubble: source('ESA/Hubble: News of 2026', 'https://esahubble.org/news/archive/year/2026/'),
 } as const;
 const { detail: on22 } = checkedOn('2026-12-22');
 const { detail: on23 } = checkedOn('2026-12-23');
@@ -44,6 +46,7 @@ const { detail: on24 } = checkedOn('2026-12-24');
 
 export const MORE = {
   sun: [
+    on22('sun-size', S.ucar),
     on24('sun-probe', S.parker),
     on24('sun-fastest', S.parkerTen),
     on24('sun-close', S.parker),
@@ -51,14 +54,15 @@ export const MORE = {
     on24('sun-wind', S.helio),
   ],
   mercury: [
+    on22('mercury-size', S.mercury),
     on24('mercury-core', S.mercury),
     on24('mercury-ice', S.basics),
     on24('mercury-shrinks', S.messenger),
     on24('mercury-sun', S.mercury),
     on24('mercury-berry', S.mercury),
-    on24('mercury-year', S.cards),
   ],
   venus: [
+    on22('venus-spin', S.sheet),
     on24('venus-pressure', S.venus),
     on24('venus-lead', S.venus),
     on24('venus-acid', S.venusPlace),
@@ -75,6 +79,7 @@ export const MORE = {
     on24('earth-speed', S.parkerTen),
   ],
   mars: [
+    on22('mars-day', S.sheet),
     on24('mars-olympus', S.marsOrbiter),
     on24('mars-phobos', S.tenMoons),
     on24('mars-names', S.tenMoons),
@@ -85,6 +90,8 @@ export const MORE = {
     on24('mars-light', S.mars),
   ],
   jupiter: [
+    on22('jupiter-moons', S.moons, { found: '2026-04-01' }),
+    on22('jupiter-day', S.jupiterFacts),
     on24('jupiter-io', S.io),
     on24('jupiter-io-tides', S.tenMoons),
     on24('jupiter-europa', S.tenMoons),
@@ -96,6 +103,8 @@ export const MORE = {
     on24('jupiter-comet', S.galileo),
   ],
   saturn: [
+    on22('saturn-wave', S.hubble, { found: '2026-09-02' }),
+    on22('saturn-rings', S.sheet),
     on24('saturn-thin', S.basics),
     on24('saturn-ice', S.rings),
     on24('saturn-titan', S.tenMoons),
@@ -108,7 +117,7 @@ export const MORE = {
     on24('saturn-galilei', S.cassini),
   ],
   uranus: [
-    on24('uranus-winter', S.uranus),
+    on22('uranus-moons', S.moons),
     on24('uranus-shakespeare', S.moonFacts),
     on24('uranus-miranda', S.miranda),
     on24('uranus-rings', S.uranusRings),

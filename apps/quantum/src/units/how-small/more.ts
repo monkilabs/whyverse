@@ -14,12 +14,15 @@ const S = {
   muons: source('US Department of Energy: Muons', 'https://www.energy.gov/science/doe-explainsmuons'),
   star: source('NASA Imagine the Universe: Neutron stars', 'https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html'),
   inside: source('US Department of Energy: Protons and neutrons', 'https://www.energy.gov/science/np/articles/protons-and-neutrons-things-arent-same-inside-nuclei'),
+  nano: source('National Nanotechnology Initiative: Just how small is “nano”?', 'https://www.nano.gov/about-nanotechnology/just-how-small-is-nano'),
+  alice: source('CERN: ALICE', 'https://home.cern/science/experiments/alice/'),
 } as const;
 const { detail: on23 } = checkedOn('2026-12-23');
 const { detail: on24 } = checkedOn('2026-12-24');
 
 export const MORE = {
   atoms: [
+    on23('atoms-aside', S.nano),
     on24('atoms-neutral', S.electrons),
     on24('atoms-chips', S.nist),
     on24('atoms-trap', S.yeh),
@@ -30,12 +33,14 @@ export const MORE = {
     on24('cloud-nothing-inside', S.electrons),
   ],
   core: [
+    on23('core-empty', S.alice),
     on24('core-mass', S.nuclei),
     on24('core-found', S.nuclei),
     on24('core-neutron', S.forces),
     on24('core-star', S.star),
   ],
   quarks: [
+    on23('quarks-alone', S.alice),
     on24('quarks-six', S.quarks),
     on24('quarks-recipe', S.inside),
     on24('quarks-soup', S.quarks),

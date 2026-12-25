@@ -51,44 +51,54 @@
   },
   "facts": {
     "prism-white": "V bílém světle jsou <big>všechny barvy</big>. Hranol je rozloží. Kapka deště taky: a je z toho duha.",
-    "prism-name": {
-      "front": "Jak tomu říkají vědci?",
-      "back": "<big>Spektrum</big>. V celé astronomii není nic užitečnějšího. Prozradí, jak je hvězda horká, z čeho je a jak rychle se pohybuje."
+    "prism-why": {
+      "title": "Proč sklo barvy roztřídí?",
+      "text": "Ve skle je světlo pomalejší než ve vzduchu. Paprsek, který dopadne šikmo, proto zatočí jako vozík, když jedno kolo vjede do písku dřív než druhé. Každá barva je vlna o své vlastní délce a sklo <glow>zpomalí víc ty krátké</glow>, protože silněji třesou jeho elektrony. Fialová tedy zatočí nejvíc, červená nejmíň a ven vyjdou vedle sebe. Takovému pruhu se říká spektrum. Kde je nejjasnější, prozradí, jak je hvězda horká. Co chybí, prozradí, z čeho je."
     },
     "prism-more": "Světla je víc, než kolik vidíme: rádiové vlny, teplo, rentgen. <glow>Naše oči zachytí jen úzký proužek.</glow>",
     "lines-idea": "Každý prvek spolkne <big>svoje vlastní barvy</big>. V duze pak chybějí a zbudou po nich tmavé čáry.",
+    "lines-why": {
+      "title": "Proč si každý bere své?",
+      "text": "V atomu můžou elektrony stát jen na určitých stupních, jako na žebříku. Aby elektron vylezl výš, pohltí světlo, ale jen takové, které má <glow>přesně tu správnou energii</glow>, a to je jedna přesná barva. Každý prvek má v jádru jiný počet protonů. Ty drží elektrony jinak a stupně jsou v jiné výšce. Proto vzor patří jen jednomu prvku, jako otisk prstu."
+    },
     "lines-helium": {
       "front": "Co lidé našli nejdřív na Slunci a až pak na Zemi?",
       "back": "<big>Helium.</big> V roce 1868 byla ve slunečním světle neznámá čára. Teprve asi o 27 let později ho někdo našel na Zemi. Jméno má podle řeckého slova pro Slunce, <glow>helios</glow>."
     },
     "lines-far": "Tak víme, z čeho je hvězda, <glow>i když jsme tam nikdy nebyli</glow>.",
     "shift-what": "Když prostor roste, natahuje i světlo, které jím letí. Barva se posune k <red>červené</red>.",
-    "shift-use": {
-      "front": "K čemu to je?",
-      "back": "Čím víc se čáry posunuly, tím je galaxie <big>dál</big>. Každá galaxie tak nosí vlastní cedulku se vzdáleností."
+    "shift-why": {
+      "title": "Jak je z toho vzdálenost?",
+      "text": "Tmavé čáry ukazují, kam která barva patří. Vodík nechá vždycky stejný vzor. Když je ten vzor posunutý k červené, světlo se cestou natáhlo. Čím je galaxie dál, tím déle světlo letělo a <glow>tím víc prostor mezitím narostl</glow>. Čím víc se tedy čáry posunuly, tím je galaxie dál. Každá tak nosí vlastní cedulku se vzdáleností."
     },
     "shift-word": {
       "title": "Rudý posuv",
       "text": "Tak se tomu říká. Světlo nejvzdálenějších galaxií se natáhlo na <glow>víc než desetinásobek</glow>."
     },
+    "mirror-parts": "Je to skládačka z <big>18 dílků</big>. Každým se dá maličko pohnout, dokud se všechny nedívají na tutéž hvězdu.",
+    "mirror-why": {
+      "title": "Proč tak velké a proč tam nahoře?",
+      "text": "Světlo prvních galaxií se cestou natáhlo tak, že k nám dorazí jako <glow>tepelné světlo</glow>. Náš vzduch ho hodně pohltí a všechno teplé na Zemi září zrovna tak. Dalekohled proto musí být ve vesmíru a velmi studený. A velký musí být proto, že velké zrcadlo zachytí víc slabého světla, jako širší kbelík zachytí víc deště, a ukáže jemnější podrobnosti."
+    },
     "mirror-size": {
       "number": "6,5 m",
       "text": "měří napříč největší zrcadlo, jaké kdy letělo do vesmíru. Nevešlo se do žádné rakety, a tak se muselo <glow>složit</glow>."
     },
-    "mirror-why": {
+    "mirror-gold": {
       "front": "Proč je zlaté?",
       "back": "Protože zlato výborně odráží <big>tepelné světlo</big>. A právě to Webb hledá. Vrstva je tenčí než vlas."
     },
-    "mirror-parts": "Je to skládačka z <big>18 dílků</big>. Každým se dá maličko pohnout, dokud se všechny nedívají na tutéž hvězdu.",
     "past-star": "Světlo hvězdy Betelgeuze k nám letí asi <big>700 let</big>. To, co uvidíte dnes večer, z ní vyletělo ve středověku.",
+    "past-why": {
+      "title": "Proč nikdy nevidíme přítomnost?",
+      "text": "Protože žádná zpráva nemůže být rychlejší než světlo a i světlo <glow>potřebuje čas</glow>. Za sekundu urazí 300 000 kilometrů, ale hvězdy jsou tak daleko, že to trvá roky. Co se tam děje právě teď, se tu nikdo nedozví, dokud světlo nedorazí. Betelgeuze možná už dávno vybuchla. Zní to jako nevýhoda, ale je to dar: kdo se podívá dost daleko, uvidí, jak všechno začalo."
+    },
     "past-table": {
       "1": "Slunce: před 8 minutami",
       "2": "Proxima Centauri: před 4 lety",
       "3": "Betelgeuze: před 700 lety",
       "4": "MoM-z14: před víc než 13 miliardami let"
     },
-    "past-aside": "Takže noční obloha je <glow>album fotek</glow>. Každá hvězda ukazuje jiný rok.",
-    "reader-real": "Astronomové čtou světlo úplně stejně, jen s tisíci čar najednou. Tak zjistili, z čeho hvězdy jsou.",
     "prism-energy": {
       "title": "Každá barva má svou sílu",
       "text": "Kapka modrého světla nese víc energie než červená. Barva tedy prozradí i něco o teplotě."
@@ -100,10 +110,6 @@
     "prism-micro": {
       "title": "Nejstarší světlo oči nevidí",
       "text": "Záře mladého vesmíru k nám dnes přichází jako mikrovlny. Podobné máme v kuchyni, jen tyhle jsou nesmírně slabé."
-    },
-    "lines-why": {
-      "title": "Proč některé barvy chybí",
-      "text": "Atom si vezme jen světlo s přesně tou správnou energií. Všechno ostatní pustí dál."
     },
     "lines-air": {
       "title": "Čichání k daleké planetě",
@@ -133,6 +139,10 @@
       "title": "A plyn z cizího domova",
       "text": "Na kometě 3I/ATLAS, která přiletěla zdaleka, našel metan."
     },
+    "past-aside": {
+      "title": "Album fotek",
+      "text": "Takže noční obloha je <glow>album fotek</glow>. Každá hvězda ukazuje jiný rok."
+    },
     "past-mars": {
       "title": "Mars: před 13 minutami",
       "text": "Tak dlouho tam letí sluneční světlo. Kdo řídí vozítko na Marsu, musí být trpělivý."
@@ -144,7 +154,8 @@
     "past-quasar": {
       "title": "Kvasar 3C 273: před 2,5 miliardy let",
       "text": "Jeho světlo vyletělo dávno předtím, než byla na Zemi první zvířata."
-    }
+    },
+    "reader-real": "Astronomové čtou světlo úplně stejně, jen s tisíci čar najednou. Tak zjistili, z čeho hvězdy jsou."
   },
   "game": {
     "title": "Čtení spektra",

@@ -10,8 +10,13 @@ const S = {
   glue: source('CERN: The other 99%', 'https://home.cern/other-99/'),
   point: source('CERN: CMS looks deep inside quarks', 'https://home.cern/cms-looks-deep-inside-quarks/'),
   physics: source('CERN: Physics', 'https://home.cern/science/physics/'),
+  quantumTunneling: source('OpenStax University Physics: The Quantum Tunneling of Particles through Potential Barriers', 'https://openstax.org/books/university-physics-volume-3/pages/7-6-the-quantum-tunneling-of-particles-through-potential-barriers'),
+  waveFunctions: source('OpenStax University Physics: Wave Functions', 'https://openstax.org/books/university-physics-volume-3/pages/7-1-wave-functions'),
+  nuclearBinding: source('OpenStax University Physics: Nuclear Binding Energy', 'https://openstax.org/books/university-physics-volume-3/pages/10-2-nuclear-binding-energy'),
+  particleAccelerators: source('OpenStax University Physics: Particle Accelerators and Detectors', 'https://openstax.org/books/university-physics-volume-3/pages/11-4-particle-accelerators-and-detectors'),
 } as const;
 const { fact, piece } = checkedOn('2026-12-23');
+const { piece: on25 } = checkedOn('2026-12-25');
 
 export const STORY: Story = {
   id: 'how-small',
@@ -20,8 +25,8 @@ export const STORY: Story = {
       id: 'atoms', toy: { kind: 'dial', start: 0.1 },
       pieces: [
         piece('atoms-all', S.alice, 'shout', 'left'),
+        on25('atoms-why', S.quantumTunneling, 'why', 'right'),
         piece('atoms-hair', S.nano, 'question', 'right'),
-        piece('atoms-aside', S.nano, 'aside', 'right'),
       ],
       more: MORE.atoms,
     },
@@ -29,7 +34,7 @@ export const STORY: Story = {
       id: 'cloud', toy: { kind: 'dial', start: 0.1 },
       pieces: [
         piece('cloud-not', S.alice, 'shout', 'right'),
-        piece('cloud-dots', S.levels, 'question', 'left'),
+        on25('cloud-why', S.waveFunctions, 'why', 'left'),
         piece('cloud-shapes', S.levels, 'plain', 'left'),
       ],
       more: MORE.cloud,
@@ -38,8 +43,8 @@ export const STORY: Story = {
       id: 'core', toy: { kind: 'press', lasts: 8.6 },
       pieces: [
         piece('core-size', S.strong, 'number', 'left'),
-        piece('core-parts', S.alice, 'plain', 'right'),
-        piece('core-empty', S.alice, 'warn', 'right'),
+        piece('core-parts', S.alice, 'plain', 'left'),
+        on25('core-why', S.nuclearBinding, 'why', 'right'),
       ],
       more: MORE.core,
     },
@@ -47,8 +52,8 @@ export const STORY: Story = {
       id: 'quarks', toy: { kind: 'press', lasts: 6 },
       pieces: [
         piece('quarks-three', S.strong, 'shout', 'right'),
+        piece('quarks-why', S.glue, 'why', 'left'),
         piece('quarks-mass', S.glue, 'question', 'left'),
-        piece('quarks-alone', S.alice, 'note', 'left'),
       ],
       more: MORE.quarks,
     },
@@ -56,6 +61,7 @@ export const STORY: Story = {
       id: 'end', toy: { kind: 'dial', start: 0.15 },
       pieces: [
         piece('end-point', S.point, 'shout', 'left'),
+        on25('end-why', S.particleAccelerators, 'why', 'right'),
         piece('end-aside', S.physics, 'aside', 'right', { open: true }),
       ],
       more: MORE.end,

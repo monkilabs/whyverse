@@ -8,9 +8,10 @@ import type { StageProps } from '@stage';
  * - `number`: `number` and `text`
  * - `question`, `pin`: `front` and `back`
  * - `warn`: `title` and `text`
+ * - `why`: `title` and `text`. The root of the stop, explained in a few sentences that nobody has to open. Every stop has one.
  * - `steps`: `1`, `2`, `3`, …
  */
-export type Style = 'plain' | 'shout' | 'note' | 'aside' | 'arc' | 'number' | 'question' | 'pin' | 'warn' | 'steps';
+export type Style = 'plain' | 'shout' | 'note' | 'aside' | 'arc' | 'number' | 'question' | 'pin' | 'warn' | 'why' | 'steps';
 
 export type Side = 'left' | 'right';
 

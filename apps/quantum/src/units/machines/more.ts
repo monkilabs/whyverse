@@ -14,12 +14,15 @@ const S = {
   year: source('CERN: The year of quantum science', 'https://home.cern/cern-welcomes-international-year-quantum-science-and-technology/'),
   day: source('CERN: World Quantum Day', 'https://home.cern/cern-marks-second-world-quantum-day/'),
   clocks: source('NIST: Atomic clocks as sensors', 'https://www.nist.gov/quantum-information-science/quantum-sensing-explained/atomic-clocks-exquisite-sensors-more-just-time'),
+  tech: source('Caltech: Quantum technology', 'https://scienceexchange.caltech.edu/topics/quantum-science-explained/quantum-technology'),
+  computing: source('Caltech: Quantum computing', 'https://scienceexchange.caltech.edu/topics/quantum-science-explained/quantum-computing-computers'),
 } as const;
 const { detail: on23 } = checkedOn('2026-12-23');
 const { detail: on24 } = checkedOn('2026-12-24');
 
 export const MORE = {
   pocket: [
+    on23('pocket-aside', S.tech),
     on24('pocket-billions', S.yeh),
     on24('pocket-mri', S.sense),
     on24('pocket-roof', S.every),
@@ -30,6 +33,7 @@ export const MORE = {
     on24('clock-both', S.nist),
   ],
   qubit: [
+    on23('qubit-many', S.computing),
     on24('qubit-crystal', S.cat),
     on24('qubit-limit', S.nist),
   ],

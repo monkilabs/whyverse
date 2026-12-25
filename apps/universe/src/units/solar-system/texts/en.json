@@ -85,83 +85,106 @@
     }
   },
   "facts": {
-    "sun-age": "Our star has been shining for about 4.5 billion years",
     "sun-mass": "The Sun holds <big>99.8%</big> of all the mass in the solar system. Everything else goes around it.",
-    "sun-heat": {
-      "number": "5,500 °C",
-      "text": "is how hot its surface is. Deep in its core, it is <glow>15 million °C</glow>."
-    },
-    "sun-size": "It is about <big>109 times</big> as wide as Earth. At its true size, it would not fit into this picture.",
     "sun-light": {
       "front": "When did the light you see now leave the Sun?",
       "back": "About <glow>eight minutes</glow> ago. So we never see the Sun as it is, only as it was."
     },
+    "sun-why": {
+      "title": "Why does it shine?",
+      "text": "Nothing burns there. Deep inside, heat and pressure are so great that the cores of hydrogen atoms join into helium. The helium weighs <glow>a tiny bit less</glow> than the hydrogen it was made of. That bit isn’t lost: mass is energy in a very concentrated form, and it has turned into heat and light. One gram of it gives as much as 2,000 tonnes of petrol. That is why the Sun has enough for billions of years."
+    },
+    "sun-heat": {
+      "number": "5,500 °C",
+      "text": "is how hot its surface is. Deep in its core, it is <glow>15 million °C</glow>."
+    },
+    "sun-age": "Our star has been shining for about 4.5 billion years",
     "sun-corona": {
       "front": "What is this glow?",
       "back": "The <glow>corona</glow>, the Sun’s outer air. It reaches 2 million °C, far hotter than the surface below it. Why? People still work on that."
     },
     "mercury-temperature": "By day, the ground heats up to <big>430 °C</big>. At night it cools to <glow>−180 °C</glow>, because there is hardly any air to hold the heat.",
-    "mercury-day": {
-      "front": "How long is it from one noon to the next?",
-      "back": "<big>176 Earth days.</big> That is two whole years on Mercury: from noon to noon takes longer than a year."
+    "mercury-why": {
+      "title": "Why is one day longer than a year?",
+      "text": "Mercury turns slowly, once in 59 days. Meanwhile it races around the Sun, a whole trip in 88 days. So when it has turned once, the Sun isn’t back overhead: the planet has moved on and has to <glow>turn farther to catch up</glow>. Only after three turns and two trips is it noon again. That takes 176 days."
     },
-    "mercury-size": "Only slightly larger than our Moon.",
     "venus-heat": {
       "title": "Hotter than Mercury",
       "text": "Venus is the hottest planet, at about <glow>464 °C</glow>. Mercury is closer to the Sun, but the thick air of Venus traps the heat."
     },
-    "venus-spin": "It spins the other way round than Earth. Here, the Sun rises <glow>in the west</glow>.",
+    "venus-why": {
+      "title": "How can air trap heat?",
+      "text": "Sunlight comes in through the air and warms the ground. The warm ground gives the heat back, but as heat light, which our eyes can’t see. Carbon dioxide <glow>lets sunlight in and holds heat light back</glow>. Our own air has a little of it, and that keeps us from freezing. Venus has almost a million times as much."
+    },
     "venus-day": {
       "front": "What takes longer here: one turn, or one year?",
       "back": "One turn. It takes <big>243</big> Earth days. A trip around the Sun takes only 225."
     },
-    "earth-artemis": "In April 2026, four astronauts flew around the Moon. They got more than <big>406,000 kilometres</big> away, <glow>farther than anyone before them</glow>.",
     "earth-tilt": "Earth leans by about 23 degrees. That lean gives us <hand>summer and winter</hand>.",
     "earth-moon": {
       "front": "How many Earths fit between us and the Moon?",
       "back": "About <big>thirty</big>, in a row. The Moon is about 384,000 kilometres away."
     },
-    "mars-life": "In 2024, a rover drilled into a rock with strange spots. <big>Microbes</big> may have left them billions of years ago. Or it was chemistry, without any life.",
-    "mars-day": "A day on Mars is only about <glow>40 minutes</glow> longer than ours.",
+    "earth-why": {
+      "title": "Why does a lean make summer?",
+      "text": "It isn’t the distance: in January, Earth is even a little closer to the Sun than in July. But for half of the year, our half of the globe leans towards the Sun. Then its light <glow>falls steeply</glow> and heats every patch of ground, and the days are long. Half a year later we lean away. The light comes in low, spreads out thin, and the days are short."
+    },
+    "earth-artemis": "In April 2026, four astronauts flew around the Moon. They got more than <big>406,000 kilometres</big> away, <glow>farther than anyone before them</glow>.",
     "mars-gravity": "Here you would weigh a little more than <glow>a third</glow> of what you weigh at home.",
+    "mars-why": {
+      "title": "Why look for life in a desert?",
+      "text": "Today Mars is cold and dry, and its red colour is rust in the dust. But there are dry riverbeds, carved by water long ago. So the young Mars had <glow>rain, rivers and thicker air</glow>, much like the young Earth, where life began at that time. If it began there too, its traces could still lie in the old rocks. That is why rovers drill where water used to be."
+    },
+    "mars-life": "In 2024, a rover drilled into a rock with strange spots. <big>Microbes</big> may have left them billions of years ago. Or it was chemistry, without any life.",
     "jupiter-size": {
       "number": "11×",
       "text": "as wide as Earth. No other planet is as large."
     },
-    "jupiter-spot": {
-      "front": "What is its big red spot?",
-      "back": "A <big>storm</big>, bigger than our whole planet. People have watched it for more than 300 years."
-    },
-    "jupiter-moons": "We know <big>115</big> of its moons, as of April 2026. One of them, <glow>Ganymede</glow>, is the biggest moon in the solar system.",
-    "jupiter-day": "It spins once in less than ten hours, faster than any other planet.",
-    "saturn-moons": {
-      "number": "293",
-      "text": "known moons, more than all the other planets together. The count went up <glow>twice in 2026</glow>."
+    "jupiter-why": {
+      "title": "How can the red storm last for centuries?",
+      "text": "The big red spot is a storm, wider than our whole planet, and people have watched it for more than 300 years. On Earth, a hurricane dies when it reaches land and rubs against it. Jupiter has <glow>no land and no ground</glow>. It is a ball of hydrogen and helium, thin on the outside and squeezed into a liquid farther down. So hardly anything takes the storm’s swing away. And the larger something is that turns, the longer it goes on turning."
     },
     "saturn-density": {
       "front": "Would Saturn float in water?",
       "back": "In a bathtub that big: <big>yes</big>. It is mostly gas. For its size, it is lighter than water."
     },
-    "saturn-wave": "In 2026, the Hubble telescope showed a wave with <glow>ten sides</glow> going around its south pole.",
-    "saturn-rings": "Jupiter, Uranus and Neptune have rings too, only much fainter.",
+    "saturn-why": {
+      "title": "Where do the rings come from?",
+      "text": "Perhaps from a moon that came too close. Saturn pulls the near side of a moon harder than its far side, and close up that difference can <glow>tear a moon apart</glow>. The pieces don’t fall down, because each one races around the planet like a tiny moon. And the same difference in pull keeps them from clumping together again. Whether it happened this way isn’t certain."
+    },
+    "saturn-moons": {
+      "number": "293",
+      "text": "known moons, more than all the other planets together. The count went up <glow>twice in 2026</glow>."
+    },
     "uranus-tilt": "Uranus leans by 98 degrees. It goes around the Sun lying <big>on its side</big>.",
+    "uranus-why": {
+      "title": "What does lying down change?",
+      "text": "The axis of a planet keeps pointing the same way in space, like that of a spinning top. Earth’s is nearly upright, so almost every place turns towards the Sun once a day. That of Uranus <glow>lies flat</glow>. On one side of its path, one pole points at the Sun. Then the planet can spin as it likes: its other half stays dark for 21 years, a quarter of the long trip. On the opposite side of the path, it is the other pole’s turn."
+    },
     "uranus-year": "One trip around the Sun takes it <glow>84 years</glow>, about as long as a human life.",
-    "uranus-moons": {
-      "number": "29",
-      "text": "moons that we know of."
+    "neptune-wind": "Its winds can be <big>nine times</big> as strong as the winds on Earth.",
+    "neptune-why": {
+      "title": "Where does the wind get its strength?",
+      "text": "Not from the Sun, which is far too weak out here. Neptune is still <glow>warm inside</glow>, left over from when it formed, and it gives off more heat than it gets. That heat rises and stirs up the air. And there is no ground, and no mountain, that would slow the wind down. Why it gets quite so fast, scientists are still working out."
     },
     "neptune-distance": {
       "number": "30×",
       "text": "as far from the Sun as Earth is."
     },
-    "neptune-wind": "Its winds can be <big>nine times</big> as strong as the winds on Earth.",
     "neptune-year": {
       "front": "How often has it gone around the Sun since we found it?",
       "back": "Once. We discovered it in 1846, and in <big>2011</big> it finished its first trip since then."
     },
-    "beyond-voyager": "Voyager 1 left Earth in 1977. On 18 November 2026 it became the first thing we made that is <big>one light-day</big> away. Its signal travels a whole day to reach us.",
     "beyond-visitor": "In 2025, a comet <glow>from another star</glow> came through. It is only the third such visitor we have ever seen.",
-    "slingshot-real": "Voyager 2 flew past Jupiter, Saturn, Uranus and Neptune. Each planet’s pull sent it on to the next one.",
+    "beyond-why": {
+      "title": "How does one know where a comet is from?",
+      "text": "From its speed. Our own comets are held by the Sun: they come back, even if it takes thousands of years. This one was <glow>far too fast</glow> for that. The Sun’s pull bends its path a little, but it can’t catch it. Whoever draws the path backwards ends up far outside, between the stars. So it was flung out of the neighbourhood of another star."
+    },
+    "beyond-voyager": "Voyager 1 left Earth in 1977. On 18 November 2026 it became the first thing we made that is <big>one light-day</big> away. Its signal travels a whole day to reach us.",
+    "sun-size": {
+      "title": "109 Earths side by side",
+      "text": "It is about <glow>109 times</glow> as wide as Earth. At its true size, it would not fit into this picture."
+    },
     "sun-probe": {
       "title": "A probe in the Sun’s air",
       "text": "In 2021, the Parker probe flew through the corona. No spacecraft had ever been inside a star’s air before."
@@ -181,6 +204,10 @@
     "sun-wind": {
       "title": "The Sun blows a wind",
       "text": "It is made of particles, and it blows all the time. Eugene Parker worked it out in the 1950s, before anyone had measured it. The probe has his name."
+    },
+    "mercury-size": {
+      "title": "A small one",
+      "text": "Only slightly larger than our Moon."
     },
     "mercury-core": {
       "title": "Almost all core",
@@ -202,9 +229,9 @@
       "title": "A coin and a blueberry",
       "text": "If Earth were a coin two centimetres wide, Mercury would be a blueberry beside it."
     },
-    "mercury-year": {
-      "title": "The shortest year",
-      "text": "No planet is faster. Once around the Sun takes it only 88 days."
+    "venus-spin": {
+      "title": "The Sun rises in the west",
+      "text": "It spins the other way round than Earth. Here, the Sun rises <glow>in the west</glow>."
     },
     "venus-pressure": {
       "title": "Air as heavy as the deep sea",
@@ -254,6 +281,10 @@
       "title": "You are moving",
       "text": "At this moment, at about <glow>108,000 km/h</glow>, together with everything around you. That is how fast Earth goes around the Sun."
     },
+    "mars-day": {
+      "title": "A day like ours",
+      "text": "A day on Mars is only about <glow>40 minutes</glow> longer than ours."
+    },
     "mars-olympus": {
       "title": "The largest volcano we know",
       "text": "Olympus Mons is about 26 kilometres high, almost three times as high as Mount Everest. It is 600 kilometres wide."
@@ -285,6 +316,14 @@
     "mars-light": {
       "title": "Thirteen minutes of light",
       "text": "That is how long sunlight needs to get here. To us it takes eight."
+    },
+    "jupiter-moons": {
+      "title": "115 moons",
+      "text": "We know <glow>115</glow> of its moons, as of April 2026. One of them, <glow>Ganymede</glow>, is the biggest moon in the solar system."
+    },
+    "jupiter-day": {
+      "title": "The shortest day",
+      "text": "It spins once in less than ten hours, faster than any other planet."
     },
     "jupiter-io": {
       "title": "Io: a moon full of volcanoes",
@@ -321,6 +360,14 @@
     "jupiter-comet": {
       "title": "Hit by a comet",
       "text": "The Galileo probe was watching when the comet Shoemaker-Levy 9 crashed into Jupiter. Nobody had ever seen such a crash directly."
+    },
+    "saturn-wave": {
+      "title": "A wave with ten sides",
+      "text": "In 2026, the Hubble telescope showed a wave with <glow>ten sides</glow> going around its south pole."
+    },
+    "saturn-rings": {
+      "title": "Not the only one",
+      "text": "Jupiter, Uranus and Neptune have rings too, only much fainter."
     },
     "saturn-thin": {
       "title": "Huge, and no thicker than a house is high",
@@ -362,9 +409,9 @@
       "title": "A riddle for Galileo",
       "text": "He was the first to see the rings. His telescope was too weak to show him what they were."
     },
-    "uranus-winter": {
-      "title": "A winter of 21 years",
-      "text": "The planet lies on its side. So for a quarter of its long year, one half of it is turned away from the Sun."
+    "uranus-moons": {
+      "title": "Its moons",
+      "text": "We know of 29 of them."
     },
     "uranus-shakespeare": {
       "title": "Moons out of a theatre",
@@ -437,7 +484,8 @@
     "beyond-light-year": {
       "title": "The measure for what comes next",
       "text": "Beyond the planets, kilometres are of little use. A light-year is <glow>9.46 trillion kilometres</glow>: as far as light gets in one year."
-    }
+    },
+    "slingshot-real": "Voyager 2 flew past Jupiter, Saturn, Uranus and Neptune. Each planet’s pull sent it on to the next one."
   },
   "data": {
     "width": "Width",

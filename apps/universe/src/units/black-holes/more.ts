@@ -16,6 +16,7 @@ const S = {
   hub: source('NASA: Black holes, seen by Hubble', 'https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-black-holes/'),
   beam: source('NASA: A quasar in a dusty galaxy', 'https://science.nasa.gov/missions/hubble/quasar-may-be-embedded-in-unusually-dusty-galaxy/'),
   webb: source('NASA: Webb and the quasars', 'https://science.nasa.gov/missions/webb/nasas-webb-will-use-quasars-to-unlock-the-secrets-of-the-early-universe/'),
+  safety: source('NASA: Black hole safety brochure', 'https://assets.science.nasa.gov/content/dam/science/astro/universe/2023/09/black_hole_safety_brochure_web_final.pdf'),
 } as const;
 const { detail: on22 } = checkedOn('2026-12-22');
 const { detail: on23 } = checkedOn('2026-12-23');
@@ -23,7 +24,7 @@ const { detail: on24 } = checkedOn('2026-12-24');
 
 export const MORE = {
   hole: [
-    on24('hole-made', S.weird),
+    on23('hole-size', S.safety),
     on24('hole-quasars', S.quasars),
     on24('hole-record', S.record),
     on24('hole-first', S.first),

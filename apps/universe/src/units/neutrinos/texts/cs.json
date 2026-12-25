@@ -49,11 +49,52 @@
   },
   "facts": {
     "through-count": "<big>Desítky bilionů</big> neutrin ze Slunce prolétnou vaším tělem <glow>každou sekundu</glow>. Neucítíte ani jediné.",
+    "through-why": {
+      "title": "Co to je a proč ho nic nezastaví?",
+      "text": "Neutrino je částice jako elektron, jen mnohem lehčí a <glow>bez elektrického náboje</glow>. Právě na náboji záleží. Stůl zastaví vaši ruku, protože se elektrony v obou odpuzují. Neutrino to necítí. Všimne si jen jádra atomu, a to až když ho skoro trefí. A atomy jsou skoro samé prázdno. Proto proletí, jako by tam nic nebylo."
+    },
     "through-lead": {
       "front": "Jak silná stěna z olova by je zastavila?",
       "back": "Vyplňte olovem celou cestu k nejbližší hvězdě, celé světelné roky. Asi polovina slunečních neutrin by přesto prolétla."
     },
     "through-most": "Ze všech částic, které něco váží, je ve vesmíru nejvíc právě neutrin.",
+    "sun-core": "Hluboko ve Slunci se spojují jádra atomů. Proto svítí a <big>právě tam vznikají neutrina</big>. Letí rovnou ven.",
+    "sun-why": {
+      "title": "Jak se ta chybějící našla?",
+      "text": "Kolik jich Slunce musí posílat, se dá spočítat z jeho světla. Detektory desítky let zachycovaly jen třetinu. Uměly ale vidět jen jeden ze tří druhů neutrin. Pak se v kanadském dole naplnila nádrž těžkou vodou. Její vodík má v jádru neutron navíc a ten drží jen volně. <glow>Urazit ho může kterýkoli ze tří druhů</glow>. Najednou počet seděl. Žádné nechybělo: dvě třetiny se změnily v ty ostatní druhy."
+    },
+    "sun-flux": {
+      "number": "60 miliard",
+      "text": "jich každou sekundu projde každým čtverečním centimetrem u nás. Detektor dva kilometry pod Kanadou jich zachytil asi tři denně."
+    },
+    "change-three": "Neutrina jsou <big>tři druhy</big>. Za letu se jeden druh <glow>mění v jiný</glow> a zase zpátky.",
+    "change-why": {
+      "title": "Co má proměna společného s vahou?",
+      "text": "Představte si hodiny, ve kterých se světlo odráží mezi dvěma zrcadly. Když kolem nás letí, musí světlo na každé tiknutí urazit <glow>delší, šikmou cestu</glow>. Rychlejší ale světlo nikdy není, takže hodiny tikají pomaleji. Při rychlosti světla by stály a nic na palubě by se nemohlo změnit. Tak rychle letí jen věci bez hmotnosti. Neutrina se cestou mění, z jednoho svého druhu v jiný. Musí tedy být o něco pomalejší a mít hmotnost."
+    },
+    "change-tank": "V roce 1998 to prozradila nádrž s 50 000 tunami vody hluboko v japonském dole. Z druhé strany Země přilétalo jednoho druhu méně než shora. Země je zastavit nemohla, ta nezastaví skoro žádné. Na delší cestě se tedy proměnily.",
+    "ice-cube": {
+      "number": "5 160",
+      "text": "světelných čidel visí na 86 kabelech v ledu pod jižním pólem. Dohromady hlídají celý krychlový kilometr."
+    },
+    "ice-why": {
+      "title": "Jak uvidět něco, co prolétne vším?",
+      "text": "Čekáním a spoustou ledu. Proletí biliony neutrin a čas od času přece jen jedno trefí jádro atomu. Vyletí nabitá částice a je rychlejší než samo světlo, které led zpomaluje. Jako loď, která předhání vlastní vlny, za sebou táhne <glow>brázdu a tou brázdou je modré světlo</glow>. Čidla se rozsvěcují jedno po druhém a z pořadí se pozná, odkud neutrino přiletělo. Zásahy jsou tak vzácné, že je na ně potřeba celý ledovec."
+    },
+    "ice-deep": "Čidla visí v hloubce <glow>1 450 až 2 450 metrů</glow>. Je tam tma a led patří k nejčistším na Zemi.",
+    "far-bert": "<big>Bert a Ernie.</big> Tak tým pojmenoval dvě neutrina s obrovskou energií. V roce 2013 byla první známkou, že některá letí <glow>z hlubokého vesmíru</glow>.",
+    "far-1987": {
+      "title": "Hvězda, která se ohlásila předem",
+      "text": "V roce 1987 jsme viděli vybuchnout hvězdu kousek za naší galaxií. Dvě až tři hodiny před jejím světlem dorazilo během 13 sekund 25 neutrin."
+    },
+    "far-why": {
+      "title": "Proč jsou to tak dobří poslové?",
+      "text": "Světlo uvízne v prachu a plynu. Neutrino <glow>letí rovnou</glow> z místa, kde vzniklo, až k nám a nic ho nezdrží. Může tak prozradit, co se děje hluboko uvnitř, odkud se světlo nedostane. Dokonce může být první: když se v roce 1987 zhroutila ta hvězda, neutrina odletěla hned, kdežto světlo muselo čekat, než se výbuch propracuje až na povrch."
+    },
+    "far-galaxy": {
+      "front": "Kdo je posílá?",
+      "back": "Jedním z podezřelých je galaxie NGC 1068. V jejím středu se krmí černá díra a zdá se, že odtamtud přiletělo asi 80 neutrin. Důkazy jsou silné, ale ne konečné."
+    },
     "through-own": {
       "title": "Pár jich vysíláte i vy",
       "text": "Trocha draslíku ve vašem těle se neustále rozpadá. Vznikne při tom asi 5 000 neutrin za sekundu."
@@ -61,15 +102,6 @@
     "through-pauli": {
       "title": "Příliš plaché, než aby se našlo",
       "text": "Wolfgang Pauli ho vymyslel na papíře a byl si jistý, že ho nikdo nikdy nezachytí. V roce 1956 se to povedlo dvěma fyzikům vedle jaderného reaktoru."
-    },
-    "sun-core": "Hluboko ve Slunci se spojují jádra atomů. Proto svítí a <big>právě tam vznikají neutrina</big>. Letí rovnou ven.",
-    "sun-flux": {
-      "number": "60 miliard",
-      "text": "jich každou sekundu projde každým čtverečním centimetrem u nás. Detektor dva kilometry pod Kanadou jich zachytil asi tři denně."
-    },
-    "sun-missing": {
-      "front": "Až dvě třetiny neutrin, která se ze Slunce čekala, chyběly. Kde byla?",
-      "back": "Dorazila. Cestou se ale proměnila v jiný druh a ten detektory neviděly."
     },
     "sun-proof": {
       "title": "Pohled do motoru",
@@ -79,12 +111,10 @@
       "title": "V noci přilétají zdola",
       "text": "Celá Země pro ně není překážka. Prší na nás tedy ve dne i v noci, jen z opačné strany."
     },
-    "change-three": "Neutrina jsou <big>tři druhy</big>. Za letu se jeden druh <glow>mění v jiný</glow> a zase zpátky.",
     "change-mass": {
-      "title": "Takže přece něco váží",
-      "text": "Takhle se může měnit jen částice, která má hmotnost. Kolik neutrino váží, se zatím nikomu nepodařilo změřit."
+      "title": "Ale jakou?",
+      "text": "Velmi malou, mnohem menší než elektron. Kolik přesně, to se ještě nikomu nepodařilo změřit."
     },
-    "change-tank": "V roce 1998 to prozradila nádrž s 50 000 tunami vody hluboko v japonském dole. Z druhé strany Země přilétalo jednoho druhu méně než shora.",
     "change-stars": {
       "title": "Lehká, ale je jich moc",
       "text": "Všechna neutrina dohromady váží zhruba tolik co všechny hvězdy, které vidíme."
@@ -93,15 +123,6 @@
       "title": "Poslední ze tří",
       "text": "Třetí druh se chytá nejhůř. První kousky se podařilo zachytit v roce 2000 ve Fermilabu ve Spojených státech."
     },
-    "ice-cube": {
-      "number": "5 160",
-      "text": "světelných čidel visí na 86 kabelech v ledu pod jižním pólem. Dohromady hlídají celý krychlový kilometr."
-    },
-    "ice-blue": {
-      "front": "Jak uvidět něco, co prolétne vším?",
-      "back": "Čas od času přece jen jedno trefí atom v ledu. Co odtamtud vyletí, nechá za sebou modrou stopu světla a tu čidla zachytí."
-    },
-    "ice-deep": "Čidla visí v hloubce <glow>1 450 až 2 450 metrů</glow>. Je tam tma a led patří k nejčistším na Zemi.",
     "ice-day": {
       "title": "Většina je odvedle",
       "text": "Denně zaznamená asi 275 neutrin, která vznikla ve vzduchu nad námi. Těch pár z velké dálky se mezi nimi musí hledat."
@@ -110,19 +131,9 @@
       "title": "Nové oči v ledu",
       "text": "Začátkem roku 2026 v ledu na dně detektoru zamrzlo přes 600 novějších čidel."
     },
-    "far-bert": "<big>Bert a Ernie.</big> Tak tým pojmenoval dvě neutrina s obrovskou energií. V roce 2013 byla první známkou, že některá letí <glow>z hlubokého vesmíru</glow>.",
-    "far-galaxy": {
-      "front": "Kdo je posílá?",
-      "back": "Jedním z podezřelých je galaxie NGC 1068. V jejím středu se krmí černá díra a zdá se, že odtamtud přiletělo asi 80 neutrin. Důkazy jsou silné, ale ne konečné."
-    },
-    "far-1987": {
-      "title": "Hvězda, která se ohlásila předem",
-      "text": "V roce 1987 jsme viděli vybuchnout hvězdu kousek za naší galaxií. Dvě až tři hodiny před jejím světlem dorazilo během 13 sekund 25 neutrin."
-    },
-    "far-prize": "V říjnu 2026 dostal Francis Halzen za tento dalekohled a za to, co našel, Nobelovu cenu za fyziku.",
-    "far-early": {
-      "title": "Jak můžou předběhnout světlo?",
-      "text": "Neletí rychleji. Světlo se dostane ven, až když výbuch dorazí k povrchu hvězdy. Neutrina odletí hned."
+    "far-prize": {
+      "title": "Nová Nobelova cena",
+      "text": "V říjnu 2026 dostal Francis Halzen za tento dalekohled a za to, co našel, Nobelovu cenu za fyziku."
     },
     "far-milky": {
       "title": "Naše galaxie beze světla",

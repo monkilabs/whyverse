@@ -41,37 +41,35 @@
   },
   "facts": {
     "ripple-what": "When heavy things move, they send <big>ripples through space itself</big>. They race away at the speed of light.",
-    "ripple-einstein": {
-      "front": "Who thought of that?",
-      "back": "<big>Albert Einstein</big>, about a hundred years before anybody could measure one."
+    "ripple-why": {
+      "title": "What can shake, if space is empty?",
+      "text": "Space itself. We take it for an empty stage, but Einstein saw that it <glow>has a shape, and the shape can change</glow>. One can see it: when starlight passes close by the Sun, it arrives bent, although light has no weight and nothing touches it. It goes straight on, but the space there is bent. Everything heavy bends space. When it moves, the bend must move along, and that takes time. So it spreads as a ripple, and distances grow and shrink a little."
     },
     "ripple-you": "A wave stretches you a little and squeezes you a little. You <glow>don’t notice a thing</glow>.",
     "pair-first": "The first wave we ever caught came from two black holes. Each was about <big>30 times</big> as heavy as the Sun.",
+    "pair-why": {
+      "title": "They lose energy, and yet get faster?",
+      "text": "Yes. The waves carry energy away, so the two can’t keep their distance and <glow>sink towards each other</glow>. The closer they are, the harder they pull, and the faster they have to go around so as not to fall in at once. That makes even stronger waves, so they sink even faster. In the last fraction of a second they race around each other, and then they are one."
+    },
     "pair-when": {
       "number": "1.3 billion",
       "text": "years ago they crashed. The wave travelled all that time and reached us in <glow>September 2015</glow>."
     },
-    "pair-steps": {
-      "1": "They circle around each other.",
-      "2": "The waves carry energy away, so they get closer and faster.",
-      "3": "They crash. One black hole is left."
+    "ligo-tiny": "It notices when an arm changes by less than <big>1/10,000</big> of the width of a proton. A proton is the core of the smallest atom.",
+    "ligo-why": {
+      "title": "How can light measure so little?",
+      "text": "One laser beam is split and sent down both arms. Mirrors send the halves back, and where they meet, crest falls on trough: <glow>light cancels light</glow>, and it stays dark. If one arm gets a trace longer, they no longer quite cancel, and a glimmer appears. The stronger the beam, the smaller the trace that shows. The hard part is to keep the mirrors still. They hang on thin threads in pipes without air, where the trembling of the ground hardly reaches them."
     },
     "ligo-arms": {
       "number": "4 km",
       "text": "long is each arm of LIGO. Laser light runs up and down in both and compares them."
     },
-    "ligo-tiny": "It notices when an arm changes by less than <big>1/10,000</big> of the width of a proton. A proton is the core of the smallest atom.",
     "ligo-aside": "A lorry driving past shakes it too. That is why there are <glow>two LIGOs</glow>, far apart: a real wave shakes both.",
     "catch-count": "Up to May 2026, the detectors had caught <big>390</big> waves. In 2015 there was one.",
-    "catch-new": {
-      "front": "Why are there so many now?",
-      "back": "The detectors have become <big>much more sensitive</big>. They hear crashes that are farther away and quieter."
+    "catch-why": {
+      "title": "What do all the others tell?",
+      "text": "The first wave proved that they exist. The others <glow>tell what is out there</glow>. A wave swings in time with the two that circle each other. Light ones are small. They can get very close and very fast before they touch, so their wave ends in a high tone. Heavy ones are large and touch sooner, so theirs ends deep. That is how one knows how heavy they were. No telescope could see most of them, because they don’t shine."
     },
-    "catch-sense": {
-      "title": "A new sense",
-      "text": "Before, we could only <glow>look</glow> at the universe. Now we can <glow>listen</glow> too, even to things that don’t shine."
-    },
-    "chirp-real": "Scientists compare real waves with thousands of ready-made ones, just like in this game. The best match tells them how heavy the black holes were.",
     "ripple-tiny": {
       "title": "Less than an atom",
       "text": "A wave changes the distance from Earth to the Moon by less than the width of an atom."
@@ -79,6 +77,10 @@
     "ripple-race": {
       "title": "A race over 130 million years",
       "text": "In 2017, two neutron stars crashed. The wave and the flash of light arrived only 1.7 seconds apart. So both are equally fast."
+    },
+    "pair-hint": {
+      "title": "The first hint",
+      "text": "In 1974 two astronomers found two dead stars circling each other. With each round they come about three millimetres closer, because the waves carry their energy away. That won the Nobel Prize in 1993."
     },
     "pair-heaviest": {
       "title": "The heaviest pair so far",
@@ -116,10 +118,7 @@
       "title": "Faster and faster",
       "text": "The first three searches together brought 90 waves. The fourth alone brought more than 200."
     },
-    "pair-hint": {
-      "title": "The first hint",
-      "text": "In 1974 two astronomers found two dead stars circling each other. With each round they come about three millimetres closer, because the waves carry their energy away. That won the Nobel Prize in 1993."
-    }
+    "chirp-real": "Scientists compare real waves with thousands of ready-made ones, just like in this game. The best match tells them how heavy the black holes were."
   },
   "game": {
     "title": "Match the chirp",

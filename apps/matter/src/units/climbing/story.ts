@@ -13,7 +13,7 @@ export const STORY: Story = {
       toy: { kind: 'dial', start: 0.9 },
       pieces: [
         piece('cup-climb', S.leaks, 'shout', 'left'),
-        piece('cup-water', S.ftl, 'question', 'right'),
+        piece('cup-why', S.ftl, 'why', 'right'),
       ],
       more: MORE.cup,
     },
@@ -21,8 +21,9 @@ export const STORY: Story = {
       id: 'leak',
       toy: { kind: 'dial', start: 0.3 },
       pieces: [
-        piece('leak-cracks', S.ftl, 'shout', 'left'),
-        piece('leak-nuisance', S.keesom, 'aside', 'right'),
+        piece('leak-cracks', S.ftl, 'shout', 'right'),
+        piece('leak-why', S.nobel96, 'why', 'left'),
+        piece('leak-nuisance', S.keesom, 'aside', 'left'),
       ],
       more: MORE.leak,
     },
@@ -31,6 +32,7 @@ export const STORY: Story = {
       toy: { kind: 'press', lasts: 9 },
       pieces: [
         piece('whirl-turn', S.world, 'shout', 'left'),
+        piece('whirl-why', S.nobel96, 'why', 'right'),
         piece('whirl-who', S.world, 'aside', 'right'),
       ],
       more: MORE.whirl,
@@ -39,9 +41,10 @@ export const STORY: Story = {
       id: 'wave',
       toy: { kind: 'dial', start: 0.15 },
       pieces: [
-        piece('wave-grow', S.ftl, 'shout', 'left'),
-        piece('wave-kelvin', S.three, 'number', 'right'),
-        piece('wave-all', S.nasa, 'question', 'right'),
+        piece('wave-grow', S.ftl, 'shout', 'right'),
+        piece('wave-why', S.nistBec, 'why', 'left'),
+        piece('wave-kelvin', S.three, 'number', 'left'),
+        piece('wave-all', S.nasa, 'question', 'left'),
       ],
       more: MORE.wave,
     },

@@ -48,38 +48,44 @@
     }
   },
   "facts": {
+    "share-dark": "Asi <big>27 %</big> je temná hmota. A <big>68 %</big> temná energie. „Temná“ znamená jen to, že nevíme, co je zač.",
+    "share-why": {
+      "title": "Jak se dá zvážit neznámé?",
+      "text": "Nejstarší světlo na nebi má skvrny. Jak velké doopravdy byly, se dá spočítat. Jak velké se nám zdají, záleží na tom, jak světlo cestou ohýbá prostor, a prostor ohýbá <glow>všechno, co v něm je</glow>. Skvrny jsou tedy váha na celý vesmír. Co vidíme, je z výsledku 5 procent. Temná hmota, kterou známe podle tahu, dělá 27. Zbytek prostor rozhání: temná energie. Počítá se také, protože energie a hmota jsou dvě podoby téhož."
+    },
     "share-us": {
       "number": "5 %",
       "text": "je obyčejná hmota: hvězdy, planety, vzduch i my sami."
     },
-    "share-dark": "Asi <big>27 %</big> je temná hmota. A <big>68 %</big> temná energie. „Temná“ znamená jen to, že nevíme, co je zač.",
-    "share-aside": "<glow>95 %</glow> všeho tedy nese jméno podle toho, že tomu nerozumíme.",
     "dark-rubin": "V 70. letech si <big>Vera Rubinová</big> všimla, že hvězdy na okraji galaxií letí moc rychle. Měly by uletět. Drží je něco, co nevidíme.",
-    "dark-what": {
-      "front": "Proč ji nevidíme?",
-      "back": "Nesvítí, světlo neodráží a nevrhá ani stín. Světlo jí projde <big>skrz naskrz</big>. Poznáme jen to, jak přitahuje."
+    "dark-why": {
+      "title": "Proč ji nevidíme?",
+      "text": "Aby bylo něco vidět, musí to se světlem něco dělat: svítit, odrážet ho nebo aspoň vrhat stín. Temná hmota nedělá nic z toho. Světlo jí projde <glow>skrz naskrz</glow> a my taky. Jediné, co dělá, je, že přitahuje. Její tah drží rychlé hvězdy a ohýbá světlo toho, co je za ní. Víme tedy, kde je a kolik jí je. Z čeho je, to neví nikdo. Žádný detektor zatím nezachytil ani jednu její částici."
     },
     "dark-six": {
-      "number": "6 : 1",
-      "text": "Na každé kilo obyčejné hmoty připadá asi šest kilo temné."
+      "number": "5 : 1",
+      "text": "Na každé kilo obyčejné hmoty připadá víc než pět kilo temné."
     },
     "web-shape": "Galaxie visí v obrovské <big>síti</big>: dlouhá vlákna, zářivé uzly a mezi nimi prázdné bubliny.",
-    "web-who": {
-      "front": "Kdo ji upředl?",
-      "back": "Gravitace, během <big>miliard let</big>. Nejdřív se shlukla temná hmota a obyčejný plyn padal za ní. Tam se rozsvítily galaxie."
+    "web-why": {
+      "title": "Jak vznikají vlákna?",
+      "text": "Mladý vesmír byl skoro stejnoměrný, ale někde bylo temné hmoty o malinko víc. Víc hmoty táhne víc, a tak si <glow>přitáhla, co bylo kolem</glow>. Takový oblak není nikdy úplně kulatý. Nejdřív se zhroutí tam, kde je nejtenčí, a je z něj stěna. Stěna se stáhne do vlákna a vlákno steče do uzlu. Hodně hmoty je dodnes na cestě a proudí po vláknech. Obyčejný plyn do nich spadl později a tam se rozsvítily hvězdy."
     },
     "push-faster": "Prostor se natahuje, a to <big>čím dál rychleji</big>. Jako by na něj něco zevnitř tlačilo.",
-    "push-nobel": {
-      "front": "Jak to víme?",
-      "back": "Z vybuchujících hvězd. Ty vzdálené byly <big>slabší, než měly být</big>, takže musely být dál. V roce 2011 za to byla Nobelova cena."
+    "push-why": {
+      "title": "Co prozradily slabé hvězdy?",
+      "text": "Jeden druh hvězd vybuchuje vždycky stejně jasně. Čím slaběji výbuch vypadá, tím déle jeho světlo letělo. Barva světla prozradí, o kolik prostor od té doby narostl. Řekněme o polovinu. Kdyby gravitace růst brzdila, býval dřív rychlejší a ta polovina <glow>zabrala méně času</glow>. Světlo ale bylo slabší: trvalo to déle. Růst tedy býval pomalejší a teď zrychluje. V roce 2011 za to byla Nobelova cena. Proč to dělá, neví nikdo."
     },
     "push-raisin": "Představte si vánočku v troubě. Rozinky zůstávají na svém místě v těstě. <glow>Roste těsto</glow> a každá rozinka vidí, jak se jí ostatní vzdalují.",
     "doubt-map": "V dubnu 2026 dokončil teleskop DESI <big>největší 3D mapu</big> vesmíru, přes 47 milionů galaxií a kvasarů.",
+    "doubt-why": {
+      "title": "Jak to může ukázat mapa?",
+      "text": "V mapě je pravítko. Mladý vesmír byl plný horkého, hustého plynu a běžel jím zvuk jako vzduchem. Pak plyn zřídl a <glow>zvuk všude ve stejnou chvíli utichl</glow>. Každá vlna tedy došla stejně daleko a na svém kraji nechala o něco víc hmoty. Tam pak vzniklo pár galaxií navíc: kruhy, všechny stejně velké, které od té doby rostou s prostorem. Blízké ukazují, jak jsou velké teď, vzdálené, jak byly velké kdysi. V poslední době snad růst něco pohání o něco míň."
+    },
     "doubt-weak": {
       "title": "Náznak, ne důkaz",
       "text": "Mapa naznačuje, že temná energie možná <glow>slábne</glow>. Pak bychom museli přepsat svou představu o budoucnosti vesmíru."
     },
-    "puzzle-real": "Vera Rubinová dělala přesně totéž co tahle hra: porovnala změřené rychlosti s hvězdami, které viděla. Nesedělo to.",
     "share-first": {
       "title": "Nejstarší přísady",
       "text": "Obyčejná hmota je skoro celá z vodíku a helia, které vznikly v prvních minutách vesmíru."
@@ -131,7 +137,8 @@
     "doubt-goes-on": {
       "title": "Mapa je hotová, práce ne",
       "text": "DESI svůj cíl splnil a měří dál. Z náznaku se musí stát důkaz, nebo zmizí."
-    }
+    },
+    "puzzle-real": "Vera Rubinová dělala přesně totéž co tahle hra: porovnala změřené rychlosti s hvězdami, které viděla. Nesedělo to."
   },
   "game": {
     "title": "Hádanka temné hmoty",

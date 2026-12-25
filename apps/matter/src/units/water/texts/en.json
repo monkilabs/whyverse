@@ -41,26 +41,47 @@
   },
   "facts": {
     "ice-grows": "When water freezes, it <big>takes up nine percent more room</big>. Hardly any other substance does that. So ice is lighter than water, and <glow>it floats</glow>.",
+    "ice-why": {
+      "title": "Why does a lake freeze from the top?",
+      "text": "Water shrinks as it cools, like everything else, but only down to 4 °C. Then its molecules begin to line up as they will in ice, with gaps between them, and it <glow>gets lighter again</glow>. So in autumn, cold water sinks and mixes until the whole lake has 4 degrees. What gets colder than that stays on top, and there it freezes. The ice is a lid that keeps the cold out. Below it the water stays liquid, and the fish get through the winter."
+    },
     "ice-berg": {
       "number": "90 percent",
       "text": "of an iceberg is out of sight, under the water."
     },
-    "ice-lake": {
-      "front": "How do fish get through the winter?",
-      "back": "A lake freezes from the top down. The ice lies on it like a lid, and below it the water stays liquid."
+    "melt-arms": "In ice, the molecules <big>hold each other at arm’s length</big>, in hexagons with a lot of room inside. When it melts, the order falls apart and they <glow>move closer together</glow>.",
+    "melt-why": {
+      "title": "Why does order need more room?",
+      "text": "A water molecule has two spots where it holds on to others and two where others hold on to it. In ice, each one holds <glow>exactly four neighbours</glow>, all at the same angle. Six of them close into a ring, and in the middle of the ring there is a gap. In liquid water, the holds keep breaking and forming again. The molecules tumble over each other and fill the gaps, so there is less empty space."
     },
-    "ice-four": {
-      "title": "Heaviest at four degrees",
-      "text": "Water shrinks as it cools, like everything else, but only down to about 4 °C. Then it starts to grow again."
+    "melt-stays": {
+      "front": "Why doesn’t a drink with ice get warm?",
+      "back": "While there is ice, all the heat goes into taking the order apart. Only when the last crystal is gone does the water get warmer."
+    },
+    "boil-five": {
+      "number": "5 times",
+      "text": "as much energy as it takes to bring ice-cold water to the boil goes into boiling it away."
+    },
+    "boil-why": {
+      "title": "Where does all that heat go?",
+      "text": "Into <glow>tearing molecules apart</glow>. In water, each one clings to its neighbours. To become steam it has to let go of all of them, and that costs energy. So heat from the flame no longer makes the water hotter, it sets molecules free. A few very fast ones get away even from cold water. They take the most energy with them, and what stays behind is cooler."
+    },
+    "boil-sweat": {
+      "front": "Why do we sweat?",
+      "back": "Each drop that dries up takes that energy with it, and it takes it from your skin."
+    },
+    "kinds-many": "The ice in your glass is only one of many. Scientists know <big>more than twenty kinds</big>, and in each one the molecules <glow>stand in a different order</glow>.",
+    "kinds-why": {
+      "title": "How can hot ice stay solid?",
+      "text": "Two things fight. Heat makes molecules shake until they break loose from their places, and then the ice melts. Pressure <glow>pushes them together</glow>, closes the gaps, and leaves them no room to break loose. In your freezer it takes little heat to win. Deep inside a planet, the pressure is so huge that the molecules stay in their places even when they glow. They just stand closer, in a different pattern, and each pattern is a kind of ice."
+    },
+    "kinds-planet": {
+      "front": "Can ice be hot?",
+      "back": "Yes, if the pressure is high enough. Hot, solid ice is thought to lie deep inside Uranus and Neptune."
     },
     "ice-weight": {
       "title": "On the scales",
       "text": "A cubic metre of water weighs 1,000 kilograms, a cubic metre of ice only 917."
-    },
-    "melt-arms": "In ice, the molecules <big>hold each other at arm’s length</big>, in hexagons with a lot of room inside. When it melts, the order falls apart and they <glow>move closer together</glow>.",
-    "melt-stays": {
-      "front": "Why doesn’t a drink with ice get warm?",
-      "back": "While there is ice, all the heat goes into taking the order apart. Only when the last crystal is gone does the water get warmer."
     },
     "melt-cloud": {
       "title": "Colder than ice, and still water",
@@ -70,14 +91,6 @@
       "title": "The hot one wins",
       "text": "Sometimes hot water freezes faster than cold water. Why that is, nobody knows for sure."
     },
-    "boil-five": {
-      "number": "5 times",
-      "text": "as much energy as it takes to bring ice-cold water to the boil goes into boiling it away."
-    },
-    "boil-sweat": {
-      "front": "Why do we sweat?",
-      "back": "Each drop that dries up takes that energy with it, and it takes it from your skin."
-    },
     "boil-neither": {
       "title": "Neither one nor the other",
       "text": "Above 374 °C and under great pressure, there is no difference any more between water and steam."
@@ -85,11 +98,6 @@
     "boil-titan": {
       "title": "Rain of something else",
       "text": "On Titan, a moon of Saturn, it rains too, and there are rivers and seas. They are of liquid natural gas."
-    },
-    "kinds-many": "The ice in your glass is only one of many. Scientists know <big>more than twenty kinds</big>, and in each one the molecules <glow>stand in a different order</glow>.",
-    "kinds-planet": {
-      "front": "Can ice be hot?",
-      "back": "Yes, if the pressure is high enough. Hot, solid ice is thought to lie deep inside Uranus and Neptune."
     },
     "kinds-rings": {
       "title": "Rings of ice",

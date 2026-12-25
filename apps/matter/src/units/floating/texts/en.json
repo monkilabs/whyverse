@@ -43,41 +43,57 @@
   },
   "facts": {
     "zero-none": "Make some metals cold enough, and electricity flows through them with <big>no resistance</big>. Not little. <glow>None at all.</glow>",
+    "zero-why": {
+      "title": "What is resistance, anyway?",
+      "text": "Electrons that run through a wire <glow>bump into things</glow>: into atoms that jiggle with heat, and into faults in the crystal. Every bump costs energy, and the wire gets warm. In the cold the atoms jiggle less, so resistance falls. But the faults stay, even at absolute zero, −273 °C, where nothing can get colder. So nobody expected it to vanish. Yet in some metals it drops to zero, all at once. There, electrons no longer run one by one. The next stop tells why."
+    },
     "zero-years": {
       "number": "100,000 years",
       "text": "is the least that a current in such a ring would last, without any battery. In one test it flowed for a year and lost nothing that could be measured."
     },
     "zero-mercury": "Heike Kamerlingh Onnes discovered it in 1911, in mercury that he had cooled to −269 °C.",
-    "zero-space": {
-      "title": "Cold enough in space",
-      "text": "Wherever one looks, space is 2.7 degrees above absolute zero. That would be cold enough for mercury."
-    },
     "pairs-pair": "In the cold, the electrons <big>pair up</big>. All pairs move together, and <glow>none of them bumps into anything</glow>.",
+    "pairs-why": {
+      "title": "Why do they pair up, and what for?",
+      "text": "The atoms help. They have lost electrons, so they are positive. An electron that runs past draws them closer together, and the extra positive charge in its wake attracts a second one. Such a pair is large: a million other electrons fit between the two. So <glow>all the pairs overlap</glow> and can only move together. A bump would have to stop all of them, or break a pair apart. In the cold, no jiggling atom is strong enough for that. So nothing slows them down."
+    },
     "pairs-late": {
       "front": "Did they understand it right away?",
       "back": "Not at all. It took 46 years until three physicists could explain in 1957 what goes on in there."
+    },
+    "float-out": "A superconductor lets no magnetic field in. A small magnet above it is <big>pushed away</big>, and so it floats, steady and in silence.",
+    "float-why": {
+      "title": "Why does it let no field in?",
+      "text": "When a magnet comes near, currents start to run in the skin of the superconductor. A current makes a magnetic field, and this one points <glow>exactly the other way</glow>: it cancels the magnet’s field inside and pushes the magnet off. In an ordinary metal such currents die at once. Here nothing slows them down, so they go on for as long as the magnet is there. It floats where the push is just as strong as its weight."
+    },
+    "float-use": {
+      "front": "What is it good for?",
+      "back": "For very strong magnets. They are in MRI scanners in hospitals, in particle accelerators, and in trains that float above their track."
+    },
+    "race-ceramic": "For 75 years it only worked in extreme cold. In 1986 Georg Bednorz and Alex Müller tried <big>a ceramic</big>, and it managed <glow>about 30 degrees</glow> above absolute zero. Others soon got past 77.",
+    "race-why": {
+      "title": "What was the surprise?",
+      "text": "Warmth breaks the pairs apart. In metals, nobody got beyond about 23 degrees above absolute zero. Bednorz and Müller looked for something else: materials in which electrons <glow>pull at the atoms very strongly</glow>, because that is what makes the pairs. They found them among ceramics. A ceramic usually doesn’t conduct, but with a few other atoms in it, electrons can run. From 77 degrees up, or −196 °C, cheap liquid nitrogen is cold enough. What holds the pairs together there, nobody has fully explained."
+    },
+    "race-room": {
+      "title": "And in your living room?",
+      "text": "A superconductor for room temperature would change the world. Some have already claimed to have one, and had to take it back."
     },
     "pairs-computers": {
       "title": "They can calculate too",
       "text": "Superconductors are not only for strong magnets. Quantum computers are built from them as well."
     },
-    "float-out": "A superconductor <big>lets no magnetic field in</big>. A small magnet above it is pushed away from all sides, and so <glow>it floats</glow>, steady and in silence.",
-    "float-use": {
-      "front": "What is it good for?",
-      "back": "For very strong magnets. They are in MRI scanners in hospitals, in particle accelerators, and in trains that float above their track."
-    },
     "float-1933": {
       "title": "Found 22 years later",
       "text": "That a superconductor pushes magnetic fields out was discovered in 1933. It is called the Meissner effect."
     },
-    "race-ceramic": "For 75 years it only worked in extreme cold. In 1986 Georg Bednorz and Alex Müller tried <big>a ceramic</big>, and it managed <glow>about 30 degrees</glow> above absolute zero. Others soon got past 77.",
-    "race-room": {
-      "title": "And in your living room?",
-      "text": "A superconductor for room temperature would change the world. Some have already claimed to have one, and had to take it back."
-    },
     "race-press": {
       "title": "With brute force",
       "text": "Under enormous pressure, some materials do it at much higher temperatures. That is where the records come from."
+    },
+    "zero-space": {
+      "title": "Cold enough in space",
+      "text": "Wherever one looks, space is 2.7 degrees above absolute zero. That would be cold enough for mercury."
     },
     "game-limits": "The limits in this game are the real ones, measured for each of the four materials."
   },

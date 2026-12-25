@@ -60,6 +60,11 @@
     }
   },
   "facts": {
+    "bang-hot": "Na začátku bylo všechno neuvěřitelně <big>horké a husté</big>. Žádné hvězdy, žádné atomy, jenom energie.",
+    "bang-why": {
+      "title": "Jak to víme?",
+      "text": "Galaxie se od sebe vzdalují, a čím jsou dál, tím rychleji. A teď ten <glow>film pusťte pozpátku</glow>: všechno se sejde. Z rychlosti se dá spočítat, kdy to bylo. Je tu i druhá stopa. Něco tak horkého muselo žhnout a ta záře neměla kam zmizet. V 60. letech ji dva astronomové náhodou našli, slabou a studenou, ze všech směrů na nebi."
+    },
     "bang-age": {
       "number": "13,8",
       "text": "miliardy let už vesmír roste. A nikdy nepřestal."
@@ -68,40 +73,50 @@
       "front": "Kde se to stalo?",
       "back": "<big>Všude.</big> Nevybuchlo to na jednom místě. Všechna místa byla blízko u sebe a prostor mezi nimi začal růst. Stalo se to i tam, kde právě jste."
     },
-    "bang-hot": "Na začátku bylo všechno neuvěřitelně <big>horké a husté</big>. Žádné hvězdy, žádné atomy, jenom energie.",
     "soup-second": "Po jedné vteřině byl vesmír <big>žhavá polévka</big> z maličkých částic. Světlo skrz ni neprošlo.",
+    "soup-why": {
+      "title": "Proč jen dva nejlehčí prvky?",
+      "text": "Aby se jádra spojila, musí do sebe pořádně narazit, a na to je potřeba velké horko. Nejdřív bylo dokonce moc: co se spojilo, zase se roztrhlo. Asi po třech minutách to bylo <glow>akorát</glow> a z vodíku vznikalo helium. Prostor se ale dál rozpínal a polévka chladla a řídla. Za pár minut bylo po všem. Těžší atomy, třeba uhlík a železo, přišly až mnohem později z hvězd."
+    },
     "soup-minutes": {
       "front": "Co vzniklo jako první?",
       "back": "Jádra nejlehčích atomů: <big>vodík a helium</big>. Trvalo to jen pár minut. V každé sklenici vody je dodnes vodík z té doby."
     },
     "glow-when": "Asi po <big>380 000 letech</big> to vychladlo tak, že vznikly atomy. Mlha se rozplynula a světlo poprvé letělo volně.",
+    "glow-why": {
+      "title": "Co byla ta mlha?",
+      "text": "Volné elektrony. Pořád bylo moc horko, než aby zůstaly u jader, a světlo se <glow>od volných elektronů odráží</glow> jako reflektory v mlze. Když to vychladlo asi na 3 000 stupňů, jádra si je udržela. Vznikly atomy a ty tohle světlo propustí. Od té doby se prostor tisíckrát zvětšil a světlo s sebou natáhl. Kdysi to byla teplá záře, teď je to slabý rádiový šum."
+    },
     "glow-now": {
       "front": "Kde je to světlo teď?",
       "back": "Tady. Všude kolem nás. Zchladlo na <big>−270 °C</big>, takže ho očima nevidíme. Zvláštní dalekohledy ano."
     },
     "glow-spots": "Ty skvrny jsou maličké rozdíly v teplotě. Později z nich vyrostly galaxie. Je to <glow>zárodek všeho</glow>, co dnes vidíme.",
-    "dawn-dark": {
-      "number": "200 milionů",
-      "text": "let byl ve vesmíru úplná tma. Plyn tu byl, ale nic nesvítilo."
-    },
     "dawn-hebe": "V prosinci 2026 našel Webbův teleskop stopy něčeho, co možná byly <big>jedny z úplně prvních hvězd</big>. Svítily asi 440 milionů let po začátku.",
+    "dawn-why": {
+      "title": "Jak se pozná první hvězda?",
+      "text": "Podle toho, co chybí. Na začátku byl jen vodík a helium, první hvězdy tedy nebyly z ničeho jiného. Uhlík, železo a všechno ostatní se uvařilo uvnitř hvězd a rozletělo se, když vybuchly. Každá pozdější hvězda toho má aspoň stopu. Každý prvek <glow>nechá ve světle své vlastní čáry</glow>, jako otisk prstu, a hledá se světlo, kde čáry uhlíku ani železa nejsou. Takové hvězdy se mohly rodit ještě dost pozdě, v koutech, kam žádný výbuch nedosáhl."
+    },
     "dawn-when": {
       "front": "Kdy se rozsvítila první?",
       "back": "Možná po 100 milionech let, možná později. Vědci to říkají na rovinu: <big>nevíme</big>."
     },
     "far-mom": "Nejvzdálenější galaxie, jakou známe, se jmenuje <big>MoM-z14</big>. Vidíme ji takovou, jaká byla jen 280 milionů let po velkém třesku.",
-    "far-red": {
-      "front": "Proč je tak rudá?",
-      "back": "Světlo z ní letělo tak dlouho, že ho <big>prostor natáhl</big>. Z modré je rudá a z rudé teplo, které vidí jen dalekohledy jako Webb."
+    "far-why": {
+      "title": "Proč je tak rudá?",
+      "text": "Není rudá doopravdy. Její hvězdy byly horké a modré. Světlo je ale vlna, a zatímco letělo, <glow>prostor se zvětšoval</glow> a natáhl ho. Delší vlny vypadají červenější. Z modré je rudá a z rudé teplo, které vidí jen dalekohledy jako Webb. Čím víc je světlo galaxie natažené, tím déle letělo. Nejrudější tečky jsou tedy nejstarší obrázky a podle toho se hledají."
     },
     "end-stars": "Každé hvězdě jednou dojde palivo. Poslední rudí trpaslíci zhasnou za <big>biliony let</big>. Pak bude tma.",
+    "end-why": {
+      "title": "Co o tom rozhodne?",
+      "text": "Přetahovaná. Gravitace všeho, co existuje, stahuje prostor k sobě. Něco jiného ho rozhání. Neví se co, a tak se tomu prostě říká <glow>temná energie</glow>. Pokud víme, patří k samotnému prostoru: kde ho přibude, přibude i jí, kdežto hmota jen řídne. Zpočátku proto měla navrch gravitace a už pár miliard let vyhrává temná energie. Jestli to tak zůstane, všechno se bude navždy vzdalovat. Jestli zeslábne, může se gravitace ještě dostat ke slovu."
+    },
     "end-how": {
       "1": "Poroste navždy a bude v něm zima a prázdno.",
       "2": "Jednou růst přestane.",
       "3": "Zase se smrští."
     },
     "end-aside": "Většina vědců čeká <glow>první možnost</glow>. Temná energie to ale ještě může změnit.",
-    "timeline-real": "Kdyby celý příběh vesmíru trval jeden rok, první lidé by se objevili 31. prosince pozdě večer.",
     "bang-heat": {
       "title": "10 miliard stupňů",
       "text": "Tak horko bylo po jedné vteřině. Střed Slunce je asi 700krát chladnější."
@@ -118,10 +133,6 @@
       "title": "Po trojicích",
       "text": "Během první vteřiny se kvarky spojily po třech. Tak vznikly protony a neutrony, ze kterých je dnes všechno."
     },
-    "soup-five": {
-      "title": "Za pět minut hotovo",
-      "text": "To už existovala většina dnešního helia. Pak byla polévka moc řídká a studená, aby se v ní vařilo dál."
-    },
     "soup-traces": {
       "title": "Špetka lithia",
       "text": "Kromě vodíku a helia vznikly jen stopy lithia a beryllia. Všechno ostatní přišlo až později."
@@ -134,17 +145,9 @@
       "title": "Všude stejné",
       "text": "Ať se podíváte kamkoli, má 2,7 stupně nad nejnižší možnou teplotou."
     },
-    "glow-red": {
-      "title": "Kdysi svítilo jako žárovka",
-      "text": "Když vyletělo, měl vesmír asi 2 700 °C a žhnul. Prostor od té doby to světlo natáhl na vlny dlouhé asi milimetr."
-    },
     "glow-map": {
       "title": "Mapa mladého vesmíru",
       "text": "Družice Planck změřila tohle světlo po celé obloze. Je to nejpřesnější dětská fotka vesmíru, jakou máme."
-    },
-    "dawn-pure": {
-      "title": "Hvězdy jen ze dvou látek",
-      "text": "Ty první měly jen vodík a helium. Železo, kyslík ani uhlík ještě neexistovaly."
     },
     "dawn-giants": {
       "title": "Obři tu byli brzy",
@@ -173,7 +176,8 @@
     "end-dwarfs": {
       "title": "Ti poslední jsou ještě mladí",
       "text": "Rudý trpaslík vydrží svítit biliony let. Zatím nevyhasl ani jediný."
-    }
+    },
+    "timeline-real": "Kdyby celý příběh vesmíru trval jeden rok, první lidé by se objevili 31. prosince pozdě večer."
   },
   "game": {
     "title": "Časová osa vesmíru",

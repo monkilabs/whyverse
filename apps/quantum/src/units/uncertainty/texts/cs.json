@@ -35,25 +35,24 @@
   },
   "facts": {
     "trade-rule": "Čím lépe víme, <big>kde</big> něco je, tím hůř víme, <big>jak rychle</big> se to pohybuje. A naopak.",
-    "trade-who": {
-      "front": "Kdo na to přišel?",
-      "back": "<big>Werner Heisenberg</big> v roce 1927. Říká se tomu princip neurčitosti."
+    "trade-why": {
+      "title": "Proč nemůže mít obojí?",
+      "text": "Protože je to vlna. Jak rychle se pohybuje, je zapsané v její délce. Aby se délka dala přečíst, je potřeba <glow>mnoho vrcholů za sebou</glow>, a pak je vlna dlouhá a je všude. Aby byla na jednom místě, musí to být krátké zavlnění a v tom žádná jasná délka není. Se zvukem je to stejné: dlouhý tón má jasnou výšku, rána žádnou."
     },
     "trade-aside": "Není to mezera v našich znalostech. Elektron přesnou polohu a přesnou rychlost zároveň <glow>prostě nemá</glow>.",
     "photo-idea": "Rychlá fotka ukáže ostře, <big>kde</big> míč je, ale ne kam letí. Pomalá ukáže <big>dráhu</big>, ale ne místo. Trochu jako tady.",
-    "photo-but": {
-      "title": "Kde přirovnání končí",
-      "text": "U míče stačí lepší fotoaparát. U elektronu <glow>nepomůže žádný</glow>. Tam je rozmazaná sama příroda."
+    "photo-why": {
+      "title": "Je to jen špatný fotoaparát?",
+      "text": "Tady přirovnání končí. Míč přesné místo a přesnou rychlost má a lepší fotoaparát ukáže obojí. U elektronu <glow>žádný nepomůže</glow>, protože tam není nic ostrého, co by se dalo vyfotit. Rozmazání není chyba obrázku. Elektron takový je."
     },
-    "jail-wild": "Uzavřený v maličké krabici začne elektron <big>řádit</big>. Víme tak dobře, kde je, že jeho rychlost může být skoro jakákoli.",
-    "jail-atoms": {
-      "front": "K čemu to je?",
-      "back": "Drží svět pohromadě. I díky tomu elektrony <big>nespadnou do jádra</big>. Jinak by se atomy zhroutily."
+    "jail-wild": "Zavřete elektron do malinké krabičky a <big>začne řádit</big>. Čím menší krabička, tím rychleji se v ní řítí.",
+    "jail-why": {
+      "title": "Proč je v malé krabičce rychlý?",
+      "text": "Vlna elektronu se musí do krabičky vejít. Čím menší krabička, tím kratší vlna, a <glow>krátká vlna znamená velkou rychlost</glow>. Elektron proto nikdy nemůže v klidu sedět v koutě. Díky tomu se atomy nezhroutí. Jádro elektron přitahuje, ale čím je blíž, tím má míň místa a tím je divočejší. Jednou se to vyrovná. Proto jsou atomy tak velké, jak jsou, a proto se nescvrknete."
     },
-    "squeeze-real": "Pravidlo platí pro všechno, i pro fotbalový míč. Jenže u něj je to rozmazání mnohem menší než atom, takže si ho nikdy nikdo nevšiml.",
-    "trade-wave": {
-      "title": "Je to tou vlnou",
-      "text": "Dlouhá pravidelná vlna má jasný směr, ale ne přesné místo. Krátký záchvěv má místo, ale ne jasný směr. Částice jsou obojí."
+    "trade-who": {
+      "title": "Kdo na to přišel?",
+      "text": "<glow>Werner Heisenberg</glow> v roce 1927. Říká se tomu princip neurčitosti."
     },
     "trade-planck": {
       "title": "Nejmenší krok v přírodě",
@@ -74,7 +73,8 @@
     "jail-chips": {
       "title": "Potíže v malých čipech",
       "text": "Součástky čipů jsou dnes tak malé, že elektrony přestávají držet tam, kde je inženýři chtějí mít."
-    }
+    },
+    "squeeze-real": "Pravidlo platí pro všechno, i pro fotbalový míč. Jenže u něj je to rozmazání mnohem menší než atom, takže si ho nikdy nikdo nevšiml."
   },
   "game": {
     "title": "Dvě brány",

@@ -42,38 +42,49 @@
     }
   },
   "facts": {
-    "spins-tiny": "Every electron is <big>a tiny magnet</big>. In iron they <glow>all agree on one direction</glow>, and their forces add up.",
+    "spins-tiny": "Every electron is <big>a tiny magnet</big>. In iron, <glow>whole crowds of them agree on one direction</glow>, and their forces add up.",
+    "spins-why": {
+      "title": "Why do they agree in iron?",
+      "text": "In most atoms, electrons come in pairs, one pointing up and one down, and they cancel each other. An iron atom has <glow>a few without a partner</glow>, and so each atom is a small magnet. And why do neighbours agree? By a law of nature, two electrons that point the same way can’t be in the same place. So they keep more distance, and push each other away less. That saves energy. In most metals, other things weigh more. In iron, this wins."
+    },
     "spins-hot": {
       "front": "Can you switch a magnet off?",
       "back": "Yes, with heat. At 770 °C everything in iron shakes so much that the electrons stop agreeing. The magnetism is gone."
     },
-    "spins-copper": "In copper the electrons come in pairs, and each pair cancels itself out. So a magnet doesn’t care about copper.",
+    "half-whole": "Cut a magnet in two, and you don’t get a north pole and a south pole. You get <big>two whole magnets</big>.",
+    "half-why": {
+      "title": "Where did the new poles come from?",
+      "text": "They were there all along. A magnet isn’t made of a north half and a south half. It is made of <glow>countless tiny magnets</glow> that all point the same way: the electrons. In the middle, the north of each one sits at the south of the next, so nothing shows. Only at the ends is one side left over. Wherever you cut, you make two new ends. And even a single electron has a north and a south."
+    },
+    "patches-grow": "Iron is full of small regions, each pointing its own way. Next to a strong magnet, those that agree with it <big>grow</big>, until <glow>the nail is a magnet itself</glow>.",
+    "patches-why": {
+      "title": "Why isn’t every piece of iron a magnet?",
+      "text": "Neighbours agree. But if the whole nail agreed, it would have a strong field around it, and a field costs energy too. So iron <glow>splits into regions</glow> that point in all directions, and from the outside they cancel out. A strong magnet tips the balance: at the borders, atoms turn round and join the regions that agree with it. Now the nail pulls. Take the magnet away, and the borders slip back. In a fridge magnet they get stuck."
+    },
+    "earth-compass": "The <big>Earth is a magnet too</big>. The needle of a compass is a small one, and <glow>it turns until it agrees with the large one</glow>.",
+    "earth-why": {
+      "title": "What makes the Earth a magnet?",
+      "text": "Not a big piece of iron: deep down it is too hot for that. But electricity makes magnets too. Around every current there is a <glow>magnetic field</glow>, a space in which it can turn a compass. And when metal moves through a field, a current starts in it. Around the centre of the Earth, liquid metal is moving. A faint field was enough to start with. It made a current, the current made the field stronger, and so they keep each other going."
+    },
+    "earth-current": {
+      "front": "What do magnets have to do with electricity?",
+      "back": "They are two sides of one thing. A current makes a magnet, and a moving magnet makes a current."
+    },
+    "spins-copper": {
+      "title": "And copper?",
+      "text": "In copper the electrons come in pairs, and each pair cancels itself out. So a magnet doesn’t care about copper."
+    },
     "spins-others": {
       "title": "Each metal has its own limit",
       "text": "Nickel stops being magnetic at 358 °C, cobalt only at 1,115 °C."
-    },
-    "half-whole": "Cut a magnet in two, and you don’t get a north pole and a south pole. You get <big>two whole magnets</big>.",
-    "half-alone": {
-      "front": "Is there a north pole on its own?",
-      "back": "However small the pieces, there are always both. Down to the single electron, which has a north and a south too."
     },
     "half-metals": {
       "title": "A rare talent",
       "text": "Iron, nickel and cobalt can do it. Most other metals don’t care about a magnet."
     },
-    "patches-grow": "Iron is full of small regions, each pointing its own way. Next to a strong magnet, those that agree with it <big>grow</big>, until <glow>the nail is a magnet itself</glow>.",
-    "patches-stay": {
-      "front": "Why does a fridge magnet stay one?",
-      "back": "In some materials the regions don’t find their way back when the strong magnet is gone. The order stays."
-    },
     "patches-forge": {
       "title": "Another way to make one",
       "text": "Heat iron above 770 °C and let it cool beside a strong magnet. As it cools, its electrons settle in the magnet’s direction."
-    },
-    "earth-compass": "The <big>Earth is a magnet too</big>. The needle of a compass is a small one, and <glow>it turns until it agrees with the large one</glow>.",
-    "earth-current": {
-      "front": "What do magnets have to do with electricity?",
-      "back": "They are two sides of one thing. A current makes a magnet, and a moving magnet makes a current."
     },
     "earth-magnetars": {
       "title": "The strongest magnets of all",

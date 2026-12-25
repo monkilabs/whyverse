@@ -13,7 +13,6 @@ const { detail: on25 } = checkedOn('2026-12-25');
 
 export const MORE = {
   ice: [
-    on25('ice-four', S.iapws),
     on25('ice-weight', S.calc),
   ],
   melt: [

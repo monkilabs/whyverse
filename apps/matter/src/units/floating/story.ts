@@ -13,6 +13,7 @@ export const STORY: Story = {
       toy: { kind: 'dial', start: 0.15 },
       pieces: [
         piece('zero-none', S.chem, 'shout', 'left'),
+        piece('zero-why', S.resistivityResistance, 'why', 'right'),
         piece('zero-years', S.dense, 'number', 'right'),
         piece('zero-mercury', S.chem, 'aside', 'right'),
       ],
@@ -22,8 +23,9 @@ export const STORY: Story = {
       id: 'pairs',
       toy: { kind: 'press', lasts: 7 },
       pieces: [
-        piece('pairs-pair', S.naru, 'shout', 'left'),
-        piece('pairs-late', S.tribune, 'question', 'right'),
+        piece('pairs-pair', S.naru, 'shout', 'right'),
+        piece('pairs-why', S.superconductivity, 'why', 'left'),
+        piece('pairs-late', S.tribune, 'question', 'left'),
       ],
       more: MORE.pairs,
     },
@@ -32,6 +34,7 @@ export const STORY: Story = {
       toy: { kind: 'dial', start: 0.05 },
       pieces: [
         piece('float-out', S.ucf, 'shout', 'left'),
+        piece('float-why', S.doeSuper, 'why', 'right'),
         piece('float-use', S.ebsco, 'question', 'right'),
       ],
       more: MORE.float,
@@ -40,8 +43,9 @@ export const STORY: Story = {
       id: 'race',
       toy: { kind: 'dial', start: 0.1 },
       pieces: [
-        piece('race-ceramic', S.tribune, 'shout', 'left'),
-        piece('race-room', S.naru, 'warn', 'right', { open: true }),
+        piece('race-ceramic', S.tribune, 'shout', 'right'),
+        piece('race-why', S.nobel87, 'why', 'left'),
+        piece('race-room', S.naru, 'warn', 'left', { open: true }),
       ],
       more: MORE.race,
     },

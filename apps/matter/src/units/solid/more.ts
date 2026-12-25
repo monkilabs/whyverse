@@ -14,7 +14,7 @@ const { detail: on25 } = checkedOn('2026-12-25');
 
 export const MORE = {
   empty: [
-    on25('empty-size', S.street),
+    on25('empty-dust', S.dust),
     on24('empty-weight', ALSO.nuclei),
   ],
   push: [
