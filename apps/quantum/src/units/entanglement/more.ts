@@ -29,6 +29,6 @@ export const MORE = {
   ],
   key: [
     on24('key-distance', S.tele),
-    on23('key-why', S.secret),
+    on23('key-nature', S.secret),
   ],
 } satisfies Record<string, readonly Detail[]>;

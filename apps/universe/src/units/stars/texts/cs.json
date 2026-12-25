@@ -59,12 +59,19 @@
   },
   "facts": {
     "cradle-birth": "Hvězdy se rodí v obrovských studených mračnech <big>plynu a prachu</big>. Gravitace stahuje chomáč k sobě, až je uvnitř tak horko, že se rozsvítí.",
+    "cradle-why": {
+      "title": "Co se tam rozsvítí?",
+      "text": "Když plyn padá k sobě, jeho částice do sebe narážejí čím dál rychleji, a to je teplo. Asi při 12 milionech stupňů do sebe jádra vodíku vrazí tak prudce, že se <glow>spojí v helium</glow>. To váží o chloupek míň než ten vodík a chybějící kousek se změnil v energii: v teplo a světlo. Ta tlačí ven, gravitace dovnitř, a když se vyrovnají, je z chomáče hvězda."
+    },
     "cradle-count": {
       "front": "Kolik je hvězd?",
       "back": "Možná jeden kvadrilion. To je jednička a <big>24 nul</big>. Jen naše galaxie jich má přes 100 miliard."
     },
-    "cradle-gas": "Hvězda je koule horkého plynu, hlavně <glow>vodíku</glow>. Pevnou půdu byste na ní nenašli nikde.",
     "colours-rule": "Chladné hvězdy žhnou <red>rudě</red>. Horké svítí <blue>modře</blue>.",
+    "colours-why": {
+      "title": "Proč je modrá teplejší než červená?",
+      "text": "Atomy jsou plné elektrických nábojů. Když se třesou, vysílají světlo, jako prst, který se třese ve vodě, vysílá vlnky. Čím větší teplo, tím rychleji se třesou a tím <glow>kratší jsou vlny</glow>. Červené světlo má vlny dlouhé, modré krátké. Je to vidět na železné tyči v ohni: nejdřív žhne červeně, pak žlutě, pak bíle. Hvězda může být ještě mnohem teplejší. Pak svítí hlavně modře."
+    },
     "colours-mass": {
       "front": "Proč je některá hvězda tak horká?",
       "back": "Protože je <big>těžká</big>. Čím víc má plynu, tím víc ji gravitace mačká a tím žhavěji hoří."
@@ -73,40 +80,52 @@
       "title": "Cena za žár",
       "text": "Těžké hvězdy mají víc paliva, ale spálí ho mnohem rychleji. Vydrží jen pár <glow>milionů</glow> let, lehké <glow>miliardy</glow>."
     },
-    "dwarf-share": {
-      "number": "73 %",
-      "text": "hvězd v naší galaxii jsou rudí trpaslíci. Většina hvězd, které nikdy neuvidíte, je právě taková."
-    },
     "dwarf-life": "Rudý trpaslík palivem šetří. Vydrží svítit <big>biliony let</big>, mnohem déle, než vesmír existuje.",
-    "dwarf-near": "Patří k nim i naše nejbližší sousedka, <glow>Proxima Centauri</glow>. Je kousek přes 4 světelné roky daleko, a přesto je bez dalekohledu vidět nedá.",
+    "dwarf-why": {
+      "title": "Proč nejmenší vydrží nejdéle?",
+      "text": "Hvězda musí vyrobit právě tolik tepla, aby unesla vlastní váhu. Těžká toho nese hodně, její jádro proto musí být velmi horké a vodík se v něm spojuje zběsilým tempem. Malá hvězda váží málo. Stačí jí <glow>mírný žár</glow>. Paliva má míň, ale bere si ho tak pomalu, že vydrží mnohem déle."
+    },
+    "dwarf-share": {
+      "number": "73 %",
+      "text": "hvězd v naší galaxii jsou rudí trpaslíci. Jen svítí tak slabě, že si jich nevšimneme."
+    },
     "giant-sun": "Asi za <big>5 miliard let</big> dojde Slunci v jádru vodík. Pak se rozepne v obra.",
+    "giant-why": {
+      "title": "Proč roste, když palivo dojde?",
+      "text": "Dojde jen v jádru. Bez jeho tepla ho nic nedrží, a tak se smršťuje a tím se zahřívá. Tím se rozběhne vodík ve <glow>slupce kolem jádra</glow> a ta vydává víc energie než předtím celé jádro. Vnější vrstvy nafoukne jako balon. Jak se rozpínají, chladnou, a chladnější hvězda je červenější."
+    },
     "giant-steps": {
       "1": "V jádru dojde palivo.",
       "2": "Hvězda se rozepne a zrudne.",
       "3": "Vnější vrstvy odplují do vesmíru.",
       "4": "Zbude bílý trpaslík: horký a velký jen jako Země."
     },
-    "giant-calm": "Času je dost. Hvězda jako Slunce svítí asi <glow>10 miliard let</glow> a to naše nemá za sebou ani půlku.",
     "nova-who": {
       "title": "Od osmi Sluncí výš",
       "text": "Hvězdy víc než asi <glow>8krát</glow> těžší než Slunce tiše nezhasnou. Vybuchnou."
     },
-    "nova-iron": {
-      "front": "Proč hvězda vybuchne?",
-      "back": "Spaluje jedno palivo za druhým, až zbude jen <big>železo</big>. Z toho už se teplo získat nedá. Jádro se zhroutí a zbytek je odmrštěn pryč."
+    "nova-why": {
+      "title": "Proč ji pád roztrhne?",
+      "text": "Těžká hvězda spojuje malá atomová jádra ve větší. Každý krok dá teplo, protože nové jádro drží pevněji. Nejpevněji ze všech drží železo, takže <glow>za železem už není co získat</glow>. Teplo přestane přibývat, a hvězdu drželo jen teplo. Za necelou vteřinu se její jádro zhroutí. Elektrony se vtlačí do protonů, až sedí neutron na neutronu a není kam dál. Pád se zarazí, odrazí se zpátky a zbytek vymrští do vesmíru."
     },
     "nova-you": "Kyslík, který dýcháte, vznikl <big>uvnitř hvězd</big>. Železo ve vaší krvi také.",
+    "neutron-gravity": "Přitahuje asi <big>300 000krát</big> silněji než Země.",
+    "neutron-why": {
+      "title": "Co to je?",
+      "text": "To, co po výbuchu zbylo z jádra těžké hvězdy. Vlastní váha vtlačila elektrony do protonů a dohromady z nich jsou neutrony. Prázdno v atomech zmizelo a <glow>jádro sedí na jádru</glow>. Točí se tak rychle, protože se smrštila, jako krasobruslařka, která přitáhne ruce k tělu. Světlo z ní tryská na dvou magnetických pólech."
+    },
     "neutron-size": {
       "number": "16 km",
       "text": "na šířku, a přesto těžší než naše Slunce."
     },
-    "neutron-gravity": "Přitahuje asi <big>300 000krát</big> silněji než Země.",
     "neutron-pulsar": {
       "front": "Proč bliká?",
       "back": "Vysílá dva paprsky a točí se jako <big>maják</big>. Pokaždé, když přes nás paprsek přejede, vidíme záblesk."
     },
-    "neutron-gap": "Ještě těžší hvězdy tady neskončí. Stanou se z nich <glow>černé díry</glow>.",
-    "maker-real": "U hvězdy rozhoduje váha. Kolik plynu nabere, když se rodí, určí její barvu, život i konec.",
+    "cradle-gas": {
+      "title": "Není na čem stát",
+      "text": "Hvězda je koule horkého plynu, hlavně <glow>vodíku</glow>. Pevnou půdu byste na ní nenašli nikde."
+    },
     "cradle-hydrogen": {
       "title": "Palivo z prvních minut",
       "text": "Vodík, ze kterého hvězdy jsou, je starší než kterákoli hvězda. Vznikl v prvních minutách vesmíru."
@@ -114,14 +133,6 @@
     "cradle-planets": {
       "title": "Ze zbytku jsou planety",
       "text": "Kolem mladé hvězdy ještě víří plyn a prach. Gravitace je stahuje k sobě a tak před 4,5 miliardy let vznikly i naše planety."
-    },
-    "cradle-fire": {
-      "title": "Neplane v ní oheň",
-      "text": "Hvězda spojuje jádra vodíku v helium. Podle starých zákonů fyziky by na to dokonce byla moc studená. Pomáhá jí kvantový svět."
-    },
-    "colours-blue": {
-      "title": "Proč je modrá žhavější",
-      "text": "Kapka modrého světla nese víc energie než červená. Tolik jí může rozdávat jen velmi žhavá hvězda."
     },
     "colours-lives": {
       "title": "Od milionů po biliony let",
@@ -131,6 +142,10 @@
       "title": "Teploměr na dálku",
       "text": "Kvůli měření teploty není třeba nikam létat. Hvězdu prozradí její světlo, když se rozloží na barvy."
     },
+    "dwarf-near": {
+      "title": "Nejbližší soused",
+      "text": "Patří k nim i naše nejbližší sousedka, <glow>Proxima Centauri</glow>. Je kousek přes 4 světelné roky daleko, a přesto je bez dalekohledu vidět nedá."
+    },
     "dwarf-first": {
       "title": "Ještě žádný nezhasl",
       "text": "Vydrží biliony let a vesmíru je 13,8 miliardy. Každý rudý trpaslík, který se kdy narodil, tedy ještě svítí."
@@ -139,9 +154,9 @@
       "title": "Sedm planet pohromadě",
       "text": "Rudý trpaslík TRAPPIST-1 je 40 světelných let daleko. Krouží kolem něj sedm kamenných světů."
     },
-    "dwarf-proxima": {
-      "title": "Planeta od sousedů",
-      "text": "Nejméně jednu planetu má i Proxima Centauri. Žádný svět mimo naši soustavu nám není blíž."
+    "giant-calm": {
+      "title": "Času je dost",
+      "text": "Času je dost. Hvězda jako Slunce svítí asi <glow>10 miliard let</glow> a to naše nemá za sebou ani půlku."
     },
     "giant-carbon": {
       "title": "Kuchyně na uhlík",
@@ -162,6 +177,10 @@
     "nova-lens": {
       "title": "Výbuch pod lupou",
       "text": "Světlo vzdálené supernovy ohnula a zvětšila pro Webbův dalekohled celá kupa galaxií. Astronomové podle něj změřili, jak rychle vesmír roste."
+    },
+    "neutron-gap": {
+      "title": "A ještě těžší",
+      "text": "Ještě těžší hvězdy tady neskončí. Stanou se z nich <glow>černé díry</glow>."
     },
     "neutron-sugar": {
       "title": "Kostka cukru těžká jako hora",
@@ -198,7 +217,8 @@
     "neutron-quasars": {
       "title": "Kvasary: něco úplně jiného",
       "text": "Znějí podobně jako pulsary, ale kvasar není hvězda. Je to zářící srdce galaxie, kde obří černá díra polyká plyn. Víc o nich je v kapitole o černých dírách."
-    }
+    },
+    "maker-real": "U hvězdy rozhoduje váha. Kolik plynu nabere, když se rodí, určí její barvu, život i konec."
   },
   "game": {
     "title": "Tvůrce hvězd",

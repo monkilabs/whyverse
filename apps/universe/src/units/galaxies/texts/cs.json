@@ -22,7 +22,7 @@
     },
     "meet": {
       "name": "Když se dvě potkají",
-      "tagline": "Možná k nám míří Andromeda",
+      "tagline": "Andromeda se k nám blíží",
       "toy": {
         "label": "Nechat je potkat se",
         "done": "Hvězdy jsou od sebe tak daleko, že do sebe skoro nikdy nenarazí."
@@ -48,45 +48,58 @@
     }
   },
   "facts": {
+    "milky-stars": "Naše galaxie má <big>100 až 400 miliard</big> hvězd. Všechny ještě nikdo nespočítal. Mise Gaia jich změřila <glow>přes 2 miliardy</glow>.",
+    "milky-why": {
+      "title": "Jak známe její tvar, když jsme uvnitř?",
+      "text": "Za tmavé noci je Mléčná dráha jasný pás přes celé nebe. Takhle vypadá <glow>plochý disk pro toho, kdo sedí v něm</glow>. Naše místo našel v roce 1917 Harlow Shapley. Změřil, jak daleko jsou velké koule hvězd, které galaxii obklopují. Neshlukovaly se kolem nás, ale kolem bodu daleko odsud. Tam je střed a my jsme od něj daleko."
+    },
     "milky-size": {
       "number": "100 000",
       "text": "světelných let od jednoho okraje k druhému. Světlo, které doletí dnes, vyrazilo dávno před prvními městy na Zemi."
     },
-    "milky-stars": "Naše galaxie má <big>100 až 400 miliard</big> hvězd. Všechny ještě nikdo nespočítal. Mise Gaia jich změřila asi <glow>2 miliardy</glow>.",
-    "milky-year": {
-      "front": "Jak dlouho trvá Slunci jedno kolečko?",
-      "back": "Asi <big>240 milionů let</big>. Když jsme tu byli naposled, zrovna se objevovali první dinosauři."
+    "milky-arc": "Žijeme uvnitř, takže ji zvenku ještě nikdo neviděl",
+    "shapes-sizes": "Největší galaxie mají <big>biliony</big> hvězd. Nejmenší jen pár <glow>tisíc</glow>.",
+    "shapes-why": {
+      "title": "Proč je jedna plochá a druhá kulatá?",
+      "text": "Galaxie vzniká z obrovského oblaku plynu, který se trochu otáčí. Gravitace ho stahuje, a čím je menší, tím rychleji se točí. Shora a zdola může plyn volně padat. Ze stran ne, tam ho točení <glow>odhání ven</glow>, jako na kolotoči. Zbude tedy plochý disk. Když se dvě velké galaxie pomalu srazí, spořádané dráhy hvězd se zpřeházejí a může zbýt něco kulatého. Plyn je spotřebovaný, a tak se tam nové hvězdy nerodí."
     },
-    "milky-arc": "Jsme uvnitř, takže ji takhle nikdo nikdy neviděl",
     "shapes-three": {
       "1": "<glow>Spirální</glow>: plochý disk s rameny, jako ta naše.",
       "2": "<glow>Eliptická</glow>: koule nebo elipsoid plný starých hvězd.",
       "3": "<glow>Nepravidelná</glow>: nemá tvar žádný."
     },
-    "shapes-sizes": "Největší galaxie mají <big>biliony</big> hvězd. Nejmenší jen pár <glow>tisíc</glow>.",
-    "shapes-aside": "Ne každá galaxie sem zapadne. Některé jsou <glow>někde mezi</glow>.",
     "meet-chance": "Srazí se naše galaxie s Andromedou? Dřív jsme říkali, že ano. Teď to vypadá na <big>hod mincí</big>, někdy v příštích 10 miliardách let.",
+    "meet-why": {
+      "title": "Proč už si nikdo není jistý?",
+      "text": "Andromeda, naše velká sousedka, se k nám blíží. To je jisté. Jestli nás ale zasáhne, záleží na tom, jak rychle se pohybuje <glow>i do strany</glow>, a to se na takovou dálku měří velmi těžko. Novější měření navíc počítají s tahem dvou menších sousedů. Jeden nás tlačí k sobě, druhý nás strká z cesty. V polovině všech výpočtů se mineme."
+    },
     "meet-after": {
       "front": "Co by zbylo?",
       "back": "<big>Jedna</big> nová galaxie. Obě by kolem sebe kroužily, pak by do sebe spadly a promísily se."
+    },
+    "deep-crowds": "Galaxie žijí ve <big>skupinách a kupách</big>. V těch největších jsou jich tisíce.",
+    "deep-why": {
+      "title": "Proč je pohled do dálky i pohled zpátky?",
+      "text": "Protože světlo letí dlouho. Světlo galaxie vzdálené miliardu světelných let vyrazilo před miliardou let a ukazuje ji <glow>takovou, jaká byla tehdy</glow>. Kdo se podívá hlouběji, uvidí mladší galaxie. Na ty nejslabší hledí dalekohled celé dny na jedno místo, protože světlo se dá sbírat jako déšť do kbelíku. Tak můžeme sledovat, jak galaxie dospívaly, i když u žádné z nich se na to nikdo nevydrží dívat."
     },
     "deep-count": {
       "number": "2 biliony",
       "text": "galaxií: tolik jich možná je v té části vesmíru, kterou vidíme."
     },
-    "deep-crowds": "Galaxie žijí ve <big>skupinách a kupách</big>. V těch největších jsou jich tisíce.",
-    "deep-time": {
-      "front": "Proč je pohled do dálky i pohled zpátky?",
-      "back": "Protože světlo letí dlouho. Vzdálené galaxie vidíme <big>takové, jaké byly</big> před miliardami let, když byly mladé."
-    },
     "dots-what": "Webbův teleskop nachází v mladém vesmíru malé, jasné a <big>hodně rudé</big> tečky. Je jich spousta a do žádné škatulky se nevejdou.",
+    "dots-why": {
+      "title": "Co na nich nesedí?",
+      "text": "Kdyby jejich světlo bylo z hvězd, musela by jich každá tečka mít tolik co dospělá galaxie, na malém místě a <glow>příliš brzy</glow> po začátku. Nebo je to černá díra? Plyn, který do ní padá, je tak horký, že vysílá rentgenové záření, a z teček skoro žádné nepřichází. Obojí by vyřešil jeden nápad: černá díra zabalená v husté kouli plynu. Ten by rentgenové záření pohltil a sám by žhnul rudě jako obří hvězda. Jestli to tak je, zatím neví nikdo."
+    },
     "dots-ideas": {
       "1": "Rostoucí černé díry zahalené plynem?",
       "2": "Nový druh: „hvězdy s černou dírou“?",
       "3": "Hvězdokupy, které se právě rodí?"
     },
-    "dots-aside": "Takhle čerstvá záhada je vzácná. Znamená, že <glow>je pořád co objevovat</glow>.",
-    "sorter-real": "Třídit galaxie podle tvaru je opravdová práce. Astronomové to dělají asi sto let a pořád potřebují pomoc dobrovolníků.",
+    "milky-year": {
+      "title": "Jeden oběh",
+      "text": "Slunci trvá asi 240 milionů let. Když jsme na tomhle místě byli naposledy, objevovali se právě první dinosauři."
+    },
     "milky-where": {
       "title": "Bydlíme na půl cesty",
       "text": "Naše Slunce je asi v půli mezi středem a okrajem."
@@ -102,6 +115,10 @@
     "milky-map": {
       "title": "Zatím nejlepší mapa",
       "text": "V prosinci 2026 zveřejnila mise Gaia 2,8 miliardy světelných bodů. Celkem je měřila 1,5 bilionkrát."
+    },
+    "shapes-aside": {
+      "title": "Něco mezi",
+      "text": "Ne každá galaxie sem zapadne. Některé jsou <glow>někde mezi</glow>."
     },
     "shapes-hearts": {
       "title": "Některé mají žhnoucí srdce",
@@ -138,7 +155,8 @@
     "dots-eye": {
       "title": "Proč je vidí jen Webb",
       "text": "Než k nám jejich světlo dorazí, je z něj tepelné záření a to oči nevidí. Webbovo zlaté zrcadlo je stvořené právě pro něj."
-    }
+    },
+    "sorter-real": "Třídit galaxie podle tvaru je opravdová práce. Astronomové to dělají asi sto let a pořád potřebují pomoc dobrovolníků."
   },
   "game": {
     "title": "Třídička galaxií",

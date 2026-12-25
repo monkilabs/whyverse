@@ -41,12 +41,19 @@
   },
   "facts": {
     "drops-what": "Světlo není hladký proud. Chodí v maličkých porcích: <big>fotonech</big>. Menší kousek světla než jeden foton neexistuje.",
+    "drops-why": {
+      "title": "Jak se to ví?",
+      "text": "Světlo umí z kovu vyrážet elektrony. Kdyby to byl hladký proud, zvládlo by to každé: stačilo by počkat, nebo vzít silnější lampu. Jenže červené to nedokáže nikdy, ať je sebejasnější. Slabé modré <glow>hned</glow>. V roce 1905 Albert Einstein pochopil, co to znamená. Světlo chodí po porcích a každý elektron zasáhne jedna. Červená porce je malá, modrá stačí. Dostal za to Nobelovu cenu."
+    },
     "drops-dim": {
       "front": "Co se stane, když ztlumíte lampu?",
       "back": "Fotony nezeslábnou. Je jich jen <big>míň</big>. Jako když z lijáku začne mrholit."
     },
-    "drops-both": "Foton letí jako vlna a dopadne jako částice. Je <glow>obojí, nebo ani jedno</glow>.",
     "energy-blue": "<blue>Modrý</blue> foton nese víc energie než <red>červený</red>. Čím kratší vlna, tím silnější náraz.",
+    "energy-why": {
+      "title": "Proč krátká vlna udeří víc?",
+      "text": "Když líně pohupujete lanem, vzniknou dlouhé vlny. Na krátké musíte třást rychle a to stojí víc síly. Se světlem je to stejné a je to jedno ze základních pravidel přírody: <glow>čím kratší vlna, tím rychleji kmitá</glow> a tím větší je každá porce. Kůže to pozná. Pod teplou červenou lampou můžete sedět hodiny a nespálíte se. Ultrafialové světlo kmitá rychleji než fialové a každý foton má dost síly, aby v kůži rozbil molekuly. Nezáleží tedy na tom, kolik světla je, ale jak silná je jednotlivá porce."
+    },
     "energy-family": {
       "1": "Rádio: dlouhé líné vlny",
       "2": "Světlo: ta trocha, kterou vidíme",
@@ -57,13 +64,20 @@
       "front": "Který foton ho zvedne?",
       "back": "Jen ten, který má <big>přesně tu správnou</big> energii. S menší proletí. S o trochu větší proletí také."
     },
+    "ladder-why": {
+      "title": "Proč tam vůbec stupně jsou?",
+      "text": "Elektron je vlna a kolem jádra se musí potkat se svým začátkem. Vejde se jedna celá vlna, nebo dvě, nebo tři. Se dvěma a půl by vrchol padl do dolíku a vlna by se sama zrušila. Existují tedy jen určité stupně. Když elektron <glow>spadne z jednoho na jiný</glow>, jeho náboj se rozkmitá a z kmitajícího náboje je světlo. Rozdíl odletí jako jeden foton a jeho velikost je jeho barva. Každý prvek má jiný počet protonů, které přitahují, a proto má každý své barvy."
+    },
     "ladder-colour": "Každý prvek má vlastní žebřík, a tak i <glow>vlastní barvy</glow>. Podle nich víme, z čeho jsou hvězdy.",
     "laser-how": "V laseru potká foton atom plný energie. Atom pustí svoje světlo taky a najednou jsou <big>dva úplně stejné fotony</big>.",
-    "laser-many": {
-      "front": "A co potom?",
-      "back": "Ze dvou jsou čtyři, ze čtyř osm a tak dál. Zrcadla je posílají sem a tam, až vyletí <big>tenký silný paprsek</big>."
+    "laser-why": {
+      "title": "Proč atom světlo pustí?",
+      "text": "Nejdřív lampa nebo proud zvedne elektrony většiny atomů na vyšší stupeň. Každý by dřív nebo později spadl sám. Foton s přesně správnou energií ho k tomu přiměje dřív: jeho vlna atomem zatřese a atom k ní <glow>své světlo přidá</glow>. Nový foton má proto stejnou barvu, stejný směr i stejný rytmus. Zrcadla je posílají sem a tam, ze dvou jsou čtyři, ze čtyř osm a jedním zrcadlem se část dostane ven: paprsek."
     },
-    "step-real": "Tohle jsou skutečné příčky vodíku. Skok ze třetí na druhou dává rudé světlo zářících mračen ve vesmíru.",
+    "drops-both": {
+      "title": "Vlna, nebo částice?",
+      "text": "Foton letí jako vlna a dopadne jako částice. Je <glow>obojí, nebo ani jedno</glow>."
+    },
     "drops-word": {
       "title": "Odkud je to slovo",
       "text": "„Quantum“ je latinsky „kolik“. Kvantum je nejmenší porce, jakou může něco mít."
@@ -107,7 +121,8 @@
     "laser-flash": {
       "title": "Nejkratší záblesky na světě",
       "text": "Měří se v attosekundách a jsou tak krátké, že zachytí i elektron v pohybu. Do jedné sekundy se vejde tolik attosekund, kolik sekund uplynulo od velkého třesku."
-    }
+    },
+    "step-real": "Tohle jsou skutečné příčky vodíku. Skok ze třetí na druhou dává rudé světlo zářících mračen ve vesmíru."
   },
   "game": {
     "title": "Správná příčka",

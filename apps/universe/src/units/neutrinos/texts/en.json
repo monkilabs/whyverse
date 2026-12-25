@@ -49,11 +49,52 @@
   },
   "facts": {
     "through-count": "<big>Tens of trillions</big> of neutrinos from the Sun fly through your body <glow>every second</glow>. You don’t feel a single one.",
+    "through-why": {
+      "title": "What is it, and why does nothing stop it?",
+      "text": "A neutrino is a particle like the electron, only far lighter and <glow>without an electric charge</glow>. The charge is what matters. A table stops your hand because the electrons in both push each other away. A neutrino doesn’t feel that. It only notices the core of an atom, and only when it all but hits it. And atoms are nearly all empty space. So it flies through as if nothing were there."
+    },
     "through-lead": {
       "front": "How thick a wall of lead would stop them?",
       "back": "Fill the way to the nearest star with solid lead, light-years of it. About half of the Sun’s neutrinos would still get through."
     },
     "through-most": "Of all particles that weigh something, there are more neutrinos in the universe than anything else.",
+    "sun-core": "Deep in the Sun, nuclei of atoms join. That is why it shines, and <big>that is where neutrinos are born</big>. They fly straight out.",
+    "sun-why": {
+      "title": "How were the missing ones found?",
+      "text": "When hydrogen becomes helium, some protons turn into neutrons, and neutrinos fly off. The Sun’s light tells how many. For decades, detectors caught only a third. The Sun makes one of the three kinds, and they could see only that one. Then came a tank of heavy water in a Canadian mine. Its hydrogen has an extra neutron that sits loosely, and <glow>any kind can knock it off</glow>. Suddenly the number was right. On the way, two thirds had become the other kinds."
+    },
+    "sun-flux": {
+      "number": "60 billion",
+      "text": "of them cross every square centimetre here each second. A detector two kilometres under Canada caught about three a day."
+    },
+    "change-three": "There are <big>three kinds</big> of neutrino. As they fly, one kind <glow>turns into another</glow> and back again.",
+    "change-why": {
+      "title": "What has changing to do with weight?",
+      "text": "In the quantum world, every particle is also a wave. A neutrino is even a mixture of three waves, and its kind depends on how they add up. If all three had the same mass, they would stay in step, and nothing would ever change. But their masses <glow>are not the same</glow>. So one gets ahead and another falls behind, like clocks that don’t run quite alike. The mixture shifts, and after a while it is another kind. So change means mass."
+    },
+    "change-tank": "In 1998 a tank with 50,000 tonnes of water, deep in a Japanese mine, gave it away. From the far side of the Earth came fewer of one kind than from above. The Earth can’t have stopped them: it stops hardly any. So they had changed on the longer way.",
+    "ice-cube": {
+      "number": "5,160",
+      "text": "light sensors hang on 86 cables in the ice under the South Pole. Together they watch over a whole cubic kilometre of it."
+    },
+    "ice-why": {
+      "title": "How can you see what flies through everything?",
+      "text": "By waiting, with a lot of ice. Trillions of neutrinos pass, and now and then one does hit the core of an atom. A charged particle flies out, and it is faster than light itself, which is slowed down in ice. Like a boat that overtakes its own waves, it draws <glow>a wake behind it, and that wake is blue light</glow>. One sensor after another flashes, and the order tells where the neutrino came from. Hits are so rare that it takes a whole glacier."
+    },
+    "ice-deep": "The sensors hang <glow>1,450 to 2,450 metres</glow> deep. Down there it is dark, and the ice is some of the purest on Earth.",
+    "far-bert": "<big>Bert and Ernie</big> are what the team called two neutrinos with a huge energy. In 2013 they were the first sign that ones this strong come <glow>from far out in space</glow>.",
+    "far-1987": {
+      "title": "The star that sent word ahead",
+      "text": "In 1987 we saw a star explode just outside our galaxy. Two to three hours before its light, 25 neutrinos arrived within 13 seconds."
+    },
+    "far-why": {
+      "title": "Why are they such good messengers?",
+      "text": "Light gets stuck in dust and gas. A neutrino <glow>flies straight</glow> from where it was born to us, and nothing holds it up. So it can tell what goes on deep inside, where no light gets out. It can even be first: when the star collapsed in 1987, its neutrinos left at once, while the light had to wait until the explosion had worked its way up to the surface."
+    },
+    "far-galaxy": {
+      "front": "Who sends them?",
+      "back": "One suspect is the galaxy NGC 1068. A black hole is feeding in its middle, and about 80 neutrinos seem to come from there. The evidence is strong, but not final."
+    },
     "through-own": {
       "title": "You send some out yourself",
       "text": "A little of the potassium in your body falls apart all the time. That makes about 5,000 neutrinos a second."
@@ -61,15 +102,6 @@
     "through-pauli": {
       "title": "Too shy to be found",
       "text": "Wolfgang Pauli thought it up on paper and was sure that nobody would ever detect it. In 1956 two physicists did, beside a nuclear reactor."
-    },
-    "sun-core": "Deep in the Sun, nuclei of atoms join. That is why it shines, and <big>that is where neutrinos are born</big>. They fly straight out.",
-    "sun-flux": {
-      "number": "60 billion",
-      "text": "of them cross every square centimetre here each second. A detector two kilometres under Canada caught about three a day."
-    },
-    "sun-missing": {
-      "front": "Up to two thirds of the neutrinos expected from the Sun were missing. Where were they?",
-      "back": "They did arrive. On the way they had turned into another kind, and the detectors couldn’t see that one."
     },
     "sun-proof": {
       "title": "A look at the engine",
@@ -79,12 +111,10 @@
       "title": "At night they come from below",
       "text": "The whole Earth is no obstacle for them. So they rain on us day and night, only from the other side."
     },
-    "change-three": "There are <big>three kinds</big> of neutrino. As they fly, one kind <glow>turns into another</glow> and back again.",
     "change-mass": {
-      "title": "So they do weigh something",
-      "text": "Only a particle with mass can change like this. How much a neutrino weighs, nobody has managed to measure."
+      "title": "But how much?",
+      "text": "Very little, far less than an electron. How much exactly, nobody has managed to measure."
     },
-    "change-tank": "In 1998 a tank with 50,000 tonnes of water, deep in a Japanese mine, gave it away. From the far side of the Earth came fewer of one kind than from above.",
     "change-stars": {
       "title": "Light, but so many",
       "text": "All neutrinos together weigh roughly as much as all the stars we can see."
@@ -93,15 +123,6 @@
       "title": "The last of the three",
       "text": "The third kind is the hardest to catch. The first few were seen in the year 2000, at Fermilab in the United States."
     },
-    "ice-cube": {
-      "number": "5,160",
-      "text": "light sensors hang on 86 cables in the ice under the South Pole. Together they watch over a whole cubic kilometre of it."
-    },
-    "ice-blue": {
-      "front": "How can you see something that flies through everything?",
-      "back": "Now and then one does hit an atom in the ice. What flies out of there leaves a trail of blue light, and the sensors catch it."
-    },
-    "ice-deep": "The sensors hang <glow>1,450 to 2,450 metres</glow> deep. Down there it is dark, and the ice is some of the purest on Earth.",
     "ice-day": {
       "title": "Most of them are from next door",
       "text": "It records about 275 neutrinos a day that were made in the air above us. The few from far away have to be found among them."
@@ -110,19 +131,9 @@
       "title": "New eyes in the ice",
       "text": "In early 2026, more than 600 newer sensors were frozen in at the bottom of the detector."
     },
-    "far-bert": "<big>Bert and Ernie</big> are what the team called two neutrinos with a huge energy. In 2013 they were the first sign that some come <glow>from far out in space</glow>.",
-    "far-galaxy": {
-      "front": "Who sends them?",
-      "back": "One suspect is the galaxy NGC 1068. A black hole is feeding in its middle, and about 80 neutrinos seem to come from there. The evidence is strong, but not final."
-    },
-    "far-1987": {
-      "title": "The star that sent word ahead",
-      "text": "In 1987 we saw a star explode just outside our galaxy. Two to three hours before its light, 25 neutrinos arrived within 13 seconds."
-    },
-    "far-prize": "In October 2026, Francis Halzen received the Nobel Prize in Physics for this telescope and what it found.",
-    "far-early": {
-      "title": "How can they beat light?",
-      "text": "They don’t fly faster. Light gets out only when the blast reaches the surface of the star. Neutrinos leave at once."
+    "far-prize": {
+      "title": "A new Nobel Prize",
+      "text": "In October 2026, Francis Halzen received the Nobel Prize in Physics for this telescope and what it found."
     },
     "far-milky": {
       "title": "Our own galaxy, without light",

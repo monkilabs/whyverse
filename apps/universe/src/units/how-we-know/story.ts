@@ -10,8 +10,13 @@ const S = {
   mom: source('NASA: Webb pushes the boundary closer to the Big Bang', 'https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang/'),
   mirrors: source('NASA: Webb’s mirrors', 'https://science.nasa.gov/mission/webb/webbs-mirrors/'),
   time: source('NASA: Time travel, observing cosmic history', 'https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/time-travel-observing-cosmic-history/'),
+  spectroscopyAstronomy: source('OpenStax Astronomy: Spectroscopy in Astronomy', 'https://openstax.org/books/astronomy-2e/pages/5-3-spectroscopy-in-astronomy'),
+  formationSpectral: source('OpenStax Astronomy: Formation of Spectral Lines', 'https://openstax.org/books/astronomy-2e/pages/5-5-formation-of-spectral-lines'),
+  observationsOutside: source('OpenStax Astronomy: Observations outside Earth’s Atmosphere', 'https://openstax.org/books/astronomy-2e/pages/6-5-observations-outside-earths-atmosphere'),
+  consequencesLight: source('OpenStax Astronomy: Consequences of Light Travel Time', 'https://openstax.org/books/astronomy-2e/pages/1-5-consequences-of-light-travel-time'),
 } as const;
 const { fact, piece } = checkedOn('2026-12-23');
+const { piece: on25 } = checkedOn('2026-12-25');
 
 export const STORY: Story = {
   id: 'how-we-know',
@@ -20,7 +25,7 @@ export const STORY: Story = {
       id: 'prism', toy: { kind: 'dial', start: 0.6 },
       pieces: [
         piece('prism-white', S.light, 'shout', 'left'),
-        piece('prism-name', S.types, 'question', 'right'),
+        on25('prism-why', S.spectroscopyAstronomy, 'why', 'right'),
         piece('prism-more', S.light, 'aside', 'right'),
       ],
       more: MORE.prism,
@@ -29,6 +34,7 @@ export const STORY: Story = {
       id: 'lines', toy: { kind: 'press', lasts: 0, again: true },
       pieces: [
         piece('lines-idea', S.jumps, 'shout', 'right'),
+        on25('lines-why', S.formationSpectral, 'why', 'left'),
         piece('lines-helium', S.helium, 'question', 'left'),
         piece('lines-far', S.types, 'note', 'left'),
       ],
@@ -38,7 +44,7 @@ export const STORY: Story = {
       id: 'shift', toy: { kind: 'dial', start: 0.35 },
       pieces: [
         piece('shift-what', S.types, 'shout', 'left'),
-        piece('shift-use', S.types, 'question', 'right'),
+        piece('shift-why', S.types, 'why', 'right'),
         piece('shift-word', S.mom, 'warn', 'right'),
       ],
       more: MORE.shift,
@@ -47,8 +53,9 @@ export const STORY: Story = {
       id: 'mirror', toy: { kind: 'dial', start: 1 },
       pieces: [
         piece('mirror-parts', S.mirrors, 'shout', 'right'),
+        on25('mirror-why', S.observationsOutside, 'why', 'left'),
         piece('mirror-size', S.mirrors, 'number', 'left'),
-        piece('mirror-why', S.mirrors, 'question', 'left'),
+        piece('mirror-gold', S.mirrors, 'question', 'left'),
       ],
       more: MORE.mirror,
     },
@@ -56,8 +63,8 @@ export const STORY: Story = {
       id: 'past', toy: { kind: 'press', lasts: 9 },
       pieces: [
         piece('past-star', S.time, 'shout', 'left'),
+        on25('past-why', S.consequencesLight, 'why', 'right'),
         piece('past-table', S.time, 'steps', 'right'),
-        piece('past-aside', S.time, 'aside', 'right'),
       ],
       more: MORE.past,
     },

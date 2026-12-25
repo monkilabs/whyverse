@@ -41,28 +41,34 @@
   },
   "facts": {
     "wall-through": "Jediná částice někdy projde <big>rovnou skrz</big> zeď, kterou by nikdy nepřelezla.",
-    "wall-how": {
-      "front": "Udělá si díru?",
-      "back": "Ne. Její vlna sahá kousek <big>do zdi</big>. Když je zeď tenká, trocha vlny vyjde na druhé straně. A s ní i šance, že ji tam najdete."
+    "wall-why": {
+      "title": "Co je pro elektron zeď?",
+      "text": "Každé místo, které by ho stálo víc energie, než má, třeba tenká vrstva, která nevede. Kulička se tam obrátí. Elektron je ale i vlna a vlna se na hraně nezastaví naráz. Sahá kousek <glow>do zdi</glow> a slábne. Když je zeď tenká, na druhé straně ještě úplně nezmizela. A kde je kousek vlny, tam je šance elektron najít. Žádnou díru nepotřebuje."
     },
     "wall-you": "Člověk by to musel zkoušet <glow>mnohem déle, než je vesmír starý</glow>.",
-    "sun-cold": "Uvnitř Slunce je vlastně <big>moc zima</big>. Jádra atomů se odpuzují a jsou moc pomalá, aby se dotkla.",
-    "sun-trick": {
-      "front": "Tak proč svítí?",
-      "back": "Protože se občas dvě z nich poslední kousek <big>protunelují</big>. Bez toho by nesvítilo a nebyli bychom ani my."
+    "sun-cold": "S 15 miliony stupňů je uvnitř Slunce vlastně <big>moc zima</big>. Jádra atomů se odpuzují a jsou moc pomalá, aby se dotkla.",
+    "sun-why": {
+      "title": "Jak se přece jen spojí?",
+      "text": "Dva protony se odpuzují, protože jsou oba kladné. To je ta zeď a na to, aby ji přelezly, jsou moc pomalé. Jsou ale také vlny a občas se dva z nich posledním kouskem <glow>protunelují</glow>. Pak je silná síla udrží pohromadě. Výsledek váží o něco míň a z toho, co chybí, je sluneční světlo. Jeden proton na to čeká miliardy let. Slunce jich má ale tolik, že se každou sekundu změní v helium 600 milionů tun vodíku."
     },
     "needle-how": "Elektrony přeskakují mezeru mezi jehlou a povrchem. Čím je menší, tím <big>víc</big> jich projde. Jehla tak rozezná každý atom.",
+    "needle-why": {
+      "title": "V čem byl ten trik?",
+      "text": "Proud mezi jehlou a povrchem se <glow>obrovsky změní</glow>, i když se mezera změní jen o šířku atomu. Jehla proto jede po povrchu a proud se drží stálý. Nad atomem musí jehla trochu nahoru, mezi dvěma atomy dolů. Kdo si zapisuje její výšku, dostane mapu kopců a údolí a každý kopec je atom. První takový přístroj postavili v roce 1981 Gerd Binnig a Heinrich Rohrer."
+    },
     "needle-name": {
       "front": "Jak se ta věc jmenuje?",
       "back": "<big>Rastrovací tunelový mikroskop</big>. Postavili ho v Curychu a jeho tvůrci za něj v roce 1986 dostali Nobelovu cenu."
     },
-    "needle-push": "Umí dokonce <glow>posouvat jednotlivé atomy</glow>. Nejmenší stavebnice na světě.",
     "hand-circuit": "John Clarke, Michel Devoret a John Martinis postavili elektrický obvod <big>velký jako čip do dlaně</big>. Skrz zeď prošel celý najednou.",
     "hand-why": {
+      "title": "Co prošlo jakou zdí?",
+      "text": "V supravodiči se miliardy elektronů pohybují jako jeden celek. Představte si je jako <glow>jednu kuličku v důlku</glow>. Dokud v něm leží, teče proud bez napětí. Kdyby se dostala ven, objevilo by se napětí, a to se dá změřit. Kulička má ale málo energie, aby se dostala přes okraj: to je ta zeď. Teplo by ji přes něj mohlo vykopnout. Ti tři proto obvod ochladili skoro na absolutní nulu, až na to bylo teplo slabé. Napětí se stejně objevilo. Kulička prošla okrajem, miliardy elektronů najednou."
+    },
+    "hand-use": {
       "front": "Proč je to důležité?",
       "back": "Protože dřív si lidé mysleli, že to umí jen maličké částice. Takové obvody jsou dnes srdcem mnoha <big>kvantových počítačů</big>."
     },
-    "tunnel-real": "Tunelování vysvětluje i to, proč se některé atomy samy rozpadají. To byl v roce 1928 jeho první úspěch.",
     "wall-decay": {
       "title": "Vysvětluje radioaktivitu",
       "text": "Z těžkých atomových jader unikají částice, i když na to nemají sílu. V roce 1928 se přišlo na to, že tunelují."
@@ -79,6 +85,10 @@
       "title": "Funguje to 4,5 miliardy let",
       "text": "Tak dlouho už Slunce svítí. Bez cesty skrz stěnu by nikdy ani nezačalo."
     },
+    "needle-push": {
+      "title": "Umí atomy i posouvat",
+      "text": "Umí dokonce <glow>posouvat jednotlivé atomy</glow>. Nejmenší stavebnice na světě."
+    },
     "needle-tip": {
       "title": "Hrot z jednoho atomu",
       "text": "Jehla končí jediným atomem. Pohybuje se nad povrchem jako prst po Braillově písmu, jen se ho nikdy nedotkne."
@@ -94,7 +104,8 @@
     "hand-portions": {
       "title": "A bral si jen porce",
       "text": "Obvod přijímal energii jen v určitých dávkách, jako atom. Věc, která se dá vzít do ruky, se tedy chová jako to nejmenší, co existuje."
-    }
+    },
+    "tunnel-real": "Tunelování vysvětluje i to, proč se některé atomy samy rozpadají. To byl v roce 1928 jeho první úspěch."
   },
   "game": {
     "title": "Skrz zeď",

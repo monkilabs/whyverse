@@ -53,12 +53,16 @@
       "tagline": "Black holes that nobody noticed",
       "toy": {
         "label": "Look for it",
-        "done": "Only the light it bends gives it away."
+        "done": "Up close, one could see it bend the light behind it. From the Earth, only its companion gives it away."
       }
     }
   },
   "facts": {
     "hole-what": "A black hole pulls so hard that <big>not even light</big> gets away.",
+    "hole-why": {
+      "title": "What can hold on to light?",
+      "text": "Gravity bends space, and light has to follow the bend. Starlight passing the Sun arrives a little bent. The closer light gets to a lot of mass, the stronger the bend. When a very heavy star dies, its core falls in, and nothing is strong enough to stop it. In the end, space there is bent so much that <glow>every way out leads back in</glow>. That is a black hole. Light inside goes as straight as space lets it, and still finds no way out."
+    },
     "hole-horizon": {
       "front": "Where does it begin?",
       "back": "At the <big>event horizon</big>. You could cross it without feeling a thing. But there would be no way back."
@@ -67,46 +71,45 @@
       "front": "Hot disk",
       "back": "Gas on its way in. It rubs and glows. The part <glow>above</glow> the hole is really behind it: the hole bends its light over the top."
     },
-    "hole-size": {
-      "title": "Small and huge",
-      "text": "Some black holes weigh as much as a few <glow>stars</glow>. Others weigh as much as <glow>billions</glow> of them."
+    "fall-how": "Near the hole, gravity would pull your <big>feet</big> much harder than your <big>head</big>, and draw you out, longer and thinner.",
+    "fall-jets": "Not everything falls in. Some of the gas never crosses the border: it is flung away in <glow>two jets</glow>, almost as fast as light.",
+    "fall-why": {
+      "title": "Why the feet more than the head?",
+      "text": "The closer something is, the harder gravity pulls. On Earth your feet are nearer to the ground than your head, but against the size of the planet that is nothing. A black hole is tiny for its weight. Near it, <glow>one metre makes an enormous difference</glow>. The feet get away from the head, and nothing can hold the body together."
     },
     "fall-word": {
       "front": "Is there a word for that?",
       "back": "Yes, and astronomers use it in earnest: <big>spaghettification</big>."
     },
-    "fall-how": "Near the hole, gravity would pull your <big>feet</big> much harder than your <big>head</big>, and draw you out, longer and thinner.",
-    "fall-aside": "Far enough away, none of this happens.",
-    "fall-jets": "Not everything falls in. Some of the gas shoots away in two jets, <glow>almost as fast as light</glow>.",
-    "calm-sun": {
-      "front": "And if our Sun turned into one?",
-      "back": "Then Earth would go on around it <big>just as before</big>. Same mass, same pull. It would only get very dark and very cold."
-    },
     "calm-suck": "Black holes <big>don’t suck</big> things in. Only what comes very close gets into trouble.",
+    "calm-why": {
+      "title": "And if our Sun turned into one?",
+      "text": "Then the Earth would go on around it <glow>just as before</glow>. How hard something pulls at us depends only on its mass and on how far away it is, not on how small it has been squeezed. The Sun would have the same mass and be just as far away. So nothing would pull us in. It would only get very dark and very cold. A black hole is dangerous only up close. At an ordinary star, you would have hit the surface long before."
+    },
+    "heart-stars": "For years, astronomers watched stars race around <big>something dark</big> in the middle of our galaxy.",
+    "heart-why": {
+      "title": "How can speed tell a weight?",
+      "text": "The harder something pulls, the faster one must go around it so as not to fall in. So from a star’s <glow>speed and the size of its path</glow> one can work out what it circles. Here it is more than 4 million Suns, in a space smaller than the path of Mercury. That many stars wouldn’t fit in there, and they would shine. Only a black hole is left."
+    },
     "heart-mass": {
       "number": "4.3 million",
       "text": "Suns. That is how much the black hole in the middle of the Milky Way weighs."
     },
-    "heart-stars": {
-      "front": "How did we find it?",
-      "back": "We watched stars race around <big>something dark</big>. From their speed we worked out how heavy it must be."
-    },
     "heart-far": "It is <big>26,000 light-years</big> away, much too far to touch us.",
     "photo-when": "In 2019, we saw one <big>for the first time</big>: M87*, a giant 55 million light-years away.",
-    "photo-how": {
-      "front": "Which telescope can do that?",
-      "back": "None alone. Telescopes <big>all over the world</big> looked at the same time and worked like one as big as Earth."
+    "photo-why": {
+      "title": "Why does it take the whole Earth?",
+      "text": "You hear where a sound comes from, because it reaches one ear a moment before the other. The farther apart the ears, the more exactly that works. Telescopes can do the same with radio waves. For something this small and far away, the “ears” had to be on different continents. Each recorded the same waves, with an atomic clock. A computer compared the recordings in pairs, and <glow>the tiny delays</glow> told it from which point each wave had come. Many pairs make a picture."
     },
-    "photo-shadow": "The dark spot is its <glow>shadow</glow>. It is about twice as big as the hole itself.",
+    "photo-shadow": "The ring is hot gas that circles the hole and glows. The dark spot is the hole’s <glow>shadow</glow>, about twice as big as the hole itself.",
     "asleep-gaia": "In December 2026, the Gaia mission found <big>23 sleeping black holes</big> at once. Nothing falls into them, so nothing glows.",
-    "asleep-how": {
-      "front": "How does one find something black in the dark?",
-      "back": "By its companion. A star that <big>circles around nothing</big> gives it away."
+    "asleep-why": {
+      "title": "How does one find something black in the dark?",
+      "text": "By its companion. Gaia measures again and again where stars are. Some of them <glow>go round in a loop</glow>, as if they were dancing with somebody, but there is nobody to see. From the loop one can work out how heavy the partner is. When it weighs as much as many Suns and still doesn’t shine, it must be a black hole."
     },
-    "bend-real": "Black holes really do bend light. That is why the ring around M87* is a ring from whichever side one looks.",
-    "hole-made": {
-      "title": "Where they come from",
-      "text": "When a star with more than 20 times the mass of the Sun dies, its core falls in on itself. Nothing can stop it any more."
+    "hole-size": {
+      "title": "Small and huge",
+      "text": "Some black holes weigh as much as a few <glow>stars</glow>. Others weigh as much as <glow>billions</glow> of them."
     },
     "hole-quasars": {
       "title": "Quasars: the brightest darkness",
@@ -167,7 +170,8 @@
     "asleep-wake": {
       "title": "The opposite of a quasar",
       "text": "A black hole shines only while something falls in. If its food runs out, it goes dark."
-    }
+    },
+    "bend-real": "Black holes really do bend light. That is why the ring around M87* is a ring from whichever side one looks."
   },
   "game": {
     "title": "Bend the light",

@@ -29,6 +29,11 @@
       "sha": "42a2e00121f1",
       "description": "Software architect: strategic decisions, roadmap planning, ADRs, system design, technology evaluation."
     },
+    "agents/curious-reader": {
+      "from": "project",
+      "sha": "82cbac88e2c2",
+      "description": "Curious reader: an adult who last had physics in high school. Reads a chapter of Whyverse cold, explains it back and says where the text left them behind. Use after writing or changing the texts of a…"
+    },
     "agents/developer": {
       "from": "opencastle",
       "sha": "edd57c48cc64",
@@ -86,8 +91,8 @@
     },
     "instructions/project-context": {
       "from": "project",
-      "sha": "064f67b7aa21",
-      "tokens": 1082
+      "sha": "5302ea888f4b",
+      "tokens": 1164
     },
     "prompts/bootstrap-customizations": {
       "from": "opencastle",
@@ -304,8 +309,8 @@
     }
   },
   "context": {
-    "tokens": 3975,
-    "instructions": 1607,
-    "index": 2369
+    "tokens": 4130,
+    "instructions": 1689,
+    "index": 2442
   }
 }

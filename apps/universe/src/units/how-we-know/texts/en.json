@@ -51,44 +51,54 @@
   },
   "facts": {
     "prism-white": "White light holds <big>all the colours</big>. A prism spreads them out. So does a raindrop: that’s a rainbow.",
-    "prism-name": {
-      "front": "What do scientists call it?",
-      "back": "A <big>spectrum</big>. It is the most useful thing in all of astronomy. It tells how hot a star is, what it is made of and how fast it moves."
+    "prism-why": {
+      "title": "Why does glass sort the colours?",
+      "text": "Light is slower in glass than in air. A slanted beam turns there, like a cart when one wheel gets into sand first. Every colour is a wave with a length of its own, and glass <glow>slows the short ones down more</glow>, because they shake its electrons harder. So violet turns the most, red the least, and they leave side by side: a spectrum. Where it is brightest shows how hot a star is. What is missing shows what it is made of."
     },
     "prism-more": "There is more light than we can see: radio, heat, X-rays. <glow>Our eyes catch only a thin slice.</glow>",
     "lines-idea": "Each element swallows <big>its very own colours</big>. They are missing in the rainbow, as dark lines.",
+    "lines-why": {
+      "title": "Why does each take its own?",
+      "text": "In an atom, the electrons can only stand on certain steps, as on a ladder. To climb up, an electron swallows light, but only light with <glow>exactly the right energy</glow>, and that means one exact colour. Every element has a different number of protons in its core. They hold the electrons differently, so the steps lie at other heights. That is why the pattern belongs to one element alone, like a fingerprint."
+    },
     "lines-helium": {
       "front": "What was found on the Sun first, and on Earth later?",
       "back": "<big>Helium.</big> In 1868 there was an unknown line in sunlight. Only about 27 years later did somebody find it on Earth. Its name comes from <glow>helios</glow>, the Sun."
     },
     "lines-far": "That is how we know what a star is made of <glow>without ever going there</glow>.",
     "shift-what": "When space grows, it stretches the light that travels through it. Its colour slides towards <red>red</red>.",
-    "shift-use": {
-      "front": "What is that good for?",
-      "back": "The more the lines have moved, the <big>farther away</big> the galaxy is. So every galaxy carries its own distance label."
+    "shift-why": {
+      "title": "How does that turn into a distance?",
+      "text": "The dark lines show where each colour belongs. Hydrogen always leaves the same pattern. If that pattern sits too far towards the red, the light has been stretched on its way. The farther away a galaxy is, the longer its light has travelled, and <glow>the more space has grown</glow> in the meantime. So the farther the lines have moved, the farther away it is. Every galaxy carries its own distance label."
     },
     "shift-word": {
       "title": "Redshift",
       "text": "That is the name for it. The light of the most distant galaxies has been stretched to <glow>more than ten times</glow> its length."
     },
+    "mirror-parts": "It is a puzzle of <big>18 pieces</big>. Each can be moved a tiny bit, until all of them look at the same star.",
+    "mirror-why": {
+      "title": "Why so big, and why up there?",
+      "text": "The light of the first galaxies has been stretched so far that it reaches us as <glow>heat light</glow>. Our air swallows much of it, and everything warm on Earth glows in the same light. So the telescope has to be out in space, and very cold. And it has to be big, because a big mirror catches more of the faint light, as a wide bucket catches more rain, and it shows finer detail."
+    },
     "mirror-size": {
       "number": "6.5 m",
       "text": "across: the largest mirror ever sent into space. It didn’t fit into any rocket, so it had to be <glow>folded</glow>."
     },
-    "mirror-why": {
+    "mirror-gold": {
       "front": "Why is it golden?",
       "back": "Because gold throws back <big>heat light</big> especially well. That is the light Webb looks for. The layer is thinner than a hair."
     },
-    "mirror-parts": "It is a puzzle of <big>18 pieces</big>. Each can be moved a tiny bit, until all of them look at the same star.",
     "past-star": "The light of the star Betelgeuse needs about <big>700 years</big> to reach us. What you see tonight left it in the Middle Ages.",
+    "past-why": {
+      "title": "Why do we never see the present?",
+      "text": "Because news can’t travel faster than light, and even light <glow>needs time</glow>. It covers 300,000 kilometres a second, but the stars are so far away that it takes years. What happens there right now, nobody here can know until the light arrives. Betelgeuse may have exploded long ago. That sounds like a drawback, but it is a gift: whoever looks far enough sees how everything began."
+    },
     "past-table": {
       "1": "The Sun: 8 minutes ago",
       "2": "Proxima Centauri: 4 years ago",
       "3": "Betelgeuse: 700 years ago",
       "4": "MoM-z14: more than 13 billion years ago"
     },
-    "past-aside": "So the night sky is a <glow>photo album</glow>. Every star shows a different year.",
-    "reader-real": "Astronomers read light just like this, only with thousands of lines at once. That is how they found out what stars are made of.",
     "prism-energy": {
       "title": "Each colour has its strength",
       "text": "A drop of blue light carries more energy than a red one. So a colour also says something about how hot things are."
@@ -100,10 +110,6 @@
     "prism-micro": {
       "title": "The oldest light is no light for the eyes",
       "text": "The glow of the young universe arrives today as microwaves, a little like those in a kitchen, only extremely faint."
-    },
-    "lines-why": {
-      "title": "Why certain colours are missing",
-      "text": "An atom takes only light with exactly the right energy. It lets everything else pass."
     },
     "lines-air": {
       "title": "Sniffing at a faraway planet",
@@ -133,6 +139,10 @@
       "title": "And gas from another star’s home",
       "text": "On the comet 3I/ATLAS, which came from far outside, it found methane."
     },
+    "past-aside": {
+      "title": "A photo album",
+      "text": "So the night sky is a <glow>photo album</glow>. Every star shows a different year."
+    },
     "past-mars": {
       "title": "Mars: 13 minutes ago",
       "text": "That is how long the Sun’s light needs to get there. So whoever steers a rover has to be patient."
@@ -144,7 +154,8 @@
     "past-quasar": {
       "title": "Quasar 3C 273: 2.5 billion years ago",
       "text": "Its light set out long before there were any animals on Earth."
-    }
+    },
+    "reader-real": "Astronomers read light just like this, only with thousands of lines at once. That is how they found out what stars are made of."
   },
   "game": {
     "title": "Read the spectrum",

@@ -86,6 +86,10 @@
 .warn { padding: 1.1rem 1.25rem 1.2rem; background: color-mix(in srgb, var(--deep) 38%, var(--ink)); }
 .warn-title { margin-bottom: 0.4rem; font-family: var(--serif); font-weight: 600; font-size: 1.25rem; line-height: 1.2; color: var(--sand); }
 
+/* The root of a stop: a question, and its answer in the open. */
+.why-title { margin-bottom: 0.4rem; font-family: var(--serif); font-weight: 300; font-size: 1.5rem; line-height: 1.15; letter-spacing: -0.015em; color: var(--sand); text-wrap: balance; }
+.why > p { font-size: 1.0625rem; line-height: 1.5; }
+
 /* A question. The answer opens under it. A plus says so, and becomes a minus. */
 .question summary { display: flex; align-items: center; gap: 0.9rem; min-height: 2.75rem; padding-block: 0.4rem; cursor: pointer; list-style: none; }
 .question summary::-webkit-details-marker { display: none; }
@@ -227,7 +231,7 @@
   .stop-main, .stop[data-turned] .stop-more { padding-inline: 0 1.75rem; }
   .stop-more, .stop[data-turned] .stop-main { padding-inline: 1.75rem 0; }
 
-  .stop :is(.plain, .number, .shout, .note, .aside, .tagline, .question, h2) { text-shadow: 0 0 1rem var(--ink), 0 0 0.3rem var(--ink); }
+  .stop :is(.plain, .number, .shout, .why, .note, .aside, .tagline, .question, h2) { text-shadow: 0 0 1rem var(--ink), 0 0 0.3rem var(--ink); }
   .shout { font-size: clamp(1.4375rem, 2vw, 2.125rem); }
   /* As large as the column allows for about ten letters. */
   .number-value { font-size: clamp(2.25rem, min(5.4vw, 19cqi), 6rem); }

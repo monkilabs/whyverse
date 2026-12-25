@@ -42,42 +42,61 @@
     }
   },
   "facts": {
-    "zero-none": "Některé kovy stačí dost zchladit a elektřina jimi teče <big>bez odporu</big>. Ne s malým. <glow>S žádným.</glow>",
+    "zero-none": "Některé kovy stačí dost zchladit a elektřina jimi teče <big>bez odporu</big>. Ne s malým. <glow>S žádným.</glow> Říká se jim pak supravodiče.",
+    "zero-why": {
+      "title": "Co je to vlastně odpor?",
+      "text": "Elektrony, které běží drátem, <glow>do něčeho narážejí</glow>: do atomů, které se teplem třesou, a do chyb v krystalu. Při každém nárazu ztratí energii a drát se zahřeje. V mrazu se atomy třesou míň, a tak odpor klesá. Při −273 °C, na absolutní nule, už to chladnější být nemůže, jenže chyby by zůstaly. Nikdo proto nečekal, že odpor zmizí. A přece v některých kovech spadne rázem na nulu. Elektrony tam už neběží po jednom. Proč, to řekne příští zastávka."
+    },
     "zero-years": {
       "number": "100 000 let",
-      "text": "by proud v takovém prstenci vydržel přinejmenším, a to bez baterie. Při jednom pokusu tekl rok a neztratil nic, co by se dalo změřit."
-    },
-    "zero-mercury": "Objevil to v roce 1911 Heike Kamerlingh Onnes ve rtuti, kterou ochladil na −269 °C.",
-    "zero-space": {
-      "title": "Ve vesmíru by to šlo",
-      "text": "Ať se podíváte kamkoli, vesmír má 2,7 stupně nad absolutní nulou. Pro rtuť by to stačilo."
+      "text": "by proud v prstenci z takového kovu kroužil přinejmenším, a to bez baterie. Při jednom pokusu tekl rok a neztratil nic, co by se dalo změřit."
     },
     "pairs-pair": "V mrazu se elektrony <big>spojí do dvojic</big>. Všechny dvojice se pohybují společně a <glow>žádná do ničeho nenarazí</glow>.",
+    "pairs-why": {
+      "title": "Proč se spárují a k čemu to je?",
+      "text": "Pomůžou atomy. V kovu jsou kladné, protože část elektronů odevzdaly. Když kolem elektron proběhne, trochu je k sobě stáhne a nahromaděný kladný náboj přitáhne druhý. Takový pár je velký: mezi ty dva by se vešel milion dalších elektronů. Všechny páry jsou proto propletené, jako lidé, kteří se drží za ruce přes celý dav. <glow>Žádný nemůže jít jinam než ostatní.</glow> Třesoucí se atom nebo chyba v krystalu by musely pár roztrhnout, aby ho zastavily, a na to jsou v mrazu slabé."
+    },
     "pairs-late": {
       "front": "Pochopili to hned?",
       "back": "Kdepak. Trvalo 46 let, než tři fyzikové v roce 1957 vysvětlili, co se uvnitř děje."
+    },
+    "float-out": "Supravodič do sebe nepustí žádné magnetické pole. Malý magnet nad ním <big>odtlačuje</big>, a tak se vznáší, klidně a potichu.",
+    "float-why": {
+      "title": "Proč do sebe pole nepustí?",
+      "text": "Když se přiblíží magnet, rozběhnou se v povrchu supravodiče proudy. Proud vytváří magnetické pole a tohle míří <glow>přesně obráceně</glow>: uvnitř pole magnetu vyruší a magnet odtlačí. V obyčejném kovu takové proudy hned zaniknou. Tady je nic nebrzdí, a tak běží, dokud tam magnet je. Vznáší se tam, kde je tlak stejně silný jako jeho váha."
+    },
+    "float-use": {
+      "front": "K čemu je to dobré?",
+      "back": "Pro velmi silné magnety. Jsou v nemocnicích v magnetické rezonanci, v urychlovačích částic a ve vlacích, které se vznášejí nad tratí."
+    },
+    "race-ceramic": "75 let to šlo jen v extrémním mrazu. V roce 1986 zkusili Georg Bednorz a Alex Müller <big>keramiku</big> a ta zvládla <glow>asi 30 stupňů</glow> nad absolutní nulou. Další se brzy dostali přes 77.",
+    "race-why": {
+      "title": "Co na tom překvapilo?",
+      "text": "Teplo páry roztrhne. V kovech se při všem hledání nepodařilo dostat dál než asi 23 stupňů nad absolutní nulu. Bednorz a Müller měli jiný nápad. Hledali materiály, ve kterých elektrony <glow>velmi silně tahají za atomy</glow>, protože z toho páry vznikají. Našli je mezi keramikami. Keramika většinou nevede. Když se do ní ale přidá pár jiných atomů, elektrony v ní běhat můžou. Od 77 stupňů, což je −196 °C, stačí na chlazení levný tekutý dusík. Jestli tam páry drží opravdu atomy, nikdo s jistotou neví."
+    },
+    "race-room": {
+      "title": "A u vás v obýváku?",
+      "text": "Supravodič pro pokojovou teplotu by změnil svět. Někteří už tvrdili, že ho mají, a museli to vzít zpátky."
+    },
+    "zero-mercury": {
+      "title": "Objev ve rtuti",
+      "text": "Heike Kamerlingh Onnes na to přišel v roce 1911 u rtuti, kterou ochladil na −269 °C."
     },
     "pairs-computers": {
       "title": "Umějí i počítat",
       "text": "Supravodiče nejsou jen na silné magnety. Staví se z nich i kvantové počítače."
     },
-    "float-out": "Supravodič <big>do sebe magnetické pole nepustí</big>. Malý magnet nad ním je odpuzován ze všech stran, a tak <glow>se vznáší</glow>, klidně a potichu.",
-    "float-use": {
-      "front": "K čemu je to dobré?",
-      "back": "Pro velmi silné magnety. Jsou v nemocnicích v magnetické rezonanci, v urychlovačích částic a ve vlacích, které se vznášejí nad tratí."
-    },
     "float-1933": {
       "title": "Objeveno o 22 let později",
       "text": "Že supravodič magnetické pole vytlačí, se zjistilo v roce 1933. Říká se tomu Meissnerův jev."
     },
-    "race-ceramic": "75 let to šlo jen v extrémním mrazu. V roce 1986 zkusili Georg Bednorz a Alex Müller <big>keramiku</big> a ta zvládla <glow>asi 30 stupňů</glow> nad absolutní nulou. Další se brzy dostali přes 77.",
-    "race-room": {
-      "title": "A u vás v obýváku?",
-      "text": "Supravodič pro pokojovou teplotu by změnil svět. Někteří už tvrdili, že ho mají, a museli to vzít zpátky."
-    },
     "race-press": {
       "title": "Hrubou silou",
       "text": "Pod obrovským tlakem to některé materiály dokážou při mnohem vyšších teplotách. Odtud jsou dnešní rekordy."
+    },
+    "zero-space": {
+      "title": "Ve vesmíru by to šlo",
+      "text": "Ať se podíváte kamkoli, vesmír má 2,7 stupně nad absolutní nulou. Pro rtuť by to stačilo."
     },
     "game-limits": "Hranice v téhle hře jsou skutečné, naměřené pro každý z těch čtyř materiálů."
   },

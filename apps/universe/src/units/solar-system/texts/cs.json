@@ -56,7 +56,7 @@
       "tagline": "Pán měsíců",
       "toy": {
         "label": "Rozebrat prstence",
-        "done": "Led a kamení: něco jemné jako prach, něco velké jako dům."
+        "done": "Led a kamení: některé kousky jsou jemné jako prach, jiné velké jako hora."
       }
     },
     "uranus": {
@@ -85,83 +85,106 @@
     }
   },
   "facts": {
-    "sun-age": "Naše hvězda svítí už asi čtyři a půl miliardy let",
     "sun-mass": "Slunce tvoří <big>99,8 %</big> hmoty celé sluneční soustavy. Všechno ostatní ho obíhá.",
-    "sun-heat": {
-      "number": "5 500 °C",
-      "text": "má na povrchu. Hluboko v jádru je <glow>15 milionů °C</glow>."
-    },
-    "sun-size": "Je asi <big>109krát</big> širší než Země. Ve správné velikosti by se do tohoto obrázku nevešlo.",
     "sun-light": {
       "front": "Kdy vyletělo ze Slunce světlo, které teď vidíte?",
       "back": "Asi před <glow>osmi minutami</glow>. Slunce tedy nikdy nevidíme takové, jaké je, ale jaké bylo."
     },
+    "sun-why": {
+      "title": "Proč Slunce svítí?",
+      "text": "Nic tam nehoří. Hluboko uvnitř je takové horko a takový tlak, že se jádra vodíku spojují v helium. Helium přitom váží <glow>o chloupek míň</glow> než vodík, ze kterého vzniklo. Ten kousek se neztratil: hmota je velmi stlačená energie a změnila se v teplo a světlo. Jediný gram jí vydá tolik co 2 000 tun benzinu. Proto má Slunce dost na miliardy let."
+    },
+    "sun-heat": {
+      "number": "5 500 °C",
+      "text": "má na povrchu. Hluboko v jádru je <glow>15 milionů °C</glow>."
+    },
+    "sun-age": "Naše hvězda svítí už asi čtyři a půl miliardy let",
     "sun-corona": {
       "front": "Co je tahle záře?",
       "back": "<glow>Koróna</glow>, vnější vzduch Slunce. Má až 2 miliony °C, mnohem víc než povrch pod ní. Proč? Na to lidé pořád hledají odpověď."
     },
     "mercury-temperature": "Ve dne se zem rozpálí až na <big>430 °C</big>. V noci vychladne na <glow>−180 °C</glow>, protože tu není skoro žádný vzduch, který by teplo udržel.",
-    "mercury-day": {
-      "front": "Jak dlouho je tu od poledne do poledne?",
-      "back": "<big>176 pozemských dní.</big> To jsou dva celé merkurovské roky: od poledne do poledne to trvá déle než rok."
+    "mercury-why": {
+      "title": "Proč je tam den delší než rok?",
+      "text": "Merkur se otáčí pomalu, jednou za 59 dní. Přitom letí kolem Slunce a celý oběh stihne za 88 dní. Když se jednou otočí, Slunce nad ním ještě není: planeta se mezitím posunula a <glow>musí se dotáčet</glow>. Poledne je znovu až po třech otočkách a dvou obězích. To trvá 176 dní."
     },
-    "mercury-size": "Je jen o něco větší než náš Měsíc.",
     "venus-heat": {
       "title": "Žhavější než Merkur",
       "text": "Venuše je nejžhavější planeta, má asi <glow>464 °C</glow>. Merkur je Slunci blíž, ale hustý vzduch Venuše teplo nepustí ven."
     },
-    "venus-spin": "Otáčí se opačně než Země. Slunce tu vychází <glow>na západě</glow>.",
+    "venus-why": {
+      "title": "Jak může vzduch držet teplo?",
+      "text": "Sluneční světlo projde vzduchem a ohřeje zem. Teplá zem teplo vrací, jenže jako tepelné světlo, které oči nevidí. Oxid uhličitý <glow>pustí sluneční světlo dovnitř, ale tepelné ven ne</glow>. V našem vzduchu je ho trochu a díky němu nezmrzneme. Venuše ho má víc než stotisíckrát tolik."
+    },
     "venus-day": {
       "front": "Co tu trvá déle: jedna otočka, nebo jeden rok?",
       "back": "Otočka. Trvá <big>243</big> našich dní. Cesta kolem Slunce jen 225."
     },
-    "earth-artemis": "V dubnu 2026 obletěli Měsíc čtyři astronauti. Dostali se přes <big>406 000 kilometrů</big> daleko, <glow>dál než kdokoli před nimi</glow>.",
     "earth-tilt": "Země je nakloněná asi o 23 stupňů. Díky tomu máme <hand>léto a zimu</hand>.",
     "earth-moon": {
       "front": "Kolik Zemí se vejde mezi nás a Měsíc?",
       "back": "Asi <big>třicet</big> v řadě. Měsíc je od nás asi 384 000 kilometrů."
     },
-    "mars-life": "V roce 2024 navrtalo vozítko kámen s podivnými skvrnami. Před miliardami let je mohly zanechat <big>mikroby</big>. Nebo za nimi stojí chemie bez života.",
-    "mars-day": "Den na Marsu je jen asi o <glow>40 minut</glow> delší než náš.",
+    "earth-why": {
+      "title": "Proč náklon dělá léto?",
+      "text": "Vzdálenost to není. V lednu je Země ke Slunci dokonce o něco blíž než v červenci. Půl roku se ale naše polovina zeměkoule ke Slunci naklání. Světlo na ni <glow>dopadá zpříma</glow>, zem se dobře prohřeje a dny jsou dlouhé. O půl roku později se odklání. Světlo přichází šikmo, rozprostře se do plochy a dny jsou krátké."
+    },
+    "earth-artemis": "V dubnu 2026 obletěli Měsíc čtyři astronauti. Dostali se přes <big>406 000 kilometrů</big> daleko, <glow>dál než kdokoli před nimi</glow>.",
     "mars-gravity": "Vážili byste tu o něco víc než <glow>třetinu</glow> toho, co doma.",
+    "mars-why": {
+      "title": "Proč hledat život v poušti?",
+      "text": "Dnes je Mars studený a suchý a červený je od rzi v prachu. Jsou tam ale vyschlá koryta řek, která kdysi vyhloubila voda. Mladý Mars tedy měl <glow>déšť, řeky a hustší vzduch</glow>, podobně jako mladá Země, kde v té době začal život. Jestli začal i tam, jeho stopy můžou pořád ležet ve starých horninách. Proto vozítka vrtají tam, kde bývala voda."
+    },
+    "mars-life": "V roce 2024 navrtalo vozítko kámen s podivnými skvrnami. Před miliardami let je mohly zanechat <big>mikroby</big>. Nebo za nimi stojí chemie bez života.",
     "jupiter-size": {
       "number": "11×",
       "text": "širší než Země. Větší planetu tu nemáme."
     },
-    "jupiter-spot": {
-      "front": "Co je ta velká rudá skvrna?",
-      "back": "<big>Bouře</big> větší než celá naše planeta. Lidé ji pozorují už víc než 300 let."
-    },
-    "jupiter-moons": "Do dubna 2026 jsme našli <big>115</big> jeho měsíců. Jeden z nich, <glow>Ganymed</glow>, je největší měsíc ve sluneční soustavě.",
-    "jupiter-day": "Otočí se jednou za necelých deset hodin, rychleji než kterákoli jiná planeta.",
-    "saturn-moons": {
-      "number": "293",
-      "text": "známých měsíců, víc než všechny ostatní planety dohromady. V roce 2026 jich <glow>dvakrát přibylo</glow>."
+    "jupiter-why": {
+      "title": "Jak může rudá bouře vydržet staletí?",
+      "text": "Velká rudá skvrna je bouře, širší než celá naše planeta, a lidé ji pozorují přes 300 let. Na Zemi hurikán zeslábne, když dorazí nad pevninu a začne se o ni třít. Jupiter <glow>nemá pevninu ani žádnou zem</glow>. Je to koule z vodíku a helia, na povrchu řídká a hlouběji stlačená do kapaliny. Bouři tedy skoro nic nebrzdí. A čím větší věc se točí, tím déle se točit vydrží."
     },
     "saturn-density": {
       "front": "Plaval by Saturn na vodě?",
       "back": "V tak velké vaně: <big>ano</big>. Je hlavně z plynu. Na svou velikost je lehčí než voda."
     },
-    "saturn-wave": "V roce 2026 ukázal Hubbleův teleskop vlnu s <glow>deseti stranami</glow>, která obíhá kolem jižního pólu.",
-    "saturn-rings": "Prstence mají i Jupiter, Uran a Neptun, jen mnohem slabší.",
+    "saturn-why": {
+      "title": "Odkud se prstence vzaly?",
+      "text": "Možná z měsíce, který se dostal příliš blízko. Saturn táhne bližší stranu měsíce víc než tu vzdálenější a zblízka ho ten rozdíl může <glow>roztrhat</glow>. Kousky nespadnou, protože každý krouží kolem planety jako malinký měsíc. A stejný rozdíl v tahu jim brání, aby se zase slepily. Jestli to tak opravdu bylo, není jisté."
+    },
+    "saturn-moons": {
+      "number": "293",
+      "text": "známých měsíců, víc než všechny ostatní planety dohromady. V roce 2026 jich <glow>dvakrát přibylo</glow>."
+    },
     "uranus-tilt": "Uran je nakloněný o 98 stupňů. Kolem Slunce obíhá vleže <big>na boku</big>.",
+    "uranus-why": {
+      "title": "Co se vleže změní?",
+      "text": "Osa planety míří v prostoru pořád stejným směrem, jako osa roztočené káči. Zemská je skoro vzpřímená, a tak se ke Slunci jednou za den natočí skoro každé místo. Osa Uranu <glow>leží</glow>. Na jedné straně dráhy míří ke Slunci jeden pól. Planeta se pak může točit, jak chce: její druhá půlka zůstane 21 let ve tmě, čtvrtinu dlouhého oběhu. Na opačné straně dráhy je na řadě druhý pól."
+    },
     "uranus-year": "Jeden oběh kolem Slunce mu trvá <glow>84 let</glow>, zhruba celý lidský život.",
-    "uranus-moons": {
-      "number": "29",
-      "text": "měsíců, o kterých víme."
+    "neptune-wind": "Vítr tu může být <big>devětkrát</big> silnější než na Zemi.",
+    "neptune-why": {
+      "title": "Kde ten vítr bere sílu?",
+      "text": "Od Slunce ne, to je tu příliš slabé. Neptun je ale <glow>uvnitř pořád teplý</glow>, zbylo mu to z doby, kdy vznikl, a vydává víc tepla, než dostává. Teplo stoupá a vzduch rozhýbe. A není tam žádná zem ani hory, které by vítr brzdily. Proč je až tak rychlý, na tom vědci ještě pracují."
     },
     "neptune-distance": {
       "number": "30×",
       "text": "dál od Slunce než Země."
     },
-    "neptune-wind": "Vítr tu může být <big>devětkrát</big> silnější než na Zemi.",
     "neptune-year": {
       "front": "Kolikrát oběhl Slunce od chvíle, kdy ho známe?",
       "back": "Jednou. Objevili jsme ho v roce 1846 a v roce <big>2011</big> dokončil první oběh od té doby."
     },
-    "beyond-voyager": "Voyager 1 odletěl ze Země v roce 1977. Dne 18. listopadu 2026 se jako první lidský výtvor dostal na vzdálenost <big>jednoho světelného dne</big>. Jeho signál k nám letí celý den.",
     "beyond-visitor": "V roce 2025 tudy proletěla kometa <glow>od jiné hvězdy</glow>. Je to teprve třetí taková návštěva, jakou jsme kdy viděli.",
-    "slingshot-real": "Voyager 2 proletěl kolem Jupiteru, Saturnu, Uranu a Neptunu. Přitažlivost každé planety ho poslala k té další.",
+    "beyond-why": {
+      "title": "Jak se pozná, odkud kometa je?",
+      "text": "Podle rychlosti. Naše komety drží Slunce: vracejí se, i když třeba až za tisíce let. Tahle byla <glow>na to moc rychlá</glow>. Slunce jí dráhu trochu ohne, ale nezachytí ji. Kdo její cestu nakreslí pozpátku, skončí daleko venku mezi hvězdami. Vyletěla tedy z okolí jiné hvězdy."
+    },
+    "beyond-voyager": "Voyager 1 odletěl ze Země v roce 1977. Dne 18. listopadu 2026 se jako první lidský výtvor dostal na vzdálenost <big>jednoho světelného dne</big>. Jeho signál k nám letí celý den.",
+    "sun-size": {
+      "title": "109 Zemí vedle sebe",
+      "text": "Je asi <glow>109krát</glow> širší než Země. Ve správné velikosti by se do tohoto obrázku nevešlo."
+    },
     "sun-probe": {
       "title": "Sonda ve vzduchu Slunce",
       "text": "V roce 2021 proletěla sonda Parker korónou. Nikdy předtím nebyl žádný stroj uvnitř atmosféry hvězdy."
@@ -181,6 +204,10 @@
     "sun-wind": {
       "title": "Slunce fouká",
       "text": "Jeho vítr je z částic a vane pořád. Eugene Parker na to přišel výpočtem v 50. letech, dřív než ho kdo změřil. Sonda nese jeho jméno."
+    },
+    "mercury-size": {
+      "title": "Je malý",
+      "text": "Je jen o něco větší než náš Měsíc."
     },
     "mercury-core": {
       "title": "Skoro samé jádro",
@@ -202,9 +229,9 @@
       "title": "Mince a borůvka",
       "text": "Kdyby Země byla mince široká dva centimetry, Merkur by vedle ní byl borůvka."
     },
-    "mercury-year": {
-      "title": "Nejkratší rok",
-      "text": "Žádná planeta není rychlejší. Kolem Slunce je hotový za pouhých 88 dní."
+    "venus-spin": {
+      "title": "Slunce vychází na západě",
+      "text": "Otáčí se opačně než Země. Slunce tu vychází <glow>na západě</glow>."
     },
     "venus-pressure": {
       "title": "Vzduch těžký jako hluboké moře",
@@ -254,6 +281,10 @@
       "title": "Právě se pohybujete",
       "text": "Rychlostí asi <glow>108 000 km/h</glow>, i se vším kolem. Tak rychle Země obíhá Slunce."
     },
+    "mars-day": {
+      "title": "Den jako u nás",
+      "text": "Den na Marsu je jen asi o <glow>40 minut</glow> delší než náš."
+    },
     "mars-olympus": {
       "title": "Největší sopka, kterou známe",
       "text": "Olympus Mons je vysoký asi 26 kilometrů, skoro třikrát víc než Mount Everest. Na šířku má 600 kilometrů."
@@ -285,6 +316,14 @@
     "mars-light": {
       "title": "Třináct minut světla",
       "text": "Tak dlouho letí sluneční světlo sem. K nám mu to trvá osm."
+    },
+    "jupiter-moons": {
+      "title": "115 měsíců",
+      "text": "Do dubna 2026 jsme našli <glow>115</glow> jeho měsíců. Jeden z nich, <glow>Ganymed</glow>, je největší měsíc ve sluneční soustavě."
+    },
+    "jupiter-day": {
+      "title": "Nejkratší den",
+      "text": "Otočí se jednou za necelých deset hodin, rychleji než kterákoli jiná planeta."
     },
     "jupiter-io": {
       "title": "Io: měsíc plný sopek",
@@ -321,6 +360,14 @@
     "jupiter-comet": {
       "title": "Zásah kometou",
       "text": "Sonda Galileo byla u toho, když do Jupitera narazila kometa Shoemaker-Levy 9. Takovou srážku do té doby nikdo přímo neviděl."
+    },
+    "saturn-wave": {
+      "title": "Vlna s deseti stranami",
+      "text": "V roce 2026 ukázal Hubbleův teleskop vlnu s <glow>deseti stranami</glow>, která obíhá kolem jižního pólu."
+    },
+    "saturn-rings": {
+      "title": "Není jediný",
+      "text": "Prstence mají i Jupiter, Uran a Neptun, jen mnohem slabší."
     },
     "saturn-thin": {
       "title": "Obrovské, a silné jen jako dům na výšku",
@@ -362,9 +409,9 @@
       "title": "Hádanka pro Galilea",
       "text": "Prstence uviděl jako první. Dalekohled měl ale moc slabý na to, aby poznal, co to je."
     },
-    "uranus-winter": {
-      "title": "Zima dlouhá 21 let",
-      "text": "Planeta leží na boku, a tak je jedna její polovina čtvrtinu dlouhého roku odvrácená od Slunce."
+    "uranus-moons": {
+      "title": "Jeho měsíce",
+      "text": "Známe jich 29."
     },
     "uranus-shakespeare": {
       "title": "Měsíce z divadla",
@@ -437,7 +484,8 @@
     "beyond-light-year": {
       "title": "Míra pro to, co je dál",
       "text": "Za planetami jsou kilometry k ničemu. Světelný rok je <glow>9,46 bilionu kilometrů</glow>: tolik uletí světlo za rok."
-    }
+    },
+    "slingshot-real": "Voyager 2 proletěl kolem Jupiteru, Saturnu, Uranu a Neptunu. Přitažlivost každé planety ho poslala k té další."
   },
   "data": {
     "width": "Šířka",

@@ -43,27 +43,27 @@
   },
   "facts": {
     "cup-climb": "Below −271 °C, liquid helium <big>climbs out of its cup</big>. A thin film creeps up the wall, over the rim and down the outside, <glow>until the cup is empty</glow>.",
-    "cup-water": {
-      "front": "Why doesn’t tea do that?",
-      "back": "Tea is drawn up the wall a little too, as you can see at its edge. But it rubs against itself and gets stuck. This helium flows with no friction at all."
-    },
-    "cup-space": {
-      "title": "Space is too warm",
-      "text": "Wherever one looks, space is 2.7 degrees above absolute zero. Helium only climbs when it is colder than that."
+    "cup-why": {
+      "title": "Why doesn’t tea do that?",
+      "text": "In a small way it does. The wall attracts every liquid, and at the edge of the cup you can see the tea creep up a little. But its molecules <glow>rub against each other</glow>, so the film gets stuck at once. Helium this cold flows without any friction. Nothing holds the film back, and it creeps on until it is over the rim. From there it runs down on the outside and draws more after it."
     },
     "leak-cracks": "It runs through cracks that are <big>too fine for any gas</big>. A vessel that was tight a moment ago <glow>suddenly leaks</glow>.",
+    "leak-why": {
+      "title": "How can a liquid get where a gas can’t?",
+      "text": "In a gas, atoms fly about at random, and hardly any finds its way through a narrow crack. An ordinary liquid rubs along the walls: one molecule is slowed down, and it slows the next. In this helium that can’t happen. Its atoms all share one state, as if they were <glow>a single thing</glow>. The wall can’t slow down one of them. It is all or none, and for all it is too weak. Why they share it, the last stop tells."
+    },
     "leak-nuisance": "Around 1930 this was only a nuisance. The physicist Willem Keesom noticed that his helium kept getting out of the apparatus.",
-    "leak-gap": {
-      "title": "How fine is fine?",
-      "text": "A gap a few hundred atoms wide is enough for it."
-    },
     "whirl-turn": "In your cup, a whirl is gone after a minute. In this helium it <big>goes on turning</big>, because <glow>there is nothing that could slow it down</glow>.",
-    "whirl-who": "Pyotr Kapitsa in Moscow, and John Allen and Don Misener in Cambridge, found out in 1937 that this helium flows without friction.",
-    "whirl-zero": {
-      "title": "How thick is it?",
-      "text": "Honey is thick, water is thin. Physicists call this viscosity, and in this helium it is zero."
+    "whirl-why": {
+      "title": "Why does nothing slow it down?",
+      "text": "Tea rubs against the cup, and bit by bit the turning becomes heat. Not here. Moving atoms are also waves, and these all share one. Around the whirl, it has to meet its own tail: one full wave fits, or two, or three, but nothing in between. Fewer waves mean a slower whirl. So it can’t slow a little, it would have to <glow>drop a whole step</glow>, with all its atoms at once. A bump against the wall is far too weak for that."
     },
+    "whirl-who": "Pyotr Kapitsa in Moscow, and John Allen and Don Misener in Cambridge, found out in 1937 that this helium flows without friction.",
     "wave-grow": "Atoms are waves too. When it is warm, each wave is much smaller than the gap to the next atom. In the cold <big>they grow until they overlap</big>, and then <glow>all the atoms act as one</glow>.",
+    "wave-why": {
+      "title": "How do so many become one?",
+      "text": "An atom isn’t at one exact point. It is spread out, like a wave: where the wave is strong, one probably finds it. By a law of nature, the slower the atom, the longer its wave. And cold means slow. In the end the waves are longer than the gaps and run into one another. Electrons wouldn’t do that, each insists on its own place. Helium atoms may <glow>all join into one wave</glow>. What it does, every atom does. So none can be stopped alone."
+    },
     "wave-kelvin": {
       "number": "2.17 degrees",
       "text": "above absolute zero is where it happens to helium."
@@ -72,9 +72,21 @@
       "front": "Can everything do that?",
       "back": "No. Electrons insist on a place of their own, and that is why floors are solid. Helium atoms are of the other kind: they can all be in the same state."
     },
+    "leak-gap": {
+      "title": "How fine is fine?",
+      "text": "A gap a few hundred atoms wide is enough for it."
+    },
+    "whirl-zero": {
+      "title": "How thick is it?",
+      "text": "Honey is thick, water is thin. Physicists call this viscosity, and in this helium it is zero."
+    },
     "wave-brother": {
       "title": "Its lighter brother",
       "text": "There is a rarer, lighter helium. It takes until 0.0025 degrees above absolute zero to do the same."
+    },
+    "cup-space": {
+      "title": "Space is too warm",
+      "text": "Wherever one looks, space is 2.7 degrees above absolute zero. Helium only climbs when it is colder than that."
     },
     "wave-laser": {
       "title": "Light that cools",

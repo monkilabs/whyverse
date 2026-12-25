@@ -64,37 +64,51 @@
       "front": "What is an exoplanet?",
       "back": "A planet that goes around <big>another star</big>, not around our Sun. The first ones were found only about 30 years ago."
     },
+    "crowd-why": {
+      "title": "Why did it take so long to find one?",
+      "text": "A planet doesn’t shine, and right beside it is a star that does. So Michel Mayor and Didier Queloz looked at the star instead. The planet tugs at it, and so the star <glow>sways a little</glow>, towards us and away again. When a light comes towards us, its waves are pushed together and look a trace bluer. When it moves away, they are stretched and look redder. In 1995 they found that trace. It brought them the Nobel Prize in 2019."
+    },
     "crowd-gaia": "In December 2026, the Gaia mission added more than <big>8,300 candidates</big>. Each one now has to be checked.",
     "shadow-how": "When a planet passes in front of its star, the star gets <big>a tiny bit dimmer</big>. Again and again, like a clock.",
-    "shadow-size": {
-      "front": "How do we know how big it is?",
-      "back": "A big planet hides <big>more light</big> than a small one. The deeper the dip, the bigger the planet."
+    "shadow-why": {
+      "title": "What does a shadow tell?",
+      "text": "Imagine a coin in front of a lamp. A big coin hides more light than a small one. So <glow>the deeper the dip</glow>, the bigger the planet. The time from one dip to the next is the planet’s year. And from the year one can tell how far it is from its star, because planets that are farther out take longer. All that from one star that flickers a little, without ever having seen the planet."
     },
     "shadow-aside": "The star is so bright that its planet vanishes in the glare, like a <glow>firefly next to a floodlight</glow>.",
     "seven-rocky": "Seven planets of rock, all about <big>as big as Earth</big>, around one small red star.",
+    "seven-why": {
+      "title": "So close, and not burnt?",
+      "text": "Their star is a red dwarf: small, cool and dim. It gives far less light than our Sun, so it is like a <glow>small campfire</glow>. To be warm there, one has to sit close. The ring around a star where water could stay liquid is called the habitable zone. Around our Sun it lies where Earth is. Around a dim star it lies far in."
+    },
     "seven-zone": {
       "front": "Could there be water?",
       "back": "Perhaps. Three of them are in the <big>habitable zone</big>: not too hot and not too cold for liquid water. But that alone doesn’t mean there is any."
     },
     "seven-close": "They stay close together. All seven are closer to their star than <glow>Mercury</glow> is to the Sun.",
     "air-helium": "In 2026, astronomers saw <big>helium</big> streaming away from this planet. That would mean it has air.",
+    "air-why": {
+      "title": "How does one see air from here?",
+      "text": "When the planet passes in front of its star, some starlight shines <glow>through its air</glow> and then to us. Every gas swallows a few colours of its own and lets the rest pass. Why that is so, the chapter “How we know” tells. So the colours that are missing say which gas is there. Here it was helium, and it was streaming off into space. Bare rock would have run out of it long ago. So there must be a supply around the planet: air."
+    },
     "air-doubt": {
       "title": "Not so fast",
       "text": "The Webb telescope looked too, and has not seen the helium. So we have to look again."
     },
-    "air-first": "It would be the first rocky planet in a <glow>habitable zone</glow> where anyone has found signs of air.",
     "rogue-what": "Some planets have <big>no star at all</big>. They drift through the dark between the stars.",
+    "rogue-why": {
+      "title": "How does a planet lose its star?",
+      "text": "Young planets still get in each other’s way. When two pass close by, one can be <glow>swung around by the other</glow>, like a stone in a sling, and get so fast that its star no longer holds it. How is it found in the dark? Gravity bends the space that light travels through. When the lone planet passes in front of a distant star, it bends that star’s light towards us, like a lens. The star brightens for a few hours, and then never again."
+    },
     "rogue-aside": "No sunrise, no seasons, no year. Astronomers call them <glow>rogue planets</glow>.",
     "next-far": {
       "number": "4.25",
       "text": "light-years to Proxima Centauri. It has at least one planet."
     },
-    "next-jet": {
-      "front": "How long would a jet take?",
-      "back": "About <big>5 million years</big>."
+    "next-why": {
+      "title": "How far is a light-year?",
+      "text": "As far as light gets in one year: 9.46 trillion kilometres. Nothing is faster than light. Even so, a message to our nearest neighbour would be on its way for <glow>more than four years</glow>, and so would the answer. A jet would take about 5 million years. That is why nobody has been there, and why we have to learn everything from the light that comes to us."
     },
     "next-life": "Is anybody there? <big>We don’t know.</big> So far we have found life in only one place: here.",
-    "hunter-real": "TRAPPIST-1 e, the planet in the last level, is real. It goes around its star in about six days.",
     "crowd-glass": {
       "title": "HD 189733 b: rain of glass",
       "text": "A blue planet, 63 light-years away. It is over 1,000 °C hot there, and the wind drives the glass sideways at 7,000 km/h."
@@ -135,9 +149,9 @@
       "title": "Not too hot, not too cold",
       "text": "English has a nice name for the habitable zone: the Goldilocks zone, after the girl who tasted the porridge of the three bears."
     },
-    "air-how": {
-      "title": "How to see air from so far away",
-      "text": "When starlight passes through it, the air swallows certain colours. What is missing tells what the air is made of."
+    "air-first": {
+      "title": "It would be a first",
+      "text": "It would be the first rocky planet in a <glow>habitable zone</glow> where anyone has found signs of air."
     },
     "air-lost": {
       "title": "Air can be blown away",
@@ -163,14 +177,7 @@
       "title": "Perhaps we needn’t go so far",
       "text": "Life could also hide in our own solar system: in the oceans under the ice of Europa and Enceladus."
     },
-    "next-measure": {
-      "title": "What is a light-year?",
-      "text": "Not a time, but a distance: 9.46 trillion kilometres. Light covers it in one year."
-    },
-    "crowd-first": {
-      "title": "The first of them all",
-      "text": "In 1995 two astronomers in Switzerland found a planet at a star like our Sun, the first ever. It goes around in four days and is up to 1,000 °C hot. In 2019 they received the Nobel Prize for it."
-    }
+    "hunter-real": "TRAPPIST-1 e, the planet in the last level, is real. It goes around its star in about six days."
   },
   "game": {
     "title": "Planet hunter",

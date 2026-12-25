@@ -41,26 +41,47 @@
   },
   "facts": {
     "ice-grows": "Když voda zmrzne, <big>zabere o devět procent víc místa</big>. To skoro žádná jiná látka nedělá. Led je proto lehčí než voda a <glow>plave</glow>.",
+    "ice-why": {
+      "title": "Proč jezero mrzne odshora?",
+      "text": "Voda se při chladnutí smršťuje jako všechno ostatní, ale jen do 4 °C. Pak se její molekuly začnou řadit jako v ledu, s mezerami mezi sebou, a voda je <glow>zase lehčí</glow>. Na podzim tedy studená voda klesá a míchá se, až má celé jezero 4 stupně. Co je ještě chladnější, zůstane nahoře a tam zmrzne. Led leží na jezeře jako poklička a nepustí mráz dál. Pod ním voda zůstane tekutá a ryby zimu přežijí."
+    },
     "ice-berg": {
       "number": "90 procent",
       "text": "ledovce není vidět. Je pod vodou."
     },
-    "ice-lake": {
-      "front": "Jak ryby přežijí zimu?",
-      "back": "Jezero zamrzá odshora. Led na něm leží jako poklička a pod ním zůstává voda."
+    "melt-arms": "V ledu se molekuly <big>drží na délku paže</big>, v šestiúhelnících, kde je uvnitř spousta místa. Když taje, řád se rozpadne a molekuly se <glow>přiblíží k sobě</glow>.",
+    "melt-why": {
+      "title": "Proč pořádek potřebuje víc místa?",
+      "text": "Molekula vody má dvě místa, kterými se drží jiných, a dvě, za která se jiné drží jí. V ledu drží každá <glow>přesně čtyři sousedky</glow>, vždy pod stejným úhlem. Šest se jich spojí do kruhu a uprostřed kruhu zůstane mezera. V tekuté vodě se to držení pořád trhá a zase vzniká. Molekuly se přes sebe převalují a mezery zaplní, takže prázdna je míň."
     },
-    "ice-four": {
-      "title": "Nejtěžší při čtyřech stupních",
-      "text": "Voda se při chladnutí smršťuje jako všechno, ale jen asi do 4 °C. Pak se začne zase rozpínat."
+    "melt-stays": {
+      "front": "Proč pití s ledem nezteplá?",
+      "back": "Dokud je v něm led, spotřebuje se všechno teplo na rozebírání řádu. Teprve když zmizí poslední krystal, začne se voda ohřívat."
+    },
+    "boil-five": {
+      "number": "5krát",
+      "text": "víc energie než na ohřátí ledové vody až k varu je potřeba, aby se všechna vyvařila."
+    },
+    "boil-why": {
+      "title": "Kam se všechno to teplo ztratí?",
+      "text": "Do <glow>trhání molekul od sebe</glow>. Ve vodě se každá drží sousedek. Aby se z ní stala pára, musí se všech pustit, a to stojí energii. Teplo z plamene proto vodu už neohřívá, ale osvobozuje molekuly. Pár velmi rychlých uteče i ze studené vody. Vezmou si s sebou nejvíc energie a to, co zbude, je chladnější."
+    },
+    "boil-sweat": {
+      "front": "Proč se potíme?",
+      "back": "Každá kapka, která se odpaří, si tuhle energii odnese. A vezme si ji z vaší kůže."
+    },
+    "kinds-many": "Led ve sklenici je jen jeden z mnoha. Vědci znají <big>víc než dvacet druhů</big> a v každém <glow>stojí molekuly jinak</glow>.",
+    "kinds-why": {
+      "title": "Jak může horký led zůstat pevný?",
+      "text": "Bojují tu dvě věci. Teplo molekulami třese, až se utrhnou ze svých míst, a pak led roztaje. Tlak je <glow>mačká k sobě</glow>, zavře mezery a nenechá jim prostor, aby se utrhly. V mrazáku stačí málo tepla, aby vyhrálo. Hluboko v planetě je tlak tak obrovský, že molekuly nejspíš zůstanou na místě, i když žhnou. Jen stojí blíž u sebe a v jiném vzoru a každý takový vzor je jeden druh ledu."
+    },
+    "kinds-planet": {
+      "front": "Může být led horký?",
+      "back": "Ano, když je tlak dost vysoký. Horký pevný led je nejspíš hluboko uvnitř Uranu a Neptunu."
     },
     "ice-weight": {
       "title": "Na váze",
       "text": "Metr krychlový vody váží 1 000 kilogramů, metr krychlový ledu jen 917."
-    },
-    "melt-arms": "V ledu se molekuly <big>drží na délku paže</big>, v šestiúhelnících, kde je uvnitř spousta místa. Když taje, řád se rozpadne a molekuly se <glow>přiblíží k sobě</glow>.",
-    "melt-stays": {
-      "front": "Proč pití s ledem nezteplá?",
-      "back": "Dokud je v něm led, spotřebuje se všechno teplo na rozebírání řádu. Teprve když zmizí poslední krystal, začne se voda ohřívat."
     },
     "melt-cloud": {
       "title": "Studenější než led, a pořád voda",
@@ -70,14 +91,6 @@
       "title": "Horká vyhrává",
       "text": "Někdy zmrzne horká voda rychleji než studená. Proč, to nikdo neví jistě."
     },
-    "boil-five": {
-      "number": "5krát",
-      "text": "víc energie než na ohřátí ledové vody až k varu je potřeba, aby se všechna vyvařila."
-    },
-    "boil-sweat": {
-      "front": "Proč se potíme?",
-      "back": "Každá kapka, která se odpaří, si tuhle energii odnese. A vezme si ji z vaší kůže."
-    },
     "boil-neither": {
       "title": "Ani to, ani ono",
       "text": "Nad 374 °C a pod velkým tlakem už mezi vodou a párou není rozdíl."
@@ -85,11 +98,6 @@
     "boil-titan": {
       "title": "Déšť z něčeho jiného",
       "text": "Na Saturnově měsíci Titanu taky prší a jsou tam řeky a moře. Jsou z tekutého zemního plynu."
-    },
-    "kinds-many": "Led ve sklenici je jen jeden z mnoha. Vědci znají <big>víc než dvacet druhů</big> a v každém <glow>stojí molekuly jinak</glow>.",
-    "kinds-planet": {
-      "front": "Může být led horký?",
-      "back": "Ano, když je tlak dost vysoký. Horký pevný led je nejspíš hluboko uvnitř Uranu a Neptunu."
     },
     "kinds-rings": {
       "title": "Prstence z ledu",

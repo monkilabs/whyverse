@@ -51,15 +51,18 @@
   },
   "facts": {
     "atoms-all": "Všechno, čeho se můžeme dotknout, je z <big>atomů</big>. Kámen, voda, vzduch i my sami.",
+    "atoms-why": {
+      "title": "Jak se dají vidět?",
+      "text": "Světlem ne. Vlna světla je tisíckrát delší, než je atom široký. Převalí se přes něj jako mořská vlna přes oblázek a <glow>nic o něm neprozradí</glow>. Atomy se proto musí ohmatat. Jehla, která má na špičce třeba jediný atom, jede po povrchu, řádek po řádku, a měří každý hrbolek. Počítač z hrbolků složí obrázek. Něco takového vidíte tady."
+    },
     "atoms-hair": {
       "front": "Kolik atomů se vejde na šířku vlasu?",
       "back": "Přes <big>200 000</big> atomů zlata vedle sebe. A to je vlas sám dost tenký."
     },
-    "atoms-aside": "V soli se střídají dva druhy: <glow>sodík a chlor</glow>.",
-    "cloud-not": "Elektrony se často kreslí jako malé planety. To je <big>špatně</big>. Elektron je spíš mrak: může být tady, nebo tam.",
-    "cloud-dots": {
-      "front": "Co ta záře znamená?",
-      "back": "Kde je jasno, tam byste elektron <big>pravděpodobně</big> našli. Kde je tma, tam nikdy. Víc než „pravděpodobně“ příroda neprozradí."
+    "cloud-not": "Elektrony se často kreslí jako malé planety. To je <big>špatně</big>. Elektron je spíš mrak, rozprostřený kolem celého jádra.",
+    "cloud-why": {
+      "title": "Proč nemá pevné místo?",
+      "text": "Protože elektron je také vlna a vlna není v jednom bodě. Jak se to ví, ukazuje kapitola o dvojštěrbině. Kde je vlna silná, tam elektron najdeme často, kde je slabá, tam skoro nikdy. Proč ho jádro nestáhne až k sobě? Čím méně místa vlna má, tím je kratší, a <glow>krátká vlna znamená velkou rychlost</glow>. Čím blíž k jádru, tím je tedy elektron divočejší. V jednu chvíli jsou ty dvě věci v rovnováze a tak velký ten oblak je."
     },
     "cloud-shapes": "S větší energií dostává mrak nové tvary. Povolené jsou jen <glow>některé</glow>.",
     "core-size": {
@@ -67,19 +70,29 @@
       "text": "menší než atom, nebo ještě míň, takové je jádro. Kdyby byl atom fotbalový stadion, jádro by byl hrášek uprostřed hřiště."
     },
     "core-parts": "Je z <red>protonů</red> a <blue>neutronů</blue>. Počet protonů rozhoduje, co to je: 1 je vodík, 79 zlato.",
-    "core-empty": {
-      "title": "Skoro prázdno",
-      "text": "Mezi jádrem a okrajem atomu není <glow>vůbec nic pevného</glow>, jen mrak elektronů."
+    "core-why": {
+      "title": "Co ho drží pohromadě?",
+      "text": "Protony jsou všechny kladné a stejné náboje se odpuzují. Jádro by se tedy mělo rozletět. Mezi protony a neutrony ale působí ještě druhá síla, asi stokrát silnější: <glow>silná síla</glow>. Funguje, jen když se skoro dotýkají. Neutrony pomáhají, protože lepí, a nikoho neodpuzují. Když je jádro moc velké, dosah lepidla nestačí. Pak se rozpadne: je radioaktivní."
     },
-    "quarks-three": "V každém protonu jsou <big>tři kvarky</big>. Drží je silná síla, jako gumička, která se nikdy nepřetrhne.",
+    "quarks-three": "V každém protonu jsou <big>tři kvarky</big>. Drží je silná síla jako gumička. Ven z ní pronikne jen zbytek a ten drží celé jádro.",
+    "quarks-why": {
+      "title": "Jak může energie něco vážit?",
+      "text": "Hmotnost a energie jsou <glow>dvě podoby téhož</glow>. Dá se to zvážit: když se ve Slunci spojí jádra, je výsledek lehčí přesně o energii, která odletí jako světlo. Co energii přijme, to tedy ztěžkne. V protonu je jí hodně: kvarky se řítí sem a tam a lepidlo mezi nimi je napnuté. Ta energie je skoro celá jeho váha. Vysvětluje i to, proč kvark není nikdy sám. Kdo ho odtahuje, dodává energii, až jí je dost na dva nové."
+    },
     "quarks-mass": {
       "front": "Vážíme tolik kvůli kvarkům?",
       "back": "Skoro vůbec. Je v nich méně než <big>1 %</big> hmotnosti protonu. Zbytek je čistá energie toho lepidla. Jsme tedy hlavně z energie."
     },
-    "quarks-alone": "Samotný kvark ještě <glow>nikdy nikdo neviděl</glow>.",
     "end-point": "V CERNu hledali, jestli je něco uvnitř kvarků, až do <big>0,00000​00000​00000​00001 metru</big>. Nic nenašli.",
+    "end-why": {
+      "title": "Jak se dá podívat dovnitř něčeho tak malého?",
+      "text": "Tak, že se do toho <glow>něčím hodí</glow>. V CERNu běhají protony po okruhu dlouhém 27 kilometrů, až jsou skoro tak rychlé jako světlo, a čelně se srazí. Protony jsou také vlny, a čím víc mají energie, tím je vlna kratší. Dlouhá vlna o malé věci nic neprozradí, stejně jako u světla a atomů. Proto je na to potřeba tak obrovský stroj. Kdyby měl kvark části, odráželo by se od nich víc úlomků daleko do strany, než se čeká. Zatím se to nestalo."
+    },
     "end-aside": "Možná jsou kvarky konec. Možná jen potřebujeme <glow>lepší lupu</glow>. Neví to nikdo.",
-    "zoom-real": "Každý krok v této hře zmenšuje desetkrát. Od člověka k atomu je to jen deset kroků a od atomu k jádru další čtyři.",
+    "atoms-aside": {
+      "title": "Dva druhy se střídají",
+      "text": "V soli se střídají dva druhy: <glow>sodík a chlor</glow>."
+    },
     "atoms-neutral": {
       "title": "V rovnováze",
       "text": "Atom má stejně elektronů jako protonů a jejich náboje se vyruší. Proto nic nejiskří, když se dotkneme stolu."
@@ -104,6 +117,10 @@
       "title": "Uvnitř nic",
       "text": "Proton má části. Elektron podle všeho, co víme, žádné nemá."
     },
+    "core-empty": {
+      "title": "Skoro prázdný",
+      "text": "Mezi jádrem a okrajem atomu není <glow>vůbec nic pevného</glow>, jen mrak elektronů."
+    },
     "core-mass": {
       "title": "Skoro celá váha",
       "text": "V jádru je přes <glow>99,9 %</glow> hmotnosti atomu. Skoro všechno, co vážíme, je tedy v zrnkách, která nikdo nevidí."
@@ -119,6 +136,10 @@
     "core-star": {
       "title": "Hvězda ze samých jader",
       "text": "V neutronové hvězdě se všechen prázdný prostor smáčkl. Kostka cukru z ní váží miliardu tun."
+    },
+    "quarks-alone": {
+      "title": "Nikdy sám",
+      "text": "Samotný kvark ještě <glow>nikdy nikdo neviděl</glow>."
     },
     "quarks-six": {
       "title": "Šest druhů s podivnými jmény",
@@ -139,7 +160,8 @@
     "end-rain": {
       "title": "Prší miony",
       "text": "Vznikají vysoko ve vzduchu, když do něj narazí částice z vesmíru. Padají na každé místo na Zemi, pořád, a prolétají i námi."
-    }
+    },
+    "zoom-real": "Každý krok v této hře zmenšuje desetkrát. Od člověka k atomu je to jen deset kroků a od atomu k jádru další čtyři."
   },
   "game": {
     "title": "Přibližování",

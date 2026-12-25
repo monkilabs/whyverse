@@ -25,6 +25,7 @@ export const MORE = {
     on23('sun-long', S.back),
   ],
   needle: [
+    on23('needle-push', S.stm),
     on23('needle-tip', S.stm),
     on23('needle-seen', S.nistm),
   ],

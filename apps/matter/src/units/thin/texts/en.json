@@ -31,34 +31,45 @@
   },
   "facts": {
     "pencil-tape": "The lead in a pencil is graphite: <big>sheet upon sheet</big> of carbon atoms that hardly hold together. In 2004 two physicists pulled them apart <glow>with sticky tape</glow>, until only one was left.",
+    "pencil-why": {
+      "title": "Why had nobody done it before?",
+      "text": "Most people thought it was impossible. A sheet only one atom thick, they said, would <glow>curl up or fall apart</glow>. And nobody would have known where to look for something so thin. Andre Geim and Konstantin Novoselov put their flakes on a special plate on which even a single layer changes the colour a little. Then they looked through an ordinary microscope, and there it was. That brought the Nobel Prize in 2010."
+    },
     "pencil-million": {
       "number": "3 million",
       "text": "of these sheets make one millimetre of graphite."
     },
-    "pencil-write": "Whenever you write with a pencil, thin flakes stay on the paper. A few of them may be only one atom thick.",
+    "net-steel": "This sheet is called graphene. It looks like <big>chicken wire</big> made of atoms, and it is <glow>a hundred times stronger than steel</glow>.",
+    "net-why": {
+      "title": "Why so strong, if a pencil crumbles?",
+      "text": "In a pencil it is not the sheets that break. They only <glow>slide off each other</glow>, because hardly anything holds one to the next. Within a sheet it is quite different: every carbon atom is tied to three neighbours, with one of the strongest bonds there are. And the net has almost no faults. Steel usually tears where there is a fault in it. Here one has to look for a fault for a long time."
+    },
+    "net-cat": {
+      "front": "Could a cat sleep on it?",
+      "back": "Yes. A hammock of one square metre would hold a cat of four kilograms. The hammock itself would weigh as much as one of its whiskers."
+    },
+    "clear-see": "You can <big>see right through it</big>. It holds back only two percent of the light, and still it <glow>conducts electricity</glow>.",
+    "clear-why": {
+      "title": "Why doesn’t helium slip through the holes?",
+      "text": "The holes only look empty. The electrons of the carbon atoms form a cloud that <glow>covers them</glow>, and it pushes every atom away. Not even helium gets through, the smallest of all. Light is different: only electrons can catch it, and a single layer has few of them, so nearly all of it passes. And because some electrons in the sheet can run freely from atom to atom, it conducts electricity too."
+    },
+    "clear-screen": "Something clear that carries a current is just what touch screens and solar cells need.",
+    "pencil-write": {
+      "title": "You make it yourself",
+      "text": "Whenever you write with a pencil, thin flakes stay on the paper. A few of them may be only one atom thick."
+    },
     "pencil-play": {
       "title": "A prize for playing",
-      "text": "Andre Geim and Konstantin Novoselov received the Nobel Prize in 2010. The academy praised them for being playful."
+      "text": "In its reasons for the prize, the academy praised Geim and Novoselov for being playful."
     },
     "pencil-star": {
       "title": "From the kitchen of the stars",
       "text": "The carbon in a pencil, in wood and in our bodies was once made in stars, out of helium."
     },
-    "net-steel": "This sheet is called graphene. It looks like <big>chicken wire</big> made of atoms, and it is <glow>a hundred times stronger than steel</glow>.",
-    "net-cat": {
-      "front": "Could a cat sleep on it?",
-      "back": "Yes. A hammock of one square metre would hold a cat of four kilograms. The hammock itself would weigh as much as one of its whiskers."
-    },
     "net-three": {
       "title": "Three neighbours each",
       "text": "Every atom in the net holds on to three others. That is how the honeycomb comes about."
     },
-    "clear-see": "You can <big>see right through it</big>. It holds back only two percent of the light, and still it <glow>conducts electricity</glow>.",
-    "clear-tight": {
-      "front": "What else gets through?",
-      "back": "Nothing. Not even helium, which has the smallest atoms of all."
-    },
-    "clear-screen": "Something clear that carries a current is just what touch screens and solar cells need.",
     "clear-thin": {
       "title": "How thin is thin?",
       "text": "One sheet is 0.34 nanometres thick. A nanometre is a millionth of a millimetre."

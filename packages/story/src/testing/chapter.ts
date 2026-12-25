@@ -24,7 +24,10 @@ const PARTS: Partial<Record<Style, readonly string[]>> = {
   question: ['back', 'front'],
   pin: ['back', 'front'],
   warn: ['text', 'title'],
+  why: ['text', 'title'],
 };
+/** An explanation is short, or nobody reads it. This many words are half a minute. */
+const WHY_WORDS = 85;
 const TOY_TEXTS: Record<NonNullable<Stop['toy']>['kind'], readonly string[]> = {
   press: ['label', 'done'],
   dial: ['label', 'low', 'middle', 'high'],
@@ -65,7 +68,16 @@ export function checkChapter(story: Story, catalogs: Record<Locale, Texts>): str
       return [id, typeof text === 'object' ? leavesOf(text).map(([, part]) => part).join(' ') : text];
     }));
 
+  const whys = story.stops.map(({ id, pieces }) => ({ id, facts: pieces.filter(({ style }) => style === 'why').map(({ fact }) => fact.id) }));
+
   return [
+    // The root of a subject is in the open, once at each stop.
+    ...whys.filter(({ facts }) => facts.length !== 1).map(({ id, facts }) => `stop ${id} has ${facts.length} explanations`),
+    ...languages.flatMap(([language, texts]) => whys.flatMap(({ facts }) => facts)
+      .map((id) => ({ id, words: String(at(texts, 'facts', id, 'text')).split(/\s+/).length }))
+      .filter(({ words }) => words > WHY_WORDS)
+      .map(({ id, words }) => `${language}: the explanation ${id} has ${words} words, more than ${WHY_WORDS}`)),
+
     ...auditFacts(factsOf(story), {
       today: TODAY,
       catalogs: Object.fromEntries(languages.map(([language, texts]) => [language, wholeFacts(texts)])),

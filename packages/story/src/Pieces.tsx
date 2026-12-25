@@ -54,6 +54,13 @@ export function PieceView({ piece }: { piece: Piece }) {
           <p>{badges}{text('text')}</p>
         </div>
       );
+    case 'why':
+      return (
+        <div className="piece why">
+          <h3 className="why-title">{text('title')}</h3>
+          <p>{badges}{text('text')}</p>
+        </div>
+      );
     case 'question':
       return (
         <details className="piece question">

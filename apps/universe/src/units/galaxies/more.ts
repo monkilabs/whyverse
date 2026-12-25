@@ -23,12 +23,14 @@ const { detail: on24 } = checkedOn('2026-12-24');
 
 export const MORE = {
   milky: [
+    on23('milky-year', S.gal),
     on23('milky-where', S.gal),
     on23('milky-laps', S.gal),
     on23('milky-centre', S.anim),
     on22('milky-map', S.gaia, { found: '2026-12-02' }),
   ],
   shapes: [
+    on23('shapes-aside', S.gal),
     on24('shapes-hearts', S.quasars),
     on24('shapes-wind', S.tsunami),
   ],

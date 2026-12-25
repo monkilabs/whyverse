@@ -8,9 +8,14 @@ const S = {
   exostars: source('NASA: What stars host exoplanets?', 'https://science.nasa.gov/exoplanets/stars/'),
   lifeCycles: source('NASA Imagine the Universe: Life cycles of stars', 'https://imagine.gsfc.nasa.gov/educators/lifecycles/LC_main3.html'),
   ask: source('NASA: Ask an astrophysicist', 'https://imagine.gsfc.nasa.gov/ask_astro/stars.html'),
-  proxima: source('NASA: Hubble’s shot of Proxima Centauri', 'https://science.nasa.gov/missions/hubble/hubbles-new-shot-of-proxima-centauri-our-nearest-neighbor/'),
+  hR: source('OpenStax Astronomy: The H–R Diagram and the Study of Stellar Evolution', 'https://openstax.org/books/astronomy-2e/pages/21-2-the-h-r-diagram-and-the-study-of-stellar-evolution'),
+  electromagneticSpectrum: source('OpenStax Astronomy: The Electromagnetic Spectrum', 'https://openstax.org/books/astronomy-2e/pages/5-2-the-electromagnetic-spectrum'),
+  evolutionMain: source('OpenStax Astronomy: Evolution from the Main Sequence to Red Giants', 'https://openstax.org/books/astronomy-2e/pages/22-1-evolution-from-the-main-sequence-to-red-giants'),
+  evolutionMassive: source('OpenStax Astronomy: Evolution of Massive Stars: An Explosive Finish', 'https://openstax.org/books/astronomy-2e/pages/23-2-evolution-of-massive-stars-an-explosive-finish'),
+  pulsarsDiscovery: source('OpenStax Astronomy: Pulsars and the Discovery of Neutron Stars', 'https://openstax.org/books/astronomy-2e/pages/23-4-pulsars-and-the-discovery-of-neutron-stars'),
 } as const;
 const { fact, piece } = checkedOn('2026-12-23');
+const { piece: on25 } = checkedOn('2026-12-25');
 
 export const STORY: Story = {
   id: 'stars',
@@ -19,8 +24,8 @@ export const STORY: Story = {
       id: 'cradle', toy: { kind: 'press', lasts: 14 },
       pieces: [
         piece('cradle-birth', S.stars, 'shout', 'left'),
+        on25('cradle-why', S.hR, 'why', 'right'),
         piece('cradle-count', S.stars, 'question', 'right'),
-        piece('cradle-gas', S.stars, 'aside', 'right'),
       ],
       more: MORE.cradle,
     },
@@ -28,6 +33,7 @@ export const STORY: Story = {
       id: 'colours', toy: { kind: 'dial', start: 0.5 },
       pieces: [
         piece('colours-rule', S.stars, 'shout', 'right'),
+        on25('colours-why', S.electromagneticSpectrum, 'why', 'left'),
         piece('colours-mass', S.stars, 'question', 'left'),
         piece('colours-price', S.stars, 'warn', 'left'),
       ],
@@ -37,8 +43,8 @@ export const STORY: Story = {
       id: 'dwarf', toy: { kind: 'press', lasts: 4 },
       pieces: [
         piece('dwarf-life', S.types, 'shout', 'left'),
+        on25('dwarf-why', S.evolutionMain, 'why', 'right'),
         piece('dwarf-share', S.exostars, 'number', 'right'),
-        piece('dwarf-near', S.proxima, 'plain', 'right'),
       ],
       more: MORE.dwarf,
     },
@@ -46,8 +52,8 @@ export const STORY: Story = {
       id: 'giant', toy: { kind: 'dial', start: 0.8 },
       pieces: [
         piece('giant-sun', S.ask, 'shout', 'right'),
+        on25('giant-why', S.evolutionMain, 'why', 'left'),
         piece('giant-steps', S.types, 'steps', 'left'),
-        piece('giant-calm', S.exostars, 'aside', 'left'),
       ],
       more: MORE.giant,
     },
@@ -55,7 +61,7 @@ export const STORY: Story = {
       id: 'nova', toy: { kind: 'press', lasts: 6 },
       pieces: [
         piece('nova-who', S.types, 'warn', 'left'),
-        piece('nova-iron', S.types, 'question', 'right'),
+        on25('nova-why', S.evolutionMassive, 'why', 'right'),
         piece('nova-you', S.types, 'shout', 'right'),
       ],
       more: MORE.nova,
@@ -64,9 +70,9 @@ export const STORY: Story = {
       id: 'neutron', toy: { kind: 'dial', start: 0.3 },
       pieces: [
         piece('neutron-gravity', S.lifeCycles, 'shout', 'right'),
+        on25('neutron-why', S.pulsarsDiscovery, 'why', 'left'),
         piece('neutron-size', S.lifeCycles, 'number', 'left'),
         piece('neutron-pulsar', S.types, 'question', 'left'),
-        piece('neutron-gap', S.types, 'note', 'right'),
       ],
       more: MORE.neutron,
     },

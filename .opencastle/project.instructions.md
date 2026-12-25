@@ -20,6 +20,7 @@ One Nx repository, no backend, no database, no accounts (`docs/architecture/adr-
 ## Rules of this project
 
 - **Every number and claim a visitor reads is a fact with a source** and a date it was checked, or data with a source. Look it up; never write one from memory. What scientists still argue about is marked open.
+- **Every stop explains its subject** in one open piece of the style `why`: not only what is so, but how and why, for somebody who last had physics in high school. After a change to a chapter's texts, let the agent `curious-reader` read it before you publish. `docs/translation-style.md`, *How a stop explains*, has the rules.
 - **Texts are keys** in `texts/<locale>.json` beside the chapter or the site, never words in a component. A change comes in every language at once. `docs/translation-style.md` says how we explain things.
 - **A page reads and works without 3D**, with a keyboard, with a screen reader and with reduced motion.
 - **Nothing a visitor uses comes from another server.**

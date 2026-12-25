@@ -59,12 +59,19 @@
   },
   "facts": {
     "cradle-birth": "Stars are born in huge, cold clouds of <big>gas and dust</big>. Gravity pulls a clump together until it is so hot inside that it lights up.",
+    "cradle-why": {
+      "title": "What lights up in there?",
+      "text": "Gas that falls together bumps into itself, faster and faster, and that is what heat is. At about 12 million degrees, the cores of hydrogen hit each other so hard that they <glow>join into helium</glow>. The helium weighs a tiny bit less than the hydrogen did, and the missing bit has become energy: heat and light. It pushes outwards, gravity pulls inwards, and when the two are equal, the clump has become a star."
+    },
     "cradle-count": {
       "front": "How many stars are there?",
       "back": "Perhaps one septillion. That is a 1 with <big>24 zeros</big>. Our galaxy alone has more than 100 billion."
     },
-    "cradle-gas": "A star is a ball of hot gas, mostly <glow>hydrogen</glow>. There is no solid ground on it anywhere.",
     "colours-rule": "Cool stars glow <red>red</red>. Hot ones shine <blue>blue</blue>.",
+    "colours-why": {
+      "title": "Why is blue hotter than red?",
+      "text": "Atoms are full of electric charges. When they jiggle, they send out light, as a finger that jiggles in water sends out ripples. The hotter it is, the faster they jiggle, and the <glow>shorter the waves</glow>. Red light has long waves, blue light short ones. You can see it in an iron rod in the fire: first it glows red, then yellow, then white. A star can get much hotter than that. Then most of its light is blue."
+    },
     "colours-mass": {
       "front": "What makes a star hot?",
       "back": "Its <big>weight</big>. The more gas a star has, the harder gravity squeezes it, and the hotter it burns."
@@ -73,40 +80,52 @@
       "title": "The price of heat",
       "text": "Heavy stars have more fuel, but they burn it far faster. They are gone after a few <glow>million</glow> years. Light ones last for <glow>billions</glow>."
     },
+    "dwarf-life": "A red dwarf saves its fuel. It can shine for <big>trillions of years</big>, far longer than the universe has existed.",
+    "dwarf-why": {
+      "title": "Why does the smallest last longest?",
+      "text": "A star has to make just enough heat to hold up its own weight. A heavy star has a lot to hold up, so its core must get very hot, and hydrogen joins there at a furious pace. A small star weighs little. A <glow>gentle glow</glow> is enough for it. It has less fuel, but it uses it so slowly that it lasts far longer."
+    },
     "dwarf-share": {
       "number": "73%",
-      "text": "of the stars in our galaxy are red dwarfs. Most stars you will never see are like this one."
+      "text": "of the stars in our galaxy are red dwarfs. They are just too dim for us to notice."
     },
-    "dwarf-life": "A red dwarf saves its fuel. It can shine for <big>trillions of years</big>, far longer than the universe has existed.",
-    "dwarf-near": "Our nearest neighbour, <glow>Proxima Centauri</glow>, is one of them. It is just over 4 light-years away, and still too dim to see without a telescope.",
     "giant-sun": "In about <big>5 billion years</big>, our Sun will run out of hydrogen in its core. Then it will swell into a giant.",
+    "giant-why": {
+      "title": "Why does it grow when the fuel runs out?",
+      "text": "Only the core runs out. Without its heat, nothing holds it up any more, so it shrinks, and shrinking makes it hotter. That starts up the hydrogen in a <glow>shell around the core</glow>, and the shell gives off more energy than the core ever did. It blows the outer layers up like a balloon. As they spread, they cool down, and a cooler star is a redder one."
+    },
     "giant-steps": {
       "1": "The fuel in the core is used up.",
       "2": "The star swells and turns red.",
       "3": "Its outer layers drift off into space.",
       "4": "A white dwarf stays behind: hot, and only as big as Earth."
     },
-    "giant-calm": "There is time. A star like the Sun shines for about <glow>10 billion years</glow>, and ours is not even halfway.",
     "nova-who": {
       "title": "From eight Suns up",
       "text": "Stars with more than about <glow>8 times</glow> the mass of the Sun don’t fade away. They explode."
     },
-    "nova-iron": {
-      "front": "Why does a star explode?",
-      "back": "It burns one fuel after another, until only <big>iron</big> is left. Iron gives no heat. The core falls in, and the rest is thrown out."
+    "nova-why": {
+      "title": "Why does falling in blow it apart?",
+      "text": "A heavy star joins small atom cores into larger ones. Each step gives heat, because the new core holds together more tightly. Iron holds together the most tightly of all, so <glow>beyond iron there is nothing to gain</glow>. The heat stops, and heat was all that held the star up. In less than a second, its core falls in. Electrons are pressed into protons, until neutron sits against neutron and there is no room left. The fall bounces back and hurls the rest into space."
     },
     "nova-you": "The oxygen you breathe was made <big>inside stars</big>. So was the iron in your blood.",
+    "neutron-gravity": "Its gravity is about <big>300,000 times</big> as strong as on Earth.",
+    "neutron-why": {
+      "title": "What is it?",
+      "text": "What is left of a heavy star’s core after the explosion. Its weight pressed the electrons into the protons, and together they became neutrons. So the empty space in its atoms is gone, and <glow>core sits next to core</glow>. It spins so fast because it has shrunk, like a skater who pulls in her arms. The light shoots out at its two magnetic poles."
+    },
     "neutron-size": {
       "number": "16 km",
       "text": "across, and yet heavier than our Sun."
     },
-    "neutron-gravity": "Its gravity is about <big>300,000 times</big> as strong as on Earth.",
     "neutron-pulsar": {
       "front": "Why does it blink?",
       "back": "It sends out two beams and spins, like a <big>lighthouse</big>. Each time a beam sweeps over us, we see a flash."
     },
-    "neutron-gap": "Even heavier stars don’t stop here. They become <glow>black holes</glow>.",
-    "maker-real": "For a star, weight is fate. How much gas it gathers when it is born decides its colour, its life and its end.",
+    "cradle-gas": {
+      "title": "Nothing to stand on",
+      "text": "A star is a ball of hot gas, mostly <glow>hydrogen</glow>. There is no solid ground on it anywhere."
+    },
     "cradle-hydrogen": {
       "title": "Fuel from the first minutes",
       "text": "The hydrogen that stars are made of is older than any star. It formed in the first minutes of the universe."
@@ -114,14 +133,6 @@
     "cradle-planets": {
       "title": "What is left becomes planets",
       "text": "Gas and dust still swirl around a young star. Gravity pulls them together, and so our planets formed 4.5 billion years ago."
-    },
-    "cradle-fire": {
-      "title": "No fire burns in there",
-      "text": "A star joins cores of hydrogen into helium. By the old laws of physics, it would even be too cold for that. The quantum world helps out."
-    },
-    "colours-blue": {
-      "title": "Why blue is hotter",
-      "text": "A drop of blue light carries more energy than a red one. Only a very hot star has so much to give away."
     },
     "colours-lives": {
       "title": "From millions to trillions of years",
@@ -131,6 +142,10 @@
       "title": "A thermometer for faraway things",
       "text": "Nobody has to go there to measure how hot a star is. Its light, spread out into colours, gives it away."
     },
+    "dwarf-near": {
+      "title": "Our nearest neighbour",
+      "text": "Our nearest neighbour, <glow>Proxima Centauri</glow>, is one of them. It is just over 4 light-years away, and still too dim to see without a telescope."
+    },
     "dwarf-first": {
       "title": "Not one has ever gone out",
       "text": "They last for trillions of years, and the universe is 13.8 billion years old. So every red dwarf that was ever born still shines."
@@ -139,9 +154,9 @@
       "title": "Seven planets in close quarters",
       "text": "The red dwarf TRAPPIST-1 is 40 light-years away. Seven worlds of rock circle around it."
     },
-    "dwarf-proxima": {
-      "title": "A planet next door",
-      "text": "Proxima Centauri has at least one planet too. No world outside our solar system is closer to us."
+    "giant-calm": {
+      "title": "There is time",
+      "text": "There is time. A star like the Sun shines for about <glow>10 billion years</glow>, and ours is not even halfway."
     },
     "giant-carbon": {
       "title": "The kitchen of carbon",
@@ -162,6 +177,10 @@
     "nova-lens": {
       "title": "An explosion under the magnifying glass",
       "text": "A whole cluster of galaxies bent and magnified the light of a distant supernova for the Webb telescope. From it, astronomers measured how fast the universe grows."
+    },
+    "neutron-gap": {
+      "title": "And heavier still",
+      "text": "Even heavier stars don’t stop here. They become <glow>black holes</glow>."
     },
     "neutron-sugar": {
       "title": "A sugar cube as heavy as a mountain",
@@ -198,7 +217,8 @@
     "neutron-quasars": {
       "title": "Quasars: something else altogether",
       "text": "They sound like pulsars, but a quasar is no star. It is the blazing heart of a galaxy, where a giant black hole swallows gas. There is more about them in the chapter on black holes."
-    }
+    },
+    "maker-real": "For a star, weight is fate. How much gas it gathers when it is born decides its colour, its life and its end."
   },
   "game": {
     "title": "Star maker",

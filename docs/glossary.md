@@ -15,6 +15,7 @@ One name for each concept, used the same way in specs, code and the interface.
 | Star | What a level gives, one to three | hvězdička | point, badge |
 | Progress | Which levels a visitor has finished, in this browser | postup | profile, account |
 | Piece | One text at a stop, in one of the styles: a shout, a note, a question, … | text | block, card |
+| Explanation | The piece that every stop has: why its subject is so, in the open | vysvětlení | description, background |
 | Detail | One of the small facts that a stop keeps behind its button, with a title and a text | další fakt | extra, bonus |
 | Toy | What the visitor can do with a stop's picture: press it or turn a dial | hračka | control, widget |
 | Scene | The 3D picture of a stop | scéna | model, view |

@@ -11,31 +11,52 @@ export const STORY: Story = {
     {
       id: 'twin',
       toy: { kind: 'press', lasts: 6 },
-      pieces: [piece('twin-1932', S.worldof, 'shout', 'left'), piece('twin-same', S.cern, 'question', 'right'), piece('twin-all', S.antiproton, 'aside', 'right')],
+      pieces: [
+        piece('twin-1932', S.worldof, 'shout', 'left'),
+        piece('twin-why', S.worldof, 'why', 'right'),
+        piece('twin-all', S.antiproton, 'aside', 'right'),
+      ],
       more: MORE.twin,
     },
     {
       id: 'meet',
       toy: { kind: 'press', lasts: 6 },
-      pieces: [piece('meet-light', S.cds, 'shout', 'left'), piece('meet-pet', S.tribune, 'question', 'right'), piece('meet-back', S.planetpast, 'aside', 'right')],
+      pieces: [
+        piece('meet-light', S.cds, 'shout', 'right'),
+        piece('meet-why', S.particleConservation, 'why', 'left'),
+        piece('meet-pet', S.tribune, 'question', 'left'),
+        piece('meet-back', S.planetpast, 'aside', 'left'),
+      ],
       more: MORE.meet,
     },
     {
       id: 'left',
       toy: { kind: 'press', lasts: 10 },
-      pieces: [piece('left-pairs', S.cds, 'shout', 'left'), piece('left-billion', S.cern, 'number', 'right'), piece('left-why', S.cds, 'warn', 'right', { open: true })],
+      pieces: [
+        piece('left-pairs', S.cds, 'shout', 'left'),
+        piece('left-why', S.cds, 'why', 'right', { open: true }),
+        piece('left-billion', S.cern, 'number', 'right'),
+      ],
       more: MORE.left,
     },
     {
       id: 'trap',
       toy: { kind: 'press', lasts: 7 },
-      pieces: [piece('trap-truck', S.road, 'shout', 'left', { found: '2026-03-24' }), piece('trap-fall', S.alpha, 'question', 'right'), piece('trap-empty', S.world, 'aside', 'right')],
+      pieces: [
+        piece('trap-truck', S.road, 'shout', 'right', { found: '2026-03-24' }),
+        piece('trap-why', S.motionCharged, 'why', 'left'),
+        piece('trap-fall', S.alpha, 'question', 'left'),
+      ],
       more: MORE.trap,
     },
     {
       id: 'higgs',
       toy: { kind: 'dial', start: 1 },
-      pieces: [piece('higgs-field', S.higgs, 'shout', 'left'), piece('higgs-without', S.boson, 'question', 'right'), piece('higgs-2012', S.boson, 'number', 'right')],
+      pieces: [
+        piece('higgs-field', S.higgs, 'shout', 'left'),
+        piece('higgs-why', S.zigzag, 'why', 'right'),
+        piece('higgs-without', S.boson, 'question', 'right'),
+      ],
       more: MORE.higgs,
     },
   ],

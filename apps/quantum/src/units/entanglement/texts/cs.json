@@ -41,28 +41,38 @@
   },
   "facts": {
     "twins-grey": "Představte si dvě kuličky. Obě jsou <big>šedé</big>, dokud se na jednu nepodíváte. Zbělá. A ve stejnou chvíli je druhá <big>černá</big>.",
+    "twins-why": {
+      "title": "Jak se dvě částice propojí?",
+      "text": "Musí vzniknout spolu. Když laser svítí do určitého krystalu, občas se jeden foton změní ve dva. Příroda si vede účty: dohromady musí mít to, co měl ten jeden. Světlo kmitá nějakým směrem a filtr jako ve slunečních brýlích to vyzkouší: projde, nebo neprojde. Každý sám odpoví čirou náhodou, protože <glow>žádný ještě směr nemá</glow>. Účet ale musí vyjít. Druhý proto k prvnímu sedí: podle krystalu vždycky stejně, nebo vždycky naopak."
+    },
     "twins-word": {
       "front": "Jak se tomu říká?",
       "back": "<big>Provázání.</big> Odpověď není schovaná ani v jedné kuličce, ani v druhé. Je v tom, co je spojuje."
     },
     "secret-idea": "Že by se předem domluvily, jako dvojčata s <big>tajným lístkem</big>? Zní to rozumně. Ale není to tak.",
-    "secret-bell": {
-      "front": "Jak to může někdo vědět?",
-      "back": "John Bell vymyslel zkoušku: s tajným lístkem se částice shodnou jen <big>do určité míry</big>. Ty skutečné se shodnou častěji."
+    "secret-why": {
+      "title": "Jak ten test funguje?",
+      "text": "Každé dvojče se zkouší filtrem natočeným do jednoho ze tří úhlů. Při stejném úhlu projdou oba, nebo žádný. Tajný lístek by musel mít odpověď na všechny tři úhly, třeba ano, ano, ne. Když jsou ale na tři úhly jen dvě možné odpovědi, <glow>dvě jsou vždycky stejné</glow>. Při různých úhlech by se tedy dvojčata musela shodnout aspoň jednou ze tří. Skutečné fotony se shodnou jen jednou ze čtyř. To žádný lístek nedokáže."
     },
     "secret-nobel": "Alain Aspect, John Clauser a Anton Zeilinger tu zkoušku udělali, znovu a znovu. Dostali za to <glow>Nobelovu cenu 2022</glow>.",
     "far-any": "Na vzdálenosti nezáleží. Jedna může být tady a druhá na <big>opačném konci galaxie</big>.",
+    "far-why": {
+      "title": "Jak to tedy dělají?",
+      "text": "Tady naše běžné myšlení končí. Pro kvantovou fyziku to nejsou dvě věci, které si zavolají. Jsou <glow>jedna věc na dvou místech</glow>, dokud se někdo nepodívá. Nic tedy cestovat nemusí. Tady se změří a tam odpověď sedí, dřív, než by tam došlo světlo. Výpočet vyjde pokaždé. Proč to příroda dělá zrovna takhle, neví nikdo."
+    },
     "far-call": {
       "title": "Telefon to není",
       "text": "Zprávu tím poslat nejde. Nikdo předem neví, co vyjde, a tak tím ani nemůže nic <glow>říct</glow>."
     },
-    "far-aside": "Nic mezi nimi neletí. A přesto <glow>odpovědi sedí</glow>.",
     "key-how": "Kdo odposlouchává kvantové světlo, ten ho <big>změní</big>. Jinak to nejde. Odposlech se tak vždycky prozradí.",
+    "key-why": {
+      "title": "Proč špion prostě nečte s nimi?",
+      "text": "Klíč se posílá po fotonech. Každý nese jedničku, nebo nulu, a to v jednom ze dvou nastavení: <glow>rovně, nebo šikmo</glow>. Kdo ho čte nesprávným filtrem, dostane náhodnou odpověď a foton změní. Ani příjemce nastavení nezná a musí hádat. Potom si ti dva svá nastavení řeknou a nechají si fotony, u kterých byla stejná. Špion musel hádat také a některé z nich změnil. Stačí porovnat pár číslic a poznají to."
+    },
     "key-use": {
       "front": "Používá to někdo?",
       "back": "Ano, na klíče, kterými se zamykají zprávy. Zpráva samotná pak putuje <big>obyčejnou cestou</big>."
     },
-    "odds-real": "S tajnými lístky se nikdo nedostane přes 2 body. Příroda dosáhne na 2,83. Tenhle malý rozdíl otřásl celou fyzikou.",
     "twins-name": {
       "title": "Slovo z roku 1935",
       "text": "„Provázání“ tomu začal říkat Erwin Schrödinger. To je ten s tou kočkou."
@@ -91,10 +101,11 @@
       "title": "Proč pomáhají družice",
       "text": "Ve skleněném vlákně se jednotlivé fotony ztratí asi po 100 kilometrech. Vesmírem doletí mnohem dál."
     },
-    "key-why": {
+    "key-nature": {
       "title": "Hlídá to příroda, ne matematika",
       "text": "Obyčejné šifry spoléhají na úlohy, které je těžké vypočítat. Tady drží stráž přírodní zákon."
-    }
+    },
+    "odds-real": "S tajnými lístky se nikdo nedostane přes 2 body. Příroda dosáhne na 2,83. Tenhle malý rozdíl otřásl celou fyzikou."
   },
   "game": {
     "title": "Přelstít náhodu",

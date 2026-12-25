@@ -7,8 +7,10 @@ const S = {
   five: source('NIST: 5 concepts of quantum mechanics', 'https://www.nist.gov/blogs/taking-measure/5-concepts-can-help-you-understand-quantum-mechanics-and-technology-without'),
   nobel25: source('Nobel Prize in Physics 2025', 'https://www.nobelprize.org/prizes/physics/2025/popular-information/'),
   computing: source('Caltech: Quantum computing', 'https://scienceexchange.caltech.edu/topics/quantum-science-explained/quantum-computing-computers'),
+  waveFunctions: source('OpenStax University Physics: Wave Functions', 'https://openstax.org/books/university-physics-volume-3/pages/7-1-wave-functions'),
 } as const;
 const { fact, piece } = checkedOn('2026-12-23');
+const { piece: on25 } = checkedOn('2026-12-25');
 
 export const STORY: Story = {
   id: 'superposition',
@@ -17,8 +19,8 @@ export const STORY: Story = {
       id: 'coin', toy: { kind: 'press', lasts: 5, again: true },
       pieces: [
         piece('coin-both', S.quantum, 'shout', 'left'),
+        piece('coin-why', S.five, 'why', 'right'),
         piece('coin-look', S.quantum, 'question', 'right'),
-        piece('coin-word', S.quantum, 'aside', 'right'),
       ],
       more: MORE.coin,
     },
@@ -26,7 +28,7 @@ export const STORY: Story = {
       id: 'mix', toy: { kind: 'dial', start: 0.5 },
       pieces: [
         piece('mix-ripples', S.quantum, 'shout', 'right'),
-        piece('mix-share', S.five, 'warn', 'left'),
+        on25('mix-why', S.waveFunctions, 'why', 'left'),
       ],
       more: MORE.mix,
     },
@@ -34,8 +36,8 @@ export const STORY: Story = {
       id: 'cat', toy: { kind: 'press', lasts: 7 },
       pieces: [
         piece('cat-story', S.nobel25, 'shout', 'left'),
+        piece('cat-why', S.nobel25, 'why', 'right'),
         piece('cat-real', S.nobel25, 'question', 'right'),
-        piece('cat-truth', S.nobel25, 'aside', 'right'),
       ],
       more: MORE.cat,
     },

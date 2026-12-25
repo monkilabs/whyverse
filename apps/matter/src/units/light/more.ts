@@ -16,12 +16,14 @@ export const MORE = {
     on25('led-tube', S.led),
   ],
   white: [
-    on25('white-prize', S.led),
+    on25('white-who', S.led),
+    on25('white-luck', S.led),
   ],
   eye: [
     on24('eye-solar', ALSO.nist),
   ],
   fibre: [
+    on25('fibre-length', S.phys),
     on25('fibre-first', S.eye),
     on24('fibre-single', ALSO.tele),
   ],

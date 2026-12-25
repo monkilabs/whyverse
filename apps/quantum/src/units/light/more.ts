@@ -21,6 +21,7 @@ const { detail: on25 } = checkedOn('2026-12-25');
 
 export const MORE = {
   drops: [
+    on23('drops-both', S.nist),
     on24('drops-word', S.day),
     on24('drops-solar', S.nist),
   ],

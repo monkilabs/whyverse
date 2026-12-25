@@ -27,17 +27,14 @@ export const MORE = {
   ],
   soup: [
     on24('soup-trios', S.structure),
-    on24('soup-five', S.hist),
     on24('soup-traces', S.hist),
   ],
   glow: [
     on24('glow-noise', S.cobe),
     on24('glow-even', S.cmb),
-    on24('glow-red', S.cmb),
     on24('glow-map', S.planck),
   ],
   dawn: [
-    on24('dawn-pure', S.hist),
     on24('dawn-giants', S.early),
   ],
   far: [

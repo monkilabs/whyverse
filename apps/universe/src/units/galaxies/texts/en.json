@@ -22,7 +22,7 @@
     },
     "meet": {
       "name": "When two meet",
-      "tagline": "Andromeda may be on its way",
+      "tagline": "Andromeda is coming closer",
       "toy": {
         "label": "Let them meet",
         "done": "Stars are so far apart that they hardly ever hit each other."
@@ -48,45 +48,58 @@
     }
   },
   "facts": {
+    "milky-stars": "Our galaxy has <big>100 to 400 billion</big> stars. Nobody has counted them all. The Gaia mission has measured <glow>more than 2 billion</glow>.",
+    "milky-why": {
+      "title": "How do we know its shape from inside?",
+      "text": "On a dark night, the Milky Way is a bright band across the sky. That is how <glow>a flat disk looks to somebody who sits in it</glow>. To find our place, Harlow Shapley measured in 1917 how far away the large balls of stars are that surround our galaxy. They didn’t gather around us, but around a point far away. That is the centre, and we are a long way from it."
+    },
     "milky-size": {
       "number": "100,000",
       "text": "light-years from one side to the other. The light that arrives today set off long before there were cities on Earth."
     },
-    "milky-stars": "Our galaxy has <big>100 to 400 billion</big> stars. Nobody has counted them all. The Gaia mission has measured about <glow>2 billion</glow>.",
-    "milky-year": {
-      "front": "How long is one lap for the Sun?",
-      "back": "About <big>240 million years</big>. When we were last in this place, the first dinosaurs were just appearing."
+    "milky-arc": "We live inside it, so nobody has ever seen it from outside",
+    "shapes-sizes": "The biggest galaxies have <big>trillions</big> of stars. The smallest have only a few <glow>thousand</glow>.",
+    "shapes-why": {
+      "title": "Why is one flat and another round?",
+      "text": "A galaxy grows out of a huge cloud of gas that turns a little. Gravity pulls it together, and the smaller it gets, the faster it spins. From above and below, gas falls in freely. From the sides it can’t: there the spin <glow>flings it outwards</glow>, as on a merry-go-round. So a flat disk is left. When two big galaxies crash, the paths of their stars are jumbled, and something round can be left. Its gas is used up, so no new stars are born."
     },
-    "milky-arc": "We live inside, so nobody has ever seen it from here",
     "shapes-three": {
       "1": "<glow>Spiral</glow>: a flat disk with arms, like ours.",
       "2": "<glow>Elliptical</glow>: a sphere or an egg full of old stars.",
       "3": "<glow>Irregular</glow>: no shape at all."
     },
-    "shapes-sizes": "The biggest galaxies have <big>trillions</big> of stars. The smallest have only a few <glow>thousand</glow>.",
-    "shapes-aside": "Not every galaxy fits. Some are <glow>somewhere in between</glow>.",
     "meet-chance": "Will our galaxy crash into Andromeda? We used to say yes. Now it looks like <big>a coin toss</big>, some time in the next 10 billion years.",
+    "meet-why": {
+      "title": "Why is nobody sure any more?",
+      "text": "Andromeda, our big neighbour, is coming towards us. That is certain. But whether it hits us depends on how fast it <glow>also moves sideways</glow>, and at such a distance that is very hard to measure. Newer measurements also count the pull of two smaller neighbours. One of them helps the two together, the other nudges us out of the way. In half of all calculations, they miss."
+    },
     "meet-after": {
       "front": "What would be left?",
       "back": "<big>One</big> new galaxy. The two would circle each other, fall together and mix."
+    },
+    "deep-crowds": "Galaxies live in <big>groups and clusters</big>. The largest clusters hold thousands of them.",
+    "deep-why": {
+      "title": "Why is a deep look also a look back?",
+      "text": "Because light takes time. The light of a galaxy that is a billion light-years away set out a billion years ago, and it shows the galaxy <glow>as it was then</glow>. So whoever looks deeper sees younger galaxies. To see the faintest ones, a telescope stares at the same spot for days, because light can be collected, like rain in a bucket. That is how we can follow the way galaxies grew up, although nobody can watch a single one of them do it."
     },
     "deep-count": {
       "number": "2 trillion",
       "text": "galaxies: that many may be out there, in the part of the universe we can see."
     },
-    "deep-crowds": "Galaxies live in <big>groups and clusters</big>. The largest clusters hold thousands of them.",
-    "deep-time": {
-      "front": "Why is a deep look also a look back?",
-      "back": "Because light takes time. We see faraway galaxies <big>as they were</big>, billions of years ago, when they were young."
-    },
     "dots-what": "The Webb telescope keeps finding small, bright, <big>very red</big> dots in the young universe. There are many of them, and they fit into no drawer.",
+    "dots-why": {
+      "title": "What doesn’t fit?",
+      "text": "If their light came from stars, each dot would need as many as a grown-up galaxy, in a tiny space and <glow>far too soon</glow> after the beginning. Or is it a black hole? Gas that falls towards one gets so hot that it sends out X-rays, and hardly any arrive. One idea would solve both: a black hole wrapped in a thick ball of gas. It would swallow the X-rays and glow red itself, like a giant star. Whether that is right, nobody knows yet."
+    },
     "dots-ideas": {
       "1": "Growing black holes wrapped in gas?",
       "2": "A new kind: “black hole stars”?",
       "3": "Clusters of stars being born?"
     },
-    "dots-aside": "A riddle this fresh is rare. It means there is <glow>something left to find</glow>.",
-    "sorter-real": "Sorting galaxies by shape is real work. Astronomers have done it for about a hundred years, and they still need the help of volunteers.",
+    "milky-year": {
+      "title": "One lap",
+      "text": "The Sun takes about 240 million years for it. When we were last in this place, the first dinosaurs were just appearing."
+    },
     "milky-where": {
       "title": "We live halfway out",
       "text": "Our Sun is about halfway between the centre and the edge."
@@ -102,6 +115,10 @@
     "milky-map": {
       "title": "The best map so far",
       "text": "In December 2026, the Gaia mission published 2.8 billion points of light, measured 1.5 trillion times in all."
+    },
+    "shapes-aside": {
+      "title": "In between",
+      "text": "Not every galaxy fits. Some are <glow>somewhere in between</glow>."
     },
     "shapes-hearts": {
       "title": "Some have a blazing heart",
@@ -138,7 +155,8 @@
     "dots-eye": {
       "title": "Why only Webb sees them",
       "text": "By the time it arrives, their light has become heat light, which our eyes can’t see. Webb’s golden mirror was made for just that."
-    }
+    },
+    "sorter-real": "Sorting galaxies by shape is real work. Astronomers have done it for about a hundred years, and they still need the help of volunteers."
   },
   "game": {
     "title": "Galaxy sorter",

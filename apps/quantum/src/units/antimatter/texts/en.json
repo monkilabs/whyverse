@@ -1,6 +1,6 @@
 {
   "title": "Antimatter and the Higgs",
-  "intro": "Every particle has a twin that destroys it. And there is a field that keeps electrons from flying away at the speed of light. Without the two, nothing here would exist.",
+  "intro": "Every particle has a twin, and when the two meet, both are gone. And there is a field that keeps electrons from flying away at the speed of light. Without it, there would be no atoms.",
   "stops": {
     "twin": {
       "name": "The mirror twin",
@@ -46,49 +46,61 @@
     }
   },
   "facts": {
-    "twin-1932": "In 1932 Carl Anderson saw the track of an electron that <big>bent the wrong way</big>. It was its twin, the <glow>positron</glow>, the first antimatter anybody had seen.",
-    "twin-same": {
-      "front": "How do you tell the twins apart?",
-      "back": "By their charge. The electron is negative, the positron positive. They weigh exactly the same."
+    "twin-1932": "In 1932 Carl Anderson saw the track of an electron that bent <big>the wrong way</big>. It was its twin, the positron: the same weight, the opposite charge. It was the first antimatter anybody had seen.",
+    "twin-why": {
+      "title": "What bends the track?",
+      "text": "A magnet. It pushes charged particles to the side as they fly, negative ones one way and positive ones the other. Anderson knew the tracks of electrons well. This one was just as light, but it <glow>curved the other way</glow>. So it had to be positive. Paul Dirac had expected something like that. His equation for the electron had two solutions, as a square root has: one plus, one minus. He took the second one seriously, and it was real."
     },
     "twin-all": "It isn’t only the electron. For each new particle that physicists have found, they have found the twin as well.",
-    "twin-dirac": {
-      "title": "First on paper",
-      "text": "In 1928 Paul Dirac wrote an equation for the electron. It had one solution too many. Four years later it turned up for real."
-    },
-    "twin-banana": {
-      "title": "Antimatter in the fruit bowl",
-      "text": "A banana gives off a positron about every 75 minutes. It comes from potassium, and you have some of that in you too."
-    },
     "meet-light": "When a particle meets its twin, <big>both vanish</big>. What stays is <glow>pure energy</glow>.",
+    "meet-why": {
+      "title": "How can matter turn into light?",
+      "text": "Mass is energy in a very concentrated form. Usually it can’t get out, because nature keeps accounts, and some things must never be lost. One is electric charge. Another is the number of particles in each family: an electron counts as plus one, a positron as minus one. An electron and a proton cancel only in charge, so they stay. An electron and a positron <glow>cancel in everything</glow>. Only the energy has to be kept. So all of their mass becomes light."
+    },
     "meet-pet": {
       "front": "Is that good for anything?",
       "back": "In hospitals, every day. For a PET scan, a weak source in the body sends out positrons. Each meets an electron, and two flashes show where."
     },
     "meet-back": "It also works backwards. A flash of light with enough energy can turn into a pair.",
-    "meet-gram": {
-      "title": "How much of it we have made",
-      "text": "All the antiprotons ever made at CERN come to about a billionth of a gram."
-    },
     "left-pairs": "Matter and antimatter always appear <big>in pairs</big>. So after the Big Bang everything should have cancelled out, and <glow>only light</glow> should be left.",
+    "left-why": {
+      "title": "Why was there one more?",
+      "text": "Nobody knows. If the twins were <glow>perfectly equal</glow>, there would have been a partner for each, and the universe would be full of light and nothing else. So somewhere there must be a small difference. Physicists have really found some: a few rare particles fall apart a little differently from their antiparticles. But that is far too little to explain all the stars. That is why they keep comparing matter and antimatter, more exactly each time."
+    },
     "left-billion": {
       "number": "1 in a billion",
       "text": "For about every billion particles of antimatter, there was one extra particle of matter. All the stars, and you, are made of those."
     },
-    "left-why": {
-      "title": "Why was there one more?",
-      "text": "Nobody knows. It is one of the largest open questions in physics."
-    },
-    "left-galaxy": {
-      "title": "Is there an antigalaxy?",
-      "text": "Where galaxies meet, matter and antimatter would destroy each other, and we would see the glow. Nobody has found one so far."
+    "trap-truck": "In March 2026, <big>92 antiprotons</big> took a ride <glow>on a truck</glow>. They floated in a magnetic trap, and nobody had ever moved antimatter by road before.",
+    "trap-why": {
+      "title": "How can a magnet hold it?",
+      "text": "An antiproton has a charge, and a magnetic field forces everything charged <glow>onto a circle</glow>. So it can’t get out at the sides. At the two ends there are metal plates under voltage that push it back. In between there must be no air, because any atom would be the end of it. All of that needs strong magnets, great cold and a steady supply of power. Now it fits on a truck, so antimatter can be measured where it is quiet."
     },
     "trap-fall": {
       "front": "Does antimatter fall up or down?",
       "back": "Down. In 2023 a team at CERN let atoms of antihydrogen go and watched where they went."
     },
-    "trap-truck": "In March 2026, <big>92 antiprotons</big> took a ride <glow>on a truck</glow>. They floated in a magnetic trap, and nobody had ever moved antimatter by road before.",
-    "trap-empty": "Magnets hold it in the middle of an empty space. If it touched the wall, it would be gone.",
+    "higgs-field": "All of space is filled with <big>a field</big>. Electrons and quarks feel it, and <glow>that is what gives them mass</glow>.",
+    "higgs-why": {
+      "title": "What does mass have to do with a field?",
+      "text": "A field fills empty space, like the one round a magnet. The Higgs field is everywhere. Light doesn’t feel it. An electron does and is <glow>turned round again and again</glow>, zig and zag. To send it one way, one has to push against all that turning: that is its mass. Why it feels the field just this strongly, nobody knows. Most of your own weight is something else, the energy inside your protons. Hit the field hard, and it ripples: the Higgs particle."
+    },
+    "higgs-without": {
+      "front": "What if it weren’t there?",
+      "back": "Electrons would weigh nothing and fly off at the speed of light. No atom would hold together."
+    },
+    "twin-banana": {
+      "title": "Antimatter in the fruit bowl",
+      "text": "A banana gives off a positron about every 75 minutes. It comes from potassium, and you have some of that in you too."
+    },
+    "meet-gram": {
+      "title": "How much of it we have made",
+      "text": "All the antiprotons ever made at CERN come to about a billionth of a gram."
+    },
+    "left-galaxy": {
+      "title": "Is there an antigalaxy?",
+      "text": "Where galaxies meet, matter and antimatter would destroy each other, and we would see the glow. Nobody has found one so far."
+    },
     "trap-ride": {
       "title": "An 800-kilogram suitcase",
       "text": "The trap for those 92 particles is as tall as a person. The truck did up to 47 kilometres an hour."
@@ -97,22 +109,13 @@
       "title": "An atom, the other way round",
       "text": "Antihydrogen is a positron around an antiproton. It is the simplest atom of antimatter."
     },
-    "higgs-field": "All of space is filled with <big>a field</big>. Electrons and quarks feel it, and <glow>that is what gives them mass</glow>.",
-    "higgs-without": {
-      "front": "What if it weren’t there?",
-      "back": "Electrons would weigh nothing and fly off at the speed of light. No atom would hold together."
-    },
     "higgs-2012": {
-      "number": "48 years",
-      "text": "passed between the idea and the proof. On 4 July 2012, CERN announced a new particle, the Higgs boson. It is a ripple in that field."
+      "title": "48 years",
+      "text": "That is how long it took from the idea to the proof. On 4 July 2012, CERN announced the new particle, the Higgs boson."
     },
     "higgs-part": {
       "title": "Not all of your weight",
       "text": "The field accounts for only one or two percent of the mass of ordinary things. The rest is the energy that holds the quarks together."
-    },
-    "higgs-weak": {
-      "title": "Why some are heavy",
-      "text": "The more strongly a particle feels the field, the heavier it is. The electron hardly feels it. Light doesn’t feel it at all."
     },
     "game-bend": "In a magnetic field a positron bends the other way. That is how the first one was recognised in 1932."
   },

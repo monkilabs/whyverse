@@ -41,28 +41,34 @@
   },
   "facts": {
     "wall-through": "A single particle sometimes goes <big>straight through</big> a wall that it could never climb over.",
-    "wall-how": {
-      "front": "Does it make a hole?",
-      "back": "No. Its wave reaches a little <big>into the wall</big>. If the wall is thin, a bit of the wave comes out on the other side. And with it the chance to find it there."
+    "wall-why": {
+      "title": "What is a wall to an electron?",
+      "text": "Any place that would cost it more energy than it has, such as a thin layer that doesn’t conduct. A ball turns back there. But an electron is also a wave, and a wave doesn’t stop dead at an edge. It reaches a little way <glow>into the wall</glow> and fades out. If the wall is thin, it hasn’t quite faded on the other side. Where there is a bit of wave, there is a chance to find the electron. No hole is needed."
     },
     "wall-you": "A person would have to try for <glow>far longer than the universe is old</glow>.",
-    "sun-cold": "Inside the Sun it is actually <big>too cold</big>. Its atomic cores push each other away and are too slow to touch.",
-    "sun-trick": {
-      "front": "Then why does it shine?",
-      "back": "Because now and then two of them <big>tunnel</big> through the last bit. Without that there would be no sunshine, and no us."
+    "sun-cold": "At 15 million degrees, the inside of the Sun is actually <big>too cold</big>. Its atomic cores push each other away and are too slow to touch.",
+    "sun-why": {
+      "title": "How do they get together after all?",
+      "text": "Two protons repel each other: both are positive. That push is the wall, and they are too slow to get over it. But they are waves too, and now and then two <glow>tunnel through the last bit</glow>. Then the strong force holds them together. The result weighs a little less, and what is missing has become sunshine. A single proton waits billions of years for that. But the Sun has so many that every second, 600 million tonnes of hydrogen become helium."
     },
     "needle-how": "Electrons jump across the gap between the needle and the surface. The closer they are, the <big>more</big> jump. So the needle feels every single atom.",
+    "needle-why": {
+      "title": "What was the trick?",
+      "text": "The current between needle and surface <glow>changes enormously</glow> when the gap changes only by the width of an atom. So one moves the needle across and keeps the current steady. Over an atom, the needle has to go up a little, and between two atoms, down. Whoever writes down its height gets a map of hills and valleys, and every hill is an atom. In 1981 Gerd Binnig and Heinrich Rohrer built the first one."
+    },
     "needle-name": {
       "front": "What is this thing called?",
       "back": "A <big>scanning tunnelling microscope</big>. It was built in Zürich, and in 1986 its makers got a Nobel Prize for it."
     },
-    "needle-push": "It can even <glow>push single atoms</glow> around. The smallest building kit in the world.",
     "hand-circuit": "John Clarke, Michel Devoret and John Martinis built an electric circuit <big>as big as a chip in your hand</big>. All of it together went through a wall.",
     "hand-why": {
+      "title": "What went through which wall?",
+      "text": "In a superconductor, billions of electrons move as one. Think of them as <glow>one ball in a hollow</glow>. While it lies there, current flows without any voltage. Once it is out, one can measure a voltage. But the ball has too little energy to get over the rim: that is the wall. Warmth could kick it over. So the three cooled the circuit almost to absolute zero. Still the voltage appeared. The ball had gone through the rim, billions of electrons at once."
+    },
+    "hand-use": {
       "front": "Why does that matter?",
       "back": "Because before, people thought only tiny particles could do it. Circuits like this are now the heart of many <big>quantum computers</big>."
     },
-    "tunnel-real": "Tunnelling also explains why some atoms fall apart by themselves. That was its first success, in 1928.",
     "wall-decay": {
       "title": "It explains radioactivity",
       "text": "Particles break out of heavy atom cores although they lack the strength for it. In 1928 it was understood: they tunnel."
@@ -79,6 +85,10 @@
       "title": "It has worked for 4.5 billion years",
       "text": "That is how long the Sun has been shining. Without the way through the wall, it would never have begun."
     },
+    "needle-push": {
+      "title": "It can push atoms",
+      "text": "It can even <glow>push single atoms</glow> around. The smallest building kit in the world."
+    },
     "needle-tip": {
       "title": "A tip of one atom",
       "text": "Its needle ends in a single atom. It moves over the surface like a finger over Braille, without ever touching it."
@@ -94,7 +104,8 @@
     "hand-portions": {
       "title": "It also ate in portions",
       "text": "The circuit took up energy only in certain doses, like an atom. So something large enough to hold behaves like the smallest things there are."
-    }
+    },
+    "tunnel-real": "Tunnelling also explains why some atoms fall apart by themselves. That was its first success, in 1928."
   },
   "game": {
     "title": "Through the wall",

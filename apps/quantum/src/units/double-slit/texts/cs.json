@@ -39,28 +39,30 @@
   },
   "facts": {
     "waves-meet": "Kde jsou obě vlny nahoře, je to <big>dvakrát výš</big>. Kde je jedna nahoře a druhá dole, není <glow>nic</glow>.",
-    "waves-word": {
-      "front": "Jak se tomu říká?",
-      "back": "<big>Interference.</big> Dělá to i světlo: za dvěma štěrbinami vytvoří světlé a tmavé pruhy. Světlo je tedy vlna."
+    "waves-why": {
+      "title": "Umí to i světlo?",
+      "text": "Ano. Pusťte světlo jedné barvy dvěma úzkými štěrbinami a na stěně nebudou dva jasné proužky. Bude jich mnoho, světlých i tmavých. Ke každému místu vedou dvě cesty, z každé štěrbiny jedna, a většinou je jedna o kousek delší. Když se tam i tak potká vrchol s vrcholem, je světlo. Když vrchol s dolíkem, je tma, i když světlo přichází z obou. Dvě kuličky se zrušit nemůžou, jen vlny. <glow>Proužky jsou tedy důkaz vlny.</glow> Říká se tomu interference. Za chvíli se to bude hodit."
     },
-    "waves-wait": "Jenže světlo zároveň chodí po <glow>porcích</glow>. Jak může platit obojí?",
+    "waves-wait": "Jenže světlo chodí i po porcích, po fotonech. Jak může platit obojí?",
     "single-story": "V roce 1989 střílel tým v Japonsku elektrony <big>jeden po druhém</big>. Každý udělal jednu tečku. Po tisících teček z toho byly pruhy.",
     "single-who": {
       "front": "S čím se ten elektron potkal?",
       "back": "S ničím. Byl tam sám. Je to, jako by každý prošel <big>oběma štěrbinami</big> a potkal sám sebe."
     },
-    "single-where": "Kam dopadne další tečka, nikdo říct neumí. Jen <glow>kam jich dopadne hodně</glow>.",
-    "peek-gone": "Jakmile zjistíme, <big>kudy</big> která částice letí, pruhy zmizí. Zbudou dvě obyčejné hromádky.",
+    "single-why": {
+      "title": "Co se vlní, když přistane jen tečka?",
+      "text": "Vlna elektronu projde oběma otvory a za nimi se její půlky potkají, jako vlny na vodě. Kde se sejde vrchol s vrcholem, je vlna silná a tam elektron nejspíš přistane. Kde vrchol s dolíkem, tam vlna není a elektron tam nepřistane nikdy. Vlna tedy říká, <glow>jaké jsou šance</glow>. Každý elektron udělá jen jednu tečku a nikdo předem neřekne kde. Tečky tisíců ale tu vlnu nakreslí. Co ta vlna doopravdy je a jak se z ní stane jediná tečka, o tom se vědci pořád přou."
+    },
+    "peek-gone": "Jakmile cokoli prozradí, <big>kudy</big> která částice letí, proužky zmizí. Zbudou dvě obyčejné hromádky.",
     "peek-why": {
-      "front": "Pozná částice, že se dívám?",
-      "back": "S lidmi to nesouvisí. Aby se cesta dala zjistit, <big>musí se jí něco dotknout</big>, třeba světlo. A to stačí, aby se všechno změnilo."
+      "title": "Proč dotek proužky smaže?",
+      "text": "Aby se zrušily, musí k sobě levá a pravá půlka vlny pasovat, vrchol na dolík. Abychom viděli, kudy elektron jde, posvítíme na něj. Když je vlevo, světlo se odrazí jedním směrem, když vpravo, jiným. Teď jsou to tedy dva různé případy: „elektron vlevo, světlo tady“ a „elektron vpravo, světlo tam“. <glow>Už k sobě nepasují</glow>, a proto se nemůžou zrušit. Nikdo se na to světlo dívat nemusí. Stačí, že nese odpověď. Molekula vzduchu udělá totéž."
     },
     "large-record": "V lednu 2026 poslal tým ve Vídni skrz mřížky hrudky kovu, každou <big>z víc než 7 000 atomů</big>. I ony se chovaly jako vlny.",
-    "large-limit": {
-      "front": "Šlo by to s kočkou?",
-      "back": "<big>Hranici velikosti</big> zatím nikdo nenašel. Kočka ale hřeje, dýchá a pořád do ní naráží vzduch. To její cestu hned prozradí."
+    "large-why": {
+      "title": "Proč to u míče nevidíme?",
+      "text": "Vlnu má všechno, co se pohybuje, ale čím je to těžší, tím je vlna kratší. U míče je tak krátká, že by jeho proužky byly příliš jemné, než aby se daly rozeznat. Hrudky z Vídně jsou tak akorát lehké. Žádná štěrbina pro ně není dost jemná, a tak tým použil <glow>proužky laserového světla</glow>: světlé hrudky vyřadí, tmavé je pustí. A hrudky se nesmí nic dotknout, jinak by se prozradilo, kudy šla. Vzduch se proto odčerpal a hrudky byly velmi studené."
     },
-    "stripes-real": "Z takových pruhů vědci měří, jak dlouhá je vlna, i u věcí, které nikdo nevidí.",
     "waves-ligo": {
       "title": "Pruhy, které prozradí chvění prostoru",
       "text": "Stejný trik se dvěma vlnami světla prozradí, že prošla gravitační vlna. Největší takový přístroj má ramena dlouhá čtyři kilometry."
@@ -69,34 +71,27 @@
       "title": "Projdou jedna druhou",
       "text": "Dvě vlnky na rybníku se potkají, na okamžik se sečtou a jdou dál, jako by se nic nestalo."
     },
-    "single-function": {
-      "title": "Co se to vlní?",
-      "text": "Ne elektron sám, ale pravděpodobnost, že ho někde najdeme. Fyzikové tomu říkají vlnová funkce."
-    },
     "single-year": {
       "title": "Sto let kvantové teorie",
       "text": "V roce 2025 oslavil svět její sté narozeniny. Bez ní by nebyly čipy, lasery ani lékařské skenery."
-    },
-    "peek-air": {
-      "title": "Dívat se může cokoli",
-      "text": "Molekula vzduchu, trocha tepla, zbloudilý foton. Jakmile něco v okolí „ví“ o cestě, pruhy zmizí."
     },
     "peek-spy": {
       "title": "Slabina, která se hodí",
       "text": "Že každý pohled zanechá stopu, je k něčemu dobré: na kvantové lince se prozradí každý, kdo tajně poslouchá."
     },
+    "large-limit": {
+      "title": "Šlo by to s kočkou?",
+      "text": "<glow>Hranici velikosti</glow> zatím nikdo nenašel. Kočka ale hřeje, dýchá a pořád do ní naráží vzduch. To její cestu hned prozradí."
+    },
     "large-2019": {
       "title": "Předchozí rekord",
       "text": "V roce 2019 to byly molekuly až z 2 000 atomů. Věci, které se umějí vlnit, jsou krok za krokem větší."
     },
-    "large-why": {
-      "title": "Proč se nevlní míč",
-      "text": "Čím je něco těžší, tím má kratší vlnu. Ta u fotbalového míče by byla mnohem kratší, než je široké jádro atomu."
-    },
     "large-crystal": {
       "title": "Jiný způsob, jak být velký",
       "text": "V Curychu rozkmitali krystal o hmotnosti 16 mikrogramů dvěma způsoby naráz. Tolik váží zrnko jemného písku."
-    }
+    },
+    "stripes-real": "Z takových pruhů vědci měří, jak dlouhá je vlna, i u věcí, které nikdo nevidí."
   },
   "game": {
     "title": "Shodné pruhy",

@@ -13,8 +13,8 @@ export const STORY: Story = {
       toy: { kind: 'press', lasts: 7 },
       pieces: [
         piece('pencil-tape', S.odinity, 'shout', 'left'),
+        piece('pencil-why', S.nobel10, 'why', 'right'),
         piece('pencil-million', S.odinity, 'number', 'right'),
-        piece('pencil-write', S.odinity, 'aside', 'right'),
       ],
       more: MORE.pencil,
     },
@@ -22,8 +22,9 @@ export const STORY: Story = {
       id: 'net',
       toy: { kind: 'dial', start: 0.8 },
       pieces: [
-        piece('net-steel', S.speech, 'shout', 'left'),
-        piece('net-cat', S.legacy, 'question', 'right'),
+        piece('net-steel', S.speech, 'shout', 'right'),
+        piece('net-why', S.nobel10, 'why', 'left'),
+        piece('net-cat', S.legacy, 'question', 'left'),
       ],
       more: MORE.net,
     },
@@ -32,7 +33,7 @@ export const STORY: Story = {
       toy: { kind: 'press', lasts: 7 },
       pieces: [
         piece('clear-see', S.legacy, 'shout', 'left'),
-        piece('clear-tight', S.legacy, 'question', 'right'),
+        piece('clear-why', S.nobel10, 'why', 'right'),
         piece('clear-screen', S.mail, 'aside', 'right'),
       ],
       more: MORE.clear,

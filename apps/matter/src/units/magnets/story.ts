@@ -13,8 +13,8 @@ export const STORY: Story = {
       toy: { kind: 'dial', start: 0.12 },
       pieces: [
         piece('spins-tiny', S.basics, 'shout', 'left'),
+        piece('spins-why', S.magnetismMatter, 'why', 'right'),
         piece('spins-hot', S.basics, 'question', 'right'),
-        piece('spins-copper', S.ember, 'aside', 'right'),
       ],
       more: MORE.spins,
     },
@@ -22,8 +22,8 @@ export const STORY: Story = {
       id: 'half',
       toy: { kind: 'press', lasts: 7 },
       pieces: [
-        piece('half-whole', S.basics, 'shout', 'left'),
-        piece('half-alone', S.degree, 'question', 'right'),
+        piece('half-whole', S.basics, 'shout', 'right'),
+        piece('half-why', S.degree, 'why', 'left'),
       ],
       more: MORE.half,
     },
@@ -32,7 +32,7 @@ export const STORY: Story = {
       toy: { kind: 'dial', start: 0.1 },
       pieces: [
         piece('patches-grow', S.degree, 'shout', 'left'),
-        piece('patches-stay', S.degree, 'question', 'right'),
+        piece('patches-why', S.magnetismMatter, 'why', 'right'),
       ],
       more: MORE.patches,
     },
@@ -40,8 +40,9 @@ export const STORY: Story = {
       id: 'earth',
       toy: { kind: 'dial', start: 0.35 },
       pieces: [
-        piece('earth-compass', S.degree, 'shout', 'left'),
-        piece('earth-current', S.basics, 'question', 'right'),
+        piece('earth-compass', S.degree, 'shout', 'right'),
+        piece('earth-why', S.globalPerspective, 'why', 'left'),
+        piece('earth-current', S.basics, 'question', 'left'),
       ],
       more: MORE.earth,
     },

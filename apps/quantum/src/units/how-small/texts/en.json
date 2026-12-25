@@ -51,15 +51,18 @@
   },
   "facts": {
     "atoms-all": "Everything we can touch is made of <big>atoms</big>. Stones, water, air, and we ourselves.",
+    "atoms-why": {
+      "title": "How can one see them?",
+      "text": "Not with light. A wave of light is thousands of times longer than an atom is wide. It rolls over it as a sea wave rolls over a pebble, and <glow>tells nothing about it</glow>. So one has to feel atoms instead. A needle with a tip as fine as a single atom moves over the surface, line by line, and measures every bump. A computer turns the bumps into a picture. That is roughly what you see here."
+    },
     "atoms-hair": {
       "front": "How many atoms fit across a hair?",
       "back": "More than <big>200,000</big> gold atoms, side by side. And a hair is already thin."
     },
-    "atoms-aside": "In salt, two kinds take turns: <glow>sodium and chlorine</glow>.",
-    "cloud-not": "You often see electrons drawn like little planets. That’s <big>wrong</big>. An electron is more like a cloud: it could be here, or there.",
-    "cloud-dots": {
-      "front": "What does the glow mean?",
-      "back": "Where it is bright, you would <big>probably</big> find the electron. Where it is dark, never. Nature doesn’t tell more than “probably”."
+    "cloud-not": "You often see electrons drawn like little planets. That’s <big>wrong</big>. An electron is more like a cloud, spread out all around the core.",
+    "cloud-why": {
+      "title": "Why has it no fixed place?",
+      "text": "Because an electron is also a wave, as the chapter on the double slit shows, and a wave isn’t at one point. Where the wave is strong, one will often find the electron, where it is weak, hardly ever. Why doesn’t the core pull it all the way in? The less room a wave has, the shorter it gets, and <glow>a short wave means high speed</glow>. So the closer in, the wilder the electron. Where the two balance, that is how large the cloud is."
     },
     "cloud-shapes": "With more energy, the cloud takes on new shapes. Only <glow>certain ones</glow> are allowed.",
     "core-size": {
@@ -67,19 +70,29 @@
       "text": "smaller than the atom, or even less: that is the core. If the atom were a football stadium, the core would be a pea on the kick-off spot."
     },
     "core-parts": "It is made of <red>protons</red> and <blue>neutrons</blue>. The number of protons decides what it is: 1 is hydrogen, 79 is gold.",
-    "core-empty": {
-      "title": "Mostly empty",
-      "text": "Between the core and the edge of the atom there is <glow>no solid stuff</glow> at all, only the cloud of the electrons."
+    "core-why": {
+      "title": "What holds it together?",
+      "text": "Protons are all positive, and the same charge repels. So the core should fly apart. But there is a second force between protons and neutrons, about a hundred times stronger: the <glow>strong force</glow>. It only works when they all but touch. Neutrons help, because they add to the glue without repelling anybody. If a core gets too large, the reach of the glue is too short. Then it falls apart: it is radioactive."
     },
-    "quarks-three": "Each proton holds <big>three quarks</big>. The strong force ties them together, like a rubber band that never tears.",
+    "quarks-three": "Each proton holds <big>three quarks</big>. The strong force ties them together, like a rubber band. Only a trace of it reaches outside, and that holds the whole core.",
+    "quarks-why": {
+      "title": "How can energy weigh something?",
+      "text": "Mass and energy are <glow>two forms of the same thing</glow>. One can weigh it: when cores join in the Sun, the result is lighter by exactly the energy that shines away. So whatever takes in energy gets heavier. In a proton it is a lot: the quarks race about, and the glue between them is stretched tight. That energy is nearly all of its weight. And no quark is ever alone: pulling one away puts in energy, until it is enough for two new ones."
+    },
     "quarks-mass": {
       "front": "Are quarks what makes us heavy?",
       "back": "Hardly. They make up less than <big>1%</big> of a proton’s mass. The rest is pure energy of the glue. So we consist mostly of energy."
     },
-    "quarks-alone": "Nobody has ever seen a quark <glow>on its own</glow>.",
     "end-point": "At CERN, people looked for something inside quarks, down to <big>0.00000​00000​00000​00001 metres</big>. They found nothing.",
+    "end-why": {
+      "title": "How does one look inside something so small?",
+      "text": "By <glow>throwing things at it</glow>. At CERN, protons race around a ring 27 kilometres long until they are almost as fast as light, and crash head-on. Protons are waves too: the more energy, the shorter the wave. A long wave tells nothing about a small thing, as with light and atoms. So it takes a huge machine. If a quark had parts, pieces would bounce off them and fly out far to the side more often. So far, they don’t."
+    },
     "end-aside": "Perhaps quarks are the end. Perhaps we only need a <glow>better magnifying glass</glow>. Nobody knows.",
-    "zoom-real": "Each step of this game makes things ten times smaller. From a person to an atom it takes only ten steps, and from the atom to its core another four.",
+    "atoms-aside": {
+      "title": "Two kinds take turns",
+      "text": "In salt, two kinds take turns: <glow>sodium and chlorine</glow>."
+    },
     "atoms-neutral": {
       "title": "In balance",
       "text": "An atom has as many electrons as protons. Their charges cancel out. That is why nothing sparks when we touch a table."
@@ -104,6 +117,10 @@
       "title": "Nothing inside",
       "text": "A proton has parts. An electron has none, as far as anyone knows."
     },
+    "core-empty": {
+      "title": "Mostly empty",
+      "text": "Between the core and the edge of the atom there is <glow>no solid stuff</glow> at all, only the cloud of the electrons."
+    },
     "core-mass": {
       "title": "Nearly all the weight",
       "text": "More than <glow>99.9%</glow> of an atom’s mass is in its core. So nearly all of our weight sits in specks that nobody can see."
@@ -119,6 +136,10 @@
     "core-star": {
       "title": "A star of nothing but cores",
       "text": "In a neutron star, all the empty space has been squeezed out. A sugar cube of it weighs a billion tonnes."
+    },
+    "quarks-alone": {
+      "title": "Never alone",
+      "text": "Nobody has ever seen a quark <glow>on its own</glow>."
     },
     "quarks-six": {
       "title": "Six kinds with odd names",
@@ -139,7 +160,8 @@
     "end-rain": {
       "title": "It rains muons",
       "text": "They are made high up in the air, when particles from space hit it. They fall on every place on Earth, all the time, and also through us."
-    }
+    },
+    "zoom-real": "Each step of this game makes things ten times smaller. From a person to an atom it takes only ten steps, and from the atom to its core another four."
   },
   "game": {
     "title": "Zoom in",

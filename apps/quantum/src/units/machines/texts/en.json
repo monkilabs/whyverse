@@ -15,7 +15,7 @@
       "tagline": "It ticks with atoms",
       "toy": {
         "label": "Count one more second",
-        "done": "In that time, an atom of caesium swings nine billion times."
+        "done": "In that time, the waves swing nine billion times."
       }
     },
     "qubit": {
@@ -49,12 +49,19 @@
   },
   "facts": {
     "pocket-where": "Lasers, lamps, chips: all of them work only because electrons jump in <big>exact steps</big>.",
+    "pocket-why": {
+      "title": "What do jumping electrons do in a chip?",
+      "text": "In an atom, electrons stand on exact steps. In a crystal of countless atoms, no two may share one, so every step splits into countless ones, so close that they form a floor. Between floors is a gap. To run, an electron needs free places. In a metal, the top floor has some. In silicon the lower floor is <glow>full, like a car park</glow>, the upper one empty: nothing moves. A small voltage lifts electrons, and it conducts. A chip has billions of such switches."
+    },
     "pocket-lamp": {
       "front": "How does a fluorescent lamp shine?",
       "back": "Electrons race through the tube and hit atoms of mercury. The atoms take up the energy, jump, and give it back as <big>light</big>."
     },
-    "pocket-aside": "For most of its way, this page came to you as <glow>light in glass fibre</glow>, made by lasers.",
-    "clock-second": "An atom of caesium swings exactly <big>9,192,631,770 times</big>. That is one second, by law, all over the world.",
+    "clock-second": "Microwaves that fit an atom of caesium swing exactly <big>9,192,631,770 times</big>. That is one second, by law, all over the world.",
+    "clock-why": {
+      "title": "What do atoms have to do with it?",
+      "text": "An atom of caesium has two states that lie very close together. Microwaves can flip it from one to the other, but only if they swing at <glow>exactly the right pace</glow>. So one tunes the waves until the most atoms flip. Then one counts the waves, and at 9,192,631,770 a second has passed. A pendulum gets warm, wears out, and no two are alike. But all caesium atoms are alike, everywhere and always. That is why they make the best clocks."
+    },
     "clock-exact": {
       "number": "30 billion",
       "text": "years: that is how long the best clocks would run without being one second wrong. The universe isn’t even half as old."
@@ -64,27 +71,33 @@
       "back": "<big>Navigation</big>, for example. Clocks in satellites send the time, and from tiny differences a phone works out where it is."
     },
     "qubit-what": "An ordinary bit is <big>0 or 1</big>. A qubit can be <big>0 and 1</big> at once, until somebody looks.",
-    "qubit-many": {
-      "front": "And many of them together?",
-      "back": "Two can hold 4 answers at once, three 8, ten 1,024. With <big>300</big> there are more than there are atoms in the whole visible universe."
+    "qubit-why": {
+      "title": "What use are many answers, if a look gives only one?",
+      "text": "A key fits one of four doors. Qubits try all four at once, as a mixture of four waves. Where the key fits, the wave is <glow>turned upside down</glow>: crest becomes trough. Nobody can see that yet. Then the four are mixed so that they cancel at every wrong door and add up at the right one. That works only because one wave was different. So a look finds the right door. Few such tricks are known."
     },
     "qubit-shy": {
       "title": "Easily disturbed",
       "text": "A bit of heat, a little bump, and a qubit <glow>forgets everything</glow>. That is why they are so hard to build."
     },
     "computer-2026": "In July 2026, IBM and the University of Chicago calculated with <big>70 protected qubits</big>. It took 15 minutes. They say that no ordinary computer could do it in a sensible time.",
-    "computer-errors": {
-      "front": "Why “protected”?",
-      "back": "Qubits make mistakes. So several of them work as <big>one team</big> and correct each other. That is the great progress of 2026."
+    "computer-why": {
+      "title": "How does one correct what nobody may look at?",
+      "text": "Whoever looks at a qubit destroys the mixture in it. So one doesn’t look at it. Several qubits hold one piece of information together, and helpers sit between them. A helper only asks two neighbours: <glow>are you the same or different?</glow> It never learns what they are. If one of them has flipped, two helpers raise the alarm, and one knows where the mistake is. That is what “protected” means: a team of qubits works as a single good one."
     },
     "computer-not": "It won’t make everyday programs faster. It is good at a few <glow>very special</glow> tasks: new materials, medicines, codes.",
     "open-gravity": "Quantum physics explains the smallest things, gravity the largest. <big>They don’t fit together.</big> How they do, nobody knows.",
+    "open-why": {
+      "title": "Where exactly do they not fit?",
+      "text": "Two people walk straight north from the equator, side by side. Still they meet at the pole, because the ground is bent. That is how Einstein explains gravity: things go straight on, but space and time are bent. This space is <glow>smooth</glow>, like a sheet. In quantum physics nothing is smooth. Everything trembles, the more so the smaller it is. Add that up for space, smaller and smaller without end, and you get infinity. So at least one theory must be wrong somewhere."
+    },
     "open-look": {
       "front": "And what does “looking” really mean?",
       "back": "Scientists have argued about that for <big>a hundred years</big>. The calculations are always right. But what they tell us about the world is still open."
     },
-    "open-aside": "So there is still something <glow>left to find out</glow>.",
-    "door-real": "This is Lov Grover’s trick from 1996. For a million doors, an ordinary search needs half a million tries on average. The quantum one: about 800.",
+    "pocket-aside": {
+      "title": "On its way to you",
+      "text": "For most of its way, this page came to you as <glow>light in glass fibre</glow>, made by lasers."
+    },
     "pocket-billions": {
       "title": "Billions in one phone",
       "text": "That is how many tiny switches are in it. Each of them works by the rules of the quantum world."
@@ -109,6 +122,10 @@
       "title": "Two states at once",
       "text": "The atoms in the clock are in a superposition. That is what makes them swing."
     },
+    "qubit-many": {
+      "title": "And many of them together?",
+      "text": "Two can hold 4 answers at once, three 8, ten 1,024. With <glow>300</glow> there are more than there are atoms in the whole visible universe."
+    },
     "qubit-crystal": {
       "title": "Made of what?",
       "text": "There are many ways: atoms, tiny circuits, light. In Zurich, researchers are even trying it with a crystal that swings."
@@ -132,7 +149,8 @@
     "open-day": {
       "title": "It has its own holiday",
       "text": "World Quantum Day is on 14 April, because Planck’s constant, rounded, begins with 4.14."
-    }
+    },
+    "door-real": "This is Lov Grover’s trick from 1996. For a million doors, an ordinary search needs half a million tries on average. The quantum one: about 800."
   },
   "game": {
     "title": "Find the door",

@@ -14,4 +14,6 @@ export const S = {
   wiki: source('Wikipedia: IceCube Neutrino Observatory', 'https://en.wikipedia.org/wiki/IceCube_Neutrino_Observatory'),
   ngc: source('IceCube and NGC 1068, 2025', 'https://arxiv.org/html/2510.17523v1'),
   sn1987: source('Ehrlich: Neutrinos of the supernova SN 1987A', 'https://arxiv.org/pdf/2204.12017'),
+  solarInterior: source('OpenStax Astronomy: The Solar Interior: Observations', 'https://openstax.org/books/astronomy-2e/pages/16-4-the-solar-interior-observations'),
+  supernovaObservations: source('OpenStax Astronomy: Supernova Observations', 'https://openstax.org/books/astronomy-2e/pages/23-3-supernova-observations'),
 } as const;

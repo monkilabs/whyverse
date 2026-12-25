@@ -39,46 +39,65 @@
   },
   "facts": {
     "between-half": "Kov elektřinu pouští, sklo ne. Křemík je <big>něco mezi tím</big>. Zní to jako slabost, ale znamená to, že <glow>můžeme rozhodovat my</glow>.",
+    "between-why": {
+      "title": "Proč kov vede a sklo ne?",
+      "text": "Proud jsou elektrony v pohybu. V kovu některé nepatří žádnému atomu a <glow>volně se procházejí</glow>. Ve skle je každý uvázaný ve vazbě. V křemíku také, ale jen volně. A teď ten trik: velmi málo atomů křemíku se vymění za arzen. Ten přinese pět elektronů, potřeba jsou ale jen čtyři. Pátý je volný. O tom, jak dobře krystal vede, tak rozhoduje člověk."
+    },
     "between-bond": {
       "front": "Co tu vlastně vidíme?",
       "back": "Krystal křemíku. Každý atom má čtyři elektrony na sdílení, a tak se drží čtyř sousedů."
     },
-    "between-sand": {
-      "title": "Je ho spousta",
-      "text": "V zemské kůře je jen jeden prvek častější než křemík."
-    },
     "gate-tap": "Tohle je <big>tranzistor</big>. Malé napětí na hradle rozhoduje, jestli větší proud <glow>poteče, nebo ne</glow>.",
-    "gate-fast": {
-      "number": "Miliardkrát",
-      "text": "za sekundu se v dnešním čipu dokáže otevřít a zavřít."
+    "gate-why": {
+      "title": "Jak se otevře, když se nic nehýbe?",
+      "text": "Mezi vstupem a výstupem leží proužek křemíku, kde skoro žádné volné elektrony nejsou, a proud tedy neprojde. Nad proužkem je hradlo, oddělené tenkou vrstvou, která nevede. Kladné napětí na hradle <glow>přitáhne do proužku elektrony</glow> a ten najednou vede. Když napětí zmizí, zmizí i ony. Nehýbe se nic než elektrony. Proto to může být tak rychlé a tak malé."
     },
     "gate-count": {
       "front": "Jak může vypínač počítat?",
       "back": "Otevřeno je jednička, zavřeno nula. Dejte dva za sebe a proud poteče, jen když jsou otevřené oba. To už je malé rozhodnutí a čip jich dělá miliardy."
     },
-    "gate-leak": {
-      "title": "Když kohoutek kape",
-      "text": "V nejmenších součástkách čipu proklouzávají elektrony stěnami, které je mají zastavit. To omezuje, jak malé můžou čipy být."
-    },
     "chip-nail": "Na čipu velkém jako <big>nehet</big> jsou <glow>desítky miliard</glow> tranzistorů.",
+    "chip-why": {
+      "title": "Kdo jich postaví miliardy?",
+      "text": "Po jednom je nestaví nikdo. <glow>Tisknou se světlem.</glow> Křemíkový kotouč dostane vrstvu, která se na světle změní. Pak se na něj promítne vzor, mnohem menší než předloha, jako když se diapozitiv promítá obráceně. Kam světlo dopadlo, tam se materiál odleptá nebo přidá. Po desítkách vrstev jsou hotové miliardy tranzistorů najednou. Proto jeden nestojí skoro nic."
+    },
     "chip-atoms": {
       "number": "15 atomů",
       "text": "Tak úzké jsou nejmenší části těch nejnovějších. Jsou to asi tři nanometry."
     },
-    "chip-most": "Ničeho jiného lidé nikdy nevyrobili tolik. Každý rok jich z továren vyjdou biliony.",
-    "chip-phone": {
-      "title": "U vás v kapse",
-      "text": "Čip v telefonu může mít až 30 miliard tranzistorů."
-    },
     "first-hand": "První tranzistor <big>měřil přes centimetr</big>. Dva zlaté kontakty přitlačené na <glow>kousek germania</glow>.",
+    "first-why": {
+      "title": "Jak může signál zesílit?",
+      "text": "Sám od sebe ne. Slabý signál jen otevře kohoutek a silný proud jím protlačí baterie. Tady je tím kohoutkem krystal. Za jedním zlatým hrotem je baterie, ale skoro žádný proud neprojde. Signál jde do druhého hrotu hned vedle a vytahuje z krystalu elektrony. <glow>Zůstanou po nich prázdná místa</glow>. Sousedé se do nich posunou, a tak prázdná místa doputují k prvnímu hrotu, a i to je proud. Signál strčí do každého jemně, baterie silně: z šeptání je hlas."
+    },
     "first-hundred": {
       "front": "Co uměl?",
       "back": "Dovnitř šel slabý signál a ven vyšel asi stokrát silnější."
     },
     "first-prize": "John Bardeen, Walter Brattain a William Shockley za něj v roce 1956 dostali Nobelovu cenu.",
+    "between-sand": {
+      "title": "Je ho spousta",
+      "text": "V zemské kůře je jen jeden prvek častější než křemík."
+    },
+    "gate-fast": {
+      "title": "Jak je to rychlé?",
+      "text": "V moderním čipu se tranzistor otevře a zavře miliardkrát za sekundu."
+    },
+    "chip-most": {
+      "title": "Víc než čehokoli jiného",
+      "text": "Ničeho jiného lidé nikdy nevyrobili tolik. Každý rok jich z továren vyjdou biliony."
+    },
+    "chip-phone": {
+      "title": "U vás v kapse",
+      "text": "Čip v telefonu může mít až 30 miliard tranzistorů."
+    },
     "first-tubes": {
       "title": "Co bylo předtím",
       "text": "Předtím to dělaly žhavené skleněné elektronky. V tranzistoru se nic nežhaví, je proto rychlejší, vydrží déle a stačí mu méně energie."
+    },
+    "gate-leak": {
+      "title": "Když kohoutek kape",
+      "text": "V nejmenších součástkách čipu proklouzávají elektrony stěnami, které je mají zastavit. To omezuje, jak malé můžou čipy být."
     },
     "game-logic": "Čip nic jiného nedělá: tranzistory jako vypínače, za sebou a vedle sebe."
   },

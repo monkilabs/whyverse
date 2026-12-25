@@ -4,7 +4,6 @@ import type { Detail } from '@story/types';
 // What the button of each stop opens: small facts for whoever wants more. Their texts are in the catalogs, beside the others.
 
 const S = {
-  qm: source('US Department of Energy: Quantum mechanics', 'https://www.energy.gov/science/doe-explainsquantum-mechanics'),
   day: source('CERN: World Quantum Day', 'https://home.cern/cern-marks-second-world-quantum-day/'),
   cold: source('CERN: Atoms from the cold', 'https://home.cern/events/massimo-inguscio-atoms-cold-measurement-time-quantum-computing'),
   star: source('NASA Imagine the Universe: Neutron stars', 'https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html'),
@@ -16,7 +15,7 @@ const { detail: on24 } = checkedOn('2026-12-24');
 
 export const MORE = {
   trade: [
-    on24('trade-wave', S.qm),
+    on23('trade-who', S.principle),
     on24('trade-planck', S.day),
   ],
   photo: [

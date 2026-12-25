@@ -31,34 +31,45 @@
   },
   "facts": {
     "pencil-tape": "Tuha v tužce je grafit: <big>list na listu</big> z atomů uhlíku, které spolu skoro nedrží. V roce 2004 je dva fyzikové trhali od sebe <glow>lepicí páskou</glow>, dokud nezbyl jen jeden.",
+    "pencil-why": {
+      "title": "Proč to nikdo neudělal dřív?",
+      "text": "Většina lidí to měla za nemožné. List tlustý jeden atom se prý <glow>zkroutí nebo rozpadne</glow>. A nikdo by nevěděl, jak něco tak tenkého vůbec najít. Andre Geim a Konstantin Novoselov dali své šupinky na zvláštní destičku, na které i jediná vrstva trochu změní barvu. Pak se podívali obyčejným mikroskopem a byla tam. V roce 2010 za to dostali Nobelovu cenu."
+    },
     "pencil-million": {
       "number": "3 miliony",
       "text": "takových listů dají jeden milimetr grafitu."
     },
-    "pencil-write": "Kdykoli píšete tužkou, zůstanou na papíře tenké šupinky. Pár z nich může mít tloušťku jediného atomu.",
+    "net-steel": "Tenhle list se jmenuje grafen. Vypadá jako <big>králičí pletivo</big> z atomů a je <glow>stokrát pevnější než ocel</glow>.",
+    "net-why": {
+      "title": "Proč je tak pevný, když se tužka drolí?",
+      "text": "V tužce se listy netrhají. Jen <glow>po sobě sklouznou</glow>, protože jeden u druhého skoro nic nedrží. Uvnitř listu je to jinak: každý atom uhlíku je spojený se třemi sousedy a je to jedna z nejsilnějších vazeb, jaké jsou. A síť nemá skoro žádné chyby. Ocel se většinou trhá tam, kde nějakou chybu má. Tady se chyba musí dlouho hledat."
+    },
+    "net-cat": {
+      "front": "Mohla by na něm spát kočka?",
+      "back": "Ano. Houpací síť o jednom metru čtverečním by udržela čtyřkilovou kočku. Sama by vážila tolik co jeden její vous."
+    },
+    "clear-see": "Je <big>vidět skrz něj</big>. Zadrží jen dvě procenta světla, a přitom <glow>vede elektřinu</glow>.",
+    "clear-why": {
+      "title": "Proč helium neproklouzne dírami?",
+      "text": "Díry jen vypadají prázdné. Elektrony atomů uhlíku tvoří oblak, který je <glow>zakrývá</glow>, a ten každý atom odtlačí. Neprojde ani helium, nejmenší ze všech. Se světlem je to jiné: zachytit ho můžou jen elektrony, a těch je v jediné vrstvě málo, takže skoro všechno projde. A protože některé elektrony můžou v listu volně běhat od atomu k atomu, vede i elektřinu."
+    },
+    "clear-screen": "Něco průhledného, co vede proud, potřebují dotykové displeje i solární články.",
+    "pencil-write": {
+      "title": "Vyrábíte ho sami",
+      "text": "Kdykoli píšete tužkou, zůstanou na papíře tenké šupinky. Pár z nich může mít tloušťku jediného atomu."
+    },
     "pencil-play": {
       "title": "Cena za hraní",
-      "text": "Andre Geim a Konstantin Novoselov dostali v roce 2010 Nobelovu cenu. Akademie ocenila i to, jak si umějí hrát."
+      "text": "V odůvodnění ceny akademie pochválila Geima s Novoselovem za hravost."
     },
     "pencil-star": {
       "title": "Z hvězdné kuchyně",
       "text": "Uhlík v tužce, ve dřevě i v našich tělech kdysi vznikl ve hvězdách, z helia."
     },
-    "net-steel": "Tenhle list se jmenuje grafen. Vypadá jako <big>králičí pletivo</big> z atomů a je <glow>stokrát pevnější než ocel</glow>.",
-    "net-cat": {
-      "front": "Mohla by na něm spát kočka?",
-      "back": "Ano. Houpací síť o jednom metru čtverečním by udržela čtyřkilovou kočku. Sama by vážila tolik co jeden její vous."
-    },
     "net-three": {
       "title": "Každý má tři sousedy",
       "text": "Každý atom v síti se drží tří dalších. Proto síť vypadá jako včelí plástev."
     },
-    "clear-see": "Je <big>vidět skrz něj</big>. Zadrží jen dvě procenta světla, a přitom <glow>vede elektřinu</glow>.",
-    "clear-tight": {
-      "front": "Co ještě skrz něj projde?",
-      "back": "Nic. Ani helium, které má ze všech prvků nejmenší atomy."
-    },
-    "clear-screen": "Něco průhledného, co vede proud, potřebují dotykové displeje i solární články.",
     "clear-thin": {
       "title": "Jak tenký je tenký?",
       "text": "Jeden list má na tloušťku 0,34 nanometru. Nanometr je miliontina milimetru."

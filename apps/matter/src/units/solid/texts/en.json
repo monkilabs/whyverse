@@ -43,48 +43,51 @@
   },
   "facts": {
     "empty-share": "More than <big>99.9999999 percent</big> of an atom is <glow>empty space</glow>. The floor is made of atoms, and so are you.",
-    "empty-feel": {
-      "front": "So why does the floor feel solid?",
-      "back": "Around every atom is a cloud of electrons. When two clouds come close, they push each other away."
-    },
-    "empty-dust": "Take all the emptiness out of a person’s atoms, and what is left is the size of a grain of dust.",
-    "empty-size": {
-      "title": "Empty, but not flat",
-      "text": "An atom has its size because its electrons may not all be in the same state. They have to spread out, and that takes room."
-    },
-    "empty-weight": {
-      "title": "Nearly all the weight",
-      "text": "More than <glow>99.9%</glow> of an atom’s mass is in its core. So nearly all of your weight sits in specks that nobody can see."
+    "empty-why": {
+      "title": "How can emptiness be firm?",
+      "text": "Think of a fan. At rest it is mostly gaps. When it spins, you can’t put a finger through. An electron goes further: it isn’t a dot that runs around, it is <glow>spread over its whole cloud</glow> at the same time. When your foot comes down, its clouds meet those of the floor, and the same charge repels. That is half of the answer. The other half is stronger still: a rule that no electron can break. The next two stops are about it."
     },
     "push-hover": "Your hand on the table <big>never quite touches it</big>. It hovers a tiny bit above, held up by <glow>electrons that push back</glow>.",
-    "push-harder": {
-      "front": "And if I press harder?",
-      "back": "The electrons have to move up to places that cost more energy. So they push back harder too."
+    "push-why": {
+      "title": "What pushes back?",
+      "text": "Two electrons can never be in the same place in the same way. That is a law of nature, and the next stop is about it. When you press, the electrons of hand and table have less room. The good places, which need little energy, are taken. So some have to move to <glow>places that cost more</glow>. Your muscles pay for that, and you feel it as resistance. The harder you press, the higher they must go, and the harder the table pushes back."
+    },
+    "seats-rule": "Two electrons can <big>never share a place</big>. When the lowest seats are taken, the next one has to <glow>sit farther up</glow>.",
+    "seats-why": {
+      "title": "Why aren’t atoms just dots?",
+      "text": "The core of an atom pulls every electron towards it. The best places are right beside it, and there are <glow>only two of them</glow>. The next ones have to settle farther out, and that is what gives an atom its size. Without the rule, all electrons would crowd in at the core, and everything would shrink to almost nothing. Why there is such a rule? That is simply how electrons are. Nobody has ever caught two that broke it."
+    },
+    "seats-name": "Physicists call it the Pauli exclusion principle. It is the reason why matter doesn’t bunch up.",
+    "star-dwarf": "A star that has burnt out falls in on itself, <big>until the rule stops it</big>. Its electrons find no free place any more, and <glow>a white dwarf</glow> remains.",
+    "star-why": {
+      "title": "How can a rule carry a star?",
+      "text": "As long as a star shines, its heat holds it up. When the fuel is gone, gravity squeezes it together. The electrons get closer and closer, and each still needs a place of its own. So they have to go to <glow>places with more and more energy</glow>, where they race about, and that makes a pressure that needs no heat. At about the size of the Earth it is strong enough, and the star stops shrinking."
+    },
+    "star-you": "What keeps white dwarfs and neutron stars from falling in on themselves keeps you in shape too.",
+    "empty-dust": {
+      "title": "What would be left of you",
+      "text": "Take all the emptiness out of a person’s atoms, and what is left is the size of a grain of dust."
     },
     "push-fall": {
       "title": "Why you don’t fall through",
       "text": "The electrons in your feet can’t move into the states that the floor’s electrons already hold. So you stand on it, although both of you are almost empty."
     },
-    "push-balance": {
-      "title": "And nothing sparks",
-      "text": "An atom has as many electrons as protons, and their charges cancel out. So a table gives you no electric shock."
-    },
-    "seats-rule": "Two electrons can <big>never share a place</big>. When the lowest seats are taken, the next one has to <glow>sit farther up</glow>.",
-    "seats-size": {
-      "front": "Why aren’t atoms just dots?",
-      "back": "Because of this rule. Without it, all electrons would crowd in at the bottom, and things would shrink to almost nothing."
-    },
-    "seats-name": "Physicists call it the Pauli exclusion principle. It is the reason why matter doesn’t bunch up.",
     "seats-others": {
       "title": "Not everything is so strict",
       "text": "There is a second kind of particles that this rule doesn’t bind. They can all be in the same state at once, and near absolute zero they are."
+    },
+    "empty-weight": {
+      "title": "Nearly all the weight",
+      "text": "More than <glow>99.9%</glow> of an atom’s mass is in its core. So nearly all of your weight sits in specks that nobody can see."
+    },
+    "push-balance": {
+      "title": "And nothing sparks",
+      "text": "An atom has as many electrons as protons, and their charges cancel out. So a table gives you no electric shock."
     },
     "seats-chemistry": {
       "title": "All of chemistry",
       "text": "Whether something burns, rusts or tastes sweet is up to the electrons. They decide which atoms join."
     },
-    "star-dwarf": "A star that has burnt out falls in on itself, <big>until the rule stops it</big>. Its electrons find no free place any more, and <glow>a white dwarf</glow> remains.",
-    "star-you": "What keeps white dwarfs and neutron stars from falling in on themselves keeps you in shape too.",
     "star-more": {
       "title": "When even that is not enough",
       "text": "In a dying heavy star, gravity presses the electrons into the protons. What is left is a neutron star."

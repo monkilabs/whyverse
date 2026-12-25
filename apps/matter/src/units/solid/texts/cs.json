@@ -43,48 +43,51 @@
   },
   "facts": {
     "empty-share": "Víc než <big>99,9999999 procenta</big> atomu je <glow>prázdno</glow>. Z atomů je podlaha a z atomů jste i vy.",
-    "empty-feel": {
-      "front": "Proč je tedy podlaha pevná?",
-      "back": "Kolem každého atomu je oblak elektronů. Když se dva oblaky přiblíží, odpuzují se."
-    },
-    "empty-dust": "Kdyby se z atomů člověka odstranilo všechno prázdno, zbylo by zrnko prachu.",
-    "empty-size": {
-      "title": "Prázdný, ale ne placatý",
-      "text": "Atom má svou velikost, protože jeho elektrony nesmějí být všechny ve stejném stavu. Musí se rozprostřít a na to potřebují místo."
-    },
-    "empty-weight": {
-      "title": "Skoro celá váha",
-      "text": "V jádru je přes <glow>99,9 %</glow> hmotnosti atomu. Skoro všechno, co vážíte, je tedy v zrnkách, která nikdo nevidí."
+    "empty-why": {
+      "title": "Jak může být prázdno pevné?",
+      "text": "Představte si větrák. Když stojí, jsou v něm hlavně mezery. Když se točí, prst jím neprostrčíte. Elektron jde ještě dál: není to tečka, která běhá dokola, je <glow>rozprostřený po celém svém oblaku</glow> najednou. Když došlápnete, potkají se oblaky vaší nohy s oblaky podlahy a stejné náboje se odpuzují. To je půlka odpovědi. Druhá půlka je ještě silnější. Je to pravidlo, které žádný elektron neporuší, a vyprávějí o něm další dvě zastávky."
     },
     "push-hover": "Ruka na stole se ho <big>nikdy úplně nedotkne</big>. Vznáší se kousíček nad ním a drží ji <glow>elektrony, které tlačí zpátky</glow>.",
-    "push-harder": {
-      "front": "A když zatlačím víc?",
-      "back": "Elektrony musí na místa, která stojí víc energie. A tak i ony tlačí víc."
+    "push-why": {
+      "title": "Co tlačí zpátky?",
+      "text": "Dva elektrony nemůžou být nikdy na stejném místě stejným způsobem. Je to zákon přírody a vypráví o něm příští zastávka. Když zatlačíte, mají elektrony ruky a stolu míň prostoru. Dobrá místa, kde stačí málo energie, jsou všechna obsazená. Některé se proto musí přesunout na <glow>místa, která stojí víc</glow>. To zaplatí vaše svaly a cítíte to jako odpor. Čím víc tlačíte, tím výš musí a tím víc stůl tlačí zpátky."
+    },
+    "seats-rule": "Dva elektrony nikdy <big>nemůžou být na stejném místě</big>. Když jsou nejnižší místa obsazená, musí si další <glow>sednout výš</glow>.",
+    "seats-why": {
+      "title": "Proč nejsou atomy jen tečky?",
+      "text": "Jádro atomu přitahuje každý elektron k sobě. Nejlepší místa jsou hned vedle něj a jsou tam <glow>jen dvě</glow>. Další si musí najít místo dál od jádra a právě tím má atom svou velikost. Bez toho pravidla by se všechny elektrony nacpaly k jádru a všechno by se smrsklo skoro na nic. Proč takové pravidlo je? Elektrony takové prostě jsou. Nikdo nikdy nepřistihl dva, které by ho porušily."
+    },
+    "seats-name": "Fyzikové mu říkají Pauliho vylučovací princip. Díky němu se hmota neshlukne na jednu hromádku.",
+    "star-dwarf": "Vyhaslá hvězda se hroutí do sebe, <big>dokud ji nezastaví pravidlo</big>. Elektrony už nemají kam a zůstane <glow>bílý trpaslík</glow>.",
+    "star-why": {
+      "title": "Jak může pravidlo unést hvězdu?",
+      "text": "Dokud hvězda svítí, drží ji její teplo. Když palivo dojde, gravitace ji zmáčkne. Elektrony jsou čím dál blíž u sebe a každý pořád potřebuje své vlastní místo. Musí proto na <glow>místa s čím dál větší energií</glow>, kde se zběsile pohybují, a z toho je tlak, který teplo nepotřebuje. Zhruba při velikosti Země už stačí a hvězda se přestane smršťovat."
+    },
+    "star-you": "Co brání zhroucení bílých trpaslíků a neutronových hvězd, drží v kuse i vás.",
+    "empty-dust": {
+      "title": "Co by z vás zbylo",
+      "text": "Kdyby se z atomů člověka odstranilo všechno prázdno, zbylo by zrnko prachu."
     },
     "push-fall": {
       "title": "Proč se nepropadnete",
       "text": "Elektrony ve vašich nohou nemůžou do stavů, které už mají obsazené elektrony podlahy. Proto na ní stojíte, i když jste oba skoro prázdní."
     },
-    "push-balance": {
-      "title": "A nic nejiskří",
-      "text": "Atom má stejně elektronů jako protonů a jejich náboje se vyruší. Stůl vás proto nekopne."
-    },
-    "seats-rule": "Dva elektrony nikdy <big>nemůžou být na stejném místě</big>. Když jsou nejnižší místa obsazená, musí si další <glow>sednout výš</glow>.",
-    "seats-size": {
-      "front": "Proč nejsou atomy jen tečky?",
-      "back": "Kvůli tomuhle pravidlu. Bez něj by se všechny elektrony nacpaly dolů a věci by se smrskly skoro na nic."
-    },
-    "seats-name": "Fyzikové mu říkají Pauliho vylučovací princip. Díky němu se hmota neshlukne na jednu hromádku.",
     "seats-others": {
       "title": "Není to tak přísné pro všechny",
       "text": "Existuje druhý druh částic, pro které pravidlo neplatí. Můžou být všechny naráz ve stejném stavu a těsně nad absolutní nulou taky jsou."
+    },
+    "empty-weight": {
+      "title": "Skoro celá váha",
+      "text": "V jádru je přes <glow>99,9 %</glow> hmotnosti atomu. Skoro všechno, co vážíte, je tedy v zrnkách, která nikdo nevidí."
+    },
+    "push-balance": {
+      "title": "A nic nejiskří",
+      "text": "Atom má stejně elektronů jako protonů a jejich náboje se vyruší. Stůl vás proto nekopne."
     },
     "seats-chemistry": {
       "title": "Celá chemie",
       "text": "Jestli něco hoří, rezaví nebo chutná sladce, záleží na elektronech. Rozhodují, které atomy se spojí."
     },
-    "star-dwarf": "Vyhaslá hvězda se hroutí do sebe, <big>dokud ji nezastaví pravidlo</big>. Elektrony už nemají kam a zůstane <glow>bílý trpaslík</glow>.",
-    "star-you": "Co brání zhroucení bílých trpaslíků a neutronových hvězd, drží v kuse i vás.",
     "star-more": {
       "title": "Když ani to nestačí",
       "text": "V umírající těžké hvězdě vtlačí gravitace elektrony do protonů. Zbude neutronová hvězda."

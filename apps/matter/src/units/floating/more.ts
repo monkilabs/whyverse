@@ -12,6 +12,7 @@ const { detail: on25 } = checkedOn('2026-12-25');
 
 export const MORE = {
   zero: [
+    on25('zero-mercury', S.chem),
     on24('zero-space', ALSO.cmb),
   ],
   pairs: [

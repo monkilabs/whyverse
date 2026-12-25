@@ -15,9 +15,11 @@ export const MORE = {
     on25('between-sand', S.sim),
   ],
   gate: [
+    on25('gate-fast', S.limits),
     on24('gate-leak', ALSO.nist),
   ],
   chip: [
+    on25('chip-most', S.wiki),
     on25('chip-phone', S.orbis),
   ],
   first: [
