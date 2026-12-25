@@ -47,13 +47,13 @@ const lineOf = (track: Track) => [...half(track, false, 8).reverse(), ...half(tr
 function Chamber({ level, settings, verdict }: PictureProps) {
   const t = useTranslations('story.game.picture');
   const head = useId();
-  const seen = TRACKS[level] ?? TRACKS['speed']!;
+  const seen = TRACKS[level]!;
   const mine: Track = { kind: settings['kind'] as Kind, way: settings['way'] as Way, speed: Number(settings['speed']), plate: seen.plate };
   const drops = [...half(seen, true, 9), ...half(seen, false, 9).slice(1)];
   const colour = verdict === 'won' ? 'var(--mint)' : 'var(--copper)';
   // The arrow sits where the particle leaves the middle.
-  const [ax, ay] = half(mine, mine.way === 'up', 8)[7] ?? [400, 250];
-  const [bx, by] = half(mine, mine.way === 'up', 8)[10] ?? [400, 250];
+  const onward = half(mine, mine.way === 'up', 8);
+  const [[ax, ay], [bx, by]] = [onward[7]!, onward[10]!];
   return (
     <svg viewBox="0 0 800 500" role="img" aria-label={t('label')}>
       <defs>
