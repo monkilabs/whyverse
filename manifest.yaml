@@ -1,18 +1,32 @@
 # Which version of the manifesto for LLM-driven development this project
 # follows, and its own choices. Agents and tools look for this file.
-manifesto: "0.1"
+manifesto: "0.4"
 language: typescript   # a second language needs a decision record
 
-# A rule this project does not follow yet. Each entry needs all four fields.
-#   - rule: 8
-#     owner: jana
-#     reason: The acceptance tests came from the session that wrote the code.
-#     until: 2027-03-31
+# The last time a unit's code was deleted and written again from what is kept.
+# Three units that day, with universe.black-holes and universe.galaxies. Every
+# test passed, but the stars that visitors had saved were lost: PROG-8 came of it.
+# `npm run verify:rules` asks for the next one a month later.
+last_rebuild: { unit: learning.progress, date: 2026-12-23, passed: false }
+
+# Every rule this project does not follow, or cannot check yet. Each entry needs
+# all four fields, and CI fails after its end date.
 exceptions:
   - rule: 8
     owner: etylsarin
     reason: >-
-      The tests of CHAP-14 to CHAP-27, LAB-10, BLUR-8, STAR-10, SLING-16, STAGE-5 to STAGE-9
+      The tests of CHAP-14 to CHAP-28, LAB-10, BLUR-8, STAR-10, SLING-16, STAGE-5 to STAGE-9
       and PROG-8, all of NEUT, ANTI and of the site Matter, and those of CHAP-9 about a button that is off,
-      came from the session that wrote the code.
+      came from the session that wrote the code. Units with such tests say "same session" in unit.json,
+      also when the older ones came from another session.
+    until: 2027-03-31
+  - rule: 10
+    owner: etylsarin
+    reason: >-
+      No tool scores the units. The rules of the games were measured by hand with mutation testing in December 2026.
+    until: 2027-03-31
+  - rule: 11
+    owner: etylsarin
+    reason: >-
+      A new version is held to the tests of the old one, but without rule 10 there is no score to compare.
     until: 2027-03-31

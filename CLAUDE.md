@@ -74,7 +74,8 @@ What every change needs, from a fresh clone to done. It is derived from `package
 
 - **Setup:** `npm ci`, on Node 24 (`.github/actions/setup-ci/action.yml`). The tests need it: older ones can't load the packages that come only as ES modules. No environment values and no database are needed.
 - **Done check:** a change is done when `npx nx affected -t lint typecheck test` passes. For a change to a page, also `npm run build:site` and `npx nx run sites-e2e:e2e:ci`.
-- **What CI runs beyond it:** specs against their tests (`spec-check`), the coverage baseline, the build, the npm audit gate and the browser tests, and a secret scan. Drafts are skipped.
+- **Units say who wrote them:** after a change to a unit, run `node scripts/check-rules.mjs record --model <the model you run as> --tool <the assistant>` and commit the `unit.json` files it writes. Add `--tests-by "same session"` when you also wrote its acceptance tests. `npm run verify:rules` fails without this, and when a rule from `manifest.yaml` is broken.
+- **What CI runs beyond it:** specs against their tests (`spec-check`), the manifesto's rules (`verify:rules`), the coverage baseline, the build, the npm audit gate and the browser tests, and a secret scan. Drafts are skipped.
 - **Secrets:** none for the sites. `secret-scan.yml` and `cache-maintenance.yml` can use one GitHub Actions secret, `ALERT_WEBHOOK_URL`. Never read, print or set it.
 - **Hands off:** `main` (every change goes through a pull request), and a merge publishes the sites at once; and the files OpenCastle writes (edit `.opencastle/` and run `npx --no opencastle sync --yes`).
 

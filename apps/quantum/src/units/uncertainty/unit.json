@@ -1,14 +1,14 @@
 {
   "id": "quantum.uncertainty",
-  "spec": null,
+  "spec": "sha256:51eb8a7a20dd968b",
   "built": {
-    "model": null,
-    "tool": null,
-    "date": null,
+    "model": "claude-opus-5-6",
+    "tool": "Claude",
+    "date": "2026-12-23",
     "generator": "@monkilabs/backbone@1.6.0",
     "edited_by_hand": null
   },
-  "acceptance_tests_by": null,
+  "acceptance_tests_by": "same session",
   "strength": null,
   "parts": {
     "tests": null,
@@ -16,5 +16,11 @@
     "production": null,
     "structure": null,
     "rebuild": null
+  },
+  "code": "sha256:e4d43a959a4059e0",
+  "changed": {
+    "model": "claude-opus-5-6",
+    "tool": "Claude",
+    "date": "2026-12-26"
   }
 }

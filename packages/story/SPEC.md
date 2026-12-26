@@ -19,6 +19,10 @@ isNew(found: string | undefined, today: string): boolean   // days such as 2026-
 factsOf(story: Story): Fact[]
 ```
 
+## Way in
+
+From whyverse.org to a site, and there a chapter's card, or the name of a stop on it. HOME-1, MHOME-1 and QHOME-1 hold every site to that.
+
 ## Requirements
 
 - CHAP-1  A chapter shows its title and its introduction, then its stops in the order of the story, then its minigame. Each has a heading, and all of its words are in the page before any script runs, except the labels of what works only with scripts.

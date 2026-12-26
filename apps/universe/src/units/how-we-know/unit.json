@@ -1,14 +1,14 @@
 {
   "id": "universe.how-we-know",
-  "spec": null,
+  "spec": "sha256:e25dde853911290e",
   "built": {
-    "model": null,
-    "tool": null,
-    "date": null,
+    "model": "claude-opus-5-6",
+    "tool": "Claude",
+    "date": "2026-12-23",
     "generator": "@monkilabs/backbone@1.6.0",
     "edited_by_hand": null
   },
-  "acceptance_tests_by": null,
+  "acceptance_tests_by": "claude-opus-5-6",
   "strength": null,
   "parts": {
     "tests": null,
@@ -16,5 +16,11 @@
     "production": null,
     "structure": null,
     "rebuild": null
+  },
+  "code": "sha256:0f1ea54a301c5d95",
+  "changed": {
+    "model": "claude-opus-5-6",
+    "tool": "Claude",
+    "date": "2026-12-26"
   }
 }

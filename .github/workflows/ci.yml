@@ -112,6 +112,12 @@ jobs:
       - name: Check specs against their tests
         uses: monkilabs/.github/actions/spec-check@236a66979d595e39a6fed6fa54e6b41fa4cdb026 # monkilabs/.github#14
 
+      # The rules of the manifesto that manifest.yaml names: a unit.json that is
+      # blank or older than its unit, an exception that has ended, and a rebuild
+      # that is due. `node scripts/check-rules.mjs record` writes the records.
+      - name: Check the manifesto's rules
+        run: npm run verify:rules
+
       # Libraries with no build target are otherwise never type-checked: a
       # type error in one surfaces only if an app build happens to compile the
       # offending file, and never for code no app imports. Each project's

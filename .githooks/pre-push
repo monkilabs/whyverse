@@ -45,6 +45,10 @@ echo "--- workflow shells ---"
 npm run --silent verify:workflow-shells
 
 echo ""
+echo "--- manifesto's rules ---"
+npm run --silent verify:rules
+
+echo ""
 echo "--- typecheck ---"
 # The source-only libraries have no build target: this is the only step that
 # type-checks them.
