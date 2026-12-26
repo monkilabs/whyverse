@@ -71,9 +71,9 @@ const SHELL = specks({
 
 const scenes: Scenes = {
   empty: { Thing: together(YOU, TRACE, GRAIN), radius: 1, room: 0.95, from: [0.25, 0.05, 1] },
-  push: { Thing: together(surface(-1, '#c98a4a'), surface(1, '#2f98a0'), PUSH), radius: 1, room: 0.84, from: [0.2, 0.16, 1] },
-  seats: { Thing: Seats, radius: 1, room: 0.92, from: [0.1, 0.72, 0.9] },
-  star: { Thing: together(DYING, SHELL), radius: 1, room: 0.98 },
+  push: { Thing: together(surface(-1, '#c98a4a'), surface(1, '#2f98a0'), PUSH), radius: 1, room: 0.93, middle: [0, -0.11], from: [0.2, 0.16, 1] },
+  seats: { Thing: Seats, radius: 1, room: 0.97, middle: [0, 0.07], from: [0.1, 0.72, 0.9] },
+  star: { Thing: together(DYING, SHELL), radius: 1, room: 1.01 },
 };
 
 export default scenes;

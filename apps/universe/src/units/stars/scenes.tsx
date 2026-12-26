@@ -97,7 +97,7 @@ const scenes: Scenes = {
         look.colours[2].set('#fff6d8').lerp(look.dark.set('#ff9a50'), cool).lerp(look.dark.set('#ffffff'), hot);
         look.glow[0].set('#ffcf8a').lerp(look.dark.set('#ff5a2a'), cool).lerp(look.dark.set('#8cc8f4'), hot);
         look.glow[1].set('#fff1de').lerp(look.dark.set('#ff9a70'), cool).lerp(look.dark.set('#c4e4f8'), hot);
-        return 0.62 + dial * 0.62;
+        return 0.62 + dial * 0.5;
       },
     }),
     radius: 1, room: 0.95,
@@ -116,13 +116,13 @@ const scenes: Scenes = {
       byDial: (dial, look) => {
         look.colours[1].set('#ffa23c').lerp(look.dark.set('#f2481a'), dial);
         look.colours[2].set('#fff0b8').lerp(look.dark.set('#ffb878'), dial);
-        return 0.16 + 0.9 * dial ** 1.6;
+        return 0.16 + 0.8 * dial ** 1.6;
       },
     }),
     radius: 1, room: 0.95,
   },
-  nova: { Thing: together(BLAST, FLASH), radius: 1, room: 0.92 },
-  neutron: { Thing: Pulsar, radius: 1, room: 0.72 },
+  nova: { Thing: together(BLAST, FLASH), radius: 1, room: 0.97 },
+  neutron: { Thing: Pulsar, radius: 1, room: 0.79 },
 };
 
 export default scenes;

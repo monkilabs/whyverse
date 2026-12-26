@@ -79,7 +79,8 @@ how the thing works and why it is so.
   are followed by a no-break space, and so is a number before its unit.
 * **Marks in a text** give it colour and size: `<big>`, `<glow>`, `<hand>`,
   `<red>`, `<blue>`. One or two in a piece are enough, on the words that
-  matter most.
+  matter most. Two things of the same kind get the same mark: a day's heat and
+  a night's cold are both `<big>`.
 
 ## Checks
 

@@ -103,7 +103,7 @@
       "front": "What is this glow?",
       "back": "The <glow>corona</glow>, the Sun’s outer air. It reaches 2 million °C, far hotter than the surface below it. Why? People still work on that."
     },
-    "mercury-temperature": "By day, the ground heats up to <big>430 °C</big>. At night it cools to <glow>−180 °C</glow>, because there is hardly any air to hold the heat.",
+    "mercury-temperature": "By day, the ground heats up to <big>430 °C</big>. At night it cools to <big>−180 °C</big>, because there is hardly any air to hold the heat.",
     "mercury-why": {
       "title": "Why is one day longer than a year?",
       "text": "Mercury turns slowly, once in 59 days. Meanwhile it races around the Sun, a whole trip in 88 days. So when it has turned once, the Sun isn’t back overhead: the planet has moved on and has to <glow>turn farther to catch up</glow>. Only after three turns and two trips is it noon again. That takes 176 days."

@@ -57,10 +57,10 @@ const scenes: Scenes = {
   },
   mars: { Thing: planet({ map: 'mars', relief: 1.9, pale: 0.34, radius: 0.532, tilt: 25.2, spin: spinFor(24.6), start: -2.2, air: { colour: '#d9b48c', amount: 0.14 }, press: 'dust' }), radius: 0.532, at: [88, -0.5, -3] },
   jupiter: { Thing: together(planet({ map: 'jupiter', flows: 1, radius: 11.21, tilt: 3.1, spin: spinFor(9.9), start: -0.6 }), FOUR_MOONS), radius: 11.21, at: [130, 0, -10] },
-  saturn: { Thing: planet({ map: 'saturn', flows: 0.5, rings: 'rings', radius: 9.45, tilt: 26.7, spin: spinFor(10.7), press: 'shatter' }), radius: 9.45, room: 1.75, at: [195, 2, 6] },
+  saturn: { Thing: planet({ map: 'saturn', flows: 0.5, rings: 'rings', radius: 9.45, tilt: 26.7, spin: spinFor(10.7), press: 'shatter' }), radius: 9.45, room: 1.93, at: [195, 2, 6] },
   uranus: { Thing: planet({ map: 'uranus', flows: 0.12, radius: 4.01, tilt: 97.8, spin: spinFor(17.2), air: { colour: '#b8f1ee', amount: 0.35 }, press: 'upright' }), radius: 4.01, at: [265, 4, 70] },
   neptune: { Thing: planet({ map: 'neptune', flows: 0.7, radius: 3.88, tilt: 28.3, spin: spinFor(16.1), air: { colour: '#5b8dff', amount: 0.5 } }), radius: 3.88, at: [325, -1, 130] },
-  beyond: { Thing: Voyager, radius: 1.5, room: 1.2, at: PROBE_AT, from: [0.9, 0.46, -0.13] },
+  beyond: { Thing: Voyager, radius: 1.5, room: 1.26, middle: [0.14, -0.34], at: PROBE_AT, from: [0.9, 0.46, -0.13] },
 };
 
 export default scenes;

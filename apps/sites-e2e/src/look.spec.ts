@@ -116,13 +116,13 @@ test('CHAP-17 a wheel that stops near a section eases to its start, and leaves i
 
 test('in a tall window, no words are cut and the picture stays between them', async ({ page, isMobile }) => {
   test.skip(isMobile, 'A phone has the picture above the words.');
-  await page.setViewportSize({ width: 1025, height: 992 });
+  await page.setViewportSize({ width: 1210, height: 992 });
   await page.goto('universe/en/solar-system/#jupiter');
   expect(await cutWords(page)).toEqual([]);
   const still = await page.locator('.stage-still').boundingBox();
   const words = await page.locator('#jupiter .stop-main').boundingBox();
   // In a still, the thing is two thirds as wide as the picture.
-  expect(1025 / 2 + (still?.width ?? 0) / 3).toBeLessThan((words?.x ?? 0) + 30);
+  expect(1210 / 2 + (still?.width ?? 0) / 3).toBeLessThan((words?.x ?? 0) + 30);
 });
 
 test('CHAP-21 more facts open in a sheet, and Escape, the cross and a press beside it close it', async ({ page, isMobile }) => {

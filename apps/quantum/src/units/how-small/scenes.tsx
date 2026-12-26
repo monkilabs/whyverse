@@ -19,7 +19,7 @@ const CRYSTAL = specks({
       vec3 a = abs(p) / 6.4;
       float cube = pow(pow(a.x, 7.0) + pow(a.y, 7.0) + pow(a.z, 7.0), 1.0 / 7.0) + 0.16 * noise(p * 0.7 + 3.0);
       float r = length(q);
-      grow = near_ * 0.94 * step(cube, 1.03) * mix(1.0, smoothstep(1.12, 0.8, r), smoothstep(0.35, 0.7, dial));
+      grow = near_ * 0.94 * step(cube, 1.03) * mix(1.0, smoothstep(0.98, 0.7, r), smoothstep(0.35, 0.7, dial));
       vTint.a *= step(0.01, grow);
       // What lies deeper in the crystal gets less light.
       vShade = mix(1.0, 0.45, smoothstep(0.75, 0.2, dial) * smoothstep(0.95, 0.55, cube)) * mix(1.0, 0.55 + 0.45 * smoothstep(-0.4, 0.7, dot(q, vec3(-0.4, 0.75, 0.4))), 0.8);
@@ -186,9 +186,9 @@ const DIVE = threads({
 const scenes: Scenes = {
   atoms: { Thing: CRYSTAL, radius: 1, room: 0.86, from: [0.5, 0.42, 0.76] },
   cloud: { Thing: together(CLOUD, NUCLEUS), radius: 1, room: 0.8 },
-  core: { Thing: together(CORE, AROUND), radius: 1, room: 0.94 },
+  core: { Thing: together(CORE, AROUND), radius: 1, room: 0.99 },
   quarks: { Thing: together(BAG, QUARKS, GLUE), radius: 1, room: 0.9 },
-  end: { Thing: together(DIVE, specks({ count: 1, make: () => ({ at: [0, 0, 0], colour: '#fff4dc', size: 0.05, strength: 5 }) })), radius: 1, room: 0.94 },
+  end: { Thing: together(DIVE, specks({ count: 1, make: () => ({ at: [0, 0, 0], colour: '#fff4dc', size: 0.05, strength: 5 }) })), radius: 1, room: 1.08 },
 };
 
 export default scenes;

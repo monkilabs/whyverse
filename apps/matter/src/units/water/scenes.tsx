@@ -26,7 +26,7 @@ const BERG = carved({
   }`,
 });
 const SEA = sheet({
-  size: 1.5, at: [0, 0, 0], sheer: true, lines: 0, colours: ['#0a4a58', '#0f6472', '#a8e4e0'], high: 0.02,
+  size: 1.15, at: [0, 0, 0], sheer: true, lines: 0, colours: ['#0a4a58', '#0f6472', '#a8e4e0'], high: 0.02,
   rise: `float rise(vec2 p) {
     float r = length(p) * 1.5, wave = poked < 6.0 ? 0.05 * sin((r - poked * 0.6) * 22.0) * exp(-pow((r - poked * 0.6) * 3.2, 2.0)) * exp(-poked * 0.4) : 0.0;
     return wave + 0.006 * sin(p.x * 15.0 + time) + 0.006 * sin(p.y * 19.0 + p.x * 6.0 - time * 1.2) + 0.004 * sin(p.x * 41.0 - p.y * 33.0 + time * 1.7);
@@ -55,7 +55,7 @@ const MOLECULES = specks({
       // Water: packed a little closer, and in no order. Steam: far apart and fast.
       vec3 liquid = p * vec3(0.93, 0.90, 1.0) + drift * 0.42; liquid.y -= 0.05;
       vec3 way = normalize(l.xyz - 0.5 + 0.001);
-      vec3 steam = way * (0.25 + 1.0 * fract(l.w + time * 0.09)) + drift * 0.3;
+      vec3 steam = way * (0.25 + 0.72 * fract(l.w + time * 0.09)) + drift * 0.3;
       vec3 at = mix(p, liquid, wet) + shake;
       float left_ = step(l.w, 0.72) * gas;
       at = mix(at, steam, gas); vTint.a *= 1.0 - left_;
@@ -120,10 +120,10 @@ const MIST = specks({
 });
 
 const scenes: Scenes = {
-  ice: { Thing: together(BERG, SEA), radius: 1, room: 0.92, from: [0.2, 0.2, 1] },
+  ice: { Thing: together(BERG, SEA), radius: 1, room: 0.92, middle: [0, -0.19], from: [0.2, 0.2, 1] },
   melt: { Thing: MOLECULES, radius: 1, room: 0.86, from: [0.03, 0.02, 1] },
   boil: { Thing: together(Pot, MIST), radius: 1, room: 0.98, from: [0.2, 0.22, 1] },
-  kinds: { Thing: together(Press, OXYGEN, HYDROGEN), radius: 1, room: 1.12, from: [0.45, 0.28, 1] },
+  kinds: { Thing: together(Press, OXYGEN, HYDROGEN), radius: 1, room: 1.12, middle: [-0.09, -0.15], from: [0.45, 0.28, 1] },
 };
 
 export default scenes;

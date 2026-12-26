@@ -9,7 +9,7 @@ for (const path of ['universe/en/solar-system/', 'universe/cs/stars/', 'quantum/
   test(`CHAP-25 in /${path} the words and links of every stop keep to their lines`, async ({ page }) => {
     await page.goto(path);
     await page.waitForLoadState('networkidle');
-    const narrow = (page.viewportSize()?.width ?? 0) < 900;
+    const narrow = (page.viewportSize()?.width ?? 0) < 1200;
     for (const stop of await page.locator('.stop').all()) {
       const id = (await stop.getAttribute('id')) ?? '';
       await stop.evaluate((section) => section.scrollIntoView({ behavior: 'instant' }));
@@ -19,8 +19,8 @@ for (const path of ['universe/en/solar-system/', 'universe/cs/stars/', 'quantum/
         const links = boxes('.question > summary, .pin > summary, .more-open, .stop-know > .sources > summary, .onward');
         const lefts = (selector: string) => boxes(selector).map(({ left }) => left);
         return {
-          main: lefts('.stop-main .tagline, .stop-main > .piece, .stop-main .question-front'),
-          more: lefts('.stop-more > .piece, .stop-more .question-front'),
+          main: lefts('.stop-main .tagline, .stop-main > .piece, .stop-main .question summary'),
+          more: lefts('.stop-more > .piece, .stop-more .question summary'),
           links: links.map(({ left }) => left),
           signs: links.map(({ right }) => right),
           arc: lefts('.arc-line, .pin-name'),

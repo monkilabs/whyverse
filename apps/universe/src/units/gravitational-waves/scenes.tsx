@@ -96,7 +96,7 @@ const scenes: Scenes = {
         move: 'vec3 move(vec3 p) { grow = poked < 1.2 ? smoothstep(1.2, 0.6, poked) : 0.0; return vec3(0.0, 0.95 - poked * poked * 14.0, 0.0) * step(poked, 0.27) + vec3(0.0, -0.1 - poked * 0.3, 0.0) * step(0.27, poked); }',
       }),
     ),
-    radius: 1, room: 0.95, from: [0.1, 0.55, 0.85],
+    radius: 1, room: 0.98, middle: [0, -0.07], from: [0.1, 0.55, 0.85],
   },
   pair: {
     Thing: together(
@@ -115,12 +115,12 @@ const scenes: Scenes = {
       }),
       TRAILS, HOLES,
     ),
-    radius: 1, room: 0.95, from: [0.1, 0.62, 0.8],
+    radius: 1, room: 1.04, middle: [0, -0.12], from: [0.1, 0.62, 0.8],
   },
-  ligo: { Thing: Ligo, radius: 1, room: 1.06, from: [0.35, 0.62, 0.8] },
+  ligo: { Thing: Ligo, radius: 1, room: 1.17, middle: [0, -0.16], from: [0.35, 0.62, 0.8] },
   catch: {
     Thing: together(YEARS, HEARD),
-    radius: 1, room: 0.9, from: [0, 0.7, 0.75],
+    radius: 1, room: 0.98, middle: [0, -0.07], from: [0, 0.7, 0.75],
   },
 };
 

@@ -32,8 +32,10 @@ export interface SceneDef {
   Thing: ComponentType<ThingProps>;
   /** Its size. All that matters is how it compares with its neighbours. */
   radius: number;
-  /** How much room it needs on the screen, in its own radii. 1 fits a ball. */
+  /** How much room it needs on the screen, in its own radii. 1 fits a ball. Too little, and it reaches into the words beside it (STAGE-9). */
   room?: number;
+  /** Where the middle of what one sees is on the screen, in its own radii: how far to the right of its origin, and how far above it. */
+  middle?: [number, number];
   /** From which side the camera looks at it. */
   from?: Vec3;
   /** Two colours for the sky behind it. */

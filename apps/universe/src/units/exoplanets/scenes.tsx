@@ -13,7 +13,7 @@ const CROWD = specks({
       float s = poked < 8.0 ? sin(clamp(poked / 2.6, 0.0, 1.0) * 3.1416) : 0.0;
       float a = s * (2.0 + seed * 3.0) + time * 0.02 * (seed - 0.5);
       p.xz = mat2(cos(a), -sin(a), sin(a), cos(a)) * p.xz;
-      return p * (1.0 + s * 0.35 * (seed - 0.3)) + 0.012 * vec3(sin(time + seed * 50.0), cos(time * 0.8 + seed * 90.0), 0.0);
+      return p * (1.0 + s * 0.15 * (seed - 0.3)) + 0.012 * vec3(sin(time + seed * 50.0), cos(time * 0.8 + seed * 90.0), 0.0);
     }`,
 });
 
@@ -78,7 +78,7 @@ const TRAIL = volume({
 });
 
 const scenes: Scenes = {
-  crowd: { Thing: CROWD, radius: 1, room: 0.94 },
+  crowd: { Thing: CROWD, radius: 1, room: 0.98 },
   shadow: {
     Thing: together(star({ radius: 0.92, colours: ['#7a2a02', '#ffb24a', '#fff0c4'], glow: ['#ffcf8a', '#ffe9cf'], reach: 2.6, activity: 0.4 }), CROSSER),
     radius: 1, room: 1.02, from: [0, 0.03, 1],

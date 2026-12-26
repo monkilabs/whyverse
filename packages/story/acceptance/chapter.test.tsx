@@ -20,7 +20,7 @@ import { SiteFrame } from '../src/SiteFrame';
 import enShared from '../src/texts/en.json';
 import csShared from '../src/texts/cs.json';
 import type { GameProps, Piece, Stop, Story, Style } from '../src/types';
-import { pictureAt, stopAt } from '../src/useCurrentStop';
+import { pictureAt, stopAt, WIDE } from '../src/useCurrentStop';
 import { settleAt } from '../src/useSettle';
 
 // A garden instead of a real chapter, so that no editor's change breaks these tests.
@@ -1108,6 +1108,23 @@ describe('the look', () => {
     expect(name).toHaveAttribute('aria-hidden', 'true');
     expect(document.body.textContent).not.toMatch(/[←-⇿]/u);
     expect(styles.match(/content: "[^"]*[←-⇿]/gu)).toBeNull();
+  });
+
+  test('CHAP-27 a name knows how much room its longest word and its lines need, and every part of the page changes its layout at the same width', () => {
+    openGarden();
+    const shape = (name: string) => {
+      const { style } = screen.getByRole('heading', { level: 2, name });
+      return { widest: Number(style.getPropertyValue('--widest')), lines: Number(style.getPropertyValue('--lines')) };
+    };
+    expect(shape('Windy hill').widest).toBeGreaterThan(shape('Old gate').widest);
+    expect(shape('Old gate').lines).toBe(1);
+    expect(Number(screen.getByRole('heading', { level: 1 }).style.getPropertyValue('--widest'))).toBeGreaterThan(1);
+    // Where the words stand, which picture a phone shows, and where the camera looks: three places, one width.
+    expect(styles).toContain(`@media (min-width: ${WIDE}px) {`);
+    expect(styles).toContain(`@media (max-width: ${WIDE - 1}px) {`);
+    expect(readFileSync(join(__dirname, '../../stage/src/StageView.tsx'), 'utf8')).toContain(`const WIDE = ${WIDE};`);
+    // A larger word in a text doesn't push its line away from the others.
+    expect(/^\.big \{[^}]*line-height: 0;/m.test(styles)).toBe(true);
   });
 
   test('CHAP-20 a page carries its title, its picture and its public addresses', () => {

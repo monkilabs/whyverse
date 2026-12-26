@@ -207,8 +207,8 @@ const DISTANT = specks({ count: 700, make: (random) => ({ at: [bell(random) * 1.
 const scenes: Scenes = {
   through: { Thing: together(BODY, RAIN, HIT), radius: 1, room: 0.93, from: [0.25, 0.05, 1] },
   sun: { Thing: together(OPEN_SUN, RAYS), radius: 1, room: 1.05, from: [0.3, 0.22, 1] },
-  change: { Thing: together(STRANDS, TRAVELLER), radius: 1.1, room: 1.05, from: [0.38, 0.3, 1] },
-  ice: { Thing: together(CABLES, SENSORS, TRACK, Station), radius: 1, room: 0.9, from: [0.35, 0.36, 1] },
+  change: { Thing: together(STRANDS, TRAVELLER), radius: 1.1, room: 1.09, from: [0.38, 0.3, 1] },
+  ice: { Thing: together(CABLES, SENSORS, TRACK, Station), radius: 1, room: 0.9, middle: [0, 0.12], from: [0.35, 0.36, 1] },
   far: { Thing: together(DISTANT, galaxy({ arms: 2, twist: 3.1, radius: 0.92, stars: 1, spin: 0.25, tilt: [0.16, 0, -0.2] }), blackHole({ radius: 0.012, diskAmount: 0.6 }), JETS, SENT, CORE), radius: 1, room: 0.86, from: [0.2, 0.42, 1] },
 };
 

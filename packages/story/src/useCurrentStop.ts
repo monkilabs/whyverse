@@ -9,7 +9,7 @@ export function stopAt<Id extends string>(sections: readonly { id: Id; top: numb
 }
 
 /** From this width on, the words stand on both sides of the picture. The style sheet has the same number. */
-export const WIDE = 900;
+export const WIDE = 1200;
 
 /** Where people read. */
 const readingLine = () => innerHeight * 0.5;

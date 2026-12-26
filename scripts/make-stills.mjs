@@ -42,7 +42,8 @@ const browser = await chromium.launch({
   args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'],
 });
 const SIZE = 720;
-const WIDE = { width: 1600, height: 1000 };
+/** Narrower than the layout with words beside the picture: there the picture is dimmed where the words stand. */
+const WIDE = { width: 1190, height: 1000 };
 
 /** Without motion a scene shows one moment, always the same one. So it is done as soon as it stops changing. */
 async function settled(page, options) {
@@ -75,7 +76,8 @@ const around = async (page, width, height) => {
 
 // The words and buttons over the picture stay out of it. So do the masks at its edge.
 const BARE = '.toy, .rail, .motion, .site-header, .home-hero-text, .stop > *, .opening > * { visibility: hidden !important; } .stage { mask: none !important; }';
-const SQUARE = `.voyage { --high: ${SIZE}px !important; } .home-hero .stage { inset: 0 !important; width: ${SIZE}px; height: ${SIZE}px; }`;
+const sized = ({ width, height }) => `.voyage { --high: ${height}px !important; --edge: 0px !important; } .home-hero .stage { inset: 0 !important; width: ${width}px; height: ${height}px; }`;
+const SQUARE = sized({ width: SIZE, height: SIZE });
 
 async function open(page, path, css) {
   await page.goto(`${at}${path}`);
@@ -101,7 +103,7 @@ for (const chapter of chapters.filter((name) => !only || name === only)) {
   const cover = COVERS[site][chapter];
   if (!cover) throw new Error(`Say in COVERS which stop stands for ${chapter}`);
   await page.setViewportSize(WIDE);
-  await open(page, `/${chapter}/`, BARE);
+  await open(page, `/${chapter}/`, BARE + sized(WIDE));
   await go(page, cover[0]);
   if (cover[1] !== undefined) await page.locator('.toy input[type="range"]').fill(String(cover[1]), { force: true });
   await save(await settled(page, await around(page, 990, 660)), `${chapter}/cover`, 1200, 800, 78);
@@ -111,7 +113,7 @@ if (!only || only === 'home') {
   await open(page, '/', BARE + SQUARE);
   await save(await settled(page, await square(page)), 'home/cover', SIZE, SIZE, 74);
   await page.setViewportSize(WIDE);
-  await open(page, '/', BARE);
+  await open(page, '/', BARE + sized(WIDE));
   await save(await settled(page, await around(page, 1080, 810)), 'home/door', 1200, 900, 80);
 }
 await browser.close();

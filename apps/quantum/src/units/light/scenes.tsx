@@ -115,9 +115,9 @@ const FLASH = volume({
 
 const scenes: Scenes = {
   drops: { Thing: Lamp, radius: 1, room: 0.94, from: [-0.34, 0.24, 0.9] },
-  energy: { Thing: together(PHOTON, ELECTRON, HIT), radius: 1, room: 1.02, from: [-0.3, 0.26, 0.92] },
+  energy: { Thing: together(PHOTON, ELECTRON, HIT), radius: 1, room: 1.1, middle: [0.15, 0], from: [-0.3, 0.26, 0.92] },
   ladder: { Thing: together(FLASH, RINGS, MARKS, CENTRE, LIGHT_IN), radius: 1, room: 0.82, from: [0, 0, 1] },
-  laser: { Thing: Laser, radius: 1, room: 0.96, from: [0.36, 0.3, 0.88] },
+  laser: { Thing: Laser, radius: 1, room: 1.04, middle: [0, -0.05], from: [0.36, 0.3, 0.88] },
 };
 
 export default scenes;

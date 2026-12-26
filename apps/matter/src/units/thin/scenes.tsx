@@ -106,7 +106,7 @@ const CAT = carved({
 const WINDOW = net({ ...honeycomb(0.80), size: 0.046, tone: '#94c9c2', bend: 'vec3 bend(vec3 p, float layer) { vShade = 0.9; float w = 0.02 * sin(p.x * 5.0 + time * 1.2) + 0.015 * sin(p.z * 6.0 - time); return vec3(w, p.z, p.x); }' });
 const BEAMS = threads({
   count: 90, points: 8, width: 0.0075, strength: 1.6, colour: '#ffe9b8', through: true,
-  path: `vec3 path(float s, float id) { float turn = luck.x * 6.2832, r = 0.42 * sqrt(luck.y), x = (fract(luck.z + time * 0.30) - 0.5) * 3.2 + (s - 0.5) * 0.55; vTint.a = sin(s * 3.14159) * smoothstep(1.35, 0.9, abs(x)) * (x > 0.0 ? 0.62 : 0.70); return vec3(x, cos(turn) * r + 0.10, sin(turn) * r); }`,
+  path: `vec3 path(float s, float id) { float turn = luck.x * 6.2832, r = 0.42 * sqrt(luck.y), x = (fract(luck.z + time * 0.30) - 0.5) * 3.2 + (s - 0.5) * 0.55; vTint.a = sin(s * 3.14159) * smoothstep(1.12, 0.75, abs(x)) * (x > 0.0 ? 0.62 : 0.70); return vec3(x, cos(turn) * r + 0.10, sin(turn) * r); }`,
 });
 const HELIUM = specks({
   count: 150, solid: true, shine: 1,
@@ -115,7 +115,7 @@ const HELIUM = specks({
     float throw_ = poked < 7.0 ? poked : -9.0, t = throw_ - p.x * 3.4; vec2 hit = p.yz * 0.62;
     // A straight way in, and a mirror's way out.
     float x = t < 1.0 ? -1.5 + t * 1.45 : -0.05 - (t - 1.0) * 1.05; vec2 off = (t - 1.0) * vec2(0.45 * p.z + 0.2, 0.5 * p.y);
-    float shown_ = step(0.0, t) * smoothstep(0.0, 0.15, t) * smoothstep(2.5, 1.9, t); grow = shown_; vTint.a = shown_;
+    float shown_ = step(0.0, t) * smoothstep(0.3, 0.5, t) * smoothstep(2.0, 1.5, t); grow = shown_; vTint.a = shown_;
     return vec3(x, hit + (t < 1.0 ? off * 0.6 : off));
   }`,
 });
@@ -124,8 +124,8 @@ const RINGS = card({
 });
 
 const scenes: Scenes = {
-  pencil: { Thing: together(PENCIL, TAPE), radius: 1, room: 1.04, from: [0.25, 0.32, 1] },
-  net: { Thing: together(HAMMOCK, ROPES, CAT), radius: 1, room: 1.14, from: [0.25, 0.42, 1] },
+  pencil: { Thing: together(PENCIL, TAPE), radius: 1, room: 1.07, middle: [0.11, -0.12], from: [0.25, 0.32, 1] },
+  net: { Thing: together(HAMMOCK, ROPES, CAT), radius: 1, room: 1.46, middle: [-0.23, 0.28], from: [0.25, 0.42, 1] },
   clear: { Thing: together(WINDOW, BEAMS, HELIUM, RINGS), radius: 1, room: 0.96, from: [-0.85, 0.22, 1] },
 };
 

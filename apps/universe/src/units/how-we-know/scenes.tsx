@@ -83,12 +83,12 @@ const ARRIVAL = threads({
 });
 
 const scenes: Scenes = {
-  prism: { Thing: together(Prism), radius: 1, room: 1.06, from: [-0.12, 0.34, 0.94] },
+  prism: { Thing: together(Prism), radius: 1, room: 1.17, middle: [0.05, 0], from: [-0.12, 0.34, 0.94] },
   lines: {
     Thing: together(BAND, star({ radius: 0.3, colours: ['#7a2a02', '#ffb24a', '#fff0c4'], glow: ['#ffcf8a', '#ffe9cf'], reach: 1.7, activity: 0.3 })),
     radius: 1, room: 1, from: [0, 0, 1],
   },
-  shift: { Thing: together(TUNNEL, WAVE), radius: 1, room: 0.9, from: [-0.42, 0.26, 0.87] },
+  shift: { Thing: together(TUNNEL, WAVE), radius: 1, room: 1.04, middle: [-0.15, 0], from: [-0.42, 0.26, 0.87] },
   mirror: { Thing: Webb, radius: 1, room: 0.9, from: [0.42, 0.24, 0.9] },
   past: {
     Thing: beside(
@@ -96,7 +96,7 @@ const scenes: Scenes = {
       planet({ map: 'earth', home: true, relief: 2.4, radius: 0.24, at: [0.85, -0.3, 0.2], tilt: 23, start: -2.6, air: { colour: '#5aa9ff', amount: 1 }, light: [-0.95, 0.35, 0.35] }),
       held(NEWS), held(ARRIVAL),
     ),
-    radius: 1, room: 1.12, from: [0, 0.08, 1],
+    radius: 1, room: 1.12, middle: [-0.13, 0.17], from: [0, 0.08, 1],
   },
 };
 
