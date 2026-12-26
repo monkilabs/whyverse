@@ -11,7 +11,7 @@ import { Finish } from './Finish';
 import { Light } from './Light';
 import { createPace } from './pace';
 import { clamp, ease, LIGHT, LONGEST_STEP, randomFrom, usePixelRatio, useShader } from './shader';
-import { START } from './types';
+import { flickerOf, skyAt } from './sky';
 import { isUpright, widen } from './wide';
 import type { Backdrop, Controls, SceneDef, Scenes, Vec3 } from './types';
 
@@ -443,26 +443,27 @@ function Stars({ controls }: { controls: RefObject<Controls> }) {
     const count = data.length / 3;
     const places = new Float32Array(count * 3);
     const look = new Float32Array(count * 2);
+    const flicker = new Float32Array(count * 2);
+    const random = randomFrom(31);
     for (let i = 0; i < count; i++) {
+      flicker.set(flickerOf(random), i * 2);
       const longitude = (data[i * 3]! / 65535) * Math.PI * 2;
       const latitude = (data[i * 3 + 1]! / 65535 - 0.5) * Math.PI;
       places.set([Math.cos(latitude) * Math.cos(longitude) * 4000, Math.sin(latitude) * 4000, Math.cos(latitude) * Math.sin(longitude) * 4000], i * 3);
       look.set([(data[i * 3 + 2]! >> 8) / 255, (data[i * 3 + 2]! & 255) / 255], i * 2);
     }
-    return new BufferGeometry().setAttribute('position', new BufferAttribute(places, 3)).setAttribute('look', new BufferAttribute(look, 2));
+    return new BufferGeometry().setAttribute('position', new BufferAttribute(places, 3)).setAttribute('look', new BufferAttribute(look, 2)).setAttribute('flicker', new BufferAttribute(flicker, 2));
   }, [file]);
   const shader = useShader(
     {
       vertexShader: /* glsl */ `
-        attribute vec2 look; uniform float pixelRatio, time; varying vec2 vLook; varying float vBright;
+        attribute vec2 look, flicker; uniform float pixelRatio, seconds; varying vec2 vLook; varying float vBright;
         void main() {
           vLook = look;
-          // About every third star flickers, each at its own pace. The others keep still.
-          float luck = fract(sin(dot(position, vec3(0.0129, 0.0782, 0.0377))) * 43758.5453), own = fract(luck * 57.0);
-          float flicker = step(0.64, luck) * smoothstep(0.0, 3.0, time) * 0.5 * (sin(time * (1.2 + 2.0 * own) + luck * 90.0) + sin(time * (3.0 + 2.6 * own) + own * 50.0));
-          vBright = 1.0 + 0.7 * flicker;
+          float now = step(0.01, flicker.x) * smoothstep(0.0, 3.0, seconds) * 0.5 * (sin(seconds * flicker.x + flicker.y) + sin(seconds * flicker.x * 1.83 + flicker.y * 3.0));
+          vBright = 1.0 + 0.7 * now;
           gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
-          gl_PointSize = (1.35 + 2.6 * look.x) * (1.0 + 0.22 * flicker) * pixelRatio;
+          gl_PointSize = (1.35 + 2.6 * look.x) * (1.0 + 0.22 * now) * pixelRatio;
         }`,
       fragmentShader: /* glsl */ `
         varying vec2 vLook; varying float vBright;
@@ -472,9 +473,9 @@ function Stars({ controls }: { controls: RefObject<Controls> }) {
           #include <colorspace_fragment>
         }`,
     },
-    { pixelRatio, time: 0 },
+    { pixelRatio, seconds: 0 },
     (uniforms) => {
-      uniforms['time']!.value = controls.current.time - START;
+      uniforms['seconds']!.value = skyAt(controls.current.time).seconds;
     },
     LIGHT,
   );
@@ -482,7 +483,7 @@ function Stars({ controls }: { controls: RefObject<Controls> }) {
   useFrame(({ camera }) => {
     if (!sky.current) return;
     sky.current.position.copy(camera.position);
-    sky.current.rotation.y = 0.4 + (controls.current.time - START) * 0.0022;
+    sky.current.rotation.y = 0.4 + skyAt(controls.current.time).turned;
   });
   return (
     // The band of the Milky Way crosses the screen at a slant.
