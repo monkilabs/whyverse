@@ -214,12 +214,12 @@ const FADING = specks({
 });
 
 const scenes: Scenes = {
-  bang: { Thing: together(FIRE, BURST, FLASH), radius: 1, room: 0.98 },
-  soup: { Thing: together(HEAT, SOUP, NUCLEI), radius: 1, room: 1 },
+  bang: { Thing: together(FIRE, BURST, FLASH), radius: 1, room: 1.01 },
+  soup: { Thing: together(HEAT, SOUP, NUCLEI), radius: 1, room: 1.14 },
   glow: { Thing: SKYBALL, radius: 1, room: 1 },
   dawn: { Thing: together(GAS, FIRST), radius: 1, room: 0.98, from: [0, 0, 1] },
-  far: { Thing: together(TUNNEL, MOM), radius: 1, room: 1.34, from: [0, 0, 1] },
-  end: { Thing: together(HAZE, FADING), radius: 1, room: 0.74, from: [0, 0.62, 0.85] },
+  far: { Thing: together(TUNNEL, MOM), radius: 1, room: 1.47, from: [0, 0, 1] },
+  end: { Thing: together(HAZE, FADING), radius: 1, room: 0.86, middle: [-0.07, -0.1], from: [0, 0.62, 0.85] },
 };
 
 export default scenes;

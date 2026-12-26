@@ -109,10 +109,10 @@ const JUMPS = threads({
 });
 
 const scenes: Scenes = {
-  wall: { Thing: together(Wall, WAVE), radius: 1, room: 0.94, from: [-0.45, 0.24, 0.86] },
-  sun: { Thing: together(PLASMA, FIELD, PROTONS), radius: 1, room: 0.86, from: [0, 0.12, 1] },
-  needle: { Thing: together(Needle, JUMPS), radius: 1, room: 0.88, from: [0.35, 0.36, 0.86] },
-  hand: { Thing: Chip, radius: 1, room: 0.86, from: [0.32, 0.72, 0.62] },
+  wall: { Thing: together(Wall, WAVE), radius: 1, room: 1.13, middle: [-0.09, -0.05], from: [-0.45, 0.24, 0.86] },
+  sun: { Thing: together(PLASMA, FIELD, PROTONS), radius: 1, room: 0.93, from: [0, 0.12, 1] },
+  needle: { Thing: together(Needle, JUMPS), radius: 1, room: 0.94, from: [0.35, 0.36, 0.86] },
+  hand: { Thing: Chip, radius: 1, room: 0.99, middle: [-0.06, -0.18], from: [0.32, 0.72, 0.62] },
 };
 
 export default scenes;

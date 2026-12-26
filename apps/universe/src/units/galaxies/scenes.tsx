@@ -33,7 +33,7 @@ const MORPH = specks({
       vec3 egg = vec3(cos(a) * sqrt(1.0 - up * up), up * 0.72, sin(a) * sqrt(1.0 - up * up)) * r;
       vec3 q = p * vec3(1.0, 9.0, 1.0);
       vTint.a *= mix(1.0, 0.42, smoothstep(0.25, 0.0, abs(dial - 0.5)));
-      vec3 torn = q + (vec3(noise(q * 2.2), noise(q * 2.2 + 9.0), noise(q * 2.2 + 21.0)) - 0.5) * vec3(1.6, 0.9, 1.6) + vec3(0.25, 0.0, -0.1) * noise(q * 5.0);
+      vec3 torn = q + (vec3(noise(q * 2.2), noise(q * 2.2 + 9.0), noise(q * 2.2 + 21.0)) - 0.5) * vec3(1.1, 0.7, 1.1) + vec3(0.12, 0.0, -0.1) * noise(q * 5.0);
       torn = mix(torn, torn * 0.55 + vec3(0.3, 0.1, 0.1), step(0.72, luck(4.0)));
       vTint.rgb = mix(vTint.rgb, vec3(1.0, 0.66, 0.34) * (0.6 + 0.6 * luck(5.0)), ball);
       vTint.rgb = mix(vTint.rgb, mix(vec3(0.4, 0.62, 1.0), vec3(1.0, 0.35, 0.6), step(0.86, luck(6.0))), mess * 0.8);
@@ -162,11 +162,11 @@ const SWARM = specks({
 });
 
 const scenes: Scenes = {
-  milky: { Thing: together(MILKY, HERE), radius: 1, room: 0.74, from: [0.05, 0.75, 0.8] },
-  shapes: { Thing: together(BALL, WHIRL, TORN, MORPH), radius: 1, room: 0.76, from: [0, 0.6, 0.85] },
-  meet: { Thing: together(Meeting), radius: 1, room: 0.92, from: [0, 0.3, 1] },
-  deep: { Thing: DEEP, radius: 1.2, room: 0.95 },
-  dots: { Thing: together(DOTS, GUESSES, SWARM), radius: 1, room: 1.02, from: [0, 0.12, 1] },
+  milky: { Thing: together(MILKY, HERE), radius: 1, room: 0.8, middle: [0, -0.06], from: [0.05, 0.75, 0.8] },
+  shapes: { Thing: together(BALL, WHIRL, TORN, MORPH), radius: 1, room: 0.97, middle: [0, -0.06], from: [0, 0.6, 0.85] },
+  meet: { Thing: together(Meeting), radius: 1, room: 0.95, middle: [0, 0.08], from: [0, 0.3, 1] },
+  deep: { Thing: DEEP, radius: 1.2, room: 1.01 },
+  dots: { Thing: together(DOTS, GUESSES, SWARM), radius: 1, room: 1.12, from: [0, 0.12, 1] },
 };
 
 export default scenes;

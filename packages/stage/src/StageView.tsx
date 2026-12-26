@@ -4,7 +4,7 @@ import { Suspense, useEffect, useLayoutEffect, useMemo, useRef, useState, type R
 import { Canvas, useFrame, useLoader, useThree } from '@react-three/fiber';
 import {
   BackSide, BufferAttribute, BufferGeometry, Color, DataTexture, FileLoader, LinearFilter, MirroredRepeatWrapping,
-  NoToneMapping, RGFormat, Vector3, type Group, type ShaderMaterial, type WebGLRenderTarget,
+  NoToneMapping, PerspectiveCamera, RGFormat, Vector3, type Group, type ShaderMaterial, type WebGLRenderTarget,
 } from 'three';
 import { files } from './files';
 import { Finish } from './Finish';
@@ -14,7 +14,9 @@ import { clamp, ease, LIGHT, LONGEST_STEP, randomFrom, usePixelRatio, useShader 
 import type { Backdrop, Controls, SceneDef, Scenes, Vec3 } from './types';
 
 /** From this width on, the words stand on both sides. The style sheet has the same number. */
-const WIDE = 900;
+const WIDE = 1200;
+/** On such a screen the middle of the picture is this share of the height above the middle: its buttons stand below it. The style sheet has it as `--mid`. */
+const LIFT = 0.05;
 const FIELD_OF_VIEW = 35;
 /** In seconds. */
 const LONGEST_FLIGHT = 3.4;
@@ -34,13 +36,20 @@ export function placesOf(scenes: Scenes): Record<string, Vec3> {
   );
 }
 
+/** How much of the height a thing fills. */
+const shareOf = (aspect: number, wide: boolean) => (wide ? Math.min(0.62, aspect * 0.38) : Math.min(0.66, aspect * 0.7));
+
 /** Where the camera stands to show a thing on a screen of this shape. */
-export function viewOf({ radius, room = 1, from = FROM }: SceneDef, at: Vec3, width: number, height: number): { camera: Vec3; target: Vec3 } {
+export function viewOf({ radius, room = 1, from = FROM, middle = [0, 0] }: SceneDef, at: Vec3, width: number, height: number, wide = width >= WIDE): { camera: Vec3; target: Vec3 } {
   const aspect = width / height;
-  const share = width >= WIDE ? Math.min(0.62, aspect * 0.38) : Math.min(0.66, aspect * 0.7);
+  const share = shareOf(aspect, wide);
   const distance = (radius * room) / (share * Math.tan((FIELD_OF_VIEW * Math.PI) / 360));
-  const length = Math.hypot(...from);
-  return { camera: [0, 1, 2].map((i) => (at[i] ?? 0) + ((from[i] ?? 0) / length) * distance) as Vec3, target: at };
+  // Not every thing has its middle at its origin. The camera looks at the middle, from the same side.
+  const [x, y, z] = from;
+  const [length, flat] = [Math.hypot(x, y, z), Math.hypot(x, z)];
+  const [right, up] = [[z / flat, 0, -x / flat], [(-x * y) / (flat * length), flat / length, (-y * z) / (flat * length)]] as const;
+  const target = at.map((each, i) => each + (middle[0] * right[i]! + middle[1] * up[i]!) * radius) as Vec3;
+  return { camera: target.map((each, i) => each + (from[i]! / length) * distance) as Vec3, target };
 }
 
 export interface StageViewProps {
@@ -87,7 +96,7 @@ export function StageView({ scenes, backdrop, stop, moving, awake, controls, onR
       <Pilot def={current} at={places[stop] ?? [0, 0, 0]} stop={stop} awake={awake} controls={controls} />
       <Sky colours={current.sky ?? ['#0a3a45', '#031a22']} controls={controls} />
       <Light at={places[stop] ?? [0, 0, 0]} radius={current.radius} />
-      <Finish />
+      <Lens />
       <Suspense fallback={null}>
         {backdrop === 'stars' ? <Stars /> : <Motes controls={controls} />}
       </Suspense>
@@ -107,6 +116,12 @@ export function StageView({ scenes, backdrop, stop, moving, awake, controls, onR
         })}
     </Canvas>
   );
+}
+
+/** The last step of each frame. It knows whether words stand beside the picture. */
+function Lens() {
+  const { width, height } = useThree((state) => state.size);
+  return <Finish beside={innerWidth >= WIDE ? { radius: shareOf(width / height, true) / 2, middle: 0.5 + LIFT } : undefined} />;
 }
 
 /** Prepares the programs of a new scene while nobody waits for it, so that the flight there doesn't stutter. */
@@ -186,9 +201,15 @@ function Pilot({ def, at, stop, awake, controls }: { def: SceneDef; at: Vec3; st
   const dust = useRef<ShaderMaterial>(null);
 
   const view = useMemo(() => {
-    const { camera: eye, target: to } = viewOf(def, at, size.width, size.height);
+    const { camera: eye, target: to } = viewOf(def, at, size.width, size.height, innerWidth >= WIDE);
     return { camera: new Vector3(...eye), target: new Vector3(...to) };
   }, [def, at, size.width, size.height]);
+
+  useLayoutEffect(() => {
+    if (!(camera instanceof PerspectiveCamera)) return;
+    if (innerWidth >= WIDE) camera.setViewOffset(size.width, size.height, 0, size.height * LIFT, size.width, size.height);
+    else camera.clearViewOffset();
+  }, [camera, size.width, size.height]);
 
   // A flight that nobody sees the start of would only be in the way.
   const wasAwake = useRef(awake);

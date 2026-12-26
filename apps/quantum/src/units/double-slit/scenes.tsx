@@ -107,10 +107,10 @@ const scenes: Scenes = {
           return 0.052 * (sin(a * 30.0 - time * 5.0) / (0.7 + a) + sin(b * 30.0 - time * 5.0) / (0.7 + b)) + 0.003 * sin(p.y * 47.0 + p.x * 31.0 + time * 2.0);
         }`,
     })),
-    radius: 1, room: 0.86, from: [-0.34, 0.62, 0.72],
+    radius: 1, room: 0.98, middle: [0, -0.21], from: [-0.34, 0.62, 0.72],
   },
-  single: { Thing: together(wave(false), Bench(false), dots(false)), radius: 1, room: 1.16, from: [-0.8, 0.46, 0.84] },
-  peek: { Thing: together(wave(true), Bench(true), dots(true)), radius: 1, room: 1.16, from: [-0.8, 0.46, 0.84] },
+  single: { Thing: together(wave(false), Bench(false), dots(false)), radius: 1, room: 1.21, middle: [0.03, -0.12], from: [-0.8, 0.46, 0.84] },
+  peek: { Thing: together(wave(true), Bench(true), dots(true)), radius: 1, room: 1.21, middle: [0.03, -0.12], from: [-0.8, 0.46, 0.84] },
   large: { Thing: together(LUMP, TWO_WAYS), radius: 1, room: 0.84 },
 };
 

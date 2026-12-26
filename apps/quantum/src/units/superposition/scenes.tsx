@@ -36,7 +36,7 @@ const scenes: Scenes = {
           return (a * one + b * two) * 0.07 * smoothstep(1.05, 0.5, length(p)) + 0.0025 * sin(p.x * 41.0 + p.y * 23.0 + time);
         }`,
     }),
-    radius: 1, room: 0.84, from: [0.1, 0.52, 0.85],
+    radius: 1, room: 0.95, middle: [0, -0.08], from: [0.1, 0.52, 0.85],
   },
   cat: { Thing: Box, radius: 1, room: 0.98, from: [-0.36, 0.24, 0.9] },
 };

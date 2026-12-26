@@ -77,9 +77,9 @@ const DUST = specks({ count: 60, make: (random) => ({ at: [bell(random) * 0.8, b
 
 const scenes: Scenes = {
   between: { Thing: together(SILICON, BONDS, PAIRS, TRAIL, STRAY), radius: 1, room: 0.86, from: [0.18, 0.12, 1] },
-  gate: { Thing: Tap, radius: 1, room: 0.94, from: [0.25, 0.3, 1] },
-  chip: { Thing: City, radius: 1, room: 0.74, from: [0.5, 0.52, 0.8] },
-  first: { Thing: together(FirstOne, SIGNAL, SPARK, DUST), radius: 1, room: 0.98, from: [0.18, 0.2, 1] },
+  gate: { Thing: Tap, radius: 1, room: 1, middle: [-0.04, -0.11], from: [0.25, 0.3, 1] },
+  chip: { Thing: City, radius: 1, room: 0.97, middle: [-0.14, -0.1], from: [0.5, 0.52, 0.8] },
+  first: { Thing: together(FirstOne, SIGNAL, SPARK, DUST), radius: 1, room: 0.98, middle: [-0.07, 0.29], from: [0.18, 0.2, 1] },
 };
 
 export default scenes;

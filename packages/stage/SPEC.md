@@ -21,6 +21,7 @@ The picture that a chapter moves through: a 3D scene for each stop. It is there 
 - STAGE-6  Without motion, a press shows at once what the press does, as it looks 1.5 seconds later with motion. It stays until the visitor goes to another stop. What only whirls is turned on by a part of a turn with each press.
 - STAGE-7  A drag turns everything at a stop as one, however many parts it is made of. What is nearest to us follows the hand. Only where a star in the picture lights the others does each turn in its own place, so that the light goes on coming from the star.
 - STAGE-8  What nobody sees isn't drawn: a picture outside the window, or one that the page says is covered. When the stop changes in the meantime, the next picture is simply there. The camera flies only when the visitor sees where it starts.
+- STAGE-9  Where words stand beside the picture, a thing stays within 1.1 of its radius to each side, so that it doesn't reach them (`room` and `middle` of a scene). Light and stars may go farther: there they are held down to a dim glow, on which words can be read. The middle of what one sees is where the page puts the middle of the picture, a little above the middle of the window, because buttons stand below it.
 
 ## Not covered
 

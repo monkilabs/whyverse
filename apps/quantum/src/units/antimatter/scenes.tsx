@@ -188,9 +188,9 @@ const AWAY = threads({
 });
 
 const scenes: Scenes = {
-  twin: { Thing: together(Chamber, PASSERS, DROPS, SOURCE), radius: 1, room: 0.96, from: [-0.3, 0.12, 1] },
+  twin: { Thing: together(Chamber, PASSERS, DROPS, SOURCE), radius: 1, room: 0.98, from: [-0.3, 0.12, 1] },
   meet: { Thing: together(HALOS, TWINS, FLASHES, BANG), radius: 1, room: 0.78, from: [0, 0.34, 1] },
-  left: { Thing: together(CROWD, SPARKS), radius: 1, room: 0.88 },
+  left: { Thing: together(CROWD, SPARKS), radius: 1, room: 0.94 },
   trap: { Thing: together(Bottle, HOVER, ENDS), radius: 1, room: 0.88, from: [0.35, 0.3, 1] },
   higgs: { Thing: together(WEAVE, CLOUD, NUCLEUS, AWAY), radius: 1, room: 1, from: [0.4, 0.3, 1] },
 };

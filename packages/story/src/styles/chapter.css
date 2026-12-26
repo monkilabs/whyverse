@@ -45,7 +45,7 @@
 /* The words. */
 .opening, .stop { position: relative; z-index: 1; padding-inline: var(--side); scroll-margin-top: var(--bar); }
 .opening { display: grid; align-content: start; gap: 1.25rem; }
-.opening h1 { font-size: clamp(3.25rem, min(15vw, 26svh), 9.5rem); line-height: 0.92; letter-spacing: -0.04em; }
+.opening h1 { --most: min(15vw, 26svh); line-height: 0.92; letter-spacing: -0.035em; }
 .opening p { font-family: var(--serif); font-weight: 300; font-size: 1.4375rem; line-height: 1.35; max-width: 30rem; margin-bottom: 1.5rem; }
 
 .onward { gap: 0.6rem; }
@@ -53,14 +53,15 @@
 
 .stop { display: grid; gap: 1.75rem; }
 .stop-main, .stop-more { display: grid; gap: 1.75rem; justify-items: start; align-content: start; }
-/* A name is as large as its longest word allows. `--letter` is how wide a letter is. */
-.stop h2 { --letter: 0.5; --room: calc(100vw - 2 * var(--side)); --most: min(17vw, 26svh); --tall: 46vw; font-size: min(var(--most), var(--tall) / var(--lines), var(--room) / (var(--letters) * var(--letter))); line-height: 0.92; letter-spacing: -0.035em; }
+/* A name is as large as its longest word and the number of its lines allow (shapeOf in Chapter.tsx). So it never runs out of its column. */
+.opening h1, .stop h2 { --room: calc(100vw - 2 * var(--side)); --tall: 60vw; font-size: min(var(--most), var(--tall) / var(--lines), 0.97 * var(--room) / var(--widest)); }
+.stop h2 { --most: min(17vw, 26svh); --tall: 46vw; line-height: 0.92; letter-spacing: -0.035em; }
 /* Large letters have air before them. Without it, they begin where the small ones below do. */
 .opening h1, .stop h2, .game-head h2 { margin-left: -0.035em; }
 .tagline { margin-top: 0.8rem; font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 1.4375rem; line-height: 1.2; color: var(--mint); }
 
-/* Weights and sizes do the work, with one colour to help: mint is what matters. */
-.big { font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 1.55em; line-height: 0.95; letter-spacing: -0.02em; color: var(--mint); }
+/* Weights and sizes do the work, with one colour to help: mint is what matters. A larger word has no line height of its own, so that all lines of a text are equally far apart. */
+.big { font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 1.22em; line-height: 0; letter-spacing: -0.015em; color: var(--mint); }
 .in-red { color: var(--copper); }
 .in-blue { color: var(--mint); }
 .glow { font-weight: 600; color: var(--mint); }
@@ -72,7 +73,7 @@
 
 .piece { max-width: 27rem; overflow-wrap: break-word; }
 .plain { font-size: 1.0625rem; }
-.shout { font-family: var(--serif); font-weight: 300; font-size: clamp(1.625rem, 6.4vw, 2rem); line-height: 1.16; letter-spacing: -0.015em; }
+.shout { font-family: var(--serif); font-weight: 300; font-size: clamp(1.625rem, 6.4vw, 2rem); line-height: 1.22; letter-spacing: -0.015em; }
 .shout .glow { font-weight: 600; }
 .note { font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 1.3125rem; line-height: 1.3; color: var(--sand); }
 .note .hand, .note .big { font-style: normal; }
@@ -93,7 +94,7 @@
 /* A question. The answer opens under it. A plus says so, and becomes a minus. */
 .question summary { display: flex; align-items: center; gap: 0.9rem; min-height: 2.75rem; padding-block: 0.4rem; cursor: pointer; list-style: none; }
 .question summary::-webkit-details-marker { display: none; }
-.question-front { font-family: var(--serif); font-weight: 300; font-size: 1.375rem; line-height: 1.25; color: var(--amber); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+.question-front { font-family: var(--serif); font-weight: 300; font-size: 1.375rem; line-height: 1.25; color: var(--amber); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; text-wrap: balance; }
 .question-front .glow, .question-front .big, .question-front .hand { color: inherit; }
 .question summary:hover .question-front { text-decoration-thickness: 2px; }
 .question summary::after, .pin summary::before { content: ""; flex: none; width: 1.75rem; height: 1.75rem; border: 1px solid var(--amber); border-radius: 50%; background: linear-gradient(var(--amber) 0 0) center / 0.8rem 1.5px no-repeat, linear-gradient(var(--amber) 0 0) center / 1.5px 0.8rem no-repeat; transition: background-size 0.25s, background-color 0.2s; }
@@ -103,6 +104,7 @@
 
 /* A few steps, one after the other. */
 .arc-badges:empty { display: none; }
+.badge ~ .steps { margin-top: 0.5rem; }
 .steps { display: grid; gap: 0.65rem; counter-reset: step; }
 .steps li { counter-increment: step; display: grid; grid-template-columns: 1.6rem 1fr; gap: 0.6rem; align-items: baseline; }
 .steps li::before { content: counter(step); font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 1.625rem; line-height: 1; color: var(--mint); font-variant-numeric: lining-nums; }
@@ -158,7 +160,7 @@
 
 /* The minigame. It covers the scene, which then stops drawing. */
 .game { position: relative; z-index: 6; padding: 5rem var(--side) 3rem; scroll-margin-top: var(--bar); background: var(--raised); }
-.game > * { max-width: 76rem; }
+.game > * { max-width: 82rem; }
 .game-head { display: grid; gap: 1rem; margin-bottom: 2.5rem; }
 .game-head h2 { font-size: clamp(2.75rem, 8vw, 6rem); letter-spacing: -0.04em; }
 .game-head p { font-family: var(--serif); font-weight: 300; font-size: 1.375rem; line-height: 1.35; max-width: 42rem; }
@@ -171,7 +173,7 @@
 .chapter-honest { max-width: 44rem; color: var(--muted); font-size: 0.9375rem; }
 
 /* On a phone each stop first leaves the picture free. Then its words come up on a ground of their own and cover the whole screen. */
-@media (max-width: 899px) {
+@media (max-width: 1199px) {
   .opening, .stop { padding-top: var(--high); }
   /* Long enough to hide the whole picture before the next one comes in. */
   .opening, .stop { min-height: calc(var(--high) + 100svh - var(--top)); padding-bottom: 4.5rem; pointer-events: none; }
@@ -196,9 +198,34 @@
   .stop-know > .sources { max-width: none; }
 }
 
-@media (min-width: 900px) {
-  .voyage { --high: calc(100svh - var(--top)); --edge: 0rem; --foot: 1.5rem; --r: min(0.31 * var(--high), 19vw); --third: calc(2 * var(--r) + 1rem); }
+/* A tablet: the picture above, and the words below it in two columns. */
+@media (min-width: 640px) and (max-width: 1199px) {
+  .opening, .stop { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 3rem; }
+  .stop-main, .stop-more { grid-template-columns: minmax(0, 1fr); container-type: inline-size; }
+  .stop-foot { grid-column: 1 / -1; }
+  .pin, .question { max-width: none; width: 100%; }
+  .number-value { font-size: clamp(2.5rem, 19cqi, 4.5rem); }
+  .opening h1, .stop h2 { --room: calc((100vw - 2 * var(--side) - 3rem) / 2); --most: min(8.5vw, 14svh); }
+  .opening h1 { --most: min(9.5vw, 16svh); }
+  .stop-foot, .pins { width: 100%; }
+  .pins { align-self: end; }
+}
+
+@media (min-width: 1200px) {
+  .voyage {
+    --high: calc(100svh - var(--top)); --edge: 0rem; --foot: 1.5rem;
+    --r: min(0.31 * var(--high), 19vw);
+    /* The middle of the picture. A little above the middle of the window, because its buttons stand below it (LIFT in StageView.tsx). */
+    --mid: calc(0.45 * var(--high));
+    /* Between the picture and the words there is always this much air. Nothing solid in a picture reaches into it. */
+    --air: 2.75rem;
+    /* Both columns are equally wide, and each stands at its edge of the page. So the picture has the same room on both sides. */
+    --column: min(27rem, 50vw - var(--side) - var(--r) - var(--air));
+    /* From the middle of the picture to the words. */
+    --words: calc(50vw - var(--side) - var(--column));
+  }
   .voyage-scene .stage { mask-image: none; }
+  .voyage-scene .stage-still { top: var(--mid); }
 
   .toy { inset-inline: calc(50% - 13rem); }
 
@@ -208,52 +235,73 @@
   /* The buttons of the picture lie over the words' empty middle. */
   .toy { z-index: 2; }
 
-  .opening, .stop { grid-template-columns: minmax(0, 1fr) var(--third) minmax(0, 1fr); }
-  .opening { align-content: center; align-items: center; padding-block: 3rem; }
-  .opening h1 { font-size: clamp(3.5rem, 8vw, 9.5rem); }
+  .opening, .stop { grid-template-columns: var(--column) minmax(0, 1fr) var(--column); }
+  /* Its words are level with the middle of the picture. */
+  .opening { align-content: center; align-items: center; padding-block: 2rem calc(2rem + 2 * (0.5 * var(--high) - var(--mid))); }
+  .opening h1 { --room: var(--column); --most: min(6.2vw, 12svh, 8rem); --tall: 56svh; }
   .opening > div { grid-column: 3; }
 
-  .stop { grid-template-rows: minmax(0, 1fr) auto; gap: 0; padding-block: 2.25rem var(--foot); }
+  .stop { grid-template-rows: minmax(0, 1fr) auto; gap: 1.25rem 0; padding-block: 2rem var(--foot); }
   .stop-main { grid-column: 1; }
   .stop-more { grid-column: 3; }
   .stop[data-turned] .stop-main { grid-column: 3; }
   .stop[data-turned] .stop-more { grid-column: 1; }
-  .stop-main, .stop-more { grid-row: 1; grid-template-columns: minmax(0, 1fr); align-content: space-evenly; gap: 0.9rem; container-type: inline-size; }
+  /* The first lines of both columns are level, and so are the last ones. On a tall window they stay near the picture. */
+  .stop-main, .stop-more { grid-row: 1; grid-template-columns: minmax(0, 1fr); align-self: center; align-content: space-between; gap: 1rem; height: 100%; min-height: min-content; max-height: calc(2.75 * var(--r)); container-type: inline-size; }
   .stop-foot { grid-column: 1 / -1; grid-row: 2; align-items: end; }
   .stop-know { max-width: calc(50vw - var(--side) - 12rem); }
+  .stop-know > .sources[open] { z-index: 7; }
   .stop-know > .sources[open] .sources-list { position: absolute; bottom: 100%; width: 28rem; padding: 1rem 1.25rem; background: var(--raised); box-shadow: 0 0 0 1px var(--line); }
 
-  .stop h2 { --room: calc((100vw - 2 * var(--side) - 4rem - 2 * var(--r)) / 2); --most: min(9vw, 17svh); --tall: 30svh; }
+  /* All names have one size, but for those with a very long word. */
+  .stop h2 { --room: var(--column); --most: min(5.4vw, 10.5svh, 7rem); --tall: 30svh; }
 
   /* All words on one side begin on one line. */
-  .stop-main > *, .stop-more > * { max-width: min(100%, 26rem); }
-  .stop-heading { max-width: none; }
-  .stop-main, .stop[data-turned] .stop-more { padding-inline: 0 1.75rem; }
-  .stop-more, .stop[data-turned] .stop-main { padding-inline: 1.75rem 0; }
+  .stop-main > *, .stop-more > * { max-width: none; }
 
   .stop :is(.plain, .number, .shout, .why, .note, .aside, .tagline, .question, h2) { text-shadow: 0 0 1rem var(--ink), 0 0 0.3rem var(--ink); }
-  .shout { font-size: clamp(1.4375rem, 2vw, 2.125rem); }
+  .shout { font-size: clamp(1.375rem, min(1.9vw, 3.5svh), 2.125rem); }
   /* As large as the column allows for about ten letters. */
-  .number-value { font-size: clamp(2.25rem, min(5.4vw, 19cqi), 6rem); }
+  .number-value { font-size: clamp(2.25rem, min(5vw, 9svh, 19cqi), 6rem); }
+
+  /* The sign of a question stands where the words begin, as that of a pin does, however long the question is. */
+  .question summary { flex-direction: row-reverse; justify-content: flex-end; align-items: start; }
+  .question-back { padding-left: 2.65rem; }
 
   /* The line along the picture's edge. */
   .arc { display: contents; }
-  .arc-badges { position: absolute; z-index: 3; left: 50%; top: calc(var(--high) / 2 - var(--r) * 1.3); translate: -50% 0; }
+  .arc-badges { position: absolute; z-index: 3; left: 50%; top: calc(var(--mid) - var(--r) * 1.3); translate: -50% 0; }
   .arc-line { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-  .arc-picture { position: absolute; display: block; pointer-events: none; top: calc(var(--high) / 2 - var(--box) / 2); left: 50%; width: var(--box); height: var(--box); translate: -50% 0; --box: calc(var(--r) * 10 / 3); overflow: visible; }
+  .arc-picture { position: absolute; display: block; pointer-events: none; top: calc(var(--mid) - var(--box) / 2); left: 50%; width: var(--box); height: var(--box); translate: -50% 0; --box: calc(var(--r) * 10 / 3); overflow: visible; }
   .arc-picture text { fill: var(--sand); font-family: var(--serif); font-style: italic; font-weight: 300; letter-spacing: 0.01em; paint-order: stroke; stroke: rgb(0 18 25 / 0.7); stroke-width: 5px; stroke-linejoin: round; }
 
-  /* Pins sit on the picture, with their names beside them. */
+  /* Pins sit on the picture. Their names run towards its middle, never out to the words. */
   .pins { display: block; }
-  .pin { position: absolute; z-index: 3; left: calc(50% + var(--x) * var(--r)); top: calc(var(--high) / 2 + var(--y) * var(--r)); translate: -0.875rem -1.375rem; max-width: none; }
+  .pin { position: absolute; z-index: 3; left: calc(50% + var(--x) * var(--r)); top: calc(var(--mid) + var(--y) * var(--r)); translate: -0.875rem -1.375rem; max-width: none; }
   .pin[open] { z-index: 6; }
-  .pin-name { white-space: nowrap; text-shadow: 0 0 0.6rem var(--ink), 0 0 0.25rem var(--ink), 0 0 0.15rem var(--ink); }
+  .pin-name { white-space: nowrap; padding: 0.1rem 0.5rem 0.2rem; background: color-mix(in srgb, var(--ink) 72%, transparent); }
+  .pin summary { gap: 0.25rem; }
   .pin-text { position: absolute; width: 18rem; margin-top: 0; padding: 0.9rem 1.1rem 1rem; background: var(--raised); box-shadow: 0 0 0 1px var(--line); }
   .pin[data-to="left"] { left: auto; right: calc(50% - var(--x) * var(--r)); translate: 0.875rem -1.375rem; }
   .pin[data-to="left"] summary { flex-direction: row-reverse; }
   .pin[data-to="left"] .pin-text { right: 0; }
+  /* Below the middle there is no room under it. */
+  .pin[data-low] .pin-text { bottom: calc(100% + 0.25rem); }
 
   .stop:not([data-current]) .pin { visibility: hidden; }
+}
+
+/* A low window, as on a small laptop: smaller letters, so that a stop still fits into it. */
+@media (min-width: 1200px) and (max-height: 779px) {
+  .stop { gap: 0.9rem 0; padding-top: 1.25rem; }
+  .stop-main, .stop-more { gap: 0.7rem; }
+  .stop :is(.why > p, .plain, .number, .aside, .warn, .steps, .question-back) { font-size: 0.9375rem; line-height: 1.45; }
+  .stop .badge { font-size: 0.75rem; }
+  .why-title, .question-front { font-size: 1.25rem; }
+  .question summary { min-height: 2.25rem; }
+  .tagline { margin-top: 0.4rem; font-size: 1.1875rem; }
+  .warn { padding: 0.7rem 1rem 0.8rem; }
+  .warn-title { font-size: 1.125rem; }
 }
 
 /* Only for visitors who like motion, and only once the page can move things. */
@@ -271,7 +319,7 @@
   @keyframes appear { from { opacity: 0; translate: 0 -0.4rem; } }
 }
 
-@media (min-width: 900px) and (prefers-reduced-motion: no-preference) {
+@media (min-width: 1200px) and (prefers-reduced-motion: no-preference) {
   /* The words of a stop appear with its picture, and leave with it. */
   .voyage[data-moving="true"] :is(.stop-main > *, .stop-more > *, .stop-foot) { transition: opacity 0.6s var(--calm) var(--late, 0s); }
   .stop-main > :nth-child(2), .stop-more > :nth-child(1) { --late: 0.08s; }

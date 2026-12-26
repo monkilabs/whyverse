@@ -103,10 +103,10 @@ const TRACK = threads({
 const FIELD = specks({ count: 5200, make: (random) => ({ at: [bell(random) * 1.2, bell(random) * 0.75, -2.5 + random()], colour: pick(random, ['#cfe6ee', '#ffffff', '#ffd9ac']), size: 0.008 + random() ** 8 * 0.055, strength: 0.9 }) });
 
 const scenes: Scenes = {
-  hole: { Thing: blackHole({ radius: 0.19 }), radius: 1.35, room: 1.06, from: [0, 0.13, 1] },
-  fall: { Thing: blackHole({ radius: 0.19, disk: ['#fff0d8', '#e8862e'], diskAmount: 0.75 }), radius: 1.35, room: 1.06, from: [-0.25, 0.42, 1] },
+  hole: { Thing: blackHole({ radius: 0.19 }), radius: 1.35, room: 1.14, from: [0, 0.13, 1] },
+  fall: { Thing: blackHole({ radius: 0.19, disk: ['#fff0d8', '#e8862e'], diskAmount: 0.75 }), radius: 1.35, room: 1.24, from: [-0.25, 0.42, 1] },
   calm: { Thing: together(WAYS, PLANETS, SUN, SWAP), radius: 1, room: 1, from: [0.1, 0.5, 0.9] },
-  heart: { Thing: together(CROWD, GLOW, TRACKS, RACERS), radius: 1, room: 0.95 },
+  heart: { Thing: together(CROWD, GLOW, TRACKS, RACERS), radius: 1, room: 1.06 },
   photo: { Thing: RING, radius: 1, room: 0.95 },
   asleep: { Thing: together(FIELD, blackHole({ radius: 0.085, diskAmount: 0, haze: '#0a3a48' }), TRACK, PARTNER), radius: 1, room: 1.14, from: [0, 0.4, 0.92] },
 };

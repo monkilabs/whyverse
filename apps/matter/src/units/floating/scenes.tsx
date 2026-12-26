@@ -65,9 +65,9 @@ const SNOW = specks({ count: 90, make: (random) => ({ at: [bell(random) * 0.6, b
 
 const scenes: Scenes = {
   zero: { Thing: together(Ring, CURRENT), radius: 1, room: 0.86, from: [0.1, 0.62, 1] },
-  pairs: { Thing: together(ATOMS, BOND, TWO), radius: 1, room: 1.06, from: [0.25, 0.24, 1] },
-  float: { Thing: together(Levitation, FOG, SNOW), radius: 1, room: 0.86, from: [0.2, 0.26, 1] },
-  race: { Thing: Race, radius: 1, room: 1.04, from: [0.2, 0.22, 1] },
+  pairs: { Thing: together(ATOMS, BOND, TWO), radius: 1, room: 1.09, from: [0.25, 0.24, 1] },
+  float: { Thing: together(Levitation, FOG, SNOW), radius: 1, room: 0.89, middle: [0, -0.07], from: [0.2, 0.26, 1] },
+  race: { Thing: Race, radius: 1, room: 1.04, middle: [0.1, 0.05], from: [0.2, 0.22, 1] },
 };
 
 export default scenes;

@@ -103,7 +103,7 @@
       "front": "Co je tahle záře?",
       "back": "<glow>Koróna</glow>, vnější vzduch Slunce. Má až 2 miliony °C, mnohem víc než povrch pod ní. Proč? Na to lidé pořád hledají odpověď."
     },
-    "mercury-temperature": "Ve dne se zem rozpálí až na <big>430 °C</big>. V noci vychladne na <glow>−180 °C</glow>, protože tu není skoro žádný vzduch, který by teplo udržel.",
+    "mercury-temperature": "Ve dne se zem rozpálí až na <big>430 °C</big>. V noci vychladne na <big>−180 °C</big>, protože tu není skoro žádný vzduch, který by teplo udržel.",
     "mercury-why": {
       "title": "Proč je tam den delší než rok?",
       "text": "Merkur se otáčí pomalu, jednou za 59 dní. Přitom letí kolem Slunce a celý oběh stihne za 88 dní. Když se jednou otočí, Slunce nad ním ještě není: planeta se mezitím posunula a <glow>musí se dotáčet</glow>. Poledne je znovu až po třech otočkách a dvou obězích. To trvá 176 dní."

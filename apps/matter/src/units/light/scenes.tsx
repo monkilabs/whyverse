@@ -42,10 +42,10 @@ const PHOTONS = threads({
 const SHINE = card({ size: 1.3, at: [0, 0.05, 0], paint: `${ON} vec4 paint(vec2 p) { float r = length(p * vec2(0.8, 1.3)); return vec4(vec3(0.25, 0.65, 1.0) * exp(-r * 3.2) * (0.12 + 0.55 * on_()) * smoothstep(1.0, 0.6, length(p)), 1.0); }` });
 
 const scenes: Scenes = {
-  led: { Thing: together(Diode, HOLES, DROP, PHOTONS, SHINE), radius: 1, room: 0.94, from: [0.25, 0.22, 1] },
-  white: { Thing: Lamps, radius: 1, room: 0.98, from: [0.12, 0.1, 1] },
-  eye: { Thing: Sensor, radius: 1, room: 0.9, from: [0.3, 0.42, 1] },
-  fibre: { Thing: Fibre, radius: 1, room: 1.16, from: [0.12, 0.2, 1] },
+  led: { Thing: together(Diode, HOLES, DROP, PHOTONS, SHINE), radius: 1, room: 0.99, middle: [-0.09, 0.26], from: [0.25, 0.22, 1] },
+  white: { Thing: Lamps, radius: 1, room: 0.98, middle: [-0.12, 0.09], from: [0.12, 0.1, 1] },
+  eye: { Thing: Sensor, radius: 1, room: 1.06, from: [0.3, 0.42, 1] },
+  fibre: { Thing: Fibre, radius: 1, room: 1.45, from: [0.12, 0.2, 1] },
 };
 
 export default scenes;

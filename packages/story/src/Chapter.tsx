@@ -72,7 +72,7 @@ export function Chapter({ site, story, load, Game, next }: ChapterProps) {
         </button>
 
         <header className="opening">
-          <h1>{text('title')}</h1>
+          <h1 style={shapeOf(text('title'))}>{text('title')}</h1>
           <div>
             <p>{text('intro')}</p>
             <a href={`#${ids[0]}`} className="button button-quiet onward">{t('start')}</a>
@@ -111,14 +111,23 @@ export function Chapter({ site, story, load, Game, next }: ChapterProps) {
   );
 }
 
+/** How wide a letter of our large type is, in its own size (Spectral, extra light). Accents don't matter. */
+const LETTERS: [RegExp, number][] = [[/[ijl.,!’\s]/, 0.25], [/[frt-]/, 0.32], [/[acesvxyz?]/, 0.43], [/[mwMW]/, 0.83], [/[A-Z]/, 0.68]];
+const widthOf = (word: string) =>
+  Array.from(word.normalize('NFD').replace(/\p{M}/gu, '')).reduce((sum, letter) => sum + (LETTERS.find(([kind]) => kind.test(letter))?.[1] ?? 0.51), 0);
+/** So much of a name fits on one line when it is as large as it may be. */
+const LINE = 5;
+
 /** The style sheet makes a name as large as its longest word allows, and as the number of its lines does. */
 function shapeOf(name: string) {
   // A no-break space keeps its neighbours on one line, so they count as one word.
-  const words = name.split(/[ \n]+/);
-  const letters = Math.max(3, ...words.map((word) => word.length));
-  // Short words share a line.
-  const lines = Math.max(1, Math.ceil(name.length / (letters + 2)));
-  return { '--letters': letters, '--lines': lines } as CSSProperties;
+  const words = name.split(/[ \n]+/).map(widthOf);
+  const widest = Math.max(1.5, ...words);
+  const lines = words.reduce<number[]>((all, width) => {
+    const longer = (all.at(-1) ?? Infinity) + widthOf(' ') + width;
+    return longer <= Math.max(LINE, widest) ? [...all.slice(0, -1), longer] : [...all, width];
+  }, []).length;
+  return { '--widest': widest.toFixed(2), '--lines': lines } as CSSProperties;
 }
 
 function StopView({ stop, current, number, after }: { stop: Stop; current: boolean; number: number; after: string }) {

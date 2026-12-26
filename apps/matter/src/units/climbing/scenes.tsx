@@ -98,9 +98,9 @@ const DOTS = specks({
 });
 
 const scenes: Scenes = {
-  cup: { Thing: together(Cup, POOL, BUBBLES, FILM, DROPS), radius: 1, room: 0.82, from: [0.12, 0.2, 1] },
-  leak: { Thing: together(Plug, UPPER, GRAINS, THROUGH, RAIN, LOWER), radius: 1, room: 0.96, from: [0.12, 0.14, 1] },
-  whirl: { Thing: Tub, radius: 1, room: 0.9, from: [0.2, 0.6, 1] },
+  cup: { Thing: together(Cup, POOL, BUBBLES, FILM, DROPS), radius: 1, room: 0.82, middle: [0, 0.16], from: [0.12, 0.2, 1] },
+  leak: { Thing: together(Plug, UPPER, GRAINS, THROUGH, RAIN, LOWER), radius: 1, room: 0.96, middle: [0.1, -0.08], from: [0.12, 0.14, 1] },
+  whirl: { Thing: Tub, radius: 1, room: 0.9, middle: [0, -0.25], from: [0.2, 0.6, 1] },
   wave: { Thing: together(WAVES, DOTS), radius: 1, room: 0.95 },
 };
 

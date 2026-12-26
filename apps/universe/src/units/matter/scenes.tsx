@@ -71,14 +71,14 @@ const RAISINS = specks({
   count: 260, spin: 0.35, paint: GALAXIES,
   make: (random) => { const [x, y, z] = inBall(random, 0.36); return { at: [x, y, z], colour: pick(random, ['#9fd8e8', '#ffd09a', '#cfeaf0', '#ff9f6a']), size: 0.12 + random() ** 2 * 0.16, strength: 1.2 }; },
   // What moves away faster looks redder.
-  move: 'vec3 move(vec3 p) { float s = mix(0.3, 1.25, dial * dial * 0.4 + dial * 0.6); vTint.rgb = mix(vTint.rgb, vTint.rgb * vec3(1.15, 0.42, 0.24), smoothstep(0.45, 1.25, length(p) * s)); vTint.a *= mix(0.10, 0.62, dial); return p * s * (1.0 + 0.004 * sin(time)); }',
+  move: 'vec3 move(vec3 p) { float s = mix(0.3, 1.05, dial * dial * 0.4 + dial * 0.6); vTint.rgb = mix(vTint.rgb, vTint.rgb * vec3(1.15, 0.42, 0.24), smoothstep(0.45, 1.25, length(p) * s)); vTint.a *= mix(0.10, 0.62, dial); return p * s * (1.0 + 0.004 * sin(time)); }',
 });
 /** The net of space between them. */
 const SPACE = threads({
   count: 3 * 36, points: 40, width: 0.0028, strength: 1.1, spin: 0.35, colour: '#94d2bd',
   path: /* glsl */ `
     vec3 path(float s, float id) {
-      float s_ = mix(0.3, 1.25, dial * dial * 0.4 + dial * 0.6), way = floor(id / 36.0), k = mod(id, 36.0);
+      float s_ = mix(0.3, 1.05, dial * dial * 0.4 + dial * 0.6), way = floor(id / 36.0), k = mod(id, 36.0);
       vec2 at = (vec2(mod(k, 6.0), floor(k / 6.0)) - 2.5) * 0.36;
       float along = s * 2.0 - 1.0;
       vec3 q = way < 1.0 ? vec3(along, at) : way < 2.0 ? vec3(at.x, along, at.y) : vec3(at, along);
@@ -114,7 +114,7 @@ const MAP = specks({
 const scenes: Scenes = {
   share: { Thing: HUNDRED, radius: 1.05, room: 1.0, from: [0, 0.12, 1] },
   dark: { Thing: together(HALO, GALAXY), radius: 1, room: 0.9, from: [0.1, 0.5, 0.86] },
-  web: { Thing: WEB, radius: 1, room: 0.94 },
+  web: { Thing: WEB, radius: 1, room: 0.97 },
   push: { Thing: together(SPACE, RAISINS), radius: 1, room: 1.0 },
   doubt: { Thing: MAP, radius: 1, room: 0.98, from: [0, 0.8, 0.62] },
 };

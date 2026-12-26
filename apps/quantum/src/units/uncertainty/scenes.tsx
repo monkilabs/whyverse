@@ -138,7 +138,7 @@ const CHANCE = volume({
 const scenes: Scenes = {
   trade: { Thing: together(SPREAD, SPEEDS), radius: 1, room: 0.86 },
   photo: { Thing: SHOT, radius: 1, room: 1.04, from: [0, 0, 1] },
-  jail: { Thing: together(CHANCE, PRISONER, Cage), radius: 1, room: 0.94, from: [0.5, 0.32, 0.8] },
+  jail: { Thing: together(CHANCE, PRISONER, Cage), radius: 1, room: 0.96, from: [0.5, 0.32, 0.8] },
 };
 
 export default scenes;

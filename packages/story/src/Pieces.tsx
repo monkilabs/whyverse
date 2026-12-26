@@ -71,7 +71,7 @@ export function PieceView({ piece }: { piece: Piece }) {
     case 'pin': {
       const [x, y] = spot ?? [0, 0];
       return (
-        <details className="pin" style={{ '--x': x, '--y': y } as CSSProperties} data-to={x > 0 ? 'right' : 'left'}>
+        <details className="pin" style={{ '--x': x, '--y': y } as CSSProperties} data-to={x > 0 ? 'left' : 'right'} data-low={y > 0 || undefined}>
           <summary><span className="pin-name">{text('front')}</span></summary>
           <p className="pin-text">{badges}{text('back')}</p>
         </details>
