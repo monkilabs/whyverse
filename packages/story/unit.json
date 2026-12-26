@@ -1,6 +1,6 @@
 {
   "id": "story.chapter",
-  "spec": "sha256:f8f302431479cfa6",
+  "spec": "sha256:ea9a5d8c16953b64",
   "built": {
     "model": "claude-opus-5-6",
     "tool": "Claude",
@@ -17,7 +17,7 @@
     "structure": null,
     "rebuild": null
   },
-  "code": "sha256:a66fe32329ebf33f",
+  "code": "sha256:bf0d2d3ae1d9ddbc",
   "changed": {
     "model": "claude-opus-5-6",
     "tool": "Claude",

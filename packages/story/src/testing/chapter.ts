@@ -33,6 +33,8 @@ const TOY_TEXTS: Record<NonNullable<Stop['toy']>['kind'], readonly string[]> = {
   dial: ['label', 'low', 'middle', 'high'],
 };
 
+const WIDE_TEXTS = ['label', 'says', 'near', 'far'];
+
 type Entry = string | Texts | undefined;
 
 const at = (texts: Entry, ...path: string[]) =>
@@ -93,8 +95,9 @@ export function checkChapter(story: Story, catalogs: Record<Locale, Texts>): str
     ]),
 
     ...languages.flatMap(([language, texts]) => [
-      ...story.stops.flatMap(({ id, toy }) =>
-        [['name'], ['tagline'], ...(toy ? TOY_TEXTS[toy.kind].map((key) => ['toy', key]) : [])]
+      ...story.stops.flatMap(({ id, toy, pieces }) =>
+        [['name'], ['tagline'], ...(toy ? TOY_TEXTS[toy.kind].map((key) => ['toy', key]) : []),
+          ...(pieces.some(({ wide }) => wide) ? WIDE_TEXTS.map((key) => ['wide', key]) : [])]
           .filter((path) => typeof at(texts, 'stops', id, ...path) !== 'string')
           .map((path) => `${language}: stop ${id} has no ${path.join('.')}`)),
       ...shapes

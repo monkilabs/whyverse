@@ -9,6 +9,7 @@ interface Options {
   open?: boolean;
   found?: string;
   spot?: [number, number];
+  wide?: true;
 }
 
 /** Makes facts, pieces and details whose sources were all read on the same day, such as `2026-12-23`. */
@@ -25,6 +26,7 @@ export function checkedOn(checked: string) {
     style,
     side,
     ...(options.spot && { spot: options.spot }),
+    ...(options.wide && { wide: options.wide }),
     ...(options.found && { found: options.found }),
   });
   /** One of the facts that a stop keeps for whoever wants more. */

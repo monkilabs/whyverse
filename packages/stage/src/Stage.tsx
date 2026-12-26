@@ -1,7 +1,7 @@
 'use client';
 
 import { Component, lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type PointerEvent, type ReactNode } from 'react';
-import type { Controls, StageProps } from './types';
+import { START, type Controls, type StageProps } from './types';
 
 /** Whatever breaks in the 3D part, the still picture stays. */
 class KeepStill extends Component<{ onError(): void; children: ReactNode }, { failed: boolean }> {
@@ -29,15 +29,13 @@ function canDraw3D(): boolean {
 /** Seconds since a press that never came. */
 const UNTOUCHED = 1e6;
 const HALFWAY = 1.5;
-/** The clock starts here: at 0 many things have not begun yet, and a scene that stands still shows just this moment. */
-const START = 11;
 
 /** A finger or a mouse that moved less than this has pressed, not dragged. */
 const PRESS_PIXELS = 6;
 
-export function Stage({ load, stop, moving, covered = false, label, still, dial = 0.5, pokes = 0, onPoke }: StageProps) {
+export function Stage({ load, stop, moving, covered = false, label, still, dial = 0.5, pokes = 0, onPoke, wide = false, onDrawn }: StageProps) {
   const frame = useRef<HTMLDivElement>(null);
-  const controls = useRef<Controls>({ moving, time: START, turned: 0, dragged: 0, pointer: { x: 0, y: 0 }, pokes, poked: UNTOUCHED, dial });
+  const controls = useRef<Controls>({ moving, time: START, turned: 0, dragged: 0, pointer: { x: 0, y: 0 }, pokes, poked: UNTOUCHED, dial, wide: 0, widens: false });
   const draw = useRef<() => void>(() => undefined);
   const [mode, setMode] = useState<'still' | 'loading' | '3d'>('still');
   /** The stop whose thing has been drawn. It lags behind `stop` while the next one loads. */
@@ -67,8 +65,11 @@ export function Stage({ load, stop, moving, covered = false, label, still, dial 
       // Without motion a press shows the middle of what would happen. It stays, as the words beside it do.
       now.poked = moving ? 0 : HALFWAY;
     }
+    now.widens = wide;
+    // Without motion there is no way there. And nobody sees the way back of a picture that is covered.
+    if (!moving || (covered && !wide)) now.wide = wide ? 1 : 0;
     draw.current();
-  }, [moving, dial, pokes, stop]);
+  }, [moving, covered, dial, pokes, stop, wide]);
 
   // A new stop starts untouched.
   useEffect(() => {
@@ -89,6 +90,8 @@ export function Stage({ load, stop, moving, covered = false, label, still, dial 
     addEventListener('pointermove', look, { passive: true });
     return () => removeEventListener('pointermove', look);
   }, []);
+
+  useEffect(() => onDrawn?.(mode === '3d'), [mode, onDrawn]);
 
   const giveUp = useCallback(() => setMode('still'), []);
   const ready = useCallback((shown: string) => {

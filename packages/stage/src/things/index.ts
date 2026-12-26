@@ -15,4 +15,5 @@ export { volume } from './volume';
 export { star } from './star';
 export { clamp, ease, LIGHT, LONGEST_STEP, randomFrom, useShader } from '../shader';
 export { GALAXIES, GRAIN, NOISE, PACKET, SOLID, WORLD_VERTEX, WORLDS, CARD_VERTEX } from '../glsl';
+export { isUpright } from '../wide';
 export { grainPicture, useGrain } from '../grain';

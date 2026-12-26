@@ -40,6 +40,14 @@ export interface PlanetLook {
   lamp?: boolean;
 }
 
+/** In a wide view the light comes more from the front. Seen from the middle of a long line, a planet at its end would turn its night side to us. */
+const WIDE_LIGHT = new Vector3(-0.35, 0.3, 0.9);
+
+/** The clouds of the Earth are a layer of their own. It is much higher than the real one, or nobody could see that it is above the ground. */
+const CLOUDS = 1.022;
+/** How far the wind has taken them, in the map's own measure. The shadows below go with them. */
+const WIND = 'vec2(time * 0.0012, 0.0)';
+
 /** Without motion there is no whirl to see, only where it ends: a press turns the planet on by this much, in radians. */
 const TURNED_ON = 2;
 
@@ -54,7 +62,7 @@ const PAINT = {
 
 export function planet(look: PlanetLook) {
   const { radius, map, tilt = 0, spin = 1, start = 0, air, rings, press = 'whirl', at = [0, 0, 0], ground } = look;
-  const sunlight = look.light ? new Vector3(...look.light).normalize() : SUNLIGHT;
+  const from = look.light ? new Vector3(...look.light).normalize() : SUNLIGHT;
   // Tips the axis to the right, and a little towards us.
   const lean = new Euler(rings ? 0.26 : 0.08, 0, (-tilt * Math.PI) / 180);
   const Dust = press === 'shatter' ? ringPieces(radius) : null;
@@ -62,11 +70,14 @@ export function planet(look: PlanetLook) {
   return function Planet(props: ThingProps) {
     const { controls, current } = props;
     const centre = useMemo(() => new Vector3(props.at[0] + at[0], props.at[1] + at[1], props.at[2] + at[2]), [props.at]);
+    // Every part of the planet reads this one.
+    const sunlight = useMemo(() => from.clone(), []);
     const axis = useRef<Group>(null);
     const whirl = useRef<Group>(null);
     const seen = useRef<number>(undefined);
     useFrame((_, delta) => {
-      const { poked, pokes, moving } = controls.current;
+      const { poked, pokes, moving, wide } = controls.current;
+      sunlight.copy(from).lerp(WIDE_LIGHT, wide).normalize();
       const strength = current ? pulse(poked, 0.5, 1.4, 2.4) : 0;
       if (press === 'whirl' && whirl.current) {
         if (moving) whirl.current.rotation.y += strength * Math.min(delta, LONGEST_STEP) * 5;
@@ -81,7 +92,10 @@ export function planet(look: PlanetLook) {
           <Turning controls={controls} current={current} spin={spin} start={start} flipped={tilt > 90}>
             <group ref={whirl}>
               {map ? (
-                <Mapped look={look} map={map} centre={centre} lean={lean} sunlight={sunlight} {...props} />
+                <>
+                  <Mapped look={look} map={map} centre={centre} lean={lean} sunlight={sunlight} {...props} />
+                  {look.home && <Clouds look={look} sunlight={sunlight} {...props} />}
+                </>
               ) : (
                 ground && <Painted look={look} ground={ground} sunlight={sunlight} {...props} />
               )}
@@ -96,6 +110,15 @@ export function planet(look: PlanetLook) {
   };
 }
 
+const AXIS_VERTEX = WORLD_VERTEX.replace('varying vec2 vUv;', 'varying vec2 vUv; varying vec3 vAxis;').replace('vUv = uv;', 'vUv = uv; vAxis = normalize(mat3(modelMatrix) * vec3(0.0, 1.0, 0.0));');
+/** Which way on the map leads towards something far away, and how far one step of a planet's radius goes there. */
+const TOWARDS = /* glsl */ `
+  vec2 towards(vec3 what, vec3 up, vec3 axis) {
+    vec3 east = cross(axis, up);
+    float narrow = max(length(east), 0.05);
+    vec3 along = what - up * dot(what, up);
+    return vec2(dot(along, east / narrow) / (6.2832 * narrow), dot(along, cross(up, east / narrow)) / 3.1416);
+  }`;
 const LIT = /* glsl */ `
   float edge = pow(1.0 - max(dot(normal, toEye), 0.0), 3.0);
   vec3 glow = air * airAmount * edge * (smoothstep(-0.15, 0.7, day) * lamp + (1.0 - lamp) * 0.12);
@@ -131,11 +154,12 @@ function Mapped({ look, map: name, centre, lean, sunlight, ...props }: MappedPro
   const night = useMap(look.home ? 'night' : name);
   const material = useShader(
     {
-      vertexShader: WORLD_VERTEX.replace('varying vec2 vUv;', 'varying vec2 vUv; varying vec3 vAxis;').replace('vUv = uv;', 'vUv = uv; vAxis = normalize(mat3(modelMatrix) * vec3(0.0, 1.0, 0.0));'),
+      vertexShader: AXIS_VERTEX,
       fragmentShader: /* glsl */ `
         uniform sampler2D map, extra, night; uniform float ringAmount, relief, flows, home, pale; uniform vec2 ringSize; uniform vec3 axis, centre;
         varying vec3 vAxis;
         ${COMMON}
+        ${TOWARDS}
         float heightAt(vec2 at) { return home > 0.5 ? texture2D(extra, at).r : dot(texture2D(map, at).rgb, vec3(0.34)); }
         void main() {
           ${START}
@@ -153,7 +177,7 @@ function Mapped({ look, map: name, centre, lean, sunlight, ...props }: MappedPro
           vec3 colour = texture2D(map, at).rgb;
           colour = mix(colour, vec3(dot(colour, vec3(0.3, 0.55, 0.15))) * vec3(1.2, 0.98, 0.76), pale);
           if (flows > 0.0) colour *= 1.0 + flows * (0.16 * noise(vec3(p.x, p.y * 9.0, p.z) * 13.0 + time * 0.03) - 0.08);
-          float cloud = 0.0, wet = 0.0;
+          float wet = 0.0;
           if (relief > 0.0) {
             vec3 north = normalize(vAxis - normal * dot(vAxis, normal)), east = cross(vAxis, normal);
             vec2 d = vec2(1.0 / 1600.0, 1.0 / 800.0);
@@ -168,17 +192,16 @@ function Mapped({ look, map: name, centre, lean, sunlight, ...props }: MappedPro
           }
           vec3 more = vec3(0.0);
           if (home > 0.5) {
-            vec2 drift = vec2(time * 0.0012, 0.0);
+            vec3 up_ = normalize(vNormalW);
             wet = smoothstep(0.62, 0.30, texture2D(extra, at).g);
-            float sunny = dot(normalize(vNormalW), sunlight);
-            cloud = smoothstep(0.10, 0.82, texture2D(extra, at - drift).b);
-            // The shadow a cloud throws lies a little beside it.
-            float shade = smoothstep(0.14, 0.9, texture2D(extra, at - drift + vec2(0.0022, -0.0016)).b);
-            colour = mix(colour * (1.0 - 0.42 * shade), vec3(0.93, 0.95, 0.97), cloud * 0.94);
-            light = mix(light, pow(clamp(sunny * 1.04 + 0.03, 0.0, 1.0), 0.9) * 1.25, max(cloud, wet));
+            float sunny = dot(up_, sunlight);
+            // From here towards the Sun: a cloud on that way throws its shadow on this spot. The lower the Sun, the longer the shadow.
+            float shade = smoothstep(0.16, 0.72, texture2D(extra, at - ${WIND} + towards(sunlight, up_, vAxis) * ${(CLOUDS - 1).toFixed(3)} / max(sunny, 0.22)).b);
+            colour *= 1.0 - 0.72 * shade;
+            light = mix(light, pow(clamp(sunny * 1.04 + 0.03, 0.0, 1.0), 0.9) * 1.25, wet);
             vec3 half_ = normalize(sunlight + toEye);
-            more += vec3(1.0, 0.86, 0.66) * pow(max(dot(normalize(vNormalW), half_), 0.0), 120.0) * wet * (1.0 - cloud) * 0.9;
-            more += vec3(1.0, 0.66, 0.30) * pow(texture2D(night, at).r, 1.4) * smoothstep(0.10, -0.14, sunny) * (1.0 - cloud * 0.8) * 2.2;
+            more += vec3(1.0, 0.86, 0.66) * pow(max(dot(normalize(vNormalW), half_), 0.0), 120.0) * wet * (1.0 - shade) * 0.9;
+            more += vec3(1.0, 0.66, 0.30) * pow(texture2D(night, at).r, 1.4) * smoothstep(0.10, -0.14, sunny) * 2.2;
           }
           // Walk from here towards the Sun. If that crosses the rings, they shade this spot.
           if (ringAmount > 0.0) {
@@ -247,6 +270,51 @@ function Painted({ look, ground, sunlight, ...props }: ThingProps & { look: Plan
   return (
     <mesh material={material}>
       <sphereGeometry args={[look.radius, 160, 96]} />
+    </mesh>
+  );
+}
+
+/** Clouds with a bright and a dark side, above the ground: they move against it, and at the planet's edge one sees them from the side. */
+function Clouds({ look, sunlight, controls }: ThingProps & { look: PlanetLook; sunlight: Vector3 }) {
+  const map = useMap('relief', true);
+  const material = useShader(
+    {
+      vertexShader: AXIS_VERTEX,
+      fragmentShader: /* glsl */ `
+        uniform sampler2D map; uniform vec3 sunlight, air; uniform float time;
+        varying vec3 vNormalW, vWorld, vLocal, vAxis; varying vec2 vUv;
+        ${NOISE}
+        ${TOWARDS}
+        void main() {
+          vec3 normal = normalize(vNormalW);
+          float facing = dot(normal, normalize(cameraPosition - vWorld)), day = dot(normal, sunlight);
+          vec2 at = vUv - ${WIND};
+          // Wisps that are finer than the map. Seen from far away they would only flicker.
+          vec3 p = normalize(vLocal);
+          float near_ = 1.0 - smoothstep(0.004, 0.02, length(fwidth(p)));
+          float here = texture2D(map, at).b;
+          float thick = here + ((fbm(p * 30.0) - 0.47) * 0.62 + (fbm(p * 84.0) - 0.47) * 0.44) * near_ * smoothstep(0.03, 0.35, here);
+          float cover = smoothstep(0.17, 0.66, thick);
+          // A cloud that is thicker towards the Sun stands in this one's light. Where it gets thinner, the light falls on its flank.
+          float before = texture2D(map, at + towards(sunlight, normal, vAxis) * 0.016).b;
+          float flank = clamp((here - before) * 2.4 + (thick - here) * 0.9, -0.55, 0.35);
+          float light = pow(clamp(day * 1.04 + 0.03, 0.0, 1.0), 0.9) * 1.25 * (1.0 + flank) + 0.006;
+          // Low light is red.
+          vec3 colour = mix(vec3(0.93, 0.95, 0.97), vec3(1.0, 0.60, 0.40), 0.6 * exp(-pow((day - 0.05) * 7.0, 2.0)));
+          vec3 haze = air * pow(1.0 - max(facing, 0.0), 3.0) * smoothstep(-0.15, 0.7, day);
+          gl_FragColor = vec4(colour * light + haze, cover * 0.96 * smoothstep(0.02, 0.24, facing));
+          #include <colorspace_fragment>
+        }`,
+    },
+    { map, sunlight, air: new Color(look.air?.colour ?? '#000'), time: 0 },
+    (uniforms) => {
+      uniforms['time']!.value = controls.current.time;
+    },
+    { transparent: true, depthWrite: false },
+  );
+  return (
+    <mesh material={material}>
+      <sphereGeometry args={[look.radius * CLOUDS, 160, 96]} />
     </mesh>
   );
 }

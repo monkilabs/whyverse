@@ -15,7 +15,7 @@ exceptions:
   - rule: 8
     owner: etylsarin
     reason: >-
-      The tests of CHAP-14 to CHAP-28, LAB-10, BLUR-8, STAR-10, SLING-16, STAGE-5 to STAGE-9
+      The tests of CHAP-14 to CHAP-29, LAB-10, BLUR-8, STAR-10, SLING-16, SOL-8, STAGE-5 to STAGE-11
       and PROG-8, all of NEUT, ANTI and of the site Matter, and those of CHAP-9 about a button that is off,
       came from the session that wrote the code. Units with such tests say "same session" in unit.json,
       also when the older ones came from another session.

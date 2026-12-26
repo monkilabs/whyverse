@@ -33,6 +33,12 @@
       "toy": {
         "label": "Obletět Měsíc",
         "done": "Podobnou smyčkou letěla Artemis II."
+      },
+      "wide": {
+        "label": "Ukázat skutečnou vzdálenost",
+        "says": "Tady je všechno ve správném poměru. Mezi středy Země a Měsíce je asi 384 000 kilometrů. Do mezery se vejde 29 Zemí a zbude místo na půlku další.",
+        "near": "Země",
+        "far": "Měsíc"
       }
     },
     "mars": {
@@ -123,7 +129,7 @@
     "earth-tilt": "Země je nakloněná asi o 23 stupňů. Díky tomu máme <hand>léto a zimu</hand>.",
     "earth-moon": {
       "front": "Kolik Zemí se vejde mezi nás a Měsíc?",
-      "back": "Asi <big>třicet</big> v řadě. Měsíc je od nás asi 384 000 kilometrů."
+      "back": "Asi <big>třicet</big> vedle sebe. Měsíc je od nás asi 384 000 kilometrů."
     },
     "earth-why": {
       "title": "Proč náklon dělá léto?",

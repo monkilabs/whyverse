@@ -65,7 +65,7 @@ export const STORY: Story = {
       id: 'earth', toy: { kind: 'press', lasts: 8.5 }, Extra: planetStop('earth'),
       pieces: [
         piece('earth-tilt', S.factSheet, 'plain', 'right'),
-        piece('earth-moon', S.factSheet, 'question', 'right'),
+        piece('earth-moon', S.factSheet, 'question', 'right', { wide: true }),
         on25('earth-why', S.seasons, 'why', 'left'),
         piece('earth-artemis', S.artemis, 'shout', 'left', { found: '2026-04-06' }),
       ],

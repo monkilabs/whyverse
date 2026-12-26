@@ -14,8 +14,10 @@ import { useCurrentStop } from './useCurrentStop';
 import { useMotion } from './useMotion';
 import { usePress } from './usePress';
 import { useSettle } from './useSettle';
+import { useWide, type Wide } from './useWide';
 import { useVisitorProgress } from './useVisitorProgress';
 import { WideDoor } from './WideDoor';
+import { WideView } from './WideView';
 
 files.root = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 
@@ -30,31 +32,37 @@ export function Chapter({ site, story, load, Game, next }: ChapterProps) {
   const sections = useMemo(() => [...ids, 'game'], [ids]);
   const { current, picture } = useCurrentStop(voyage, ids);
   useSettle(sections, moving);
-  // What can be done with the picture belongs to it, not to the words that are leaving.
-  const stop = story.stops.find(({ id }) => id === picture.stop) ?? story.stops[0];
+  const wide = useWide();
+  const isWide = wide.stop !== undefined;
+  // What can be done with the picture belongs to it, not to the words that are leaving. Behind words that hide it, the next picture may be there already: a wide view brings back its own.
+  const stop = story.stops.find(({ id }) => id === (wide.stop ?? picture.stop)) ?? story.stops[0];
 
   const [dials, setDials] = useState<Record<string, number>>({});
   const dial = dials[stop.id] ?? (stop.toy?.kind === 'dial' ? stop.toy.start : 0.5);
   const { presses, pressed, done, press } = usePress(stop, moving);
+  const [drawn, setDrawn] = useState(false);
 
   return (
     <article className="chapter">
-      <div className="voyage" ref={voyage} data-stop={current} data-moving={moving} style={picture.from === undefined ? undefined : ({ '--from': `${picture.from}px` } as CSSProperties)}>
+      <div className="voyage" ref={voyage} data-stop={current} data-moving={moving} data-wide={isWide || undefined} style={picture.from === undefined ? undefined : ({ '--from': `${picture.from}px` } as CSSProperties)}>
         <div className="voyage-way">
           {/* Whoever gets to its controls with the keyboard while words hide them comes to see them. */}
-          <div className="voyage-scene" onFocus={() => picture.hidden && document.getElementById(stop.id)?.scrollIntoView()}>
+          <div className="voyage-scene" onFocus={() => picture.hidden && !isWide && document.getElementById(stop.id)?.scrollIntoView()}>
             <Stage
               load={load}
               stop={stop.id}
               moving={moving}
-              covered={picture.hidden}
+              covered={picture.hidden && !isWide}
               label={t('scene', { thing: text(`stops.${stop.id}.name`) })}
               still={`${files.root}/stills/${story.id}/${stop.id}.webp`}
               dial={dial}
               pokes={presses}
-              {...(stop.toy?.kind === 'press' && !done && { onPoke: press })}
+              wide={isWide}
+              onDrawn={setDrawn}
+              {...(stop.toy?.kind === 'press' && !done && !isWide && { onPoke: press })}
             />
             <Toy key={stop.id} stop={stop} says={pressed ? presses : 0} done={done} onPress={press} dial={dial} onDial={(value) => setDials((all) => ({ ...all, [stop.id]: value }))} />
+            {isWide && <WideView stop={stop.id} closer={wide.closer} onClose={wide.close} />}
           </div>
         </div>
         <nav aria-label={t('stops')} className="rail">
@@ -80,7 +88,7 @@ export function Chapter({ site, story, load, Game, next }: ChapterProps) {
         </header>
 
         {story.stops.map((each, index) => (
-          <StopView key={each.id} stop={each} current={each.id === current} number={index + 1} after={story.stops[index + 1]?.id ?? 'game'} />
+          <StopView key={each.id} stop={each} current={each.id === current} number={index + 1} after={story.stops[index + 1]?.id ?? 'game'} {...(drawn && { wide })} />
         ))}
       </div>
 
@@ -130,13 +138,15 @@ function shapeOf(name: string) {
   return { '--widest': widest.toFixed(2), '--lines': lines } as CSSProperties;
 }
 
-function StopView({ stop, current, number, after }: { stop: Stop; current: boolean; number: number; after: string }) {
+function StopView({ stop, current, number, after, wide }: { stop: Stop; current: boolean; number: number; after: string; wide?: Wide }) {
   const t = useTranslations('chapter');
   const text = useTranslations('story');
   const { id, Extra } = stop;
   const name = text(`stops.${id}.name`);
   const on = (side: 'left' | 'right') =>
-    stop.pieces.filter((each) => each.side === side && each.style !== 'pin' && each.style !== 'arc').map((each) => <PieceView key={each.fact.id} piece={each} />);
+    stop.pieces.filter((each) => each.side === side && each.style !== 'pin' && each.style !== 'arc').map((each) => (
+      <PieceView key={each.fact.id} piece={each} action={each.wide && wide && <button type="button" className="button button-quiet wide-open" onClick={(event) => wide.show(id, event.currentTarget)}>{text(`stops.${id}.wide.label`)}</button>} />
+    ));
   const pins = stop.pieces.filter(({ style }) => style === 'pin');
   const arc = stop.pieces.find(({ style }) => style === 'arc');
   // The name changes sides, as in a book.

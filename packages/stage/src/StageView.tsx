@@ -11,6 +11,8 @@ import { Finish } from './Finish';
 import { Light } from './Light';
 import { createPace } from './pace';
 import { clamp, ease, LIGHT, LONGEST_STEP, randomFrom, usePixelRatio, useShader } from './shader';
+import { START } from './types';
+import { isUpright, widen } from './wide';
 import type { Backdrop, Controls, SceneDef, Scenes, Vec3 } from './types';
 
 /** From this width on, the words stand on both sides. The style sheet has the same number. */
@@ -50,6 +52,25 @@ export function viewOf({ radius, room = 1, from = FROM, middle = [0, 0] }: Scene
   const [right, up] = [[z / flat, 0, -x / flat], [(-x * y) / (flat * length), flat / length, (-y * z) / (flat * length)]] as const;
   const target = at.map((each, i) => each + (middle[0] * right[i]! + middle[1] * up[i]!) * radius) as Vec3;
   return { camera: target.map((each, i) => each + (from[i]! / length) * distance) as Vec3, target };
+}
+
+/**
+ * What a wide view takes of the longer side of the picture, and how far it stands from the middle, as shares of the height or the width:
+ * across the picture it is a little above the middle, with words below it. Upwards it is on the left, with words on its right.
+ */
+const STRIP = { across: 0.88, lift: 0.08, up: 0.86, left: 0.32 };
+
+/** Where the camera stands for the wide view of a thing. */
+export function wideViewOf({ radius, wide = 1 }: SceneDef, at: Vec3, width: number, height: number, beside = width >= WIDE): { camera: Vec3; target: Vec3 } {
+  const upright = isUpright({ width, height });
+  const length = (wide + 1) * radius;
+  const middle = ((wide - 1) / 2) * radius;
+  /** Half of the height that the camera sees at the distance of the thing. */
+  const half = length / 2 / (upright ? STRIP.up : (STRIP.across * width) / height);
+  const target: Vec3 = upright
+    ? [at[0] + (2 * half * width * STRIP.left) / height, at[1] + middle, at[2]]
+    : [at[0] + middle, at[1] - 2 * half * (STRIP.lift - (beside ? LIFT : 0)), at[2]];
+  return { camera: [target[0], target[1], target[2] + half / Math.tan((FIELD_OF_VIEW * Math.PI) / 360)], target };
 }
 
 export interface StageViewProps {
@@ -96,9 +117,9 @@ export function StageView({ scenes, backdrop, stop, moving, awake, controls, onR
       <Pilot def={current} at={places[stop] ?? [0, 0, 0]} stop={stop} awake={awake} controls={controls} />
       <Sky colours={current.sky ?? ['#0a3a45', '#031a22']} controls={controls} />
       <Light at={places[stop] ?? [0, 0, 0]} radius={current.radius} />
-      <Lens />
+      <Lens controls={controls} />
       <Suspense fallback={null}>
-        {backdrop === 'stars' ? <Stars /> : <Motes controls={controls} />}
+        {backdrop === 'stars' ? <Stars controls={controls} /> : <Motes controls={controls} />}
       </Suspense>
       {ids
         .filter((id) => id === stop || ready.has(id))
@@ -119,9 +140,9 @@ export function StageView({ scenes, backdrop, stop, moving, awake, controls, onR
 }
 
 /** The last step of each frame. It knows whether words stand beside the picture. */
-function Lens() {
+function Lens({ controls }: { controls: RefObject<Controls> }) {
   const { width, height } = useThree((state) => state.size);
-  return <Finish beside={innerWidth >= WIDE ? { radius: shareOf(width / height, true) / 2, middle: 0.5 + LIFT } : undefined} />;
+  return <Finish controls={controls} beside={innerWidth >= WIDE ? { radius: shareOf(width / height, true) / 2, middle: 0.5 + LIFT } : undefined} />;
 }
 
 /** Prepares the programs of a new scene while nobody waits for it, so that the flight there doesn't stutter. */
@@ -182,10 +203,33 @@ function Clock({ running, controls, onDraw }: { running: boolean; controls: RefO
     now.dragged = 0;
     if (!now.moving) return;
     const step = Math.min(delta, LONGEST_STEP);
+    now.wide = widen(now, step);
     now.time += step;
     now.poked += step;
   }, -1);
   return null;
+}
+
+interface View { camera: Vector3; target: Vector3 }
+
+/**
+ * The way from one view to a much wider one. It gets wider by the same factor in every moment, as our eye expects,
+ * and looks away from the thing only as far as the thing stays in the picture. Moves `eye` and `to` by a share of that way.
+ */
+function wayBetween(near: View, far: View) {
+  const from = near.camera.clone().sub(near.target);
+  const to = far.camera.clone().sub(far.target);
+  const [close, wide] = [from.length(), to.length()];
+  const aside = far.target.clone().sub(near.target);
+  const [fromSide, toSide, side] = [from.clone().normalize(), to.normalize(), new Vector3()];
+  return (share: number, camera: Vector3, target: Vector3) => {
+    if (share === 0) return;
+    const distance = close * (wide / close) ** share;
+    // What a flight that is not over yet still adds.
+    camera.sub(near.camera);
+    target.addScaledVector(aside, (share * distance) / wide);
+    camera.add(near.target).addScaledVector(aside, (share * distance) / wide).addScaledVector(side.lerpVectors(fromSide, toSide, share).normalize(), distance);
+  };
 }
 
 /** Flies the camera from stop to stop, and lets it lean a little towards the pointer. */
@@ -194,6 +238,8 @@ function Pilot({ def, at, stop, awake, controls }: { def: SceneDef; at: Vec3; st
   const camera = useThree((state) => state.camera);
   const base = useRef(new Vector3());
   const target = useRef(new Vector3());
+  /** Where the camera really is, and what it looks at: `base` and `target`, and on the way to a wide view more than that. */
+  const shown = useRef({ camera: new Vector3(), target: new Vector3() });
   const lean = useRef({ x: 0, y: 0 });
   const flight = useRef<{ fromCamera: Vector3; fromTarget: Vector3; seconds: number; passed: number; arch: number } | null>(null);
   const placed = useRef(false);
@@ -204,6 +250,11 @@ function Pilot({ def, at, stop, awake, controls }: { def: SceneDef; at: Vec3; st
     const { camera: eye, target: to } = viewOf(def, at, size.width, size.height, innerWidth >= WIDE);
     return { camera: new Vector3(...eye), target: new Vector3(...to) };
   }, [def, at, size.width, size.height]);
+  const pullBack = useMemo(() => {
+    if (def.wide === undefined) return undefined;
+    const { camera: eye, target: to } = wideViewOf(def, at, size.width, size.height, innerWidth >= WIDE);
+    return wayBetween(view, { camera: new Vector3(...eye), target: new Vector3(...to) });
+  }, [def, at, view, size.width, size.height]);
 
   useLayoutEffect(() => {
     if (!(camera instanceof PerspectiveCamera)) return;
@@ -227,12 +278,14 @@ function Pilot({ def, at, stop, awake, controls }: { def: SceneDef; at: Vec3; st
       flight.current = null;
       base.current.copy(view.camera);
       target.current.copy(view.target);
+      shown.current.camera.copy(view.camera);
+      shown.current.target.copy(view.target);
       return;
     }
-    const way = base.current.distanceTo(view.camera);
+    const way = shown.current.camera.distanceTo(view.camera);
     flight.current = {
-      fromCamera: base.current.clone(),
-      fromTarget: target.current.clone(),
+      fromCamera: shown.current.camera.clone(),
+      fromTarget: shown.current.target.clone(),
       seconds: Math.min(LONGEST_FLIGHT, 1.3 + Math.log10(1 + way) * 0.7),
       passed: 0,
       arch: Math.min(way * 0.22, 90),
@@ -253,15 +306,19 @@ function Pilot({ def, at, stop, awake, controls }: { def: SceneDef; at: Vec3; st
       speed = Math.sin(share * Math.PI);
       if (share === 1) flight.current = null;
     }
-    const reach = controls.current.moving ? base.current.distanceTo(target.current) * 0.055 : 0;
+    const { camera: eye, target: to } = shown.current;
+    eye.copy(base.current);
+    to.copy(target.current);
+    pullBack?.(ease(Math.min(1, controls.current.wide * 2)), eye, to);
+    const reach = controls.current.moving ? eye.distanceTo(to) * 0.055 : 0;
     const soft = 1 - Math.exp(-Math.min(delta, LONGEST_STEP) * 3);
     lean.current.x += (controls.current.pointer.x * reach - lean.current.x) * soft;
     lean.current.y += (-controls.current.pointer.y * reach - lean.current.y) * soft;
-    camera.position.copy(base.current);
-    camera.lookAt(target.current);
+    camera.position.copy(eye);
+    camera.lookAt(to);
     camera.translateX(lean.current.x);
     camera.translateY(lean.current.y);
-    camera.lookAt(target.current);
+    camera.lookAt(to);
     if (dust.current) dust.current.uniforms['amount']!.value = speed * 0.5;
   });
 
@@ -375,8 +432,8 @@ function Sky({ colours, controls }: { colours: [string, string]; controls: RefOb
   );
 }
 
-/** The real sky: 3,058 of the brightest stars, each where it is. Made by `scripts/make-space-assets.py`. */
-function Stars() {
+/** The real sky: 3,058 of the brightest stars, each where it is. Made by `scripts/make-space-assets.py`. It turns slowly, and some of the stars flicker. */
+function Stars({ controls }: { controls: RefObject<Controls> }) {
   const file = useLoader(FileLoader, `${files.root}/space/stars.bin`, (loader) => loader.setResponseType('arraybuffer'));
   const pixelRatio = usePixelRatio();
   const sky = useRef<Group>(null);
@@ -397,26 +454,36 @@ function Stars() {
   const shader = useShader(
     {
       vertexShader: /* glsl */ `
-        attribute vec2 look; uniform float pixelRatio; varying vec2 vLook;
+        attribute vec2 look; uniform float pixelRatio, time; varying vec2 vLook; varying float vBright;
         void main() {
           vLook = look;
+          // About every third star flickers, each at its own pace. The others keep still.
+          float luck = fract(sin(dot(position, vec3(0.0129, 0.0782, 0.0377))) * 43758.5453), own = fract(luck * 57.0);
+          float flicker = step(0.64, luck) * smoothstep(0.0, 3.0, time) * 0.5 * (sin(time * (1.2 + 2.0 * own) + luck * 90.0) + sin(time * (3.0 + 2.6 * own) + own * 50.0));
+          vBright = 1.0 + 0.7 * flicker;
           gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
-          gl_PointSize = (1.35 + 2.6 * look.x) * pixelRatio;
+          gl_PointSize = (1.35 + 2.6 * look.x) * (1.0 + 0.22 * flicker) * pixelRatio;
         }`,
       fragmentShader: /* glsl */ `
-        varying vec2 vLook;
+        varying vec2 vLook; varying float vBright;
         void main() {
           float round_ = smoothstep(0.5, 0.12, length(gl_PointCoord - 0.5));
-          gl_FragColor = vec4(mix(vec3(0.72, 0.83, 1.0), vec3(1.0, 0.84, 0.66), vLook.y), round_ * (0.5 + 0.9 * vLook.x));
+          gl_FragColor = vec4(mix(vec3(0.72, 0.83, 1.0), vec3(1.0, 0.84, 0.66), vLook.y), round_ * (0.5 + 0.9 * vLook.x) * vBright);
           #include <colorspace_fragment>
         }`,
     },
-    { pixelRatio },
-    undefined,
+    { pixelRatio, time: 0 },
+    (uniforms) => {
+      uniforms['time']!.value = controls.current.time - START;
+    },
     LIGHT,
   );
   // Stars are too far to come closer, however long the camera flies.
-  useFrame(({ camera }) => sky.current?.position.copy(camera.position));
+  useFrame(({ camera }) => {
+    if (!sky.current) return;
+    sky.current.position.copy(camera.position);
+    sky.current.rotation.y = 0.4 + (controls.current.time - START) * 0.0022;
+  });
   return (
     // The band of the Milky Way crosses the screen at a slant.
     <group ref={sky} rotation={[0.5, 0.4, -0.62]}>

@@ -22,6 +22,8 @@ The picture that a chapter moves through: a 3D scene for each stop. It is there 
 - STAGE-7  A drag turns everything at a stop as one, however many parts it is made of. What is nearest to us follows the hand. Only where a star in the picture lights the others does each turn in its own place, so that the light goes on coming from the star.
 - STAGE-8  What nobody sees isn't drawn: a picture outside the window, or one that the page says is covered. When the stop changes in the meantime, the next picture is simply there. The camera flies only when the visitor sees where it starts.
 - STAGE-9  Where words stand beside the picture, a thing stays within 1.1 of its radius to each side, so that it doesn't reach them (`room` and `middle` of a scene). Light and stars may go farther: there they are held down to a dim glow, on which words can be read. The middle of what one sees is where the page puts the middle of the picture, a little above the middle of the window, because buttons stand below it.
+- STAGE-10  A thing can have a wide view (`wide` of a scene). The picture then pulls back until the thing and what is far from it are both on the screen. They stand on a line along the longer side of the picture: from left to right, or from below upwards. Below them, or beside them, there is room for words, and nothing is dimmed. The wide view is there as long as the page asks for it, and then the camera comes back. Without motion it is there at once, and complete. The page is told whether there is 3D that could show it.
+- STAGE-11  The sky is not a photo: it turns slowly, and about every third star flickers, each at its own pace. Without motion it stands still, and looks as it does in the still picture.
 
 ## Not covered
 
