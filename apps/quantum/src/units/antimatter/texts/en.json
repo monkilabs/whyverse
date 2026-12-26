@@ -79,7 +79,7 @@
     },
     "toponium-why": {
       "title": "How could it be tied after all?",
-      "text": "The strong force holds protons together. To tie quarks it needs a moment, and a top quark is usually gone by then. When protons crash at CERN, their energy can become a top quark and its twin. If it is barely enough, nothing is left for speed, and the two stay so close that <glow>the force ties them at once</glow>. Pulling them apart would cost energy. So a tied pair is a little cheaper to make, and at that limit more crashes can afford one."
+      "text": "The strong force holds protons together. Usually it takes too long to tie a top quark, which is gone by then. When protons crash at CERN, their energy can become a top quark and its twin. If it is barely enough, nothing is left for speed, and the two stay so close that <glow>the force ties them in time</glow>. Pulling them apart would cost energy. So a tied pair is a little cheaper to make, and at that limit more crashes can afford one."
     },
     "toponium-extra": {
       "number": "+1%",

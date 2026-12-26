@@ -88,11 +88,11 @@
     },
     "net-for": {
       "front": "What would it be good for?",
-      "back": "Each end looks at its half, and both see the same random digit. Many of them make a key that <big>nobody can steal</big>. Quantum computers in different places could also work as one. It would add to the internet we have, not replace it."
+      "back": "Each end looks at its half and knows what the other one sees: a digit that comes out by chance. Many of them make a key that <big>nobody can steal</big>. Quantum computers in different places could also work as one. It would add to the internet we have, not replace it."
     },
     "net-steps": {
       "1": "Each end makes a linked pair and sends one half to the middle.",
-      "2": "There the two meet on a half-transparent mirror. It shows only whether they are <glow>the same or opposite</glow>, not what they are.",
+      "2": "There the two meet on a half-transparent mirror. It shows only whether they are <glow>the same or opposite</glow>. What they are, nobody learns, so nothing gets broken.",
       "3": "Say that the halves of a pair are always opposite. If the two in the middle are the same, the two at the ends are the same too. Now those are linked."
     },
     "twins-name": {

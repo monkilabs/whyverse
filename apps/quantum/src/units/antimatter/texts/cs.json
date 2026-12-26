@@ -79,7 +79,7 @@
     },
     "toponium-why": {
       "title": "Jak se tedy mohl svázat?",
-      "text": "Protony drží pohromadě silná síla. Než sváže kvarky, chvilku to trvá a top kvark už bývá pryč. Když se v CERNu srazí protony, jejich energie se může změnit v top kvark a jeho dvojče. Pokud jí je sotva dost, na rychlost už nic nezbude a ti dva zůstanou tak blízko, že je <glow>síla hned sváže</glow>. Odtrhnout je od sebe by stálo energii. Vytvořit svázanou dvojici je proto o něco levnější a právě na té hranici na ni má víc srážek."
+      "text": "Protony drží pohromadě silná síla. Svázat top kvark obvykle nestihne, protože už je pryč. Když se v CERNu srazí protony, jejich energie se může změnit v top kvark a jeho dvojče. Pokud jí je sotva dost, na rychlost už nic nezbude a ti dva zůstanou tak blízko, že je <glow>síla stihne svázat</glow>. Odtrhnout je od sebe by stálo energii. Vytvořit svázanou dvojici je proto o něco levnější a právě na té hranici na ni má víc srážek."
     },
     "toponium-extra": {
       "number": "+1 %",
