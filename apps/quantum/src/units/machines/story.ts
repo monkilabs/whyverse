@@ -13,9 +13,14 @@ const S = {
   grover: source('Lov Grover: A fast quantum algorithm for search', 'https://arxiv.org/abs/quant-ph/9605043'),
   bandTheory: source('OpenStax University Physics: Band Theory of Solids', 'https://openstax.org/books/university-physics-volume-3/pages/9-5-band-theory-of-solids'),
   googleErrors: source('Google Research: Quantum error correction', 'https://research.google/blog/demonstrating-the-fundamentals-of-quantum-error-correction/'),
+  haroche: source('Nobel Prize 2012: The story in plain words', 'https://www.nobelprize.org/prizes/physics/2012/popular-information/'),
+  neutral: source('Neutral atom quantum computing: principles and progress', 'https://arxiv.org/abs/2608.05010'),
+  gate: source('The first such calculation with two atoms', 'https://arxiv.org/abs/0907.5552'),
+  full: source('TU Wien: An atom full of atoms', 'https://www.tuwien.at/en/all-news/news/exotic-state-of-matter-an-atom-full-of-atoms'),
 } as const;
 const { fact, piece } = checkedOn('2026-12-23');
 const { piece: on25 } = checkedOn('2026-12-25');
+const { piece: on26 } = checkedOn('2026-12-26');
 
 export const STORY: Story = {
   id: 'machines',
@@ -49,20 +54,30 @@ export const STORY: Story = {
       more: MORE.qubit,
     },
     {
+      id: 'giant', toy: { kind: 'dial', start: 0.625 },
+      pieces: [
+        on26('giant-what', S.haroche, 'shout', 'right'),
+        on26('giant-why', S.neutral, 'why', 'left'),
+        on26('giant-full', S.full, 'number', 'left'),
+        on26('giant-steps', S.gate, 'steps', 'right'),
+      ],
+      more: MORE.giant,
+    },
+    {
       id: 'computer', toy: { kind: 'press', lasts: 8 },
       pieces: [
-        piece('computer-2026', S.ibm, 'shout', 'right', { found: '2026-07-30', open: true }),
-        on25('computer-why', S.googleErrors, 'why', 'left'),
-        piece('computer-not', S.computing, 'plain', 'left'),
+        piece('computer-2026', S.ibm, 'shout', 'left', { found: '2026-07-30', open: true }),
+        on25('computer-why', S.googleErrors, 'why', 'right'),
+        piece('computer-not', S.computing, 'plain', 'right'),
       ],
       more: MORE.computer,
     },
     {
       id: 'open', toy: { kind: 'dial', start: 0.1 },
       pieces: [
-        piece('open-gravity', S.physics, 'shout', 'left', { open: true }),
-        piece('open-why', S.physics, 'why', 'right', { open: true }),
-        piece('open-look', S.quantum, 'question', 'right', { open: true }),
+        piece('open-gravity', S.physics, 'shout', 'right', { open: true }),
+        piece('open-why', S.physics, 'why', 'left', { open: true }),
+        piece('open-look', S.quantum, 'question', 'left', { open: true }),
       ],
       more: MORE.open,
     },

@@ -28,6 +28,16 @@
         "high": "1"
       }
     },
+    "giant": {
+      "name": "Giant atoms",
+      "tagline": "One electron far from home",
+      "toy": {
+        "label": "Lift the electron",
+        "low": "ordinary",
+        "middle": "higher",
+        "high": "giant"
+      }
+    },
     "computer": {
       "name": "The golden chandelier",
       "tagline": "A quantum computer from inside",
@@ -78,6 +88,20 @@
     "qubit-shy": {
       "title": "Easily disturbed",
       "text": "A bit of heat, a little bump, and a qubit <glow>forgets everything</glow>. That is why they are so hard to build."
+    },
+    "giant-what": "Laser light can lift one electron almost out of its atom. The atom swells to <big>1,000 times</big> its normal width. That is a <glow>Rydberg atom</glow>.",
+    "giant-why": {
+      "title": "How can one atom change another?",
+      "text": "Ordinary atoms ignore each other: their plus and minus sit so close together that they cancel. In a giant the electron is far out. Neighbours feel a minus here and a plus there, and that shifts their own steps a little. The laser light that made the giant <glow>no longer fits them</glow>, and they stay small. So one atom decides what can happen to another. Every calculation is made of such “if … then”: if two digits reach ten, then carry one."
+    },
+    "giant-steps": {
+      "1": "An atom’s 0 and 1 are two states, as in the clock. If the first atom is a 0, the laser makes it a giant. If it is a 1, it stays small.",
+      "2": "Then the laser swaps the second atom’s 0 and 1 by a detour, up to a giant and down again. So the first atom can block it.",
+      "3": "If the first atom is a giant, the detour is closed. So <glow>only a 1 in the first changes the second</glow>."
+    },
+    "giant-full": {
+      "number": "170",
+      "text": "other atoms can be inside one giant. In a dense, very cold gas it swells around them, and its far electron gently pulls on them. Shown in 2018: <glow>an atom full of atoms</glow>."
     },
     "computer-2026": "In July 2026, IBM and the University of Chicago calculated with <big>70 protected qubits</big>. It took 15 minutes. They say that no ordinary computer could do it in a sensible time.",
     "computer-why": {
@@ -133,6 +157,30 @@
     "qubit-limit": {
       "title": "Where ordinary chips come to an end",
       "text": "Their parts are now as small as 5 nanometres. There, quantum effects disturb an ordinary computer. A quantum computer makes use of them."
+    },
+    "giant-hold": {
+      "title": "How does one hold an atom?",
+      "text": "With light. An atom is drawn to where a laser beam is brightest, and sits there like a ball in a bowl. In 2025, a team at Caltech held 6,100 atoms side by side like that. Each of them can be a qubit."
+    },
+    "giant-polaron": {
+      "title": "Why the guests don’t drift out",
+      "text": "Near an ordinary atom, the far electron pushes that atom’s own electrons a little aside. Now the atom’s plus is closer to it than its minus, and <glow>the two attract each other</glow>, as a rubbed balloon sticks to a wall. The electron is a wave all through the giant, so it holds all guests at once, but only weakly. It works just above absolute zero, where nothing shakes them out. Such a giant is called a Rydberg polaron."
+    },
+    "giant-molecule": {
+      "title": "One guest makes a molecule",
+      "text": "With a single atom inside, the two form a molecule hundreds of times longer than ordinary ones. It was predicted in 2000 and first made in Stuttgart in 2009."
+    },
+    "giant-radio": {
+      "title": "An antenna made of atoms",
+      "text": "The far electron hangs on so loosely that even weak radio waves shake it. With a small glass box of such atoms, researchers in the US received colour television."
+    },
+    "giant-photon": {
+      "title": "Counting light without using it up",
+      "text": "Whoever sees a particle of light, a photon, normally destroys it. Serge Haroche sent giant atoms past a photon caught between two mirrors. It didn’t fit their steps, so none could swallow it. It only shifted their wave a little. That won him a share of the Nobel Prize in 2012."
+    },
+    "giant-warm": {
+      "title": "Without a giant fridge",
+      "text": "Many quantum computers hang in a huge fridge. One made of atoms can stand in an ordinary room. Only the atoms themselves are cooled, with laser light."
     },
     "computer-nobel": {
       "title": "It began with a circuit in 1984",

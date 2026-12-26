@@ -28,6 +28,16 @@
         "high": "1"
       }
     },
+    "giant": {
+      "name": "Obří atomy",
+      "tagline": "Jeden elektron daleko od domova",
+      "toy": {
+        "label": "Zvednout elektron",
+        "low": "obyčejný",
+        "middle": "výš",
+        "high": "obr"
+      }
+    },
     "computer": {
       "name": "Zlatý lustr",
       "tagline": "Kvantový počítač zevnitř",
@@ -78,6 +88,20 @@
     "qubit-shy": {
       "title": "Snadno je něco vyruší",
       "text": "Trocha tepla, malé drcnutí a qubit <glow>všechno zapomene</glow>. Proto se tak těžko staví."
+    },
+    "giant-what": "Laserové světlo umí zvednout jeden elektron skoro až z atomu ven. Atom se nafoukne na <big>tisícinásobek</big> své šířky. To je <glow>Rydbergův atom</glow>.",
+    "giant-why": {
+      "title": "Jak může jeden atom změnit druhý?",
+      "text": "Obyčejné atomy se navzájem nevnímají: plus a minus jsou v nich tak blízko u sebe, že se vyruší. V obrovi je elektron daleko. Sousedé cítí tady minus a tam plus a to jim trochu posune jejich vlastní stupně. Laserové světlo, které udělalo obra, <glow>k nim už nepasuje</glow> a oni zůstanou malí. Jeden atom tak rozhoduje, co se může stát druhému. Z takových „když … pak“ se skládá každý výpočet: když součet dá deset, pak se jedna přenese."
+    },
+    "giant-steps": {
+      "1": "0 a 1 jsou v atomu dva stavy, jako v hodinách. Je-li první atom 0, laser z něj udělá obra. Je-li 1, zůstane malý.",
+      "2": "Pak laser druhému atomu prohodí 0 a 1 oklikou, nahoru do obra a zase dolů. Tak mu v tom může první atom zabránit.",
+      "3": "Když je první atom obr, je oklika zavřená. Druhý tedy změní <glow>jen jednička v prvním</glow>."
+    },
+    "giant-full": {
+      "number": "170",
+      "text": "dalších atomů může být uvnitř jednoho obra. V hustém a velmi studeném plynu se nafoukne kolem nich a jeho vzdálený elektron je slabě přitahuje. Poprvé v roce 2018: <glow>atom plný atomů</glow>."
     },
     "computer-2026": "V červenci 2026 počítala IBM s Chicagskou univerzitou se <big>70 chráněnými qubity</big>. Trvalo to 15 minut. Prý by to žádný obyčejný počítač v rozumném čase nezvládl.",
     "computer-why": {
@@ -133,6 +157,30 @@
     "qubit-limit": {
       "title": "Kde obyčejné čipy končí",
       "text": "Jejich součástky mají už jen 5 nanometrů. Obyčejný počítač tam kvantové jevy ruší. Kvantový počítač je naopak využívá."
+    },
+    "giant-hold": {
+      "title": "Jak se dá udržet atom?",
+      "text": "Světlem. Atom to táhne tam, kde je laserový paprsek nejjasnější, a sedí tam jako kulička v misce. V roce 2025 tak vědci z Caltechu drželi vedle sebe 6 100 atomů. Každý z nich může být qubit."
+    },
+    "giant-polaron": {
+      "title": "Proč hosté neodletí",
+      "text": "Vzdálený elektron odtlačí u obyčejného atomu jeho vlastní elektrony kousek stranou. Plus toho atomu má pak k sobě blíž než minus a <glow>navzájem se přitahují</glow>, jako když třený balonek drží na zdi. Elektron je vlna po celém obrovi, a tak drží všechny hosty najednou, ale jen slabě. Funguje to těsně nad absolutní nulou, kde je nic nevytřese. Takovému obrovi se říká Rydbergův polaron."
+    },
+    "giant-molecule": {
+      "title": "S jedním hostem je to molekula",
+      "text": "Když je uvnitř jen jeden atom, je z těch dvou molekula, několiksetkrát delší než běžné. Předpověděli ji v roce 2000 a poprvé ji vyrobili v roce 2009 ve Stuttgartu."
+    },
+    "giant-radio": {
+      "title": "Anténa z atomů",
+      "text": "Vzdálený elektron drží tak slabě, že ho rozhýbou i slabé rádiové vlny. Se skleněnou krabičkou plnou takových atomů zachytili vědci v USA barevnou televizi."
+    },
+    "giant-photon": {
+      "title": "Spočítat světlo a nespotřebovat ho",
+      "text": "Kdo vidí částici světla, foton, obvykle ji tím zničí. Serge Haroche posílal obří atomy kolem fotonu chyceného mezi dvěma zrcadly. K jejich stupňům nepasoval, a tak ho žádný nepohltil. Jen trochu posunul jejich vlnu. V roce 2012 za to Haroche dostal polovinu Nobelovy ceny."
+    },
+    "giant-warm": {
+      "title": "Bez obří ledničky",
+      "text": "Mnoho kvantových počítačů visí v obrovské ledničce. Ten z atomů může stát v obyčejné místnosti. Chladí se jen samotné atomy, a to laserem."
     },
     "computer-nobel": {
       "title": "Začalo to obvodem v roce 1984",
