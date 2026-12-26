@@ -2,6 +2,9 @@ import type { ComponentType, RefObject } from 'react';
 
 export type Vec3 = [number, number, number];
 
+/** The clock starts here: at 0 many things have not begun yet, and a scene that stands still shows just this moment. In seconds. */
+export const START = 11;
+
 /** What the visitor and the page do to the scene. Read in every frame, so it is not React state. */
 export interface Controls {
   moving: boolean;
@@ -18,6 +21,10 @@ export interface Controls {
   poked: number;
   /** The stop's own control, from 0 to 1. */
   dial: number;
+  /** How far the wide view is there, from 0 to 1. The camera arrives halfway. The second half is for what comes into the picture then. */
+  wide: number;
+  /** Whether it is on its way there, or back. */
+  widens: boolean;
 }
 
 export interface ThingProps {
@@ -40,6 +47,11 @@ export interface SceneDef {
   from?: Vec3;
   /** Two colours for the sky behind it. */
   sky?: [string, string];
+  /**
+   * For a thing that has something far from it: how far the wide view reaches from its middle, in its own radii.
+   * It is seen from the front, so what is far has to stand to the right of the thing, or above it where the picture is higher than wide (`isUpright`).
+   */
+  wide?: number;
   /** Its place. Left out, it stands in line after the one before. */
   at?: Vec3;
 }
@@ -72,4 +84,8 @@ export interface StageProps {
   /** Goes up by one each time the visitor presses the thing, on the stage or by a button. */
   pokes?: number;
   onPoke?: () => void;
+  /** Shows the wide view of the thing, where it has one. */
+  wide?: boolean;
+  /** Tells whether there is a 3D picture. Until it hears of one, the page has only the still one. */
+  onDrawn?: (drawn: boolean) => void;
 }

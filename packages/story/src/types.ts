@@ -21,6 +21,8 @@ export interface Piece {
   side: Side;
   /** Pins only: where on the picture, in the thing's own radii from its middle. */
   spot?: [number, number];
+  /** Questions only: the answer has a button that shows the wide view of the stop's thing. What it says is in the texts, under `stops.<stop>.wide`. */
+  wide?: true;
   /** The day it was found, done or announced. The page marks it as new for two years from then. */
   found?: string;
 }

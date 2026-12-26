@@ -18,6 +18,7 @@ One name for each concept, used the same way in specs, code and the interface.
 | Explanation | The piece that every stop has: why its subject is so, in the open | vysvětlení | description, background |
 | Detail | One of the small facts that a stop keeps behind its button, with a title and a text | další fakt | extra, bonus |
 | Toy | What the visitor can do with a stop's picture: press it or turn a dial | hračka | control, widget |
+| Wide view | A stop's picture from far away, with what is far from its thing: the Moon at its real distance | pohled z dálky | zoom, overview |
 | Scene | The 3D picture of a stop | scéna | model, view |
 | Question | A piece that shows a question and opens its answer | otázka | flap, accordion |
 | Still | The photograph of a scene, for the time before the 3D and for browsers without it | obrázek | fallback, poster |

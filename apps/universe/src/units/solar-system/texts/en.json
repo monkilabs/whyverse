@@ -33,6 +33,12 @@
       "toy": {
         "label": "Fly around the Moon",
         "done": "Artemis II flew a loop like this one."
+      },
+      "wide": {
+        "label": "See the real distance",
+        "says": "Here the sizes and the distance are true to scale. From centre to centre it is about 384,000 kilometres. 29 Earths fit into the gap, with room for half of another.",
+        "near": "Earth",
+        "far": "Moon"
       }
     },
     "mars": {

@@ -1,6 +1,6 @@
 // The public types of universe.solar-system. Kept when the code is rebuilt:
 // change it together with SPEC.md. `src` exports the chapter by default;
-// `src/planets` exports `PLANETS` and `jumpHeight`.
+// `src/planets` exports `PLANETS`, `jumpHeight`, `MOON` and `EARTHS_TO_THE_MOON`.
 export type PlanetId = 'mercury' | 'venus' | 'earth' | 'mars' | 'jupiter' | 'saturn' | 'uranus' | 'neptune';
 
 /** From NASA's Planetary Fact Sheet; moons from NASA Space Place. */
@@ -18,6 +18,12 @@ export interface Planet {
 
 /** Outwards from the Sun. */
 export type Planets = readonly Planet[];
+
+/** The Moon as the fact sheet has it. The distance is the average one, from the middle of Earth to the middle of the Moon. */
+export interface MoonFigures {
+  diameterKm: number;
+  distanceKm: number;
+}
 
 /** How high a jump gets, in cm, that reaches 50 cm on Earth, for a gravity in m/s². */
 export type JumpHeight = (gravity: number) => number;

@@ -14,7 +14,7 @@ import { headingsOnPage, levelsOnPage, openChapter } from '../../../testing';
 import siteCs from '../../../texts/cs.json';
 import siteEn from '../../../texts/en.json';
 import View from '../src';
-import { PLANETS, jumpHeight } from '../src/planets';
+import { EARTHS_TO_THE_MOON, jumpHeight, MOON, PLANETS } from '../src/planets';
 import { STORY } from '../story';
 import cs from '../texts/cs.json';
 import en from '../texts/en.json';
@@ -86,6 +86,24 @@ describe('the journey', () => {
 
   test('SOL-7 every fact passes the audit, and every text exists in both languages', () => {
     expect(checkChapter(STORY, TEXTS)).toEqual([]);
+  });
+});
+
+describe('the real distance', () => {
+  test('SOL-8 the Moon has the size and the distance that NASA gives, and 29 Earths fit into the gap, with room for half of another', () => {
+    expect(MOON).toEqual({ diameterKm: 3475, distanceKm: 384_000 });
+    // From the ground of one to the ground of the other.
+    const gap = 384_000 - 12_756 / 2 - 3475 / 2;
+    expect(EARTHS_TO_THE_MOON).toBeCloseTo(gap / 12_756, 9);
+    expect(Math.round(EARTHS_TO_THE_MOON * 2) / 2).toBe(29.5);
+  });
+
+  test.each(LOCALES)('SOL-8 the answer about the way to the Moon has the button for it, and the words give both numbers (%s)', (locale) => {
+    const shows = STORY.stops.flatMap(({ id, pieces }) => pieces.filter(({ wide }) => wide).map(({ fact, style }) => [id, fact.id, style]));
+    expect(shows).toEqual([['earth', 'earth-moon', 'question']]);
+    const says = clean(TEXTS[locale].stops.earth.wide.says);
+    expect(says).toContain(new Intl.NumberFormat(locale).format(384_000).replace(/\s/g, ' '));
+    expect(says).toMatch(/\b29\b/);
   });
 });
 

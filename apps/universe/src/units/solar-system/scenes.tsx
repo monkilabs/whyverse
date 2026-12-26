@@ -1,6 +1,7 @@
 import { together, planet, star, specks, type Speck } from '@stage/things';
 import type { Scenes, Vec3 } from '@stage';
-import { Moon } from './scene/Moon';
+import { EarthsInARow } from './scene/EarthsInARow';
+import { Moon, MOON_ENDS } from './scene/Moon';
 import { Voyager } from './scene/Voyager';
 
 /** One day on the screen lasts about two minutes for Earth. Real days differ by a factor of 600, too much to show. */
@@ -13,7 +14,7 @@ const TRIP = specks({
   move: /* glsl */ `
     vec3 move(vec3 p) {
       float t = clamp(poked / 7.0, 0.0, 1.0) - p.x * 0.16;
-      if (t < 0.0 || poked > 8.5) { vTint.a = 0.0; return vec3(0.0); }
+      if (t < 0.0 || poked > 8.5 || wide > 0.0) { vTint.a = 0.0; return vec3(0.0); }
       vTint.a *= (1.0 - p.x) * clamp(8.5 - poked, 0.0, 1.0);
       float a = t * 6.2832;
       // A long thin loop: Earth sits in one end of it, the Moon in the other.
@@ -52,8 +53,8 @@ const scenes: Scenes = {
   mercury: { Thing: planet({ map: 'mercury', relief: 2.7, radius: 0.383, spin: spinFor(1407.6), start: -1.2 }), radius: 0.383, at: [54, 0, 2] },
   venus: { Thing: planet({ map: 'venus', relief: 1.2, radius: 0.949, tilt: 177.4, spin: spinFor(5832.5), air: { colour: '#ffd9a0', amount: 0.55 } }), radius: 0.949, at: [64, 0.5, -2] },
   earth: {
-    Thing: together(planet({ map: 'earth', home: true, relief: 2.4, radius: 1, tilt: 23.4, spin: spinFor(23.9), start: -3.05, air: { colour: '#5aa9ff', amount: 1 } }), Moon, TRIP),
-    radius: 1, room: 1.05, at: [76, 0, 1],
+    Thing: together(planet({ map: 'earth', home: true, relief: 2.4, radius: 1, tilt: 23.4, spin: spinFor(23.9), start: -3.05, air: { colour: '#5aa9ff', amount: 1 } }), Moon, TRIP, EarthsInARow),
+    radius: 1, room: 1.05, wide: MOON_ENDS, at: [76, 0, 1],
   },
   mars: { Thing: planet({ map: 'mars', relief: 1.9, pale: 0.34, radius: 0.532, tilt: 25.2, spin: spinFor(24.6), start: -2.2, air: { colour: '#d9b48c', amount: 0.14 }, press: 'dust' }), radius: 0.532, at: [88, -0.5, -3] },
   jupiter: { Thing: together(planet({ map: 'jupiter', flows: 1, radius: 11.21, tilt: 3.1, spin: spinFor(9.9), start: -0.6 }), FOUR_MOONS), radius: 11.21, at: [130, 0, -10] },

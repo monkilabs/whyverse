@@ -1,4 +1,4 @@
-import type { JumpHeight, Planets } from '../contract';
+import type { JumpHeight, MoonFigures, Planets } from '../contract';
 
 /**
  * NASA's Planetary Fact Sheet (https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html),
@@ -17,6 +17,12 @@ export const PLANETS: Planets = [
 ];
 
 export const EARTH_DIAMETER_KM = 12_756;
+
+/** From the same fact sheet, read on 2026-12-26. */
+export const MOON: MoonFigures = { diameterKm: 3_475, distanceKm: 384_000 };
+/** How many Earths fit into the gap between the two, from ground to ground. */
+export const EARTHS_TO_THE_MOON = (MOON.distanceKm - (EARTH_DIAMETER_KM + MOON.diameterKm) / 2) / EARTH_DIAMETER_KM;
+
 const JUMP_ON_EARTH_CM = 50;
 const GRAVITY_ON_EARTH = 9.8;
 

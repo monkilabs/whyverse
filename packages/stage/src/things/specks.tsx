@@ -19,7 +19,7 @@ export interface SpecksLook {
   make(random: () => number, index: number): Speck;
   /**
    * A small program that moves each speck: `vec3 move(vec3 p)`.
-   * It can read `time`, `dial`, `poked` and `seed` (0 to 1, its own), and change `grow`, `vTint` and `vShade`
+   * It can read `time`, `dial`, `poked`, `wide` and `seed` (0 to 1, its own), and change `grow`, `vTint` and `vShade`
    * (how much of the light reaches it: less, deep inside a heap).
    */
   move?: string;
@@ -68,7 +68,7 @@ export function specks({ count, make, move = STILL, solid = false, shine = 0.6, 
       {
         vertexShader: /* glsl */ `
           attribute vec4 tint; attribute vec2 own;
-          uniform float time, dial, poked, pixels;
+          uniform float time, dial, poked, wide, pixels;
           varying vec4 vTint; varying float vShade, vSeed, vSize, vDeep;
           float grow, seed;
           ${noise ? NOISE : ''}
@@ -114,7 +114,7 @@ export function specks({ count, make, move = STILL, solid = false, shine = 0.6, 
             #include <colorspace_fragment>
           }`,
       },
-      { time: 0, dial: 0.5, poked: 1e6, pixels: height, shine },
+      { time: 0, dial: 0.5, poked: 1e6, wide: 0, pixels: height, shine },
       undefined,
       options,
     );
@@ -124,6 +124,7 @@ export function specks({ count, make, move = STILL, solid = false, shine = 0.6, 
       uniforms.current['time']!.value = now.time;
       uniforms.current['dial']!.value = now.dial;
       uniforms.current['poked']!.value = current ? now.poked : 1e6;
+      uniforms.current['wide']!.value = now.wide;
       uniforms.current['pixels']!.value = camera instanceof PerspectiveCamera ? (height / 2) * camera.projectionMatrix.elements[5]! : height;
     });
     return (

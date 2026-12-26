@@ -33,7 +33,8 @@ export function Badges({ of: { fact, found } }: { of: Detail }) {
   );
 }
 
-export function PieceView({ piece }: { piece: Piece }) {
+/** `action`: something to press in the answer to a question. */
+export function PieceView({ piece, action }: { piece: Piece; action?: ReactNode }) {
   const { fact, style, spot } = piece;
   const t = useTranslations('story.facts');
   const text = (part?: string) => t.rich(part ? `${fact.id}.${part}` : fact.id, MARKS);
@@ -65,7 +66,10 @@ export function PieceView({ piece }: { piece: Piece }) {
       return (
         <details className="piece question">
           <summary><span className="question-front">{text('front')}</span></summary>
-          <p className="question-back">{badges}{text('back')}</p>
+          <div className="question-back">
+            <p>{badges}{text('back')}</p>
+            {action}
+          </div>
         </details>
       );
     case 'pin': {

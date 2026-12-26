@@ -8,7 +8,7 @@ const canvas = () => Object.assign(document.createElement('canvas'), { width: 10
 const renderer = () => ({ render() {}, setPixelRatio() {}, setSize() {}, dispose() {}, shadowMap: {}, xr: { addEventListener() {}, removeEventListener() {} } }) as never;
 
 const controls = (): { current: Controls } => ({
-  current: { moving: false, time: 0, turned: 0, dragged: 0, pointer: { x: 0, y: 0 }, pokes: 0, poked: 1e6, dial: 0.5 },
+  current: { moving: false, time: 0, turned: 0, dragged: 0, pointer: { x: 0, y: 0 }, pokes: 0, poked: 1e6, dial: 0.5, wide: 0, widens: false },
 });
 
 let root: ReconcilerRoot<HTMLCanvasElement> | undefined;
