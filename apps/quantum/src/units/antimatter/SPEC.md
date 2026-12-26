@@ -9,12 +9,12 @@ depends_on: [story.chapter, story.lab, learning.facts]
 
 ## Purpose
 
-A visitor learns that every particle has a twin that destroys it, that nobody knows why any matter is left, and that a field gives electrons the mass without which there would be no atoms. In the minigame they recognise a positron by its track, as in 1932.
+A visitor learns that every particle has a twin that destroys it, that even the shortest-lived twins seem to hold on to each other for a moment, that nobody knows why any matter is left, and that a field gives electrons the mass without which there would be no atoms. In the minigame they recognise a positron by its track, as in 1932.
 
 ## Requirements
 
-- ANTI-1  The chapter has these stops, in this order: the mirror twin, when they meet, why is there anything left, antimatter in a bottle, the field that gives mass.
-- ANTI-2  Every fact passes the audit of `learning.facts`, and every text exists in every language of the site. Why there was more matter than antimatter is marked as open.
+- ANTI-1  The chapter has these stops, in this order: the mirror twin, when they meet, a pair for an instant (toponium), why is anything left, antimatter in a bottle, the field that gives mass.
+- ANTI-2  Every fact passes the audit of `learning.facts`, and every text exists in every language of the site. Why there was more matter than antimatter, and whether the extra pairs of top quarks are toponium, are marked as open.
 - ANTI-3  Every level of the minigame can be won with the controls it shows, and none is won as it opens.
 - ANTI-4  Level `speed` lets the visitor change only the speed, level `twin` the particle and the speed, the others the particle, the way and the speed.
 - ANTI-5  An electron from below bends to the right and a positron from below to the left. From above it is the other way round.

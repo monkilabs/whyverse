@@ -37,13 +37,21 @@
         "label": "Zkusit odposlech",
         "done": "Světlo se změnilo. Někdo poslouchal."
       }
+    },
+    "net": {
+      "name": "Kvantový internet",
+      "tagline": "Síť, která rozdává propojení",
+      "toy": {
+        "label": "Spojit dvojice",
+        "done": "Teď jsou propojené obě krajní. Nikdy se nepotkaly."
+      }
     }
   },
   "facts": {
     "twins-grey": "Představte si dvě kuličky. Obě jsou <big>šedé</big>, dokud se na jednu nepodíváte. Zbělá. A ve stejnou chvíli je druhá <big>černá</big>.",
     "twins-why": {
       "title": "Jak se dvě částice propojí?",
-      "text": "Musí vzniknout spolu. Když laser svítí do určitého krystalu, občas se jeden foton změní ve dva. Příroda si vede účty: dohromady musí mít to, co měl ten jeden. Světlo kmitá nějakým směrem a filtr jako ve slunečních brýlích to vyzkouší: projde, nebo neprojde. Každý sám odpoví čirou náhodou, protože <glow>žádný ještě směr nemá</glow>. Účet ale musí vyjít. Druhý proto k prvnímu sedí: podle krystalu vždycky stejně, nebo vždycky naopak."
+      "text": "Nejjednodušší je, když vzniknou spolu. Když laser svítí do určitého krystalu, občas se jeden foton změní ve dva. Příroda si vede účty: dohromady musí mít to, co měl ten jeden. Světlo kmitá nějakým směrem a filtr jako ve slunečních brýlích to vyzkouší: projde, nebo neprojde. Každý sám odpoví čirou náhodou, protože <glow>žádný ještě směr nemá</glow>. Účet ale musí vyjít. Druhý proto k prvnímu sedí: podle krystalu vždycky stejně, nebo vždycky naopak."
     },
     "twins-word": {
       "front": "Jak se tomu říká?",
@@ -72,6 +80,20 @@
     "key-use": {
       "front": "Používá to někdo?",
       "back": "Ano, na klíče, kterými se zamykají zprávy. Zpráva samotná pak putuje <big>obyčejnou cestou</big>."
+    },
+    "net-what": "Internet přenáší zprávy. <big>Kvantový internet</big> by rozdával <glow>propojené dvojice</glow>: jednu polovinu vám, druhou někomu hodně daleko.",
+    "net-why": {
+      "title": "Proč je prostě neposlat?",
+      "text": "Ve skleněném vlákně se světlo ztrácí. Po tisíci kilometrech by nezbyl skoro ani jeden foton. Obyčejný signál se cestou kopíruje. Kdo by ale chtěl okopírovat foton, musí ho přečíst, a tím ho změní. Na krátkém úseku jich dorazí dost, a když to nevyjde, zkusí se to prostě znovu. Dělají se proto <glow>krátká propojení</glow>. Každé počká uložené v atomech, než je hotové další, a pak se spojí."
+    },
+    "net-for": {
+      "front": "K čemu by to bylo?",
+      "back": "Každý konec se podívá na svou polovinu a oba uvidí stejnou náhodnou číslici. Z mnoha takových je klíč, který <big>nikdo neukradne</big>. Kvantové počítače na různých místech by také mohly pracovat jako jeden. Dnešní internet by to doplnilo, ne nahradilo."
+    },
+    "net-steps": {
+      "1": "Každý konec vytvoří propojenou dvojici a jednu polovinu pošle doprostřed.",
+      "2": "Tam se obě potkají na polopropustném zrcadle. Ukáže jen to, jestli jsou <glow>stejné, nebo opačné</glow>, ne jaké jsou.",
+      "3": "Dejme tomu, že poloviny dvojice jsou vždycky opačné. Když jsou ty dvě uprostřed stejné, jsou stejné i ty na koncích. Teď jsou propojené ony."
     },
     "twins-name": {
       "title": "Slovo z roku 1935",
@@ -104,6 +126,18 @@
     "key-nature": {
       "title": "Hlídá to příroda, ne matematika",
       "text": "Obyčejné šifry spoléhají na úlohy, které je těžké vypočítat. Tady drží stráž přírodní zákon."
+    },
+    "net-york": {
+      "title": "V New Yorku už to vyšlo",
+      "text": "V roce 2026 tam takhle spojili dvě dvojice přes 17,6 kilometru obyčejného vlákna. Vytvořily je dva samostatné přístroje."
+    },
+    "net-years": {
+      "title": "300 let na jeden foton",
+      "text": "Tak dlouho by se čekalo na konci 1 000 kilometrů skleněného vlákna, i kdyby každou sekundu vyletělo deset miliard fotonů."
+    },
+    "net-hold": {
+      "title": "Čekání na další",
+      "text": "Propojení je k něčemu, jen když vydrží, než je hotové další. V roce 2026 jedno vydrželo 0,55 sekundy. Vytvořit ho trvalo 0,45."
     },
     "odds-real": "S tajnými lístky se nikdo nedostane přes 2 body. Příroda dosáhne na 2,83. Tenhle malý rozdíl otřásl celou fyzikou."
   },

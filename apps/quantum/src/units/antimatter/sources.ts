@@ -19,4 +19,10 @@ export const S = {
   particleConservation: source('OpenStax University Physics: Particle Conservation Laws', 'https://openstax.org/books/university-physics-volume-3/pages/11-2-particle-conservation-laws'),
   motionCharged: source('OpenStax University Physics: Motion of a Charged Particle in a Magnetic Field', 'https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field'),
   zigzag: source('Wikipedia: Zitterbewegung, the zigzag picture', 'https://en.wikipedia.org/wiki/Zitterbewegung'),
+  topReview: source('Top-Quark Physics after Evidence for Toponium', 'https://arxiv.org/abs/2611.22421'),
+  topVelocity: source('CERN: CMS strengthens the case for toponium', 'https://home.cern/cms-strengthens-case-toponium/'),
+  topAtlas: source('CERN Courier: ATLAS confirms top–antitop excess', 'https://cerncourier.com/a/atlas-confirms-top-antitop-excess/'),
+  topTwo: source('CERN Courier: Two channels for the top–antitop excess', 'https://cerncourier.com/two-channels-for-the-top-antitop-excess/'),
+  topGold: source('Berkeley Lab: Discovering the top quark', 'https://www2.lbl.gov/Science-Articles/Research-Review/Highlights/1994/top-quark.html'),
+  positronium: source('Physics World: Positronium puzzle is solved', 'https://physicsworld.com/a/positronium-puzzle-is-solved'),
 } as const;

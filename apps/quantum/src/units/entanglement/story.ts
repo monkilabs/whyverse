@@ -7,9 +7,13 @@ const S = {
   linked: source('Caltech: Entanglement', 'https://scienceexchange.caltech.edu/topics/quantum-science-explained/entanglement'),
   crypt: source('Caltech: Quantum cryptography', 'https://scienceexchange.caltech.edu/topics/quantum-science-explained/quantum-cryptography'),
   nistKey: source('NIST: Quantum key distribution', 'https://www.nist.gov/news-events/news/2004/04/background-quantum-key-distribution'),
+  networks: source('US Department of Energy: Quantum networks', 'https://www.energy.gov/node/4767277'),
+  mirror: source('Two-photon interference: the Hong–Ou–Mandel effect', 'https://arxiv.org/abs/2006.09335'),
+  repeater: source('AWS: An illustrated introduction to quantum repeaters', 'https://aws.amazon.com/blogs/quantum-computing/an-illustrated-introduction-to-quantum-networks-and-quantum-repeaters'),
 } as const;
 const { fact, piece } = checkedOn('2026-12-23');
 const { piece: on25 } = checkedOn('2026-12-25');
+const { piece: on26 } = checkedOn('2026-12-26');
 
 export const STORY: Story = {
   id: 'entanglement',
@@ -49,6 +53,16 @@ export const STORY: Story = {
         piece('key-use', S.crypt, 'question', 'left'),
       ],
       more: MORE.key,
+    },
+    {
+      id: 'net', toy: { kind: 'press', lasts: 9 },
+      pieces: [
+        on26('net-what', S.networks, 'shout', 'left'),
+        on26('net-for', S.repeater, 'question', 'left'),
+        on26('net-why', S.repeater, 'why', 'right'),
+        on26('net-steps', S.mirror, 'steps', 'right'),
+      ],
+      more: MORE.net,
     },
   ],
   gameFact: fact('odds-real', S.nobel22),

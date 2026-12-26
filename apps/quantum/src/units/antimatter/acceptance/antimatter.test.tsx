@@ -24,10 +24,10 @@ const show = () => renderPage(<View />, 'en', messagesOf('en', siteEn, en));
 beforeEach(() => installBrowser());
 
 test('ANTI-1 the stops come in the order of the journey, and then the minigame', () => {
-  const { twin, meet, left, trap, higgs } = en.stops;
+  const { twin, meet, toponium, left, trap, higgs } = en.stops;
   show();
   expect(screen.getAllByRole('heading', { level: 2 }).map((heading) => heading.textContent)).toEqual([
-    ...[twin, meet, left, trap, higgs].map((stop) => stop.name),
+    ...[twin, meet, toponium, left, trap, higgs].map((stop) => stop.name),
     en.game.title,
   ]);
 });
@@ -36,7 +36,7 @@ test('ANTI-2 every fact passes the audit, every text exists in both languages, a
   expect(checkChapter(STORY, { en, cs })).toEqual([]);
   renderPage(<View />, 'cs', messagesOf('cs', siteCs, cs));
   expect(screen.getByRole('heading', { level: 1 }).textContent).toBe(cs.title);
-  expect(factsOf(STORY).filter(({ certainty }) => certainty === 'open').map(({ id }) => id)).toEqual(['left-why']);
+  expect(factsOf(STORY).filter(({ certainty }) => certainty === 'open').map(({ id }) => id)).toEqual(['toponium-sure', 'left-why']);
 });
 
 /** The options on the bench now, by what the visitor reads. */

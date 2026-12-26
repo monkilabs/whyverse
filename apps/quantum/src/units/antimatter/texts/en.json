@@ -18,8 +18,18 @@
         "done": "Both are gone. Two flashes fly apart in opposite directions."
       }
     },
+    "toponium": {
+      "name": "A pair for an instant",
+      "tagline": "Physicists call it toponium",
+      "toy": {
+        "label": "Set the energy of the crash",
+        "low": "barely enough",
+        "middle": "a bit more",
+        "high": "plenty"
+      }
+    },
     "left": {
-      "name": "Why is there anything left?",
+      "name": "Why is anything left?",
       "tagline": "We are the remainder",
       "toy": {
         "label": "Let them all meet",
@@ -62,6 +72,23 @@
       "back": "In hospitals, every day. For a PET scan, a weak source in the body sends out positrons. Each meets an electron, and two flashes show where."
     },
     "meet-back": "It also works backwards. A flash of light with enough energy can turn into a pair.",
+    "toponium-time": "Quarks, the parts of protons, can be tied to their twins. Five of the six kinds had been seen like that. But the <big>top quark</big>, the heaviest particle we know, falls apart before light could cross <glow>a single proton</glow>.",
+    "toponium-vanish": {
+      "front": "Wouldn’t the twins destroy each other?",
+      "back": "They would. But there is no time for that either: each falls apart by itself first, <big>into lighter particles</big>."
+    },
+    "toponium-why": {
+      "title": "How could it be tied after all?",
+      "text": "The strong force holds protons together. To tie quarks it needs a moment, and a top quark is usually gone by then. When protons crash at CERN, their energy can become a top quark and its twin. If it is barely enough, nothing is left for speed, and the two stay so close that <glow>the force ties them at once</glow>. Pulling them apart would cost energy. So a tied pair is a little cheaper to make, and at that limit more crashes can afford one."
+    },
+    "toponium-extra": {
+      "number": "+1%",
+      "text": "About one percent more pairs of top quarks appeared than a calculation without the tie allows, all of them just at that limit."
+    },
+    "toponium-sure": {
+      "front": "Is it certain?",
+      "back": "The extra pairs are certain: two big experiments at CERN have seen them. The simplest explanation is <big>toponium</big>, a tied pair. If it isn’t that, it could be a particle that nobody knows yet."
+    },
     "left-pairs": "Matter and antimatter always appear <big>in pairs</big>. So after the Big Bang everything should have cancelled out, and <glow>only light</glow> should be left.",
     "left-why": {
       "title": "Why was there one more?",
@@ -96,6 +123,18 @@
     "meet-gram": {
       "title": "How much of it we have made",
       "text": "All the antiprotons ever made at CERN come to about a billionth of a gram."
+    },
+    "toponium-gold": {
+      "title": "A speck as heavy as gold",
+      "text": "A single top quark weighs about as much as a whole atom of gold. There are none in ordinary matter."
+    },
+    "toponium-atom": {
+      "title": "Heavier than any atom",
+      "text": "Together, the two weigh more than the core of the heaviest atom ever made."
+    },
+    "toponium-cousin": {
+      "title": "A cousin that lasts longer",
+      "text": "An electron and its twin can circle each other too, for about a ten-millionth of a second. Next to toponium, that is an eternity."
     },
     "left-galaxy": {
       "title": "Is there an antigalaxy?",
