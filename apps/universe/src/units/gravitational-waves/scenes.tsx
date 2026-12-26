@@ -1,6 +1,8 @@
 import type { Scenes } from '@stage';
 import { sheet, specks, threads, together } from '@stage/things';
+import { clocks } from './scene/clocks';
 import { Ligo } from './scene/Ligo';
+import { Lisa } from './scene/Lisa';
 
 /** Two dark balls that circle each other: the dial brings them closer, and they get faster. */
 const PATH = /* glsl */ `
@@ -122,6 +124,8 @@ const scenes: Scenes = {
     Thing: together(YEARS, HEARD),
     radius: 1, room: 0.98, middle: [0, -0.07], from: [0, 0.7, 0.75],
   },
+  pulsars: { Thing: clocks, radius: 1, room: 1.1, middle: [0, -0.05], from: [0.1, 0.62, 0.78] },
+  lisa: { Thing: Lisa, radius: 1, room: 1.02, middle: [0, 0], from: [0.1, 0.85, 0.75] },
 };
 
 export default scenes;

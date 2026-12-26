@@ -1,4 +1,4 @@
-// Words, pictures and buttons keep apart, on every page and in every window. A tool for the eye can miss one stop of 252: this looks at all of them.
+// Words, pictures and buttons keep apart, on every page and in every window. A tool for the eye can miss one stop among so many: this looks at all of them.
 import { existsSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { expect, test } from '@playwright/test';
