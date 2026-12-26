@@ -16,9 +16,16 @@ const S = {
   clocks: source('NIST: Atomic clocks as sensors', 'https://www.nist.gov/quantum-information-science/quantum-sensing-explained/atomic-clocks-exquisite-sensors-more-just-time'),
   tech: source('Caltech: Quantum technology', 'https://scienceexchange.caltech.edu/topics/quantum-science-explained/quantum-technology'),
   computing: source('Caltech: Quantum computing', 'https://scienceexchange.caltech.edu/topics/quantum-science-explained/quantum-computing-computers'),
+  caltech: source('Caltech: 6,100 atoms side by side', 'https://www.pma.caltech.edu/news/caltech-team-sets-record-with-6100-qubit-array'),
+  full: source('TU Wien: An atom full of atoms', 'https://www.tuwien.at/en/all-news/news/exotic-state-of-matter-an-atom-full-of-atoms'),
+  molecule: source('Physics Today: A new kind of very long molecules', 'https://physicstoday.aip.org/news/new-kind-of-ultralong-dimers-are-observed'),
+  television: source('NIST: Atomic television', 'https://www.nist.gov/node/1714026'),
+  haroche: source('Serge Haroche: Controlling photons in a box, his Nobel lecture', 'https://www.nobelprize.org/uploads/2018/06/haroche-lecture.pdf'),
+  room: source('Live Science: 6,000 atoms at room temperature', 'https://www.livescience.com/technology/computing/quantum-record-smashed-as-scientists-build-mammoth-6-000-qubit-system-and-it-works-at-room-temperature'),
 } as const;
 const { detail: on23 } = checkedOn('2026-12-23');
 const { detail: on24 } = checkedOn('2026-12-24');
+const { detail: on26 } = checkedOn('2026-12-26');
 
 export const MORE = {
   pocket: [
@@ -36,6 +43,14 @@ export const MORE = {
     on23('qubit-many', S.computing),
     on24('qubit-crystal', S.cat),
     on24('qubit-limit', S.nist),
+  ],
+  giant: [
+    on26('giant-polaron', S.full),
+    on26('giant-molecule', S.molecule),
+    on26('giant-hold', S.caltech),
+    on26('giant-radio', S.television),
+    on26('giant-photon', S.haroche),
+    on26('giant-warm', S.room),
   ],
   computer: [
     on23('computer-nobel', S.nobel),

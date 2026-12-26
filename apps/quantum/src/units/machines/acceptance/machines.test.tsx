@@ -22,10 +22,10 @@ beforeEach(() => installBrowser());
 const marksIn = (picture: HTMLElement) => [...picture.querySelectorAll('circle')].map((mark) => `${mark.getAttribute('cx')} ${mark.getAttribute('cy')}`);
 
 test('TOOL-1 the stops come in the order of the journey, and then the minigame', () => {
-  const { pocket, clock, qubit, computer, open } = en.stops;
+  const { pocket, clock, qubit, giant, computer, open } = en.stops;
   show();
   expect(screen.getAllByRole('heading', { level: 2 }).map((heading) => heading.textContent)).toEqual([
-    ...[pocket, clock, qubit, computer, open].map((stop) => stop.name),
+    ...[pocket, clock, qubit, giant, computer, open].map((stop) => stop.name),
     en.game.title,
   ]);
 });
