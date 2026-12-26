@@ -13,7 +13,7 @@ A visitor learns that they already carry quantum physics in their pocket, what a
 
 ## Requirements
 
-- TOOL-1  The chapter has these stops, in this order: in your pocket, the best clock, zero and one, giant atoms, the golden chandelier, what nobody knows.
+- TOOL-1  The chapter has these stops, in this order: in your pocket, the best clock, zero and one, giant atoms, an atom full of atoms, the golden chandelier, what nobody knows.
 - TOOL-2  Every fact passes the audit of `learning.facts`, and every text exists in every language of the site.
 - TOOL-3  Every level of the minigame can be won with the controls it shows, and none is won as it opens.
 - TOOL-4  After k rounds among N doors, the chance of the right door is sin²((2k + 1)·arcsin(1/√N)).

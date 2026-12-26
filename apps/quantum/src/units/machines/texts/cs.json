@@ -38,6 +38,16 @@
         "high": "obr"
       }
     },
+    "guests": {
+      "name": "Atom plný atomů",
+      "tagline": "Ne vedle, ale uvnitř",
+      "toy": {
+        "label": "Nafouknout atom",
+        "low": "pár hostů",
+        "middle": "desítky",
+        "high": "plno"
+      }
+    },
     "computer": {
       "name": "Zlatý lustr",
       "tagline": "Kvantový počítač zevnitř",
@@ -92,16 +102,29 @@
     "giant-what": "Laserové světlo umí zvednout jeden elektron skoro až z atomu ven. Atom se nafoukne na <big>tisícinásobek</big> své šířky. To je <glow>Rydbergův atom</glow>.",
     "giant-why": {
       "title": "Jak může jeden atom změnit druhý?",
-      "text": "Obyčejné atomy se navzájem nevnímají: plus a minus jsou v nich tak blízko u sebe, že se vyruší. V obrovi je elektron daleko. Sousedé cítí tady minus a tam plus a to jim trochu posune jejich vlastní stupně. Laserové světlo, které udělalo obra, <glow>k nim už nepasuje</glow> a oni zůstanou malí. Jeden atom tak rozhoduje, co se může stát druhému. Z takových „když … pak“ se skládá každý výpočet: když součet dá deset, pak se jedna přenese."
+      "text": "Obyčejné atomy se navzájem nevnímají: plus a minus jsou v nich tak blízko u sebe, že se vyruší. V obrovi je elektron daleko. Sousedé cítí tady minus a tam plus a to jim trochu posune jejich vlastní stupně. Laserové světlo, které by i z nich udělalo obry, <glow>k nim už nepasuje</glow>. Jeden atom tak rozhoduje, co se může stát druhému. Z takových „když … pak“ se skládá každý výpočet: když součet dá deset, pak se jedna přenese."
     },
     "giant-steps": {
-      "1": "0 a 1 jsou v atomu dva stavy, jako v hodinách. Je-li první atom 0, laser z něj udělá obra. Je-li 1, zůstane malý.",
-      "2": "Pak laser druhému atomu prohodí 0 a 1 oklikou, nahoru do obra a zase dolů. Tak mu v tom může první atom zabránit.",
-      "3": "Když je první atom obr, je oklika zavřená. Druhý tedy změní <glow>jen jednička v prvním</glow>."
+      "1": "0 a 1 jsou v atomu dva stavy, jako v hodinách. Jeden paprsek udělá z prvního atomu obra, když je to 0. Jednička zůstane malá.",
+      "2": "Další paprsky prohodí druhému atomu 0 a 1, schválně oklikou: nahoru do obra a zase dolů.",
+      "3": "Vedle obra je ta oklika zavřená. Druhý tedy změní <glow>jen jednička v prvním</glow>."
     },
-    "giant-full": {
-      "number": "170",
-      "text": "dalších atomů může být uvnitř jednoho obra. V hustém a velmi studeném plynu se nafoukne kolem nich a jeho vzdálený elektron je slabě přitahuje. Poprvé v roce 2018: <glow>atom plný atomů</glow>."
+    "giant-hold": {
+      "front": "Jak se dá udržet atom?",
+      "back": "<big>Světlem.</big> Atom to táhne tam, kde je laserový paprsek nejjasnější, a sedí tam jako kulička v misce. V roce 2025 tak vědci drželi vedle sebe 6 100 atomů."
+    },
+    "guests-what": "Obr je ohromný a skoro prázdný. V hustém a velmi studeném plynu se nafoukne kolem asi <big>160</big> dalších atomů: <glow>atom plný atomů</glow>.",
+    "guests-why": {
+      "title": "Proč neodletí?",
+      "text": "Vzdálený elektron je vlna, řídce rozprostřená po celém obrovi. Kde potká hosta, přitáhne jeho plus blíž a minus odstrčí dál. Co je blíž, působí silněji, a tak se <glow>elektron a host přitahují</glow>, jako třený balonek a zeď. Mimo obra vlna není a nic tam takhle nepřitahuje. Host, který chce ven, se musí utrhnout. Na to je potřeba energie a ve velké zimě jí nemá nazbyt. Drží ho to ale jen slabě: stačilo by trochu tepla."
+    },
+    "guests-polaron": {
+      "number": "2018",
+      "text": "je rok, kdy se to poprvé ukázalo, v plynu ze stroncia. Obrovi se všemi hosty se říká <glow>Rydbergův polaron</glow>."
+    },
+    "guests-one": {
+      "front": "A když je host jen jeden?",
+      "back": "Pak je z těch dvou <big>molekula</big>, několiksetkrát delší než běžné. Předpověděli ji v roce 2000 a poprvé ji vyrobili v roce 2009 ve Stuttgartu."
     },
     "computer-2026": "V červenci 2026 počítala IBM s Chicagskou univerzitou se <big>70 chráněnými qubity</big>. Trvalo to 15 minut. Prý by to žádný obyčejný počítač v rozumném čase nezvládl.",
     "computer-why": {
@@ -158,18 +181,6 @@
       "title": "Kde obyčejné čipy končí",
       "text": "Jejich součástky mají už jen 5 nanometrů. Obyčejný počítač tam kvantové jevy ruší. Kvantový počítač je naopak využívá."
     },
-    "giant-hold": {
-      "title": "Jak se dá udržet atom?",
-      "text": "Světlem. Atom to táhne tam, kde je laserový paprsek nejjasnější, a sedí tam jako kulička v misce. V roce 2025 tak vědci z Caltechu drželi vedle sebe 6 100 atomů. Každý z nich může být qubit."
-    },
-    "giant-polaron": {
-      "title": "Proč hosté neodletí",
-      "text": "Vzdálený elektron odtlačí u obyčejného atomu jeho vlastní elektrony kousek stranou. Plus toho atomu má pak k sobě blíž než minus a <glow>navzájem se přitahují</glow>, jako když třený balonek drží na zdi. Elektron je vlna po celém obrovi, a tak drží všechny hosty najednou, ale jen slabě. Funguje to těsně nad absolutní nulou, kde je nic nevytřese. Takovému obrovi se říká Rydbergův polaron."
-    },
-    "giant-molecule": {
-      "title": "S jedním hostem je to molekula",
-      "text": "Když je uvnitř jen jeden atom, je z těch dvou molekula, několiksetkrát delší než běžné. Předpověděli ji v roce 2000 a poprvé ji vyrobili v roce 2009 ve Stuttgartu."
-    },
     "giant-radio": {
       "title": "Anténa z atomů",
       "text": "Vzdálený elektron drží tak slabě, že ho rozhýbou i slabé rádiové vlny. Se skleněnou krabičkou plnou takových atomů zachytili vědci v USA barevnou televizi."
@@ -181,6 +192,18 @@
     "giant-warm": {
       "title": "Bez obří ledničky",
       "text": "Mnoho kvantových počítačů visí v obrovské ledničce. Ten z atomů může stát v obyčejné místnosti. Chladí se jen samotné atomy, a to laserem."
+    },
+    "guests-count": {
+      "title": "Jak se dají spočítat?",
+      "text": "Každý host, který elektron přitahuje, usnadní jeho zvednutí. Stačí o trochu méně energie a méně energie znamená červenější světlo. Barva, která pasuje, prozradí, kolik hostů uvnitř je."
+    },
+    "guests-growth": {
+      "title": "Od 3 do 160",
+      "text": "Dvakrát širší obr pojme osmkrát víc hostů, protože roste na všechny strany. V pokusu se do nejmenšího vešli asi 3, do největšího asi 160."
+    },
+    "guests-trilobite": {
+      "title": "Vlna jako zkamenělina",
+      "text": "S jedním hostem se vlna elektronu umí složit do obrazce, který vypadá jako trilobit, dávno vyhynulý mořský živočich. Takové molekuly vyrobili fyzici v Kaiserslauternu."
     },
     "computer-nobel": {
       "title": "Začalo to obvodem v roce 1984",

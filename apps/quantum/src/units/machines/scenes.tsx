@@ -3,6 +3,7 @@ import { carved, threads, together } from '@stage/things';
 import { Chandelier } from './scene/Chandelier';
 import { Clock } from './scene/Clock';
 import { giant } from './scene/giant';
+import { guests } from './scene/guests';
 import { Phone } from './scene/Phone';
 import { Qubit } from './scene/Qubit';
 
@@ -55,6 +56,7 @@ const scenes: Scenes = {
   clock: { Thing: Clock, radius: 1, room: 0.94, from: [0.28, 0.16, 0.95] },
   qubit: { Thing: Qubit, radius: 1, room: 0.94, from: [0.3, 0.25, 0.9] },
   giant: { Thing: giant, radius: 1, room: 1.08, middle: [0, 0], from: [0.12, 0.66, 0.74] },
+  guests: { Thing: guests, radius: 1, room: 1.02, from: [0.3, 0.3, 0.9] },
   computer: { Thing: Chandelier, radius: 1, room: 0.9, from: [0.1, -0.04, 0.99] },
   open: { Thing: together(FOAM, SPARKS), radius: 1, room: 0.88 },
 };
