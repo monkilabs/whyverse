@@ -68,6 +68,9 @@ export interface ChapterProps {
 /** A whole chapter, ready to be put on a page. */
 export type ChapterView = ComponentType<Pick<ChapterProps, 'next'>>;
 
+/** The names of the stops of each chapter, in their order, by the chapter's ID. */
+export type StopNames = Readonly<Record<string, readonly { id: string; name: string }[]>>;
+
 /** A chapter as the home page and the site's frame need it. */
 export interface ChapterEntry {
   id: string;

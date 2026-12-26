@@ -1,6 +1,6 @@
 'use client';
 
-import { Home } from '@story';
+import { Home, type StopNames } from '@story';
 import { CHAPTERS } from './chapters';
 
-export const HomePage = () => <Home site="matter" chapters={CHAPTERS} load={() => import('./home-scene')} />;
+export const HomePage = ({ stops }: { stops: StopNames }) => <Home site="matter" chapters={CHAPTERS} stops={stops} load={() => import('./home-scene')} />;

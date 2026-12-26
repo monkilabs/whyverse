@@ -13,7 +13,7 @@ A visitor sees what the site is about, picks a chapter, and finds back to where 
 
 ## Requirements
 
-- MHOME-1  The page shows all chapters in the order of the journey: solid ground, ice and water and steam, magnets, the switch in every chip, light from a crystal, floating on the cold, the liquid that climbs out, one atom thick. Each has its title, a question and a link, over a picture from the chapter.
+- MHOME-1  The page shows all chapters in the order of the journey: solid ground, ice and water and steam, magnets, the switch in every chip, light from a crystal, floating on the cold, the liquid that climbs out, one atom thick. Each has its title, a question and a link, over a picture from the chapter. Each also names all of its stops in their order, and every name leads straight to its stop, so that a visitor finds a subject without knowing its chapter.
 - MHOME-2  The large button leads to the first chapter.
 - MHOME-3  A chapter whose minigame the visitor has played shows how many stars they have, out of how many. The levels that the page counts are the levels that the minigame has.
 - MHOME-4  When there is progress, the visitor can clear it. The page asks once more before it does.

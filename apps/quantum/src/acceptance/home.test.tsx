@@ -42,7 +42,7 @@ const visitor = () => createProgress(SITE, window.localStorage);
 
 function openHome(locale: Locale = 'en') {
   installBrowser();
-  renderInFrame(<HomePage />, CHAPTERS, locale, messagesOf(locale, TEXTS[locale]));
+  renderInFrame(<HomePage stops={stopsIn(locale)} />, CHAPTERS, locale, messagesOf(locale, TEXTS[locale]));
   return userEvent.setup();
 }
 
@@ -54,11 +54,14 @@ const clearButton = () => screen.queryByRole('button', { name: LABELS.en.clear }
 
 interface Catalog { [key: string]: string | Catalog }
 /** What a chapter says, and with it which stops and levels it has. */
-const chapterTexts = (id: string) =>
-  JSON.parse(readFileSync(join(__dirname, '..', 'units', id, 'texts', 'en.json'), 'utf8')) as {
-    stops: Catalog; game: { levels: Catalog };
+const chapterTexts = (id: string, locale: Locale = 'en') =>
+  JSON.parse(readFileSync(join(__dirname, '..', 'units', id, 'texts', `${locale}.json`), 'utf8')) as {
+    stops: Record<string, { name: string }>; game: { levels: Catalog };
   };
 const levelsOf = (id: string) => Object.keys(chapterTexts(id).game.levels);
+/** The names of all stops, as the page gets them from the texts of the chapters. */
+const stopsIn = (locale: Locale) =>
+  Object.fromEntries(CHAPTERS.map(({ id }) => [id, Object.entries(chapterTexts(id, locale).stops).map(([stop, { name }]) => ({ id: stop, name }))]));
 const leaves = (texts: Catalog, path = ''): [string, string][] =>
   Object.entries(texts).flatMap(([key, value]) => (typeof value === 'string' ? [[path + key, value]] : leaves(value, `${path}${key}.`)));
 
@@ -75,6 +78,15 @@ describe('quantum.home', () => {
       expect(item.getByRole('heading', { name: title })).toBeVisible();
       expect(item.getByText(read(question))).toBeVisible();
       expect(item.getByRole('link', { name: title })).toHaveAttribute('href', `/${locale}/${id}`);
+    });
+  });
+
+  test.each(LOCALES)('QHOME-1 each chapter names its stops in their order, and each name leads to its stop (%s)', (locale) => {
+    openHome(locale);
+    const items = within(screen.getByRole('region', { name: LABELS[locale].chapters })).getAllByRole('listitem');
+    JOURNEY.forEach(([id], index) => {
+      const links = within(items[index]).getAllByRole('link').slice(1);
+      expect(links.map((link) => [link.textContent, link.getAttribute('href')])).toEqual(stopsIn(locale)[id].map((stop) => [stop.name, `/${locale}/${id}#${stop.id}`]));
     });
   });
 

@@ -64,7 +64,7 @@ describe('the journey', () => {
 
   test.each(LOCALES)('SOL-5 the home page names the source and the licence of the planet maps (%s)', (locale) => {
     installBrowser();
-    renderInFrame(<HomePage />, CHAPTERS, locale, messagesOf(locale, SITE[locale]));
+    renderInFrame(<HomePage stops={{}} />, CHAPTERS, locale, messagesOf(locale, SITE[locale]));
     expect(document.body).toHaveTextContent(/Solar System Scope.*CC BY 4\.0/);
   });
 

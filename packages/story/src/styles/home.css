@@ -20,12 +20,20 @@
 .door h3 { font-size: clamp(1.9rem, 3vw, 2.75rem); line-height: 1.02; }
 .door-words a { color: inherit; text-decoration-color: var(--amber); text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
 /* The whole window can be pressed, and an arrow says so. */
-.door-words a::after { content: ""; position: absolute; inset: calc(-1 * 40rem) 0 0; }
-.door-words a::before { content: ""; position: absolute; right: var(--end); bottom: var(--foot); width: 2.75rem; height: 2.75rem; border: 1px solid var(--amber); border-radius: 50%; background: var(--arrow) center / 1.25rem no-repeat; rotate: -90deg; }
+.door-words :is(h3, .door-title) a::after { content: ""; position: absolute; inset: calc(-1 * 40rem) 0 0; }
+.door-words :is(h3, .door-title) a::before { content: ""; position: absolute; right: var(--end); bottom: var(--foot); width: 2.75rem; height: 2.75rem; border: 1px solid var(--amber); border-radius: 50%; background: var(--arrow) center / 1.25rem no-repeat; rotate: -90deg; }
 .door:hover img, .door:focus-within img { scale: 1.06; }
-.door:hover .door-words a::before, .door:focus-within .door-words a::before { background-color: var(--amber); background-image: var(--arrow-ink); }
-.door:hover .door-words a { text-decoration-thickness: 2px; }
+.door:hover .door-words :is(h3, .door-title) a::before, .door:focus-within .door-words :is(h3, .door-title) a::before { background-color: var(--amber); background-image: var(--arrow-ink); }
+.door:hover :is(h3, .door-title) a, .door-stops a:hover { text-decoration-thickness: 2px; }
 .door-stars { color: var(--mint); font-size: 0.9375rem; }
+/* The stops lead somewhere of their own, so they lie above the link that fills the window. The lines are far enough apart for a finger. */
+.door-stops { margin-top: 0.35rem; color: var(--muted); font-size: 0.9375rem; line-height: 1.9; }
+.door-stops a { position: relative; z-index: 1; white-space: nowrap; }
+/* The words of a chapter begin below its picture, at the same height in a whole row, however many stops it names. */
+.doors .door { --picture: 11.5rem; align-items: start; }
+.doors .door img { height: calc(var(--picture) + 5.5rem); }
+.doors .door::before { background: linear-gradient(to bottom, transparent calc(var(--picture) - 4.5rem), color-mix(in srgb, var(--ink) 82%, transparent) calc(var(--picture) + 1.5rem), var(--ink) calc(var(--picture) + 5.5rem)); }
+.doors .door-words { height: 100%; padding-top: var(--picture); align-content: start; }
 
 /* The one door at the end of a page: the next chapter, or the other site. */
 .door-wide { min-height: clamp(19rem, 62svh, 34rem); }
@@ -50,10 +58,10 @@
   .home .door-wide .door-title { font-size: clamp(2.5rem, 4.4vw, 4.5rem); }
   .doors { grid-template-columns: repeat(6, 1fr); }
   .doors > li { display: grid; grid-column: span 3; }
-  .door { min-height: clamp(22rem, 60svh, 34rem); --under: 6rem; }
+  .doors .door { --picture: clamp(12rem, 34svh, 20rem); }
   /* Room for two lines, so that the titles of a row are level. */
-  .doors .door-words p:not(.door-stars) { min-height: 3.1em; }
-  .doors .door-words { padding: 2rem var(--end) var(--foot) 2rem; --end: 2rem; --foot: 2rem; }
+  .doors .door-words h3 + p { min-height: 3.1em; }
+  .doors .door-words { padding: var(--picture) var(--end) var(--foot) 2rem; --end: 2rem; --foot: 2rem; }
   /* Rows of 2, 3, 2 and 3 for ten chapters, of 2, 3, 2 and 2 for nine, and of 2, 2, 2 and 2 for eight. */
   .doors > :nth-child(1) { grid-column: span 4; }
   .doors > :nth-child(2) { grid-column: span 2; }
