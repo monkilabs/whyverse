@@ -124,10 +124,17 @@
   /* Only the way to the other languages. */
   .languages li:has([aria-current]) { display: none; }
 }
+/* On a home page, the name of the site and the word for the chapters both fit. */
+@media (max-width: 429px) {
+  :root:not(:has(.rail)) .site-header { gap: 0.25rem; }
+  :root:not(:has(.rail)) .site-header .site-name { font-size: 1.0625rem; }
+  :root:not(:has(.rail)) .menu summary { padding-inline: 0.35rem; }
+}
 @media (max-width: 379px) {
   .site-header { gap: 0.25rem; }
-  .site-header .site-name { font-size: 1.0625rem; }
   .menu summary { padding-inline: 0.35rem; }
+  :root:not(:has(.rail)) .site-header .site-name { font-size: 1rem; }
+  :root:not(:has(.rail)) .menu summary { gap: 0.35rem; padding-inline: 0.25rem; }
 }
 @media (max-width: 799px) {
   .site-header .brand span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }

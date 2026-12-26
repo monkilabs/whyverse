@@ -13,7 +13,7 @@ A visitor learns that every particle has a twin that destroys it, that even the 
 
 ## Requirements
 
-- ANTI-1  The chapter has these stops, in this order: the mirror twin, when they meet, a pair for an instant (toponium), why is anything left, antimatter in a bottle, the field that gives mass.
+- ANTI-1  The chapter has these stops, in this order: the mirror twin, when they meet, toponium, why is anything left, antimatter in a bottle, the field that gives mass.
 - ANTI-2  Every fact passes the audit of `learning.facts`, and every text exists in every language of the site. Why there was more matter than antimatter, and whether the extra pairs of top quarks are toponium, are marked as open.
 - ANTI-3  Every level of the minigame can be won with the controls it shows, and none is won as it opens.
 - ANTI-4  Level `speed` lets the visitor change only the speed, level `twin` the particle and the speed, the others the particle, the way and the speed.

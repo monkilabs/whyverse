@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
-import { expectNoSideways, LOCALES, SITES, siteTexts, watch, WCAG } from './sites';
+import { chapterTexts, expectNoSideways, LOCALES, SITES, siteTexts, watch, WCAG } from './sites';
 
 for (const { site, chapters } of SITES) {
   for (const locale of LOCALES) {
@@ -31,6 +31,23 @@ for (const { site, chapters } of SITES) {
           const title = await page.getByRole('heading', { level: 1 }).boundingBox();
           expect(title?.y).toBeGreaterThanOrEqual((name?.y ?? 0) + (name?.height ?? 0));
           await expect(page.locator('.home-hero .button')).toBeInViewport({ ratio: 1 });
+        }
+      });
+
+      test('HOME-1 leads from the name of a stop straight to that stop', async ({ page }) => {
+        const id = chapters.at(-2)?.id ?? '';
+        const [stop, { name }] = Object.entries(chapterTexts(site, id, locale).stops)[2] ?? ['', { name: '' }];
+        await page.goto(`${site}/${locale}/`);
+        await page.getByRole('main').getByRole('link', { name, exact: true }).click();
+        await expect(page).toHaveURL(new RegExp(`/${site}/${locale}/${id}/#${stop}$`));
+        await expect(page.getByRole('heading', { name, exact: true })).toBeInViewport();
+      });
+
+      test('CHAP-18 the button of the menu shows its whole word on a phone', async ({ page }) => {
+        for (const width of [360, 390]) {
+          await page.setViewportSize({ width, height: 780 });
+          await page.goto(`${site}/${locale}/`);
+          expect(await page.locator('.menu-here').evaluate((word) => word.scrollWidth - word.clientWidth)).toBeLessThanOrEqual(0);
         }
       });
 

@@ -70,7 +70,11 @@ export function checkChapter(story: Story, catalogs: Record<Locale, Texts>): str
 
   const whys = story.stops.map(({ id, pieces }) => ({ id, facts: pieces.filter(({ style }) => style === 'why').map(({ fact }) => fact.id) }));
 
+  const order = story.stops.map(({ id }) => id).join();
+
   return [
+    // The home page names the stops in the order of the texts.
+    ...languages.filter(([, texts]) => Object.keys(texts.stops ?? {}).join() !== order).map(([language]) => `${language}: the stops are in another order than in the story`),
     // The root of a subject is in the open, once at each stop.
     ...whys.filter(({ facts }) => facts.length !== 1).map(({ id, facts }) => `stop ${id} has ${facts.length} explanations`),
     ...languages.flatMap(([language, texts]) => whys.flatMap(({ facts }) => facts)

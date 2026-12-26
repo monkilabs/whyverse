@@ -1,19 +1,21 @@
 'use client';
 
-import { type CSSProperties, useEffect, useRef, useState } from 'react';
+import { type CSSProperties, Fragment, useEffect, useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { useProgress, type Progress } from '@learning';
 import { files, Stage, type StageProps } from '@stage';
 import { Button } from '@ui';
 import { Link } from './navigation';
 import { OtherSite } from './OtherSite';
-import type { ChapterEntry } from './types';
+import type { ChapterEntry, StopNames } from './types';
 import { useMotion } from './useMotion';
 import { useVisitorProgress } from './useVisitorProgress';
 
 interface HomeProps {
   site: string;
   chapters: readonly [ChapterEntry, ...ChapterEntry[]];
+  /** Each chapter names its stops, so that a visitor finds a subject without knowing its chapter. */
+  stops: StopNames;
   /** The scene at the top. It has one stop, `cover`. */
   load: StageProps['load'];
 }
@@ -28,7 +30,7 @@ function linesOf(title: string): number {
   return lines;
 }
 
-export function Home({ site, chapters, load }: HomeProps) {
+export function Home({ site, chapters, stops, load }: HomeProps) {
   const t = useTranslations('home');
   const chapter = useTranslations('chapter');
   const progress = useVisitorProgress(site);
@@ -56,7 +58,7 @@ export function Home({ site, chapters, load }: HomeProps) {
         <ol className="doors" data-count={chapters.length}>
           {chapters.map((entry, index) => (
             <li key={entry.id}>
-              <Door entry={entry} number={index + 1} progress={progress} />
+              <Door entry={entry} stops={stops[entry.id] ?? []} number={index + 1} progress={progress} />
             </li>
           ))}
         </ol>
@@ -72,7 +74,7 @@ export function Home({ site, chapters, load }: HomeProps) {
   );
 }
 
-function Door({ entry: { id, levels }, number, progress }: { entry: ChapterEntry; number: number; progress: Progress }) {
+function Door({ entry: { id, levels }, stops, number, progress }: { entry: ChapterEntry; stops: readonly { id: string; name: string }[]; number: number; progress: Progress }) {
   const t = useTranslations('home');
   const text = useTranslations('chapters');
   const stars = useProgress<number>(progress, (p) => levels.reduce((sum, level) => sum + p.starsFor({ chapter: id, level }), 0), 0);
@@ -83,6 +85,15 @@ function Door({ entry: { id, levels }, number, progress }: { entry: ChapterEntry
         <span className="door-number" aria-hidden="true">{number}</span>
         <h3><Link href={`/${id}`}>{text(`${id}.title`)}</Link></h3>
         <p>{text(`${id}.question`)}</p>
+        <p className="door-stops">
+          {stops.map((stop, index) => (
+            <Fragment key={stop.id}>
+              <Link href={`/${id}#${stop.id}`} prefetch={false}>{stop.name}</Link>
+              {/* The dot stays on the line of the name before it. */}
+              {index < stops.length - 1 && <span aria-hidden="true">{'\u00a0· '}</span>}
+            </Fragment>
+          ))}
+        </p>
         {stars > 0 && <p className="door-stars"><span aria-hidden="true">★ </span>{t('stars', { stars, total: levels.length * 3 })}</p>}
       </div>
     </div>

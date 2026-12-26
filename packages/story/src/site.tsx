@@ -8,9 +8,9 @@ import { cardOf } from './card';
 import { OtherSite } from './OtherSite';
 import { type Locale, routing } from './routing';
 import { SiteFrame } from './SiteFrame';
-import type { ChapterEntry, ChapterView } from './types';
+import type { ChapterEntry, ChapterView, StopNames } from './types';
 
-type Texts = (locale: Locale) => Promise<{ default: AbstractIntlMessages }>;
+type Texts = (locale: Locale) => Promise<{ default: AbstractIntlMessages & { stops: Readonly<Record<string, { name: string }>> } }>;
 
 /** One site: its name, its chapters, and where their texts and pages are. */
 export interface Site {
@@ -67,6 +67,15 @@ export function routesOf(site: Site) {
     },
 
     chapters: () => site.chapters.map(({ id }) => ({ chapter: id })),
+
+    /** The names of all stops, for the home page. Only they travel with it, not the chapters' texts. */
+    async stops(params: Promise<{ locale: string }>): Promise<StopNames> {
+      const locale = await localeOf(params);
+      return Object.fromEntries(await Promise.all(Object.entries(site.texts).map(async ([chapter, texts]) => {
+        const { stops } = (await texts(locale)).default;
+        return [chapter, Object.entries(stops).map(([id, { name }]) => ({ id, name }))] as const;
+      })));
+    },
 
     async homeMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
       const locale = await localeOf(params);

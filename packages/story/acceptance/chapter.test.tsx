@@ -12,7 +12,8 @@ import * as fc from 'fast-check';
 import { PathnameContext } from 'next/dist/shared/lib/hooks-client-context.shared-runtime';
 import { installBrowser, messagesOf, renderInFrame, renderPage, withTexts } from '../src/testing';
 import { checkChapter } from '../src/testing/chapter';
-import { Chapter, chapter } from '../src';
+import { createProgress } from '@learning';
+import { Chapter, chapter, Home } from '../src';
 import { cardOf } from '../src/card';
 import { checkedOn, factsOf, isNew } from '../src/define';
 import { OtherSite } from '../src/OtherSite';
@@ -860,6 +861,55 @@ test('CHAP-14 the address names the place the page came to rest at, whichever wa
   }
   scrollTo(0);
   await waitFor(() => expect(window.location.hash).toBe(''), { timeout: 2000 });
+});
+
+describe('story.chapter: the home page', () => {
+  const CHAPTERS = [
+    { id: 'garden', levels: ['one', 'two'], cover: 'gate' },
+    { id: 'orchard', levels: ['one'], cover: 'tree' },
+  ] as const;
+  const names = (locale: 'en' | 'cs') => IDS.map((id) => ({ id, name: TEXTS[locale].stops[id].name }));
+  const site = (locale: 'en' | 'cs') => ({
+    site: { name: 'Outside' },
+    home: { title: 'A walk through everything that grows', intro: 'Mind the bees.', start: 'Go out', cover: 'A garden', credits: 'Drawn.', other: {} },
+    chapters: { garden: { title: TEXTS[locale].title, question: 'What squeaks?' }, orchard: NEXT },
+  });
+  function openHome(locale: 'en' | 'cs' = 'en') {
+    installBrowser();
+    renderPage(<Home site="test-home" chapters={CHAPTERS} stops={{ garden: names(locale) }} load={load} />, locale, messagesOf(locale, site(locale)));
+    return userEvent.setup();
+  }
+  const cards = () => screen.getAllByRole('listitem');
+  beforeEach(() => window.localStorage.clear());
+
+  test.each(LOCALES)('CHAP-28 a card leads to its chapter, and each name on it to its stop (%s)', (locale) => {
+    openHome(locale);
+    const ways = cards().map((card) => within(card).getAllByRole('link').map((link) => [link.textContent, link.getAttribute('href')]));
+    expect(ways).toEqual([
+      [[TEXTS[locale].title, `/${locale}/garden`], ...names(locale).map(({ id, name }) => [name, `/${locale}/garden#${id}`])],
+      [[NEXT.title, `/${locale}/orchard`]],
+    ]);
+  });
+
+  test('CHAP-28 the stars stand on the card of their chapter until the visitor clears them', async () => {
+    createProgress('test-home', window.localStorage).record({ chapter: 'garden', level: 'two' }, 2);
+    const user = openHome();
+    expect(cards()[0]).toHaveTextContent('2 stars of 6');
+    expect(cards()[1]).not.toHaveTextContent('star');
+    await user.click(screen.getByRole('button', { name: enShared.home.clear }));
+    await user.click(screen.getByRole('button', { name: enShared.home.clearNo }));
+    expect(cards()[0]).toHaveTextContent('2 stars of 6');
+    await user.click(screen.getByRole('button', { name: enShared.home.clear }));
+    await user.click(screen.getByRole('button', { name: enShared.home.clearYes }));
+    expect(cards()[0]).not.toHaveTextContent('star');
+  });
+
+  test('CHAP-28 texts that name the stops in another order than the story are wrong', () => {
+    const { pond, ...others } = en.stops;
+    const wrong = checkChapter(story, { en: { ...en, stops: { ...others, pond } }, cs });
+    expect(wrong).toContain('en: the stops are in another order than in the story');
+    expect(wrong).not.toContain('cs: the stops are in another order than in the story');
+  });
 });
 
 describe('the look', () => {
