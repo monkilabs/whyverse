@@ -30,8 +30,8 @@
     }
   },
   "quantum": {
-    "lines": 94.9,
-    "statements": 90.47,
+    "lines": 94.94,
+    "statements": 90.54,
     "branches": 92.85,
     "functions": 61.19,
     "uncovered": {
