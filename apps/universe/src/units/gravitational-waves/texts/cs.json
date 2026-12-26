@@ -37,6 +37,24 @@
         "middle": "2020",
         "high": "2026"
       }
+    },
+    "pulsars": {
+      "name": "Hodiny na nebi",
+      "tagline": "Mrtvé hvězdy, které drží takt",
+      "toy": {
+        "label": "Vyslat pomalou vlnu",
+        "done": "Některé záblesky přijdou dřív, jiné později. Ve skutečnosti o méně než miliontinu vteřiny."
+      }
+    },
+    "lisa": {
+      "name": "Trojúhelník ve vesmíru",
+      "tagline": "Kde se netřese zem",
+      "toy": {
+        "label": "Přiblížit",
+        "low": "Slunce a Země",
+        "middle": "tři sondy",
+        "high": "krychle uvnitř"
+      }
     }
   },
   "facts": {
@@ -70,6 +88,26 @@
       "title": "Co prozradí všechny ty další?",
       "text": "První vlna dokázala, že existují. Ty další <glow>vyprávějí, co tam venku je</glow>. Vlna kmitá stejně rychle, jak kolem sebe ty dvě krouží. Lehké jsou malé. Než se dotknou, dostanou se velmi blízko a jsou velmi rychlé, jejich vlna tedy končí vysokým tónem. Těžké jsou velké a dotknou se dřív, jejich vlna končí hluboko. Tak se pozná, jak byly těžké. Většinu z nich by žádný dalekohled neviděl, protože nesvítí."
     },
+    "pulsars-slow": "Nejpomalejším vlnám trvá jediný kmit <big>celé roky</big>. LIGO je k nim hluché. Prozradí je mrtvé hvězdy.",
+    "pulsars-why": {
+      "title": "Jak může hvězda změřit vlnu?",
+      "text": "Pulzar je stlačené jádro mrtvé hvězdy. Otočí se i několiksetkrát za vteřinu a je tak těžký, že ho skoro nic nevyruší. Při každé otočce přes nás jako světlo majáku přejede jeho rádiový paprsek, vždy přesně na čas. Když vlna cestu prodlouží, záblesk se opozdí. Jedna hvězda nic nedokáže. Vlna ale prostor v jednom směru natáhne a napříč stlačí. Z jedné části oblohy tedy přicházejí záblesky pozdě, a <glow>o čtvrt kruhu dál naopak brzy</glow>."
+    },
+    "pulsars-years": {
+      "number": "15 let",
+      "text": "měřil jeden tým záblesky 68 pulzarů. Vlna, která kmitá roky, se totiž ukáže až po letech. V roce 2023 našel <glow>první známky</glow>."
+    },
+    "pulsars-who": "Pomalé vlny nejspíš přicházejí od obřích černých děr uprostřed spojených galaxií. Krouží kolem sebe tak daleko, že jim jeden oběh trvá roky.",
+    "lisa-plan": "V roce 2035 má odstartovat <glow>LISA</glow>: tři sondy, které poletí <big>kolem Slunce</big>, 50 milionů km za Zemí. Mezi nimi poběží laser jako v LIGO.",
+    "lisa-why": {
+      "title": "Proč to nepostavit na zemi?",
+      "text": "LIGO slyší rychlé vlny, pulzary prozradí ty nejpomalejší. Vlnám mezi nimi trvá jeden kmit vteřiny až hodiny. Zrcadla v LIGO visí na vláknech. Rychlé chvění k nim nedojde, ale pomalé pohyby země je vezmou s sebou. Ve vesmíru je klid. V každé sondě se budou volně vznášet dvě kovové krychle a lasery změří cestu <glow>od krychle ke krychli</glow>. Sonda je zastíní před sluncem, jehož světlo trochu tlačí, a drobnými tryskami uhýbá, aby se jich nedotkla. Čím delší cesta, tím víc ji vlna změní."
+    },
+    "lisa-side": {
+      "number": "2,5 milionu",
+      "text": "kilometrů má mít každá strana trojúhelníku. LISA má poznat, když vlna jednu stranu prodlouží proti druhé o <glow>méně, než je šířka atomu</glow>."
+    },
+    "lisa-hears": "LISA má slyšet obří černé díry až na konci, kdy krouží rychle a spojí se. A k tomu <glow>desítky tisíc</glow> dvojic mrtvých hvězd v naší galaxii.",
     "ripple-tiny": {
       "title": "Méně než atom",
       "text": "Vlna změní vzdálenost Země a Měsíce o méně, než je šířka atomu."
@@ -116,7 +154,35 @@
     },
     "catch-faster": {
       "title": "Čím dál rychleji",
-      "text": "První tři hledání dala dohromady 90 vln. Čtvrté samo jich přineslo přes 200."
+      "text": "První tři hledání dala dohromady 90 vln. Čtvrté samo jich přineslo asi 300."
+    },
+    "pulsars-field": {
+      "title": "Na délku fotbalového hřiště",
+      "text": "Asi o tolik vlna prodlouží nebo zkrátí cestu od hvězdy k nám. V LIGO je to méně než proton, protože má tak krátká ramena. Čím delší cesta, tím víc ji vlna změní."
+    },
+    "pulsars-hum": {
+      "title": "Mnoho najednou",
+      "text": "LIGO slyší jednu srážku po druhé. Pulzary cítí vlny možná statisíců dvojic najednou, slité do jediného hukotu. I tak se záblesky hvězd, které jsou na obloze blízko sebe, posouvají stejně, a to hukot prozradí."
+    },
+    "pulsars-proof": {
+      "title": "Ještě to není jisté",
+      "text": "Pět týmů spojilo svá data ze 121 pulzarů. Je to zatím nejsilnější známka. O objevu ale fyzici mluví, až když je náhoda prakticky vyloučená, a to ještě není."
+    },
+    "lisa-drift": {
+      "title": "Nikdy nestojí na místě",
+      "text": "Na cestě kolem Slunce se sondy vzdalují a přibližují o statisíce kilometrů, ale pomalu a plynule. Vlna se pozná jako drobné chvění navíc."
+    },
+    "lisa-test": {
+      "title": "To nejtěžší už se vyzkoušelo",
+      "text": "Krychlí se nesmí nic dotknout ani do nich tlačit. V roce 2016 se dvě takové, ze zlata a platiny, vznášely v malé sondě LISA Pathfinder. Dopadlo to víc než pětkrát lépe, než bylo potřeba."
+    },
+    "lisa-build": {
+      "title": "Objednáno",
+      "text": "V červnu 2025 podepsala Evropská kosmická agentura ESA smlouvu na stavbu všech tří sond."
+    },
+    "lisa-china": {
+      "title": "Další dva trojúhelníky",
+      "text": "Dva vlastní plánuje na třicátá léta Čína. Taiji má letět před Zemí po její dráze kolem Slunce, TianQin přímo kolem Země."
     },
     "chirp-real": "Vědci porovnávají skutečné vlny s tisíci předem spočítaných, úplně jako v téhle hře. Nejlepší shoda prozradí, jak těžké díry byly."
   },

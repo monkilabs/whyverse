@@ -37,10 +37,10 @@ function swingsOf(pair: Pair) {
   return { wave, peak, crash, swings, before: swings.filter(({ to }) => to <= crash) };
 }
 
-test.each(['en', 'cs'] as const)('WAVE-1 goes from the ripples to what we have caught (%s)', (locale) => {
+test.each(['en', 'cs'] as const)('WAVE-1 goes from the ripples to the detector in space (%s)', (locale) => {
   openChapter(View, TEXTS, locale);
   const { stops, game } = TEXTS[locale];
-  expect(headingsOnPage()).toEqual([...[stops.ripple, stops.pair, stops.ligo, stops.catch].map(({ name }) => name), game.title]);
+  expect(headingsOnPage()).toEqual([...[stops.ripple, stops.pair, stops.ligo, stops.catch, stops.pulsars, stops.lisa].map(({ name }) => name), game.title]);
 });
 
 test('WAVE-2 every fact passes the audit, and every text exists in both languages', () => {

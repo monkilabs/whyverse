@@ -37,6 +37,24 @@
         "middle": "2020",
         "high": "2026"
       }
+    },
+    "pulsars": {
+      "name": "Clocks in the sky",
+      "tagline": "Dead stars that keep time",
+      "toy": {
+        "label": "Send a slow wave through",
+        "done": "Some flashes come early, others late. In reality by less than a millionth of a second."
+      }
+    },
+    "lisa": {
+      "name": "A triangle in space",
+      "tagline": "Where no ground trembles",
+      "toy": {
+        "label": "Come closer",
+        "low": "Sun and Earth",
+        "middle": "three spacecraft",
+        "high": "the cubes inside"
+      }
     }
   },
   "facts": {
@@ -70,6 +88,26 @@
       "title": "What do all the others tell?",
       "text": "The first wave proved that they exist. The others <glow>tell what is out there</glow>. A wave swings in time with the two that circle each other. Light ones are small. They can get very close and very fast before they touch, so their wave ends in a high tone. Heavy ones are large and touch sooner, so theirs ends deep. That is how one knows how heavy they were. No telescope could see most of them, because they don’t shine."
     },
+    "pulsars-slow": "The slowest waves take <big>years</big> for a single swing. LIGO is deaf to them. Dead stars give them away.",
+    "pulsars-why": {
+      "title": "How can a star measure a wave?",
+      "text": "A pulsar is the crushed core of a dead star. It spins hundreds of times a second, so heavy that hardly anything disturbs it. With each turn its radio beam sweeps over us like a lighthouse, right on time. If a wave makes the way longer, the flash comes late. One star proves little. But a wave stretches space in one direction and squeezes it crosswise. So from one part of the sky the flashes come late, and <glow>a quarter turn away they come early</glow>."
+    },
+    "pulsars-years": {
+      "number": "15 years",
+      "text": "is how long one team timed 68 pulsars. A wave that swings for years takes years to show. In 2023 they found <glow>the first signs</glow>."
+    },
+    "pulsars-who": "The slow waves probably come from giant black holes in the middle of merged galaxies. They circle each other so far apart that one round takes years.",
+    "lisa-plan": "<glow>LISA</glow> is to take off in 2035: three spacecraft that fly <big>around the Sun</big>, 50 million km behind Earth. Laser beams run between them, as in LIGO.",
+    "lisa-why": {
+      "title": "Why not build it on the ground?",
+      "text": "LIGO hears the fast waves, pulsars show the slowest. Those in between swing once in seconds to hours. LIGO’s mirrors hang on threads. Quick trembling doesn’t reach them, but the ground’s slow shifting takes them along. Space is calm. In each craft, two metal cubes float freely, and lasers measure the way <glow>from cube to cube</glow>. The craft shades them from sunlight, which pushes a little, and steers with tiny jets, never touching them. The longer the way, the more a wave changes it."
+    },
+    "lisa-side": {
+      "number": "2.5 million",
+      "text": "kilometres long is each side of the triangle. LISA is to notice when a wave makes one side longer than another by <glow>less than the width of an atom</glow>."
+    },
+    "lisa-hears": "LISA is to hear giant black holes at the end, when they circle fast and merge. And <glow>tens of thousands</glow> of pairs of dead stars in our own galaxy.",
     "ripple-tiny": {
       "title": "Less than an atom",
       "text": "A wave changes the distance from Earth to the Moon by less than the width of an atom."
@@ -116,7 +154,35 @@
     },
     "catch-faster": {
       "title": "Faster and faster",
-      "text": "The first three searches together brought 90 waves. The fourth alone brought more than 200."
+      "text": "The first three searches together brought 90 waves. The fourth alone brought about 300."
+    },
+    "pulsars-field": {
+      "title": "As long as a football field",
+      "text": "By about that much, a wave makes the way from the star to us longer or shorter. In LIGO it is less than a proton, because its arms are so short. The longer the way, the more a wave changes it."
+    },
+    "pulsars-hum": {
+      "title": "Many at once",
+      "text": "LIGO hears one crash at a time. The pulsars feel the waves of perhaps hundreds of thousands of pairs at once, blended into one hum. Even then, stars that stand close together in the sky shift alike, and that gives the hum away."
+    },
+    "pulsars-proof": {
+      "title": "Not quite proven",
+      "text": "Five teams put their data from 121 pulsars together. It is the strongest sign so far. But physicists speak of a discovery only when chance is as good as ruled out, and it isn’t yet."
+    },
+    "lisa-drift": {
+      "title": "They never keep still",
+      "text": "On their paths around the Sun, the three drift apart and together by hundreds of thousands of kilometres, but slowly and smoothly. A wave shows as a small trembling on top of that."
+    },
+    "lisa-test": {
+      "title": "The hard part is tried out",
+      "text": "Nothing may touch or push the cubes. In 2016 a small craft, LISA Pathfinder, let two of them float, made of gold and platinum. It went more than five times better than required."
+    },
+    "lisa-build": {
+      "title": "The order is placed",
+      "text": "In June 2025 the European Space Agency, ESA, signed the contract to build the three spacecraft."
+    },
+    "lisa-china": {
+      "title": "Two more triangles",
+      "text": "China plans two of its own for the 2030s. Taiji is to fly ahead of Earth on its path around the Sun, and TianQin around Earth itself."
     },
     "chirp-real": "Scientists compare real waves with thousands of ready-made ones, just like in this game. The best match tells them how heavy the black holes were."
   },

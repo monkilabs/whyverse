@@ -9,11 +9,11 @@ depends_on: [story.chapter, story.lab, learning.facts]
 
 ## Purpose
 
-A visitor learns that space itself can shake, and how people measure it. In the minigame they do what the scientists at LIGO do: find the pair of black holes whose chirp fits the measured one.
+A visitor learns that space itself can shake, and how people measure it: fast waves with light on the ground, the slowest ones with pulsars, and those in between, from the 2030s on, with spacecraft. In the minigame they do what the scientists at LIGO do: find the pair of black holes whose chirp fits the measured one.
 
 ## Requirements
 
-- WAVE-1  The chapter has these stops, in this order: ripples, a pair, the detectors, what we have caught.
+- WAVE-1  The chapter has these stops, in this order: ripples, a pair, the detectors, what we have caught, the pulsars, the detector in space.
 - WAVE-2  Every fact passes the audit of `learning.facts`, and every text exists in every language of the site.
 - WAVE-3  Every level of the minigame can be won with the controls it shows, and none is won as it opens.
 - WAVE-4  A chirp gets faster and louder until the crash. A tenth of the time shown later, less than a tenth of the loudness is left.
