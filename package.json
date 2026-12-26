@@ -9,6 +9,7 @@
     "test": "nx run-many --target=test --all",
     "test:coverage": "nx run-many --target=coverage --all --parallel=2",
     "lint": "nx run-many --target=lint --all",
+    "verify:rules": "node scripts/check-rules.mjs",
     "verify:workflow-shells": "node scripts/verify-workflow-shells.mjs",
     "prepare": "git rev-parse --git-dir >/dev/null 2>&1 && git config core.hooksPath .githooks || true",
     "verify:workflow-yaml": "node scripts/verify-workflow-yaml.mjs"
