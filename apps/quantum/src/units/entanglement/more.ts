@@ -10,9 +10,13 @@ const S = {
   nobel: source('Nobel Prize 2022: The story in plain words', 'https://www.nobelprize.org/prizes/physics/2022/popular-information/'),
   link: source('Caltech: Entanglement', 'https://scienceexchange.caltech.edu/topics/quantum-science-explained/entanglement'),
   secret: source('Caltech: Quantum cryptography', 'https://scienceexchange.caltech.edu/topics/quantum-science-explained/quantum-cryptography'),
+  delft: source('TU Delft: Quantum repeaters', 'https://www.tudelft.nl/en/subsites/vision-teams/01a/basics-of-quantum-mechanics/quantum-repeaters'),
+  york: source('Entanglement swapping on New York City fibres', 'https://arxiv.org/abs/2602.15653'),
+  hold: source('Quantum teleportation toward the quantum internet', 'https://arxiv.org/abs/2607.25395'),
 } as const;
 const { detail: on23 } = checkedOn('2026-12-23');
 const { detail: on24 } = checkedOn('2026-12-24');
+const { detail: on26 } = checkedOn('2026-12-26');
 
 export const MORE = {
   twins: [
@@ -30,5 +34,10 @@ export const MORE = {
   key: [
     on24('key-distance', S.tele),
     on23('key-nature', S.secret),
+  ],
+  net: [
+    on26('net-york', S.york, { found: '2026-03-02' }),
+    on26('net-years', S.delft),
+    on26('net-hold', S.hold, { found: '2026-02-02' }),
   ],
 } satisfies Record<string, readonly Detail[]>;

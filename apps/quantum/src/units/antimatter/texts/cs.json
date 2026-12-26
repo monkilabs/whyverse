@@ -18,6 +18,16 @@
         "done": "Obě jsou pryč. Dva záblesky letí na opačné strany."
       }
     },
+    "toponium": {
+      "name": "Dvojice na okamžik",
+      "tagline": "Fyzici tomu říkají toponium",
+      "toy": {
+        "label": "Nastavit energii srážky",
+        "low": "sotva dost",
+        "middle": "o něco víc",
+        "high": "spousta"
+      }
+    },
     "left": {
       "name": "Proč vůbec něco zbylo?",
       "tagline": "Jsme to, co zbylo",
@@ -62,6 +72,23 @@
       "back": "V nemocnicích, a to každý den. Při vyšetření PET vysílá slabý zdroj v těle pozitrony. Každý potká elektron a dva záblesky ukážou, kde to bylo."
     },
     "meet-back": "Funguje to i obráceně. Záblesk světla s dostatečnou energií se může změnit ve dvojici.",
+    "toponium-time": "Kvarky, z kterých jsou protony, se dají svázat s jejich dvojčaty. Pět ze šesti druhů už tak někdo viděl. Jenže <big>top kvark</big>, nejtěžší částice, kterou známe, se rozpadne dřív, než by světlo přeletělo <glow>jediný proton</glow>.",
+    "toponium-vanish": {
+      "front": "Nezničí se dvojčata navzájem?",
+      "back": "Zničila by se. Ale ani na to není čas: každé se dřív samo rozpadne <big>na lehčí částice</big>."
+    },
+    "toponium-why": {
+      "title": "Jak se tedy mohl svázat?",
+      "text": "Protony drží pohromadě silná síla. Svázat top kvark obvykle nestihne, protože už je pryč. Když se v CERNu srazí protony, jejich energie se může změnit v top kvark a jeho dvojče. Pokud jí je sotva dost, na rychlost už nic nezbude a ti dva zůstanou tak blízko, že je <glow>síla stihne svázat</glow>. Odtrhnout je od sebe by stálo energii. Vytvořit svázanou dvojici je proto o něco levnější a právě na té hranici na ni má víc srážek."
+    },
+    "toponium-extra": {
+      "number": "+1 %",
+      "text": "Asi o procento víc dvojic top kvarků se objevilo, než připouští výpočet bez té vazby, a všechny právě na té hranici."
+    },
+    "toponium-sure": {
+      "front": "Je to jisté?",
+      "back": "Dvojice navíc jisté jsou: viděly je oba velké experimenty v CERNu. Nejjednodušší vysvětlení je <big>toponium</big>, svázaná dvojice. Jestli to není ono, mohla by to být částice, kterou ještě nikdo nezná."
+    },
     "left-pairs": "Hmota a antihmota vznikají vždycky <big>ve dvojicích</big>. Po velkém třesku se tedy mělo všechno navzájem zničit a zbýt mělo <glow>jen světlo</glow>.",
     "left-why": {
       "title": "Proč byla jedna navíc?",
@@ -96,6 +123,18 @@
     "meet-gram": {
       "title": "Kolik jsme jí vyrobili",
       "text": "Všechny antiprotony, které kdy vznikly v CERNu, dají dohromady asi miliardtinu gramu."
+    },
+    "toponium-gold": {
+      "title": "Smítko těžké jako zlato",
+      "text": "Jediný top kvark váží asi tolik co celý atom zlata. V běžné hmotě žádné nejsou."
+    },
+    "toponium-atom": {
+      "title": "Těžší než každý atom",
+      "text": "Dohromady ti dva váží víc než jádro nejtěžšího atomu, jaký kdy kdo vyrobil."
+    },
+    "toponium-cousin": {
+      "title": "Bratranec, který vydrží déle",
+      "text": "Obíhat kolem sebe mohou i elektron a jeho dvojče, asi desetimiliontinu sekundy. Proti toponiu je to věčnost."
     },
     "left-galaxy": {
       "title": "Existuje antigalaxie?",

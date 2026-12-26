@@ -37,13 +37,21 @@
         "label": "Listen in",
         "done": "The light has changed. Somebody was listening."
       }
+    },
+    "net": {
+      "name": "Quantum internet",
+      "tagline": "A net that hands out links",
+      "toy": {
+        "label": "Join the links",
+        "done": "Now the two at the ends are linked. They have never met."
+      }
     }
   },
   "facts": {
     "twins-grey": "Imagine two balls that are both <big>grey</big>, until you look at one. It turns white. In the same moment the other one is <big>black</big>.",
     "twins-why": {
       "title": "How do two get linked?",
-      "text": "They have to be made together. When a laser shines into a certain crystal, now and then one photon turns into two. Nature keeps accounts: together, the two must have what the one had. Light swings in a direction, and a filter tests it: it gets through, or it doesn’t. Each alone answers by pure chance, because <glow>neither has a direction yet</glow>. But the account must come out right, so the other fits: always the same, or always the opposite, depending on the crystal."
+      "text": "The simplest way is to make them together. When a laser shines into a certain crystal, sometimes one photon turns into two. Nature keeps accounts: together, the two must have what the one had. Light swings in a direction, and a filter tests it: it gets through, or it doesn’t. Each alone answers by pure chance, because <glow>neither has a direction yet</glow>. But the account must come out right, so the other fits: always the same, or always the opposite, depending on the crystal."
     },
     "twins-word": {
       "front": "What is that called?",
@@ -72,6 +80,20 @@
     "key-use": {
       "front": "Does anybody use it?",
       "back": "Yes, for keys that lock up messages. The message itself then travels in the <big>ordinary way</big>."
+    },
+    "net-what": "The internet carries messages. A <big>quantum internet</big> would hand out <glow>linked pairs</glow>: one half to you, the other half to somebody far away.",
+    "net-why": {
+      "title": "Why not just send them?",
+      "text": "In glass fibre, light gets lost. After a thousand kilometres, hardly a single photon would be left. An ordinary signal is copied on the way. But whoever copies a photon has to read it, and that changes it. Over a short stretch enough of them arrive, and after a miss one simply tries again. So one makes <glow>short links</glow>, stores each in atoms until the next is ready, and joins them."
+    },
+    "net-for": {
+      "front": "What would it be good for?",
+      "back": "Each end looks at its half and knows what the other one sees: a digit that comes out by chance. Many of them make a key that <big>nobody can steal</big>. Quantum computers in different places could also work as one. It would add to the internet we have, not replace it."
+    },
+    "net-steps": {
+      "1": "Each end makes a linked pair and sends one half to the middle.",
+      "2": "There the two meet on a half-transparent mirror. It shows only whether they are <glow>the same or opposite</glow>. What they are, nobody learns, so nothing gets broken.",
+      "3": "Say that the halves of a pair are always opposite. If the two in the middle are the same, the two at the ends are the same too. Now those are linked."
     },
     "twins-name": {
       "title": "A word from 1935",
@@ -104,6 +126,18 @@
     "key-nature": {
       "title": "Safe because of nature, not mathematics",
       "text": "Ordinary secret codes rely on sums that are hard to solve. Here a law of nature keeps watch."
+    },
+    "net-york": {
+      "title": "It has worked in New York",
+      "text": "In 2026, two pairs were joined like this through 17.6 kilometres of ordinary fibre in the city. Two separate devices had made them."
+    },
+    "net-years": {
+      "title": "300 years for one photon",
+      "text": "So long one would wait at the end of 1,000 kilometres of glass fibre, even if ten billion photons set off every second."
+    },
+    "net-hold": {
+      "title": "Waiting for the next one",
+      "text": "A link is only useful if it holds until the next one is ready. In 2026, one held for 0.55 seconds. Making it took 0.45."
     },
     "odds-real": "With secret notes, nobody can get above 2 points. Nature reaches 2.83. That small difference shook the whole of physics."
   },
