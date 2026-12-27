@@ -33,7 +33,8 @@
 //
 // Which units a unit uses stands in its spec, because the code can go. In JavaScript and TypeScript this script reads the imports,
 // and says when the spec leaves one out: relative ones, short names from tsconfig.json or jsconfig.json, and packages of the
-// same repository that are one unit. For another language, let the gate for module boundaries do it.
+// same repository that are one unit. For another language, let the gate for module boundaries do it. It can't tell when a spec
+// names a unit that the code no longer needs.
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
@@ -147,7 +148,7 @@ const units = files
       folder: pathOf(dir) || '.',
       spec,
       id: id ?? (pathOf(dir) || '.'),
-      hasId: /^[\w-]+(\.[\w-]+)*$/.test(id ?? ''),
+      hasId: /^[\w@-]+(\.[\w@-]+)*$/.test(id ?? ''),
       risk: valuesOf(front, 'risk')[0],
       owner: valuesOf(front, 'owner')[0],
       uses: [...new Set(valuesOf(front, 'depends_on'))].sort(),
