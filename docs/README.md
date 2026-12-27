@@ -7,6 +7,7 @@ beside its code. Update a document in the pull request that makes it untrue.
 |---|---|---|
 | [HLD.md](HLD.md) | High-level design: who it is for, the parts, the main flows | A part or a service is added or removed |
 | [LLD.md](LLD.md) | Low-level design: the data model, rules that always hold, flows across units | One of those changes |
+| [units.md](units.md) | Every unit: what it's for, its risk, what it uses and who uses it | Never by hand: `npm run units` writes it from the specs |
 | [architecture/](architecture/) | Decision records: what we chose, why, and what we rejected | Never: a new record replaces an old one |
 | [brand.md](brand.md) | The name, the sign, colours, type and voice | The brand changes |
 | [glossary.md](glossary.md) | One name for each concept | A concept is added or renamed |

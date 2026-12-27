@@ -2,7 +2,7 @@
 id: universe.slingshot
 risk: standard
 owner: etylsarin
-depends_on: [learning.minigame, learning.progress]
+depends_on: [learning.entry, stage.view, ui.components]
 ---
 
 # Slingshot

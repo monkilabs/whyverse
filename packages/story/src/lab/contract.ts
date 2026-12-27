@@ -1,5 +1,11 @@
 import type { ComponentType } from 'react';
-import type { GameProps } from '../types';
+import type { Progress } from '@learning';
+
+/** What a chapter gives to its minigame. */
+export interface GameProps {
+  progress: Progress;
+  moving: boolean;
+}
 
 /** What the visitor has set: a number for a dial, the ID of an option for a choice. */
 export type Settings = Readonly<Record<string, number | string>>;

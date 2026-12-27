@@ -1,6 +1,6 @@
 {
   "id": "quantum.uncertainty",
-  "spec": "sha256:51eb8a7a20dd968b",
+  "spec": "sha256:f44dbe2a250eb267",
   "built": {
     "model": "claude-opus-5-6",
     "tool": "Claude",

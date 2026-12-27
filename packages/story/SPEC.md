@@ -2,7 +2,7 @@
 id: story.chapter
 risk: standard
 owner: etylsarin
-depends_on: [learning.facts, learning.minigame, learning.progress, stage.view]
+depends_on: [learning.entry, stage.view, story.lab, ui.components]
 ---
 
 # Chapter

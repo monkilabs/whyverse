@@ -2,7 +2,7 @@
 id: learning.minigame
 risk: standard
 owner: etylsarin
-depends_on: [learning.progress]
+depends_on: [learning.progress, ui.components]
 ---
 
 # Minigame frame

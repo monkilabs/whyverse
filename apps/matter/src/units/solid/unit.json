@@ -1,6 +1,6 @@
 {
   "id": "matter.solid",
-  "spec": "sha256:64027c705396cc31",
+  "spec": "sha256:6de00be7b7e22cc0",
   "built": {
     "model": "claude-opus-5-6",
     "tool": "Claude",

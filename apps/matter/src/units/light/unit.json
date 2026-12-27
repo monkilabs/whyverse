@@ -1,6 +1,6 @@
 {
   "id": "matter.light",
-  "spec": "sha256:7a5a639420aed99f",
+  "spec": "sha256:f6d82b912dbe92db",
   "built": {
     "model": "claude-opus-5-6",
     "tool": "Claude",

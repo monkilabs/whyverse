@@ -2,7 +2,7 @@
 id: quantum.home
 risk: low
 owner: etylsarin
-depends_on: [story.chapter, learning.progress]
+depends_on: [quantum.antimatter, quantum.double-slit, quantum.entanglement, quantum.how-small, quantum.light, quantum.machines, quantum.superposition, quantum.tunnelling, quantum.uncertainty, stage.view, story.chapter]
 ---
 
 # Home page of Quantum world

@@ -2,7 +2,7 @@
 id: matter.light
 risk: standard
 owner: etylsarin
-depends_on: [story.chapter, story.lab, learning.facts]
+depends_on: [stage.view, story.chapter, story.lab]
 ---
 
 # Light from a crystal

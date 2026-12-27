@@ -1,6 +1,6 @@
 {
   "id": "matter.floating",
-  "spec": "sha256:3075d28321e992ae",
+  "spec": "sha256:0e45d0f673be7052",
   "built": {
     "model": "claude-opus-5-6",
     "tool": "Claude",

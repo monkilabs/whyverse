@@ -2,7 +2,7 @@
 id: universe.solar-system
 risk: standard
 owner: etylsarin
-depends_on: [story.chapter, learning.facts, universe.slingshot]
+depends_on: [stage.view, story.chapter, universe.slingshot]
 ---
 
 # Solar system chapter

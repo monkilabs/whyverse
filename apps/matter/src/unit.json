@@ -1,6 +1,6 @@
 {
   "id": "matter.home",
-  "spec": "sha256:71126b3de2f8dfbf",
+  "spec": "sha256:161b9b15ae146777",
   "built": {
     "model": "claude-opus-5-6",
     "tool": "Claude",
