@@ -22,5 +22,7 @@
     "model": "claude-opus-5-6",
     "tool": "Claude",
     "date": "2026-12-26"
-  }
+  },
+  "tests": "sha256:f6e3be21ec8e2f17",
+  "rest": "sha256:e3b0c44298fc1c14"
 }

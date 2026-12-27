@@ -1,6 +1,6 @@
 {
   "id": "matter.home",
-  "spec": "sha256:2bee917d0f93c098",
+  "spec": "sha256:71126b3de2f8dfbf",
   "built": {
     "model": "claude-opus-5-6",
     "tool": "Claude",
@@ -17,10 +17,12 @@
     "structure": null,
     "rebuild": null
   },
-  "code": "sha256:2f2700a004732e57",
+  "code": "sha256:6c66c513d548776f",
   "changed": {
     "model": "claude-opus-5-6",
     "tool": "Claude",
-    "date": "2026-12-26"
-  }
+    "date": "2026-12-27"
+  },
+  "tests": "sha256:baabc840eeaa3407",
+  "rest": "sha256:2e473d3574f42f1e"
 }

@@ -11,12 +11,12 @@ import { createTranslator } from 'next-intl';
 import { createProgress } from '@learning';
 import { routing } from '@story/routing';
 import { installBrowser, messagesOf, renderInFrame, SHARED } from '@story/testing';
-import csShared from '@story/texts/cs.json';
-import enShared from '@story/texts/en.json';
+import csShared from '@story/content/cs.json';
+import enShared from '@story/content/en.json';
 import { CHAPTERS } from '../chapters';
 import { HomePage } from '../home';
-import cs from '../texts/cs.json';
-import en from '../texts/en.json';
+import cs from '../content/cs.json';
+import en from '../content/en.json';
 
 const SITE = 'matter';
 /** The journey, as SPEC.md tells it. */
@@ -54,7 +54,7 @@ const clearButton = () => screen.queryByRole('button', { name: LABELS.en.clear }
 interface Catalog { [key: string]: string | Catalog }
 /** What a chapter says, and with it which stops and levels it has. */
 const chapterTexts = (id: string, locale: Locale = 'en') =>
-  JSON.parse(readFileSync(join(__dirname, '..', 'units', id, 'texts', `${locale}.json`), 'utf8')) as {
+  JSON.parse(readFileSync(join(__dirname, '..', 'units', id, 'content', `${locale}.json`), 'utf8')) as {
     stops: Record<string, { name: string }>; game: { levels: Catalog };
   };
 const levelsOf = (id: string) => Object.keys(chapterTexts(id).game.levels);

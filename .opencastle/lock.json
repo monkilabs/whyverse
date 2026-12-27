@@ -1,7 +1,7 @@
 {
   "$comment": "Written by opencastle sync — do not edit. Change .opencastle/ (or a baseline) and run sync; opencastle review explains a change.",
   "lockfileVersion": 1,
-  "opencastle": "1.21.0",
+  "opencastle": "1.22.0",
   "targets": [
     "claude-code"
   ],
@@ -16,7 +16,7 @@
     {
       "id": "opencastle",
       "kind": "core",
-      "version": "1.21.0"
+      "version": "1.22.0"
     },
     {
       "id": "project",
@@ -91,8 +91,8 @@
     },
     "instructions/project-context": {
       "from": "project",
-      "sha": "3a57b04e42c7",
-      "tokens": 1265
+      "sha": "93b1a77bae84",
+      "tokens": 1298
     },
     "prompts/bootstrap-customizations": {
       "from": "opencastle",
@@ -226,7 +226,7 @@
     },
     "skills/unit-specs": {
       "from": "opencastle",
-      "sha": "1b9fb272a071",
+      "sha": "a5e86cd21831",
       "description": "How to work on code that has a SPEC.md: the spec changes before the code, another session writes the acceptance tests, and a rebuild keeps everything but src/. Use when the code you are about to chan…"
     },
     "skills/unslop": {
@@ -309,8 +309,8 @@
     }
   },
   "context": {
-    "tokens": 4266,
-    "instructions": 1825,
+    "tokens": 4300,
+    "instructions": 1858,
     "index": 2442
   }
 }

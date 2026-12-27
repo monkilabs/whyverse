@@ -8,8 +8,8 @@ import { installBrowser, messagesOf, renderPage } from '../src/testing';
 import { checkChapter } from '../src/testing/chapter';
 import { chapter } from '../src';
 import { checkedOn } from '../src/define';
-import csShared from '../src/texts/cs.json';
-import enShared from '../src/texts/en.json';
+import csShared from '../content/cs.json';
+import enShared from '../content/en.json';
 import type { Story } from '../src/types';
 
 let can3D = true;

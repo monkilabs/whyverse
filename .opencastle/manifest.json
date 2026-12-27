@@ -1,11 +1,11 @@
 {
-  "version": "1.21.0",
+  "version": "1.22.0",
   "ide": "claude-code",
   "ides": [
     "claude-code"
   ],
   "installedAt": "2026-12-22T22:37:06.389Z",
-  "updatedAt": "2026-12-26T19:22:14.558Z",
+  "updatedAt": "2026-12-27T00:42:49.957Z",
   "commandNamespace": "oc",
   "managedPaths": {
     "framework": [

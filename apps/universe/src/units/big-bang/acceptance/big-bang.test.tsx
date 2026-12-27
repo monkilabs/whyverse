@@ -9,8 +9,8 @@ import type { Scene } from '../contract';
 import View from '../src';
 import { ANSWERS, MOMENTS, judge } from '../src/timeline';
 import { STORY } from '../story';
-import cs from '../texts/cs.json';
-import en from '../texts/en.json';
+import cs from '../content/cs.json';
+import en from '../content/en.json';
 
 const TEXTS = { en, cs };
 const LEVELS = ['nuclei', 'clear', 'stars', 'home'] as const;

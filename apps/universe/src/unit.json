@@ -1,6 +1,6 @@
 {
   "id": "universe.home",
-  "spec": "sha256:de631556c33ed9c0",
+  "spec": "sha256:c044c05206aad7eb",
   "built": {
     "model": "claude-opus-5-6",
     "tool": "Claude",
@@ -17,10 +17,12 @@
     "structure": null,
     "rebuild": null
   },
-  "code": "sha256:ecc8fcbb1ddfc2ad",
+  "code": "sha256:20f72b9b00d19382",
   "changed": {
     "model": "claude-opus-5-6",
     "tool": "Claude",
-    "date": "2026-12-26"
-  }
+    "date": "2026-12-27"
+  },
+  "tests": "sha256:e05a281710099ad4",
+  "rest": "sha256:cbc52b953c9551f3"
 }

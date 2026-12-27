@@ -15,6 +15,6 @@ export const requestConfig = (own: (locale: Locale) => Promise<{ default: Abstra
   getRequestConfig(async ({ requestLocale }) => {
     const wanted = await requestLocale;
     const locale = hasLocale(routing.locales, wanted) ? wanted : routing.defaultLocale;
-    const [shared, site] = await Promise.all([import(`./texts/${locale}.json`), own(locale)]);
+    const [shared, site] = await Promise.all([import(`../content/${locale}.json`), own(locale)]);
     return { locale, messages: merge(shared.default as Tree, site.default as Tree), timeZone: 'UTC' };
   });

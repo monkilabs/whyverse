@@ -11,7 +11,7 @@ const [site, chapter, locale = 'en'] = process.argv.slice(2);
 if (!site || !chapter) throw new Error('Which chapter? node scripts/chapter-text.mjs matter light en');
 const file = join(import.meta.dirname, '..', 'dist', 'site', site, locale, chapter, 'index.html');
 const { document } = new JSDOM(readFileSync(file, 'utf8')).window;
-const { stops: toys } = JSON.parse(readFileSync(join(import.meta.dirname, '..', 'apps', site, 'src', 'units', chapter, 'texts', `${locale}.json`), 'utf8'));
+const { stops: toys } = JSON.parse(readFileSync(join(import.meta.dirname, '..', 'apps', site, 'src', 'units', chapter, 'content', `${locale}.json`), 'utf8'));
 const words = (node) => (node?.textContent ?? '').replace(/\s+/g, ' ').trim();
 const all = (node, selector) => Array.from(node.querySelectorAll(selector));
 

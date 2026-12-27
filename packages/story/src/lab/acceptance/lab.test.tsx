@@ -9,8 +9,8 @@ import * as fc from 'fast-check';
 import { createProgress } from '@learning';
 import { installBrowser, messagesOf, playLevel, renderPage } from '../../testing';
 import { LabGame, starsFor } from '../LabGame';
-import enShared from '../../texts/en.json';
-import csShared from '../../texts/cs.json';
+import enShared from '../../../content/en.json';
+import csShared from '../../../content/cs.json';
 import type { Judge, LabControl, LabLevel, PictureProps } from '../contract';
 
 // A flower pot instead of a real minigame, so that no editor's change breaks these tests.

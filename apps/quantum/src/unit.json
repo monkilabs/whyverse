@@ -1,6 +1,6 @@
 {
   "id": "quantum.home",
-  "spec": "sha256:c18542890ff2bb91",
+  "spec": "sha256:c656b95ac3eb5632",
   "built": {
     "model": "claude-opus-5-6",
     "tool": "Claude",
@@ -17,10 +17,12 @@
     "structure": null,
     "rebuild": null
   },
-  "code": "sha256:e2cf292fd86e284a",
+  "code": "sha256:30331fb74c182530",
   "changed": {
     "model": "claude-opus-5-6",
     "tool": "Claude",
-    "date": "2026-12-26"
-  }
+    "date": "2026-12-27"
+  },
+  "tests": "sha256:fe529bc1b538e77e",
+  "rest": "sha256:493d91d898f72e43"
 }

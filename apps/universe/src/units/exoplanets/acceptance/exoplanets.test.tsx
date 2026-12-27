@@ -9,8 +9,8 @@ import type { HunterLevel, Planet } from '../contract';
 import View from '../src';
 import { LEVELS, brightness, judge, measure } from '../src/hunter';
 import { STORY } from '../story';
-import cs from '../texts/cs.json';
-import en from '../texts/en.json';
+import cs from '../content/cs.json';
+import en from '../content/en.json';
 
 const TEXTS = { en, cs };
 const IDS = ['big', 'rhythm', 'both', 'earth'] as const;

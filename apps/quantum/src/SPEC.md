@@ -9,7 +9,7 @@ depends_on: [story.chapter, learning.progress]
 
 ## Purpose
 
-A visitor sees what the site is about, picks a chapter, and finds back to where they were. `src/home.tsx` exports `HomePage`; `src/chapters.ts` lists the chapters; the texts are in `src/texts`.
+A visitor sees what the site is about, picks a chapter, and finds back to where they were. `src/home.tsx` exports `HomePage`; `src/chapters.ts` lists the chapters; the texts are in `src/content`.
 
 ## Requirements
 

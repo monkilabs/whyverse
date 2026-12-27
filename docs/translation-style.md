@@ -1,7 +1,7 @@
 # Translation style
 
 How Whyverse addresses its readers in every language. It applies to the
-web app's catalogs (`apps/*/src/texts/`, `apps/*/src/units/*/texts/`, `packages/story/src/texts/` and `site/texts/`) and to any other copy a user reads
+web app's catalogs (`apps/*/src/content/`, `apps/*/src/units/*/content/`, `packages/story/content/` and `site/content/`) and to any other copy a user reads
 (emails, notifications). Translators follow it, and so does anyone, person or
 agent, who writes or edits a message.
 

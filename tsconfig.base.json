@@ -36,6 +36,9 @@
       "@story": [
         "packages/story/src/index.ts"
       ],
+      "@story/content/*": [
+        "packages/story/content/*"
+      ],
       "@story/*": [
         "packages/story/src/*"
       ]

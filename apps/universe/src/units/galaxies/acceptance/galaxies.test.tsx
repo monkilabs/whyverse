@@ -7,8 +7,8 @@ import { checkIt, headingsOnPage, levelsOnPage, openChapter, openLevel, playToWi
 import View from '../src';
 import { ANSWERS, judge } from '../src/sorter';
 import { STORY } from '../story';
-import cs from '../texts/cs.json';
-import en from '../texts/en.json';
+import cs from '../content/cs.json';
+import en from '../content/en.json';
 
 const TEXTS = { en, cs };
 const LEVELS = ['whirl', 'egg', 'bar', 'mess', 'edge'] as const;

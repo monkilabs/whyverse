@@ -1,0 +1,14 @@
+{
+  "id": "learning.entry",
+  "spec": "sha256:4fdbab7953f4a1ab",
+  "code": "sha256:c2d9ea49cb06eee4",
+  "tests": "sha256:e3b0c44298fc1c14",
+  "rest": "sha256:e3b0c44298fc1c14",
+  "built": {
+    "model": "claude-opus-5-6",
+    "tool": "Claude",
+    "date": "2026-12-24"
+  },
+  "changed": null,
+  "acceptance_tests_by": "none"
+}

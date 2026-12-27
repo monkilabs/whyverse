@@ -7,8 +7,8 @@ import userEvent from '@testing-library/user-event';
 import { PathnameContext } from 'next/dist/shared/lib/hooks-client-context.shared-runtime';
 import { type AbstractIntlMessages, NextIntlClientProvider } from 'next-intl';
 import type { ReactElement } from 'react';
-import cs from '../texts/cs.json';
-import en from '../texts/en.json';
+import cs from '../../content/cs.json';
+import en from '../../content/en.json';
 import type { Locale } from '../routing';
 import { SiteFrame } from '../SiteFrame';
 

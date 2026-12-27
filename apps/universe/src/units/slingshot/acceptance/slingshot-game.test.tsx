@@ -11,8 +11,8 @@ import { createTranslator } from 'next-intl';
 import { createProgress } from '@learning';
 import type { Progress, Stars } from '@learning';
 import { installBrowser, messagesOf, renderPage } from '@story/testing';
-import cs from '../../solar-system/texts/cs.json';
-import en from '../../solar-system/texts/en.json';
+import cs from '../../solar-system/content/cs.json';
+import en from '../../solar-system/content/en.json';
 import { LEVELS, SlingshotGame, flyProbe } from '../src';
 import type { Aim, Flight, SlingshotLevel, SlingshotLevelId } from '../contract';
 

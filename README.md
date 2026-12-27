@@ -63,10 +63,10 @@ After a change to a 3D scene, photograph it again: `node scripts/make-stills.mjs
 ## A new chapter
 
 1. `npx @monkilabs/backbone unit apps/<site>/src/units/<chapter>`, then write its `SPEC.md`.
-2. `story.ts`: the stops and their pieces, each with its source. `more.ts`: the small facts behind the button of each stop. `texts/<locale>.json`: the words.
+2. `story.ts`: the stops and their pieces, each with its source. `more.ts`: the small facts behind the button of each stop. `content/<locale>.json`: the words.
 3. `scenes.tsx`: one scene per stop, from the building blocks in `@stage/things`. A part that only this chapter has goes to `scene/`.
 4. `src/`: the rules of the minigame as plain functions, and its picture. `LabGame` does the rest.
-5. Add it to `chapters.ts`, `site.ts` and `src/texts/`.
+5. Add it to `chapters.ts`, `site.ts` and `src/content/`.
 
 ## Publish
 
@@ -77,7 +77,7 @@ Every merge to `main` puts all sites on [whyverse.org](https://whyverse.org) and
 | What | Licence |
 |---|---|
 | The code, and everything not named below | [MIT](LICENSE) |
-| The words on the sites (`texts/*.json`) and the pictures the code draws (`apps/*/public/stills`, `site/share.jpg`, `site/brand/world.webp`), in the repository or on the screen | [CC BY 4.0](LICENSE-CONTENT) |
+| The words on the sites (`content/*.json`) and the pictures the code draws (`apps/*/public/stills`, `site/share.jpg`, `site/brand/world.webp`), in the repository or on the screen | [CC BY 4.0](LICENSE-CONTENT) |
 
 Use, change and share them, also commercially. With the code, keep the text of its licence. With words and pictures, give credit ("Whyverse, whyverse.org, CC BY 4.0") and say if you changed something.
 

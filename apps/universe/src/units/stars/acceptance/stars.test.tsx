@@ -8,8 +8,8 @@ import { headingsOnPage, levelsOnPage, openChapter, playToWin } from '../../../t
 import View from '../src';
 import { MASSES, judge, starOf } from '../src/maker';
 import { STORY } from '../story';
-import cs from '../texts/cs.json';
-import en from '../texts/en.json';
+import cs from '../content/cs.json';
+import en from '../content/en.json';
 
 const TEXTS = { en, cs };
 const LEVELS = ['old', 'blue', 'pulsar', 'hole'] as const;

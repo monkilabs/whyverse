@@ -20,7 +20,7 @@ const brand = json('packages/story/src/brand.json');
 
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
-cpSync(from, out, { recursive: true, filter: (path) => !['page.html', 'texts'].includes(relative(from, path)) });
+cpSync(from, out, { recursive: true, filter: (path) => !['page.html', 'content'].includes(relative(from, path)) });
 
 for (const site of SITES) {
   const built = join(root, 'apps', site, 'out');
@@ -45,8 +45,8 @@ for (const [name, file] of Object.entries(FONTS)) cpSync(join(fonts, file), join
 
 // The entry page and the page for wrong addresses are one page with other words.
 // They hold every language; hub.js shows the visitor's.
-const words = Object.fromEntries(LANGUAGES.map((language) => [language, json(`site/texts/${language}.json`)]));
-const texts = Object.fromEntries(SITES.map((site) => [site, Object.fromEntries(LANGUAGES.map((language) => [language, json(`apps/${site}/src/texts/${language}.json`)]))]));
+const words = Object.fromEntries(LANGUAGES.map((language) => [language, json(`site/content/${language}.json`)]));
+const texts = Object.fromEntries(SITES.map((site) => [site, Object.fromEntries(LANGUAGES.map((language) => [language, json(`apps/${site}/src/content/${language}.json`)]))]));
 const safe = (text) => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
 const inAll = (pick) =>
   LANGUAGES.map((language) => {
