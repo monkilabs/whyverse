@@ -2,7 +2,7 @@
 id: universe.home
 risk: low
 owner: etylsarin
-depends_on: [story.chapter, learning.progress]
+depends_on: [stage.view, story.chapter, story.lab, universe.big-bang, universe.black-holes, universe.exoplanets, universe.galaxies, universe.gravitational-waves, universe.how-we-know, universe.matter, universe.neutrinos, universe.solar-system, universe.stars]
 ---
 
 # Home page of Universe

@@ -1,6 +1,6 @@
 # Which version of Sengu, the manifesto for rebuildable software, this project
 # follows, and its own choices. Agents and tools look for this file.
-manifesto: "0.5"
+manifesto: "0.6"
 language: typescript   # the default; a second language needs a decision record
 
 # In these folders every file belongs to a unit. scripts/check-rules.mjs looks.

@@ -2,7 +2,7 @@
 id: matter.home
 risk: low
 owner: etylsarin
-depends_on: [story.chapter, learning.progress]
+depends_on: [matter.climbing, matter.floating, matter.light, matter.magnets, matter.solid, matter.switch, matter.thin, matter.water, stage.view, story.chapter]
 ---
 
 # Home page of Matter

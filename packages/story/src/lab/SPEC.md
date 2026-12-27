@@ -2,7 +2,7 @@
 id: story.lab
 risk: standard
 owner: etylsarin
-depends_on: [learning.minigame]
+depends_on: [learning.entry, ui.components]
 ---
 
 # Lab

@@ -1,6 +1,6 @@
 {
   "id": "universe.stars",
-  "spec": "sha256:54ae77a41143a1e8",
+  "spec": "sha256:7f0a9a3b7fdb296b",
   "built": {
     "model": "claude-opus-5-6",
     "tool": "Claude",

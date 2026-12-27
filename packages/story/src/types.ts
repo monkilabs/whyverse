@@ -1,6 +1,9 @@
 import type { ComponentType } from 'react';
-import type { Fact, Progress } from '@learning';
+import type { Fact } from '@learning';
 import type { StageProps } from '@stage';
+import type { GameProps } from './lab/contract';
+
+export type { GameProps };
 
 /**
  * How a piece of text looks on the page. Each one has its own shape of text in the catalogs:
@@ -42,11 +45,6 @@ export interface Stop {
   toy?: { kind: 'press'; lasts: number; again?: true } | { kind: 'dial'; start: number };
   /** Something of its own for this stop, after its left pieces. */
   Extra?: ComponentType;
-}
-
-export interface GameProps {
-  progress: Progress;
-  moving: boolean;
 }
 
 export interface Story {
