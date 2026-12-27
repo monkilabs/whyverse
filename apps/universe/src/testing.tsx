@@ -4,11 +4,11 @@ import type { AbstractIntlMessages } from 'next-intl';
 import type { Judge, Settings } from '@story/lab/contract';
 import type { Locale } from '@story/routing';
 import { installBrowser, messagesOf, playLevel, renderPage, type Play } from '@story/testing';
-import storyCs from '@story/texts/cs.json';
-import storyEn from '@story/texts/en.json';
+import storyCs from '@story/content/cs.json';
+import storyEn from '@story/content/en.json';
 import type { ChapterView } from '@story/types';
-import cs from './texts/cs.json';
-import en from './texts/en.json';
+import cs from './content/cs.json';
+import en from './content/en.json';
 
 const SITE = { en, cs };
 const BUTTONS = { en: storyEn.game, cs: storyCs.game };

@@ -11,8 +11,8 @@ import type { ChirpLevel, Pair } from '../contract';
 import View from '../src';
 import { LEVELS, chirp, heard, judge } from '../src/chirp';
 import { STORY } from '../story';
-import cs from '../texts/cs.json';
-import en from '../texts/en.json';
+import cs from '../content/cs.json';
+import en from '../content/en.json';
 
 const TEXTS = { en, cs };
 const IDS = ['first', 'light', 'quiet', 'noise'] as const;

@@ -1,18 +1,18 @@
 // Acceptance tests for quantum.double-slit. They prove what SPEC.md promises, through the unit's
-// public interface (../contract and what it names in ../src, ../story and ../texts), and they
+// public interface (../contract and what it names in ../src, ../story and ../content), and they
 // outlive the code: write them from the spec, without reading src/ or scenes.tsx. Each title
 // starts with the ID of the requirement it proves.
 import { screen } from '@testing-library/react';
 import * as fc from 'fast-check';
 import { installBrowser, messagesOf, renderPage } from '@story/testing';
 import { checkChapter, openLevel } from '@story/testing/chapter';
-import siteCs from '../../../texts/cs.json';
-import siteEn from '../../../texts/en.json';
+import siteCs from '../../../content/cs.json';
+import siteEn from '../../../content/en.json';
 import View from '../src';
 import { judge, WANTED, widthOf } from '../src/stripes';
 import { STORY } from '../story';
-import cs from '../texts/cs.json';
-import en from '../texts/en.json';
+import cs from '../content/cs.json';
+import en from '../content/en.json';
 
 const show = () => renderPage(<View />, 'en', messagesOf('en', siteEn, en));
 

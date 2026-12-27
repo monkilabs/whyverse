@@ -75,7 +75,7 @@ The name, the sign and how to use them: [brand.md](brand.md).
 - **`packages/ui`** holds plain interface components.
 - **`site/`** is the entry page that leads to all sites and to every chapter by its question, the page for wrong addresses, and the icons.
 
-A new site is a new app with a list of chapters and a `public/sign.svg`, and an entry in `scripts/assemble-site.mjs` and in `site/texts/`.
+A new site is a new app with a list of chapters and a `public/sign.svg`, and an entry in `scripts/assemble-site.mjs` and in `site/content/`.
 
 There is no backend and no database ([ADR 1](architecture/adr-0001-one-repo-no-backend.md)). The 3D is Three.js ([ADR 2](architecture/adr-0002-three-js-and-open-planet-maps.md)). The files are on GitHub Pages ([ADR 3](architecture/adr-0003-plain-files-on-github-pages.md)), and all sites share one kind of chapter ([ADR 4](architecture/adr-0004-one-kind-of-chapter.md)) and one look ([ADR 5](architecture/adr-0005-one-look.md)).
 

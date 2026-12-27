@@ -11,13 +11,13 @@ import { checkChapter } from '@story/testing/chapter';
 import { CHAPTERS } from '../../../chapters';
 import { HomePage } from '../../../home';
 import { headingsOnPage, levelsOnPage, openChapter } from '../../../testing';
-import siteCs from '../../../texts/cs.json';
-import siteEn from '../../../texts/en.json';
+import siteCs from '../../../content/cs.json';
+import siteEn from '../../../content/en.json';
 import View from '../src';
 import { EARTHS_TO_THE_MOON, jumpHeight, MOON, PLANETS } from '../src/planets';
 import { STORY } from '../story';
-import cs from '../texts/cs.json';
-import en from '../texts/en.json';
+import cs from '../content/cs.json';
+import en from '../content/en.json';
 
 const TEXTS = { en, cs };
 const SITE = { en: siteEn, cs: siteCs };

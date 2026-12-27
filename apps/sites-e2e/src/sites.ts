@@ -23,9 +23,9 @@ interface Shared {
 }
 
 const read = (path: string): unknown => JSON.parse(readFileSync(new URL(`../../../${path}`, import.meta.url), 'utf8'));
-export const siteTexts = (site: string, locale: Locale) => read(`apps/${site}/src/texts/${locale}.json`) as SiteTexts;
-export const chapterTexts = (site: string, chapter: string, locale: Locale) => read(`apps/${site}/src/units/${chapter}/texts/${locale}.json`) as Texts;
-export const sharedTexts = (locale: Locale) => read(`packages/story/src/texts/${locale}.json`) as Shared;
+export const siteTexts = (site: string, locale: Locale) => read(`apps/${site}/src/content/${locale}.json`) as SiteTexts;
+export const chapterTexts = (site: string, chapter: string, locale: Locale) => read(`apps/${site}/src/units/${chapter}/content/${locale}.json`) as Texts;
+export const sharedTexts = (locale: Locale) => read(`packages/story/content/${locale}.json`) as Shared;
 
 /** Each site with its chapters, in their order. */
 export const SITES = ['universe', 'matter', 'quantum'].map((site) => ({ site, chapters: Object.keys(siteTexts(site, 'en').chapters).map((id) => ({ id })) }));

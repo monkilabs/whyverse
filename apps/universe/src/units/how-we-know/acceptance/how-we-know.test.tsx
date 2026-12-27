@@ -8,8 +8,8 @@ import { headingsOnPage, levelsOnPage, openChapter, playToWin } from '../../../t
 import View from '../src';
 import { LEVELS, LINES, judge } from '../src/spectrum';
 import { STORY } from '../story';
-import cs from '../texts/cs.json';
-import en from '../texts/en.json';
+import cs from '../content/cs.json';
+import en from '../content/en.json';
 
 const TEXTS = { en, cs };
 const ELEMENTS = ['hydrogen', 'helium', 'sodium', 'calcium'] as const;

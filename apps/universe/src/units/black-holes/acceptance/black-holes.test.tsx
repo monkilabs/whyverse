@@ -9,8 +9,8 @@ import type { Targets } from '../contract';
 import View from '../src';
 import { TARGETS, judge, traceRay } from '../src/ray';
 import { STORY } from '../story';
-import cs from '../texts/cs.json';
-import en from '../texts/en.json';
+import cs from '../content/cs.json';
+import en from '../content/en.json';
 
 const TEXTS = { en, cs };
 /** How far each level wants the light turned, and how exactly, in degrees. */

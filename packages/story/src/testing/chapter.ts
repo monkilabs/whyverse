@@ -7,7 +7,7 @@ import { auditFacts } from '@learning';
 import { act, within } from '@testing-library/react';
 import { factsOf } from '../define';
 import type { Locale } from '../routing';
-import shared from '../texts/en.json';
+import shared from '../../content/en.json';
 import type { Stop, Story, Style } from '../types';
 import { playLevel } from './index';
 

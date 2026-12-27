@@ -5,8 +5,8 @@
 ```tsx
 import { act } from '@testing-library/react';
 import { installBrowser, messagesOf, playLevel, renderPage, SHARED } from '@story/testing';
-import en from '../texts/en.json';
-import site from '../../../texts/en.json';
+import en from '../../content/en.json';
+import site from '../../../content/en.json';
 import View from '../src';
 
 test('STAR-6 …', async () => {

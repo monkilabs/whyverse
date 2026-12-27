@@ -17,10 +17,12 @@
     "structure": null,
     "rebuild": null
   },
-  "code": "sha256:3da0791c69cb6a10",
+  "code": "sha256:190f923381ec1f7b",
   "changed": {
     "model": "claude-opus-5-6",
     "tool": "Claude",
-    "date": "2026-12-26"
-  }
+    "date": "2026-12-27"
+  },
+  "tests": "sha256:61527ab5b7eb8f48",
+  "rest": "sha256:2392236d18492cb7"
 }
