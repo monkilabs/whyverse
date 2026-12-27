@@ -1,8 +1,9 @@
 #!/usr/bin/env node
-// Copied from github.com/monkilabs/llm-driven-development, templates/check.mjs, version 0.5 (MIT).
+// Copied from github.com/monkilabs/sengu, templates/check.mjs, version 0.5 (MIT).
 // Its tests are there too: change it there, then copy it here.
 //
-// The rules of the manifesto that a machine can check. Copy it into your repository and run it in CI.
+// The rules of Sengu, the manifesto for rebuildable software, that a machine can check.
+// Copy it into your repository and run it in CI.
 // It needs Node 22 or newer and nothing else. Port it if your project speaks another language.
 //
 //   node check.mjs                      checks everything, and exits with 1 on a problem
