@@ -110,7 +110,7 @@ jobs:
       # a second, so it does not go through `nx affected`, and passes a repository
       # that has none.
       - name: Check specs against their tests
-        uses: monkilabs/.github/actions/spec-check@236a66979d595e39a6fed6fa54e6b41fa4cdb026 # monkilabs/.github#14
+        uses: monkilabs/.github/actions/spec-check@413e7e1b5a56152deab8d744f68fce7a2a8f366f # monkilabs/.github#19
 
       # The rules of the manifesto that manifest.yaml names: a unit.json that is
       # blank or older than its unit, an exception that has ended, and a rebuild
