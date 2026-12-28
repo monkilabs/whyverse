@@ -114,7 +114,7 @@ jobs:
 
       # The rules of the manifesto that manifest.yaml names: a unit.json that is
       # blank or older than its unit, an exception that has ended, and a rebuild
-      # that is due. `node scripts/check-rules.mjs record` writes the records.
+      # that is due. `npx sengu record` writes the records.
       - name: Check the manifesto's rules
         run: npm run verify:rules
 
