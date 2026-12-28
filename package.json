@@ -9,8 +9,8 @@
     "test": "nx run-many --target=test --all",
     "test:coverage": "nx run-many --target=coverage --all --parallel=2",
     "lint": "nx run-many --target=lint --all",
-    "units": "node scripts/check-rules.mjs list",
-    "verify:rules": "node scripts/check-rules.mjs",
+    "units": "sengu list",
+    "verify:rules": "sengu",
     "verify:workflow-shells": "node scripts/verify-workflow-shells.mjs",
     "prepare": "git rev-parse --git-dir >/dev/null 2>&1 && git config core.hooksPath .githooks || true",
     "verify:workflow-yaml": "node scripts/verify-workflow-yaml.mjs"
@@ -29,6 +29,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
+    "@monkilabs/sengu": "0.6.0",
     "@nx/eslint": "^24.1.1",
     "@nx/eslint-plugin": "^24.1.1",
     "@nx/jest": "^24.1.1",
