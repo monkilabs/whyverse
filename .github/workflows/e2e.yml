@@ -27,8 +27,24 @@ permissions:
   contents: read
 
 jobs:
+  # The tests in five parts at the same time, each on a machine of its own. One
+  # machine takes 18 minutes for them, and minutes are free in a public
+  # repository. Every part builds the sites itself, which takes less time than
+  # waiting for another job to do it. Each test is in exactly one part:
+  # playwright.config.ts divides the projects by E2E_PART, Playwright the tests
+  # of a part by --shard. The 3D scenes are apart because they take the longest.
   e2e:
-    name: Playwright
+    name: Playwright (${{ matrix.part }} ${{ matrix.shard }})
+    strategy:
+      # A part that fails says nothing about the others.
+      fail-fast: false
+      matrix:
+        include:
+          - { part: pages, shard: 1/3, id: pages-1 }
+          - { part: pages, shard: 2/3, id: pages-2 }
+          - { part: pages, shard: 3/3, id: pages-3 }
+          - { part: 3d, shard: 1/2, id: 3d-1 }
+          - { part: 3d, shard: 2/2, id: 3d-2 }
     # ARM, as ci.yml's Test job: Playwright's Chromium and every native
     # package the scaffold installs ship arm64 builds, and the browser cache is
     # keyed by runner.arch.
@@ -152,8 +168,10 @@ jobs:
         if: contains(fromJSON(steps.gate.outputs.projects-json || '[]'), 'sites-e2e')
         run: |
           rm -f dist/.playwright/apps/sites-e2e/results.json
-          npx nx run sites-e2e:e2e:ci --skip-nx-cache --output-style=stream -- --max-failures=5
+          npx nx run sites-e2e:e2e:ci --skip-nx-cache --output-style=stream -- --max-failures=5 --shard="$SHARD"
         env:
+          E2E_PART: ${{ matrix.part }}
+          SHARD: ${{ matrix.shard }}
           FORCE_COLOR: '1'
 
       # When the gate chose sites-e2e, Playwright's JSON report must show a
@@ -176,8 +194,8 @@ jobs:
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           # A caller with scope 'all' gets its own name, so a pull request's
-          # upload and a full run's never collide.
-          name: ${{ inputs.scope == 'all' && 'playwright-report-all' || 'playwright-report' }}
+          # upload and a full run's never collide. Nor do two parts'.
+          name: ${{ inputs.scope == 'all' && 'playwright-report-all' || 'playwright-report' }}-${{ matrix.id }}
           # Parent dir captures every per-app e2e report.
           path: dist/.playwright/apps/
           retention-days: 7

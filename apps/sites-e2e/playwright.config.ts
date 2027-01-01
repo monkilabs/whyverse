@@ -11,12 +11,21 @@ const JSON_REPORT = '../../dist/.playwright/apps/sites-e2e/results.json';
 /** `BROWSER=chrome` runs everything in Google Chrome instead of Playwright's Chromium. */
 const BROWSER = process.env['BROWSER'] ? { channel: process.env['BROWSER'] } : {};
 
+/**
+ * CI runs the tests in parts, each on a machine of its own (e2e.yml): `3d` is the project of that name, `pages` every
+ * other one, so a new project belongs to a part without anybody adding it to a list. Unset: all of them.
+ */
+const PART = process.env['E2E_PART'];
+if (PART && PART !== '3d' && PART !== 'pages') throw new Error(`E2E_PART is "${PART}", and not 3d or pages.`);
+const inPart = ({ name }: { name?: string }) => !PART || (name === '3d') === (PART === '3d');
+
 export default defineConfig({
   testDir: './src',
   fullyParallel: true,
   forbidOnly: !!process.env['CI'],
   retries: process.env['CI'] ? 1 : 0,
-  workers: process.env['CI'] ? 2 : undefined,
+  // Every core of CI's machine: GitHub gives a public repository four.
+  workers: process.env['CI'] ? '100%' : undefined,
   // CI: line reporter prints each test as it starts/finishes; github reporter
   // adds annotations on PRs; json is the report the E2E job checks. Local:
   // html + list.
@@ -67,5 +76,5 @@ export default defineConfig({
       expect: { timeout: 40_000 },
       use: { ...devices['Desktop Chrome'], ...BROWSER, launchOptions: { args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] } },
     },
-  ],
+  ].filter(inPart),
 });
