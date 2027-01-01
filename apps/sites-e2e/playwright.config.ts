@@ -72,6 +72,9 @@ export default defineConfig({
       name: '3d',
       testMatch: '**/scenes.spec.ts',
       timeout: 240_000,
+      // One scene keeps more than one core busy. With four at a time the last one is done no sooner, and a page can
+      // stand still for longer than an action may take.
+      workers: 2,
       // Without a graphics card a frame can take seconds, and the page waits for it.
       expect: { timeout: 40_000 },
       use: { ...devices['Desktop Chrome'], ...BROWSER, launchOptions: { args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] } },

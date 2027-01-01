@@ -19,9 +19,9 @@ on:
         type: string
         required: true
       timeout-minutes:
-        description: The job's time limit.
+        description: The time limit of each part.
         type: number
-        default: 25
+        default: 15
 
 permissions:
   contents: read
