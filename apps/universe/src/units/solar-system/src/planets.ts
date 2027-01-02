@@ -1,4 +1,4 @@
-import type { JumpHeight, MoonFigures, Planets } from '../contract';
+import type { DaysToFall, JumpHeight, MoonFigures, Planets } from '../contract';
 
 /**
  * NASA's Planetary Fact Sheet (https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html),
@@ -27,3 +27,9 @@ const JUMP_ON_EARTH_CM = 50;
 const GRAVITY_ON_EARTH = 9.8;
 
 export const jumpHeight: JumpHeight = (gravity) => (JUMP_ON_EARTH_CM * GRAVITY_ON_EARTH) / gravity;
+
+/**
+ * A fall straight into the Sun is half a trip around an ellipse as thin as a line, and half as long as the planet's own path is wide.
+ * By Kepler's third law, a whole trip around that one takes the year times (1/2)^1.5.
+ */
+export const daysToFall: DaysToFall = (yearDays) => yearDays / (4 * Math.SQRT2);

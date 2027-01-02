@@ -24,10 +24,14 @@ const S = {
   waterLife: source('OpenStax Astronomy: Water and Life on Mars', 'https://openstax.org/books/astronomy-2e/pages/10-5-water-and-life-on-mars'),
   atmospheresGiant: source('OpenStax Astronomy: Atmospheres of the Giant Planets', 'https://openstax.org/books/astronomy-2e/pages/11-3-atmospheres-of-the-giant-planets'),
   planetaryRings: source('OpenStax Astronomy: Planetary Rings (and Enceladus)', 'https://openstax.org/books/astronomy-2e/pages/12-5-planetary-rings-and-enceladus'),
+  gravitation: source('OpenStax Astronomy: Newton’s Universal Law of Gravitation', 'https://openstax.org/books/astronomy-2e/pages/3-3-newtons-universal-law-of-gravitation'),
+  formation: source('OpenStax Astronomy: Formation of the Solar System', 'https://openstax.org/books/astronomy-2e/pages/14-3-formation-of-the-solar-system'),
+  kepler: source('OpenStax Astronomy: Kepler’s third law, from which we worked it out', 'https://openstax.org/books/astronomy-2e/pages/3-1-the-laws-of-planetary-motion'),
   giantPlanets: source('OpenStax Astronomy: The Giant Planets', 'https://openstax.org/books/astronomy-2e/pages/11-2-the-giant-planets'),
 } as const;
 const { fact, piece } = checkedOn('2026-12-22');
 const { piece: on25 } = checkedOn('2026-12-25');
+const { piece: onPull } = checkedOn('2027-01-02');
 
 export const STORY: Story = {
   id: 'solar-system',
@@ -124,6 +128,17 @@ export const STORY: Story = {
         piece('beyond-voyager', S.voyager, 'shout', 'left', { found: '2026-11-18' }),
       ],
       more: MORE.beyond,
+    },
+    {
+      id: 'pull', toy: { kind: 'press', lasts: 8.5 },
+      pieces: [
+        onPull('pull-lines', S.gravitation, 'shout', 'right'),
+        onPull('pull-why', S.gravitation, 'why', 'left'),
+        onPull('pull-fall', S.kepler, 'number', 'right'),
+        onPull('pull-speed', S.formation, 'question', 'left'),
+        onPull('pull-scale', S.factSheet, 'aside', 'right'),
+      ],
+      more: MORE.pull,
     },
   ],
   gameFact: fact('slingshot-real', S.spaceFlight),

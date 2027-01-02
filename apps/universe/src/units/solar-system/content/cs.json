@@ -1,7 +1,7 @@
 {
   "title": "Sluneční soustava",
   "intro": "Jedna hvězda, osm planet a spousta prázdna. Posouváním stránky letíte směrem ven. Planetami se dá otáčet, tlačítka něco spustí a otázky se otevřou.",
-  "note": "Planety jsou nakreslené ve správném poměru k sobě navzájem. Slunce je tu ale mnohem menší, než by mělo být, a vzdálenosti také: kdyby Země byla kulička široká dva centimetry, Neptun by byl sedm kilometrů daleko. Mapy planet: Solar System Scope, CC BY 4.0, zmenšené.",
+  "note": "Planety jsou u svých zastávek nakreslené ve správném poměru k sobě navzájem. Slunce je tu ale mnohem menší, než by mělo být, a vzdálenosti také: kdyby Země byla kulička široká dva centimetry, Neptun by byl sedm kilometrů daleko. Mapy planet: Solar System Scope, CC BY 4.0, zmenšené.",
   "stops": {
     "sun": {
       "name": "Slunce",
@@ -87,6 +87,14 @@
       "toy": {
         "label": "Poslat signál domů",
         "done": "Už letí. Cesta mu potrvá celý den."
+      }
+    },
+    "pull": {
+      "name": "Gravitace",
+      "tagline": "Co to všechno drží pohromadě",
+      "toy": {
+        "label": "Zastavit planety",
+        "done": "Bez rychlosti spadnou všechny rovnou do Slunce."
       }
     }
   },
@@ -187,6 +195,20 @@
       "text": "Podle rychlosti. Naše komety drží Slunce: vracejí se, i když třeba až za tisíce let. Tahle byla <glow>na to moc rychlá</glow>. Slunce jí dráhu trochu ohne, ale nezachytí ji. Kdo její cestu nakreslí pozpátku, skončí daleko venku mezi hvězdami. Vyletěla tedy z okolí jiné hvězdy."
     },
     "beyond-voyager": "Voyager 1 odletěl ze Země v roce 1977. Dne 18. listopadu 2026 se jako první lidský výtvor dostal na vzdálenost <big>jednoho světelného dne</big>. Jeho signál k nám letí celý den.",
+    "pull-lines": "Kruhy jsou dráhy planet. Všechny ostatní čáry ukazují, <glow>kam by začal padat kámen</glow>, který by tam nehybně visel: ke Slunci, nebo k planetě poblíž.",
+    "pull-why": {
+      "title": "Proč planety nespadnou do Slunce?",
+      "text": "Ony padají, a to pořád. Zároveň ale velmi rychle letí do strany. Bez Slunce by Země letěla rovně dál, ven do tmy. Přitažlivost Slunce její dráhu neustále trochu ohýbá. Země tak ke Slunci pořád padá, ale let do strany ji <glow>nese mimo něj</glow>. Proto obíhá, a nespadne do něj. Nic ji nemusí pohánět: v prázdném prostoru ji nemá co zbrzdit."
+    },
+    "pull-fall": {
+      "number": "65 dní",
+      "text": "by Země doopravdy padala do Slunce, kdyby se zastavila. Neptunu by to trvalo <glow>29 let</glow>."
+    },
+    "pull-speed": {
+      "front": "Kde se vzala rychlost planet?",
+      "back": "Mají ji z mračna plynu a prachu, ve kterém vznikly. To se <glow>už otáčelo</glow>, a proto všechny planety dodnes obíhají stejným směrem. Jak přitažlivost stahovala mračno k sobě, točilo se čím dál rychleji, jako krasobruslařka, která přitáhne ruce k tělu."
+    },
+    "pull-scale": "Kde je čára <hand>oranžová</hand>, tam planeta přitahuje silněji než Slunce, protože je mnohem blíž. Ve skutečnosti jsou ta místa maličká: planety na obrázku přitahují mnohem silněji než doopravdy a rozdíly ve vzdálenosti i velikosti jsou zmenšené. A čím prudčeji čáry klesají, tím silnější je tam přitažlivost.",
     "sun-size": {
       "title": "109 Zemí vedle sebe",
       "text": "Je asi <glow>109krát</glow> širší než Země. Ve správné velikosti by se do tohoto obrázku nevešlo."
@@ -490,6 +512,34 @@
     "beyond-light-year": {
       "title": "Míra pro to, co je dál",
       "text": "Za planetami jsou kilometry k ničemu. Světelný rok je <glow>9,46 bilionu kilometrů</glow>: tolik uletí světlo za rok."
+    },
+    "pull-quarter": {
+      "title": "Dvakrát dál, čtvrtina síly",
+      "text": "A třikrát dál už jen devítina. Přitažlivost tedy rychle slábne, ale nikde úplně nezmizí."
+    },
+    "pull-fast": {
+      "title": "Čím blíž, tím rychleji",
+      "text": "Blízko Slunce je přitažlivost silnější, a planeta tam musí být rychlejší, aby ho při pádu minula. Merkur urazí 47 kilometrů za sekundu, Země 30 a Neptun jen 5."
+    },
+    "pull-planets": {
+      "title": "Přitahují i planety",
+      "text": "Všechno, co má hmotnost, přitahuje ostatní, dokonce i my. Slunce má ale asi <glow>333 000krát</glow> větší hmotnost než Země. Proto všechno obíhá kolem něj."
+    },
+    "pull-moon": {
+      "title": "Jablko a Měsíc",
+      "text": "Newton pochopil, že obojí táhne k Zemi tatáž síla. Měsíc je od středu Země 60krát dál než jablko. Země proto každý kilogram Měsíce přitahuje 60krát 60, tedy 3 600krát slaběji."
+    },
+    "pull-astronauts": {
+      "title": "Astronauti také padají",
+      "text": "Přitažlivost nekončí tam, kde začíná vesmír. Astronauti se vznášejí, protože padají kolem Země spolu se svou lodí."
+    },
+    "pull-neptune": {
+      "title": "Planeta objevená na papíře",
+      "text": "Uran se odchyloval od vypočítané dráhy, takže ho muselo přitahovat něco neznámého. Urbain Le Verrier spočítal, kde by to mělo být. V roce 1846 dostali jeho dopis astronomové v Berlíně a ještě tu noc našli Neptun. Na obloze byl necelý stupeň od toho místa."
+    },
+    "pull-einstein": {
+      "title": "Einstein šel hlouběji",
+      "text": "Newton uměl přitažlivost spočítat, ale ne říct, co to je. Einsteinova odpověď: hmota zakřivuje prostor a čas a všechno, co padá, se pohybuje podle toho zakřivení."
     },
     "slingshot-real": "Voyager 2 proletěl kolem Jupiteru, Saturnu, Uranu a Neptunu. Přitažlivost každé planety ho poslala k té další."
   },

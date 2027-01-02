@@ -3,7 +3,7 @@
 // write them from the spec, without reading src/. Each title starts with the ID of the
 // requirement it proves.
 import '@testing-library/jest-dom';
-import { screen, within } from '@testing-library/react';
+import { act, fireEvent, screen, within } from '@testing-library/react';
 import * as fc from 'fast-check';
 import { createTranslator } from 'next-intl';
 import { installBrowser, messagesOf, renderInFrame } from '@story/testing';
@@ -14,7 +14,7 @@ import { headingsOnPage, levelsOnPage, openChapter } from '../../../testing';
 import siteCs from '../../../content/cs.json';
 import siteEn from '../../../content/en.json';
 import View from '../src';
-import { EARTHS_TO_THE_MOON, jumpHeight, MOON, PLANETS } from '../src/planets';
+import { daysToFall, EARTHS_TO_THE_MOON, jumpHeight, MOON, PLANETS } from '../src/planets';
 import { STORY } from '../story';
 import cs from '../content/cs.json';
 import en from '../content/en.json';
@@ -24,7 +24,7 @@ const SITE = { en: siteEn, cs: siteCs };
 const LOCALES = ['en', 'cs'] as const;
 type Locale = (typeof LOCALES)[number];
 
-const STOPS = ['sun', 'mercury', 'venus', 'earth', 'mars', 'jupiter', 'saturn', 'uranus', 'neptune', 'beyond'] as const;
+const STOPS = ['sun', 'mercury', 'venus', 'earth', 'mars', 'jupiter', 'saturn', 'uranus', 'neptune', 'beyond', 'pull'] as const;
 
 // NASA's Planetary Fact Sheet, and NASA Space Place for the moons (December 2026).
 const NASA = [
@@ -46,9 +46,15 @@ const clean = (value: string) => value.replace(/\s+/g, ' ').trim();
 const text = (locale: Locale, key: string, values: Record<string, string | number> = {}) =>
   clean(createTranslator({ locale, messages: TEXTS[locale] })(key as never, values as never) as string);
 const regionOf = (name: string) => screen.getByRole('region', { name });
+/** Each paragraph and heading at a stop that is in the open: without the answers, the sources and the sheet with more facts. */
+function inTheOpen(name: string): string[] {
+  const stop = regionOf(name).cloneNode(true) as HTMLElement;
+  for (const closed of stop.querySelectorAll('details > :not(summary), [popover]')) closed.remove();
+  return [...stop.querySelectorAll('h2, h3, p')].map(({ textContent }) => clean(textContent ?? ''));
+}
 
 describe('the journey', () => {
-  test.each(LOCALES)('SOL-1 goes from the Sun outwards, and beyond (%s)', (locale) => {
+  test.each(LOCALES)('SOL-1 goes from the Sun outwards and beyond, and ends with the pull that holds it all together (%s)', (locale) => {
     openChapter(View, TEXTS, locale);
     const { stops, game } = TEXTS[locale];
     expect(headingsOnPage()).toEqual([...STOPS.map((stop) => stops[stop].name), game.title]);
@@ -72,7 +78,7 @@ describe('the journey', () => {
     openChapter(View, TEXTS, locale);
     const { stops, slingshot, game: words } = TEXTS[locale];
     const game = regionOf(words.title);
-    expect(regionOf(stops.beyond.name).compareDocumentPosition(game)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
+    expect(regionOf(stops.pull.name).compareDocumentPosition(game)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
     expect(within(game).getByRole('button', { name: slingshot.start })).toBeInTheDocument();
     expect(within(game).getByText(text(locale, 'facts.slingshot-real'))).toBeVisible();
     expect(within(game).getByRole('link', { name: STORY.gameFact.source.title })).toHaveAttribute('href', STORY.gameFact.source.url);
@@ -104,6 +110,127 @@ describe('the real distance', () => {
     const says = clean(TEXTS[locale].stops.earth.wide.says);
     expect(says).toContain(new Intl.NumberFormat(locale).format(384_000).replace(/\s/g, ' '));
     expect(says).toMatch(/\b29\b/);
+  });
+});
+
+describe('the pull', () => {
+  /** Matches a text that holds all these ideas, in any order. */
+  const all = (...ideas: string[]) => new RegExp(`^${ideas.map((idea) => `(?=.*(?:${idea}))`).join('')}`, 'i');
+  /** What the words have to say, in each language. How they say it is open. */
+  const SAYS = {
+    en: {
+      squeezed: all('\\bdistances?\\b', '\\bsizes?\\b', 'squeezed|short|smaller'),
+      tooStrong: all('planets pull', 'harder|stronger|strongly|weaker|weakly', 'really|reality'),
+      circles: all('\\bcircles?\\b', '\\borbits?\\b', 'planets'),
+      line: all('\\blines?\\b', '\\bstill\\b|at rest|motionless', 'start|begin', '\\bfall'),
+      why: all('^why\\b', 'planets', '\\bfall', '\\bsun\\?$'),
+      because: all('(do|are|keeps?|always) fall', 'sideways'),
+      speed: all('\\b(where|how|why)\\b', 'speed|fast'),
+      born: all('\\bcloud\\b', '(already|from the (start|beginning))[^.]*(turn|spin|rotat)'),
+      stop: all('\\bstop\\b', 'planets'),
+      fall: all('\\bfall', '\\bsun\\b'),
+      earthFalls: /\b65 days\b/,
+      neptuneFalls: /\b29 years\b/,
+    },
+    cs: {
+      squeezed: all('vzdálenost', 'velikost', 'stlačen|zkrácen|zmenšen|menší|kratší'),
+      tooStrong: all('planety', 'silněji|silnější|slaběji|slabší', 'doopravdy|skutečnosti'),
+      circles: all('kruh|kružnic|kroužk', 'dr[áa]h|orbit', 'planet'),
+      line: all('č[áa]r', 'nehybně|v klidu|bez hnutí', 'zač', 'pad'),
+      why: all('^proč\\s', 'planety', 'nespad|nepad', 'slunce\\?$'),
+      because: all('padají', 'do strany|stranou'),
+      speed: all('^(kde|odkud|jak|proč)\\s', 'rychl'),
+      born: all('mračn|oblak', '\\s(už|od začátku|od počátku)\\s[^.]*(otáč|toč|rotov)'),
+      stop: all('zastavit', 'planety'),
+      fall: all('pad', 'do slunce'),
+      earthFalls: /\b65 dn[íů]/,
+      neptuneFalls: /\b29 let\b/,
+    },
+  };
+  const openPull = (locale: Locale) => {
+    openChapter(View, TEXTS, locale);
+    return inTheOpen(TEXTS[locale].stops.pull.name);
+  };
+  const sentencesOf = (words: string[]) => words.flatMap((each) => each.split(/(?<=[.?!]) /));
+
+  afterEach(() => {
+    jest.useRealTimers();
+  });
+
+  test.each(LOCALES)('SOL-4 the words beside the picture say that its distances and the sizes of the planets are squeezed, and that the planets pull too hard in it (%s)', (locale) => {
+    const sentences = sentencesOf(openPull(locale));
+    expect(sentences).toContainEqual(expect.stringMatching(SAYS[locale].squeezed));
+    expect(sentences).toContainEqual(expect.stringMatching(SAYS[locale].tooStrong));
+  });
+
+  test.each(LOCALES)('SOL-9 it is the last stop, just before the minigame, and says that a line is the way a still thing would start to fall (%s)', (locale) => {
+    const words = openPull(locale);
+    expect(headingsOnPage().slice(-2)).toEqual([TEXTS[locale].stops.pull.name, TEXTS[locale].game.title]);
+    expect(words).toContainEqual(expect.stringMatching(SAYS[locale].line));
+  });
+
+  test.each(LOCALES)('SOL-9 the words say which lines are which: the circles are the orbits of the planets (%s)', (locale) => {
+    expect(sentencesOf(openPull(locale))).toContainEqual(expect.stringMatching(SAYS[locale].circles));
+  });
+
+  test.each(LOCALES)('SOL-9 explains in the open that the planets do fall into the Sun, but also fly sideways (%s)', (locale) => {
+    const words = openPull(locale);
+    const title = words.findIndex((each) => SAYS[locale].why.test(each));
+    expect(words[title]).toBeDefined();
+    expect(words[title + 1]).toMatch(SAYS[locale].because);
+  });
+
+  test.each(LOCALES)('SOL-9 a question answers where that speed comes from: the cloud they were born in was already turning (%s)', (locale) => {
+    openPull(locale);
+    const questions = [...regionOf(TEXTS[locale].stops.pull.name).querySelectorAll('details')]
+      .map((each) => ['summary', 'p'].map((part) => clean(each.querySelector(part)?.textContent ?? '')));
+    expect(questions).toContainEqual([expect.stringMatching(SAYS[locale].speed), expect.stringMatching(SAYS[locale].born)]);
+  });
+
+  test.each(LOCALES)('SOL-10 a press stops the planets, the page says that they fall into the Sun, and later they can be stopped again (%s)', (locale) => {
+    jest.useFakeTimers();
+    openPull(locale);
+    // jsdom has no layout: all stops begin at the top of the window, so the visitor is at the last one.
+    const button = screen.getByRole('button', { name: SAYS[locale].stop });
+    const said = () => screen.getAllByRole('status').map(({ textContent }) => textContent).join(' ');
+    expect(said()).not.toMatch(SAYS[locale].fall);
+
+    fireEvent.click(button);
+    expect(said()).toMatch(SAYS[locale].fall);
+    expect(button).toHaveAttribute('aria-disabled', 'true');
+    act(() => { jest.advanceTimersByTime(60_000); });
+    expect(button).not.toHaveAttribute('aria-disabled');
+  });
+
+  test.each(LOCALES)('SOL-10 the words say that Earth would really fall for 65 days, and Neptune for 29 years (%s)', (locale) => {
+    const sentences = sentencesOf(openPull(locale));
+    const { earth, neptune } = TEXTS[locale].stops;
+    expect(sentences.filter((each) => each.includes(earth.name))).toContainEqual(expect.stringMatching(SAYS[locale].earthFalls));
+    expect(sentences.filter((each) => each.includes(neptune.name))).toContainEqual(expect.stringMatching(SAYS[locale].neptuneFalls));
+  });
+
+  const yearOf = (id: PlanetId) => NASA.find((planet) => planet.id === id)!.yearDays;
+  /**
+   * From Kepler's third law: a planet that stops falls along an orbit as flat as a line, from the distance it had down
+   * to the Sun. That orbit is half as long as its own, so one turn on it takes a year × 0.5^1.5, and the fall is half a turn.
+   */
+  const fallFor = (yearDays: number) => (yearDays * 0.5 ** 1.5) / 2;
+
+  test("SOL-10 daysToFall gives these times for NASA's years", () => {
+    expect(Math.round(daysToFall(yearOf('earth')))).toBe(65);
+    expect(Math.round(daysToFall(yearOf('neptune')) / 365.25)).toBe(29);
+  });
+
+  test('SOL-A2 a planet falls for its year divided by 4 times the square root of 2, and longer the longer its year is', async () => {
+    for (const { yearDays } of NASA) expect(daysToFall(yearDays)).toBeCloseTo(fallFor(yearDays), 6);
+    const year = fc.double({ min: 0.01, max: 1_000_000, noNaN: true });
+    await fc.assert(
+      fc.property(year, year, (one, other) => {
+        expect(Math.abs((daysToFall(one) * 4 * Math.SQRT2) / one - 1)).toBeLessThan(1e-9);
+        fc.pre(Math.abs(one - other) > 1e-6);
+        expect(daysToFall(one) > daysToFall(other)).toBe(one > other);
+      }),
+    );
   });
 });
 

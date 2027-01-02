@@ -1,6 +1,6 @@
 // The public types of universe.solar-system. Kept when the code is rebuilt:
 // change it together with SPEC.md. `src` exports the chapter by default;
-// `src/planets` exports `PLANETS`, `jumpHeight`, `MOON` and `EARTHS_TO_THE_MOON`.
+// `src/planets` exports `PLANETS`, `jumpHeight`, `daysToFall`, `MOON` and `EARTHS_TO_THE_MOON`.
 export type PlanetId = 'mercury' | 'venus' | 'earth' | 'mars' | 'jupiter' | 'saturn' | 'uranus' | 'neptune';
 
 /** From NASA's Planetary Fact Sheet; moons from NASA Space Place. */
@@ -27,3 +27,6 @@ export interface MoonFigures {
 
 /** How high a jump gets, in cm, that reaches 50 cm on Earth, for a gravity in m/s². */
 export type JumpHeight = (gravity: number) => number;
+
+/** How many days a planet falls until it reaches the Sun, when it stops on its way around it. It gets the length of its year in days. */
+export type DaysToFall = (yearDays: number) => number;

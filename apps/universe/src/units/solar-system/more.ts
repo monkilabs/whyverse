@@ -38,11 +38,16 @@ const S = {
   ucar: source('UCAR Center for Science Education: The Sun', 'https://scied.ucar.edu/sun'),
   moons: source('NASA Space Place: How many moons?', 'https://spaceplace.nasa.gov/how-many-moons/en/'),
   jupiterFacts: source('NASA: Jupiter facts', 'https://science.nasa.gov/jupiter/facts/'),
+  sunSheet: source('NASA: Sun Fact Sheet', 'https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html'),
+  gravitation: source('OpenStax Astronomy: Newton’s Universal Law of Gravitation', 'https://openstax.org/books/astronomy-2e/pages/3-3-newtons-universal-law-of-gravitation'),
+  manyBodies: source('OpenStax Astronomy: Gravity with More Than Two Bodies', 'https://openstax.org/books/astronomy-2e/pages/3-6-gravity-with-more-than-two-bodies'),
+  spacetime: source('OpenStax Astronomy: Spacetime and Gravity', 'https://openstax.org/books/astronomy-2e/pages/24-2-spacetime-and-gravity'),
   hubble: source('ESA/Hubble: News of 2026', 'https://esahubble.org/news/archive/year/2026/'),
 } as const;
 const { detail: on22 } = checkedOn('2026-12-22');
 const { detail: on23 } = checkedOn('2026-12-23');
 const { detail: on24 } = checkedOn('2026-12-24');
+const { detail: onPull } = checkedOn('2027-01-02');
 
 export const MORE = {
   sun: [
@@ -140,5 +145,14 @@ export const MORE = {
     on22('beyond-tour', S.tour),
     on22('beyond-methane', S.methane, { found: '2026-07-01' }),
     on23('beyond-light-year', S.lightYear),
+  ],
+  pull: [
+    onPull('pull-quarter', S.gravitation),
+    onPull('pull-fast', S.sheet),
+    onPull('pull-planets', S.sunSheet),
+    onPull('pull-moon', S.gravitation),
+    onPull('pull-astronauts', S.gravitation),
+    onPull('pull-neptune', S.manyBodies),
+    onPull('pull-einstein', S.spacetime),
   ],
 } satisfies Record<string, readonly Detail[]>;
