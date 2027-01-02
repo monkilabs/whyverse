@@ -1,7 +1,7 @@
 {
   "title": "Solar system",
   "intro": "One star, eight planets, and a great deal of empty space. Scroll to travel outwards. The planets can be turned, the buttons set something off, and the questions open.",
-  "note": "The planets are drawn to scale with each other. The Sun is far too small here, and so are the distances: if Earth were a marble two centimetres wide, Neptune would be seven kilometres away. Planet maps: Solar System Scope, CC BY 4.0, resized.",
+  "note": "At their own stops, the planets are drawn to scale with each other. The Sun is far too small here, and so are the distances: if Earth were a marble two centimetres wide, Neptune would be seven kilometres away. Planet maps: Solar System Scope, CC BY 4.0, resized.",
   "stops": {
     "sun": {
       "name": "Sun",
@@ -87,6 +87,14 @@
       "toy": {
         "label": "Send a signal home",
         "done": "It is on its way, and will travel for a whole day."
+      }
+    },
+    "pull": {
+      "name": "Gravity",
+      "tagline": "What holds all of this together",
+      "toy": {
+        "label": "Stop the planets",
+        "done": "Without their speed, they fall straight into the Sun."
       }
     }
   },
@@ -187,6 +195,20 @@
       "text": "From its speed. Our own comets are held by the Sun: they come back, even if it takes thousands of years. This one was <glow>far too fast</glow> for that. The Sun’s pull bends its path a little, but it can’t catch it. Whoever draws the path backwards ends up far outside, between the stars. So it was flung out of the neighbourhood of another star."
     },
     "beyond-voyager": "Voyager 1 left Earth in 1977. On 18 November 2026 it became the first thing we made that is <big>one light-day</big> away. Its signal travels a whole day to reach us.",
+    "pull-lines": "The circles are the orbits of the planets. All the other lines show <glow>which way a stone would start to fall</glow> if it hung still there: towards the Sun, or towards a planet close by.",
+    "pull-why": {
+      "title": "Why don’t the planets fall into the Sun?",
+      "text": "They do fall, all the time. But they also fly sideways, and very fast. Without the Sun, Earth would fly straight on, out into the dark. The Sun’s pull bends its path a little in every moment. So Earth keeps falling towards the Sun, and its sideways flight keeps <glow>carrying it past</glow>. That is why it goes around and not in. Nothing has to push it: in empty space, there is nothing to slow it down."
+    },
+    "pull-fall": {
+      "number": "65 days",
+      "text": "is how long Earth would really take to fall into the Sun if it stopped. Neptune would need <glow>29 years</glow>."
+    },
+    "pull-speed": {
+      "front": "Where did they get their speed?",
+      "back": "From the cloud of gas and dust they were born in. It was <glow>already turning</glow>, so all planets still go around the same way. As gravity pulled the cloud together, it turned faster, like a skater who pulls in her arms."
+    },
+    "pull-scale": "Where a line is <hand>orange</hand>, a planet pulls harder than the Sun, because it is so much closer. In reality, those places are tiny: in this picture the planets pull much harder than they really do, and the distances and sizes are squeezed. And the steeper the lines go down, the stronger the pull.",
     "sun-size": {
       "title": "109 Earths side by side",
       "text": "It is about <glow>109 times</glow> as wide as Earth. At its true size, it would not fit into this picture."
@@ -490,6 +512,34 @@
     "beyond-light-year": {
       "title": "The measure for what comes next",
       "text": "Beyond the planets, kilometres are of little use. A light-year is <glow>9.46 trillion kilometres</glow>: as far as light gets in one year."
+    },
+    "pull-quarter": {
+      "title": "Twice as far, a quarter of the pull",
+      "text": "And three times as far, a ninth. So the pull soon gets weak, but it never ends completely."
+    },
+    "pull-fast": {
+      "title": "The closer, the faster",
+      "text": "Close to the Sun the pull is stronger, so a planet has to be faster to fall past it. Mercury covers 47 kilometres every second, Earth 30 and Neptune only 5."
+    },
+    "pull-planets": {
+      "title": "The planets pull too",
+      "text": "Everything that has mass pulls, and so do we. But the Sun has about <glow>333,000 times</glow> as much mass as Earth. That is why everything goes around the Sun."
+    },
+    "pull-moon": {
+      "title": "The apple and the Moon",
+      "text": "Newton saw that the same pull makes both of them fall. The Moon is 60 times as far from the middle of the Earth as the apple. So each kilogram of it is pulled 60 times 60, or 3,600 times, more weakly."
+    },
+    "pull-astronauts": {
+      "title": "Astronauts fall too",
+      "text": "Gravity doesn’t end where space begins. Astronauts float because they and their ship fall around the Earth together."
+    },
+    "pull-neptune": {
+      "title": "A planet found on paper",
+      "text": "Uranus strayed from its calculated path, so something unknown had to be pulling at it. Urbain Le Verrier worked out where it must be. In 1846, astronomers in Berlin found Neptune the night his letter came. In the sky, it was less than one degree from that spot."
+    },
+    "pull-einstein": {
+      "title": "Einstein went deeper",
+      "text": "Newton could calculate the pull, but not say what it is. Einstein’s answer: mass bends space and time, and everything that falls follows the bend."
     },
     "slingshot-real": "Voyager 2 flew past Jupiter, Saturn, Uranus and Neptune. Each planet’s pull sent it on to the next one."
   },

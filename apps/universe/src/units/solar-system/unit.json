@@ -1,6 +1,6 @@
 {
   "id": "universe.solar-system",
-  "spec": "sha256:546903ca9ed13253",
+  "spec": "sha256:f98c4445b37098ee",
   "built": {
     "model": "claude-opus-5-6",
     "tool": "Claude",
@@ -17,12 +17,12 @@
     "structure": null,
     "rebuild": null
   },
-  "code": "sha256:2749bb30f7ad84d6",
+  "code": "sha256:fe1f5033707be828",
   "changed": {
-    "model": "claude-opus-5-6",
+    "model": "anthropic/claude",
     "tool": "Claude",
-    "date": "2026-12-27"
+    "date": "2027-01-02"
   },
-  "tests": "sha256:2103cc9a565fa724",
-  "rest": "sha256:42b4af06f68bdaf8"
+  "tests": "sha256:378fae3d996e3d33",
+  "rest": "sha256:4d9cbf7622e46564"
 }

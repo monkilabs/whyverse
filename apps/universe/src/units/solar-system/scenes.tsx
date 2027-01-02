@@ -2,6 +2,7 @@ import { together, planet, star, specks, type Speck } from '@stage/things';
 import type { Scenes, Vec3 } from '@stage';
 import { EarthsInARow } from './scene/EarthsInARow';
 import { Moon, MOON_ENDS } from './scene/Moon';
+import { Pull } from './scene/Pull';
 import { Voyager } from './scene/Voyager';
 
 /** One day on the screen lasts about two minutes for Earth. Real days differ by a factor of 600, too much to show. */
@@ -62,6 +63,7 @@ const scenes: Scenes = {
   uranus: { Thing: planet({ map: 'uranus', flows: 0.12, radius: 4.01, tilt: 97.8, spin: spinFor(17.2), air: { colour: '#b8f1ee', amount: 0.35 }, press: 'upright' }), radius: 4.01, at: [265, 4, 70] },
   neptune: { Thing: planet({ map: 'neptune', flows: 0.7, radius: 3.88, tilt: 28.3, spin: spinFor(16.1), air: { colour: '#5b8dff', amount: 0.5 } }), radius: 3.88, at: [325, -1, 130] },
   beyond: { Thing: Voyager, radius: 1.5, room: 1.26, middle: [0.14, -0.34], at: PROBE_AT, from: [0.9, 0.46, -0.13] },
+  pull: { Thing: Pull, radius: 1, room: 1.08, middle: [0, 0], from: [0.1, 1, 0.72] },
 };
 
 export default scenes;
