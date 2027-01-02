@@ -223,7 +223,8 @@ jobs:
   # The E2E job lives in e2e.yml, a reusable workflow, so a later caller (a
   # nightly run of every project, say) runs the very same steps. Here it runs
   # the e2e projects this pull request affects, or none when its gate says
-  # nothing is affected; the check is named "E2E Tests / Playwright".
+  # nothing is affected; its checks are named "E2E Tests / Playwright (...)", one
+  # for each part of the tests.
   e2e:
     name: E2E Tests
     if: github.event.pull_request.draft == false
